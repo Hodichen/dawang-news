@@ -94,3 +94,19 @@ body[data-mode=research] #summary,body[data-mode=research] #hot,body[data-mode=r
   .ev dl{grid-template-columns:1fr}.ev dt{margin-top:4px}
 }
 @media print{.bar,.bnav,.v2tools,.copybtn{display:none!important}}
+/* AI 會診 */
+.consult{border-left:6px solid #3f6f8f}
+.disc{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:8px 14px;font-size:12.5px;color:#3d4a42;background:#f4f7fa;border-bottom:1px solid var(--line)}
+.disc .dd{color:var(--muted)}
+.csec{border:1px solid var(--line);border-radius:12px;background:#fff;margin:8px 0;padding:0 12px}
+.csec>summary{cursor:pointer;padding:9px 0;display:flex;gap:8px;align-items:baseline;font-size:15px;list-style:none}
+.csec>summary::-webkit-details-marker{display:none}
+.csec>summary::after{content:'▾';margin-left:auto;color:#3c5a8a}
+.csec .dd{font-size:12px;color:var(--muted)}
+.cc{border-top:1px solid var(--line);padding:8px 0}
+.cct{font-size:15px;line-height:1.65}
+.ccr{font-size:14px;line-height:1.7;background:#fafbf8;border-radius:8px;padding:8px 10px;margin-top:4px}
+.cc details summary{cursor:pointer;font-size:13px;color:#3c5a8a;margin-top:3px}
+.ccs{font-size:12.5px;color:var(--muted);margin-top:3px}
+.ccs a{text-decoration:underline;text-underline-offset:2px}
+body[data-mode=quick] #brief{display:none!important}

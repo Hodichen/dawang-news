@@ -258,7 +258,7 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
 .cb.me .ct{outline:2px solid var(--bc);outline-offset:1px}
 .cmpt td:first-child{white-space:nowrap}
 </style>
-<link rel="stylesheet" href="v2.css?v=2.0.2">
+<link rel="stylesheet" href="v2.css?v=2.1.0">
 </head>
 <body>
 <div class="wrap">
@@ -282,6 +282,7 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
 </div>
 <div class="wrap">
   <div class="v2tools" id="v2tools"></div>
+  <section class="panel" id="consult" hidden></section>
   <section class="panel" id="brief" hidden></section>
   <section class="summary" id="summary" hidden></section>
   <section class="panel" id="kpi" hidden></section>
@@ -519,7 +520,7 @@ fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).
   return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json'),j('data/ai.json')]).then(([a,b,c,d2,e,f])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;AI=f;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();if(window.v2after)v2after();});
 }).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
 </script>
-<script src="v2.js?v=2.0.2"></script>
-<nav class="bnav" aria-label="快速導覽"><a href="#brief">晨報</a><a href="#kpi">KPI</a><a href="#policy">政策</a><a href="#region">區域</a><a href="#main">新聞</a><a href="#health">健康</a></nav>
+<script src="v2.js?v=2.1.0"></script>
+<nav class="bnav" aria-label="快速導覽"><a href="#consult">會診</a><a href="#kpi">KPI</a><a href="#policy">政策</a><a href="#region">區域</a><a href="#main">新聞</a><a href="#health">健康</a></nav>
 </body>
 </html>

@@ -1,6 +1,6 @@
 /* 大王Daily情報戰情室 V2 模組：主管晨報、KPI 儀表板、政策中心、同業產品矩陣、區域需求、資料健康、事件卡、AI 新鮮度。
    依賴 index.html 內的全域函式與變數（$, esc, full, lnk, COLORS, DATA, AI, BANK…）。全部資料來自 data/*.json，不在前端產生數字。 */
-let BRIEF=null,DASH=null,PROD=null,POL=null,RGN=null,HEALTH=null,RULES=null,SORT='heat',RGN_AREA='全國';
+let CONSULT=null,BRIEF=null,DASH=null,PROD=null,POL=null,RGN=null,HEALTH=null,RULES=null,SORT='heat',RGN_AREA='全國';
 const CATN={ctbc:'中國信託',xinqing:'新青安',housing:'房市',loan:'貸款',peer:'同業',fsc:'金管會',cbc:'央行',fraud:'詐騙洗錢',bank:'銀行',stock:'股市',ai:'金融AI資安'};
 const tpeDate=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 const hm=iso=>new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(iso));
@@ -51,10 +51,44 @@ render=function(){
 };
 const _chips=chipsHtml;
 chipsHtml=function(vis){
-  const add=!query?[BRIEF&&['brief','主管晨報'],DASH&&['kpi','KPI'],POL&&['policy','政策中心'],PROD&&['matrix','產品矩陣'],RGN&&['region','區域需求'],HEALTH&&['health','資料健康']].filter(Boolean)
+  const add=!query?[CONSULT&&['consult','AI 會診'],BRIEF&&['brief','主管晨報'],DASH&&['kpi','KPI'],POL&&['policy','政策中心'],PROD&&['matrix','產品矩陣'],RGN&&['region','區域需求'],HEALTH&&['health','資料健康']].filter(Boolean)
     .map(([id,n])=>`<button class="chip" data-id="${id}" style="--c:#3f6f8f"><i></i>${n}</button>`).join(''):'';
   return add+_chips(vis);
 };
+
+
+/* ---------- 今日 AI 會診結論（consult.json；ODIN-MASTER 產生，Actions 驗證） ---------- */
+const LBLC={'事實':'fact','分析':'ana','預測':'fc','待確認':'tbc'};
+const XC={'未發起':'nc','進行中':'stale','已完成':'ok','失敗':'fail'};
+function renderConsult(){
+  const box=$('#consult');if(!CONSULT||!CONSULT.sections){box.hidden=true;return;}
+  const C=CONSULT,ai=C.status==='ai',fr=C.freshness||{},xc=C.cross_check||{},qg=C.quality_gate||{};
+  const S={};(C.sources_read||[]).forEach(s=>S[s.id]=s);
+  const parts=(C.participants||[]).map(p=>`${esc(p.name)}${p.role?'（'+esc(p.role)+'）':''}${p.roles&&p.roles.length?`<span class="dd"> 角色：${p.roles.map(esc).join('、')}｜${esc(p.roles_label||'')}</span>`:''}`).join('、')||'無（規則式）';
+  const frs=fr.state==='同步'?'<span class="hs ok">新鮮度：同步</span>':fr.state==='待更新'?`<span class="hs stale">新鮮度：待更新（依據 ${hm(C.based_on_news_updated)} 版新聞）</span>`:`<span class="hs fail">新鮮度：${esc(fr.state||'—')}</span>`;
+  const srcLink=id=>{const s=S[id];return s?lnk(s.url,esc(s.source||s.title)+`<span class="lbl ${s.read==='全文'?'fact':s.read==='官方資料檔'?'flow':'tbc'}">${esc(s.read)}</span>`):esc(id);};
+  const item=(it,k)=>`<div class="cc"><div class="cct"><span class="lbl ${LBLC[it.label]||'tbc'}">${esc(it.label)}</span>${esc(it.conclusion)}</div>
+    ${it.research?`<details><summary>展開完整研究內容 ▾</summary><div class="ccr">${esc(it.research).replace(/\n/g,'<br>')}</div></details>`:''}
+    <div class="ccs">來源：${(it.sources||[]).map(srcLink).join('　')}</div></div>`;
+  const secs=C.sections.map(sec=>{const items=sec.items||[];
+    const body=items.length?items.map(item).join(''):`<div class="km" style="font-size:13px;color:var(--muted)">${sec.id==='top5'&&!ai?'規則式備援不產生；請見下方「主管晨報」事件清單':'規則式備援不產生研判／建議'}</div>`;
+    return `<details class="csec"${sec.id==='top5'?' open':''}><summary><b>${esc(sec.title)}</b><span class="dd">${items.length} 則</span></summary>${body}</details>`;}).join('');
+  const cons=(C.consensus||[]).length||(C.dissent||[]).length?`<details class="csec"><summary><b>共識與不同觀點</b></summary><div class="cc">${(C.consensus||[]).map(x=>`<div><span class="lbl fact">共識</span>${esc(x)}</div>`).join('')}${(C.dissent||[]).map(x=>`<div><span class="lbl tbc">不同觀點</span>${esc(x)}</div>`).join('')}</div></details>`:'';
+  box.className='panel v2p consult';
+  box.innerHTML=`<div class="bh"><h2>今日 AI 會診結論</h2><small>${ai?esc(C.mode):'規則式備援（非 AI）'}</small></div>
+  <div class="disc"><span class="hs ${ai?'ok':'fb'}">${esc(C.mode)}</span>
+    <span>參與 AI：${parts}</span><span>分析時間：${C.analyzed_at?full(C.analyzed_at):'—'}</span>
+    <span>依據新聞：${C.based_on_news_updated?full(C.based_on_news_updated):'—'}</span>${frs}
+    <span class="hs ${XC[xc.status]||'nc'}">交叉查證：${esc(xc.status||'未發起')}${xc.request_id?'（'+esc(xc.request_id)+'）':''}</span>
+    <span class="hs ${qg.passed?'ok':'fail'}">品質驗證：${qg.passed?'通過':'未通過'}</span>
+    <span>來源：全文 ${(C.sources_read||[]).filter(s=>s.read==='全文').length}／官方資料 ${(C.sources_read||[]).filter(s=>s.read==='官方資料檔').length}／僅標題 ${(C.sources_read||[]).filter(s=>s.read==='僅標題').length}</span></div>
+  ${!ai&&C.fallback_reason?`<div class="anom" style="margin:8px 14px 0">⚠ ${esc(C.fallback_reason)}</div>`:''}
+  ${xc.note?`<div class="km" style="margin:6px 14px 0;font-size:12.5px;color:var(--muted)">交叉查證說明：${esc(xc.note)}</div>`:''}
+  <div class="v2body">${secs}${cons}</div>
+  <div class="foot">${ai?`由 ${esc(C.generated_by||'')} 閱讀原文與官方資料後撰寫，Actions 以 fetch_consult.py 驗證長度、來源、數字、新鮮度與參與者標示。`:'AI 會診缺檔、過時或未通過驗證時，改顯示規則式備援，不冒充 AI。'}標籤：<span class="lbl fact">事實</span><span class="lbl ana">分析</span><span class="lbl fc">預測</span><span class="lbl tbc">待確認</span>。同平台的 ODIN 機器人視為同一個 AI；只有 Grok 參與時標示「單一 AI 分析」。內容不構成投資建議。</div>`;
+  box.hidden=false;
+  const br=$('#brief');if(br&&ai){br.dataset.collapsed='1';}
+}
 
 /* ---------- 每日主管晨報 ---------- */
 function briefText(){
@@ -82,8 +116,8 @@ function renderBrief(){
     </dl></details><div style="font-size:13.5px;margin-top:4px"><span class="lbl ana">對房貸</span>${esc(a.mortgage)}</div></div>`;}).join('');
   const dw=(BRIEF.data_watch||[]).map(d=>`<li>${lnk(d.url,esc(d.title))}：<b>${esc(d.value)}</b>（${esc(d.period)}；${esc(d.change||'')}）<span class="lbl flow">${esc(d.group)}</span></li>`).join('');
   box.className='panel v2p';
-  box.innerHTML=`<div class="bh"><h2>每日主管晨報</h2><small>規則式（非 AI）・${full(BRIEF.updated)}（台北）・依業務重要性挑 ${BRIEF.events.length} 則事件 <button class="copybtn" id="cpb" type="button">複製晨報文字</button></small></div>
-  <div class="v2body">${ev}${dw?`<h3 style="font-size:15px;margin:12px 0 4px">今日官方數據提醒</h3><ul style="margin:0;padding-left:1.1em;font-size:14px">${dw}</ul>`:''}</div>
+  box.innerHTML=`<div class="bh"><h2>主管晨報（規則式事件清單）</h2><small>非 AI・${full(BRIEF.updated)}（台北）・依業務重要性挑 ${BRIEF.events.length} 則事件 <button class="copybtn" id="cpb" type="button">複製晨報文字</button></small></div>
+  <details class="bwrap"${CONSULT&&CONSULT.status==='ai'?'':' open'}><summary style="cursor:pointer;padding:8px 16px;font-size:13.5px;color:#3c5a8a">${CONSULT&&CONSULT.status==='ai'?'規則式事件清單（會診的原始素材）—展開':'事件清單'} ▾</summary><div class="v2body">${ev}${dw?`<h3 style="font-size:15px;margin:12px 0 4px">今日官方數據提醒</h3><ul style="margin:0;padding-left:1.1em;font-size:14px">${dw}</ul>`:''}</div></details>
   <div class="foot">${esc(BRIEF.label)}。業務重要性＝授信相關 30％＋監理 25％＋市場 20％＋風險 15％＋時效 10％，與「熱度」（媒體報導家數）分開計算。標籤：<span class="lbl fact">事實</span>標題原文 <span class="lbl ana">分析</span>規則模板 <span class="lbl fc">預測／觀點</span>媒體或受訪者說法 <span class="lbl tbc">待確認</span>尚未證實。</div>`;
   box.hidden=false;
   $('#cpb').onclick=()=>{const t=briefText();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$('#cpb').textContent='已複製 ✓';},()=>{prompt('請手動複製：',t);});};
@@ -237,7 +271,7 @@ function setupTools(){
 setupTools();
 window.v2after=()=>{for(const fn of [renderMatrix,renderKpi]){try{fn();}catch(err){console.error(err);}}};
 const j2=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
-Promise.all(['data/executive_brief.json','data/market_dashboard.json','data/product_history.json','data/policy_calendar.json','data/regional_housing.json','data/data_health.json','impact_rules.json'].map(j2))
-.then(([a,b,c,d,e,f,g])=>{BRIEF=a;DASH=b;PROD=c;POL=d;RGN=e;HEALTH=f;RULES=g;
-  for(const fn of [renderBrief,renderKpi,renderPolicy,renderMatrix,renderRegion,renderHealth]){try{fn();}catch(err){console.error(fn.name,err);}}
+Promise.all(['data/consult.json','data/executive_brief.json','data/market_dashboard.json','data/product_history.json','data/policy_calendar.json','data/regional_housing.json','data/data_health.json','impact_rules.json'].map(j2))
+.then(([z,a,b,c,d,e,f,g])=>{CONSULT=z;BRIEF=a;DASH=b;PROD=c;POL=d;RGN=e;HEALTH=f;RULES=g;
+  for(const fn of [renderConsult,renderBrief,renderKpi,renderPolicy,renderMatrix,renderRegion,renderHealth]){try{fn();}catch(err){console.error(fn.name,err);}}
   render();});
