@@ -11,7 +11,7 @@
 青安缺口、轉貸量：查無官方公開統計 → 一律標「資料暫缺」，不推估。
 每天只在第一次執行（或手動 --force）時重抓；失敗沿用上次資料並標 stale。
 """
-import csv, io, json, re, sys, time, urllib.request, zipfile
+import csv, io, json, re, ssl, sys, time, urllib.request, zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -30,14 +30,25 @@ LVR_CODE = {"a": "臺北市", "b": "臺中市", "c": "基隆市", "d": "臺南�
 MONTHS_KEEP = 40
 
 
+def _legacy_ctx():
+    # 部分政府網站（如國科會 mas.nstc.gov.tw）只支援較舊的 TLS 密碼套件，GitHub Actions 的 OpenSSL 預設會握手失敗。
+    # 仍驗證憑證，只放寬密碼套件安全等級與允許舊式重新協商。
+    ctx = ssl.create_default_context()
+    ctx.set_ciphers("DEFAULT:@SECLEVEL=1")
+    ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+    return ctx
+
+
 def http_get(url, tries=5, timeout=90):
-    last = None
+    last, legacy = None, False
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with urllib.request.urlopen(req, timeout=timeout, context=_legacy_ctx() if legacy else None) as r:
                 return r.read()
-        except Exception as e:  # noqa — 內政部統計處偶有 TLS 中斷，重試即可
+        except Exception as e:  # noqa
+            if "SSL" in repr(e) and "HANDSHAKE" in repr(e).upper():
+                legacy = True
             last = e
             time.sleep(3 * (i + 1))
     raise last

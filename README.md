@@ -17,3 +17,10 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `/ 
 解析 `.xls` 需要 `xlrd`、財政部 PDF 需要 `pdftotext`（poppler-utils）；Actions 內都會安裝，免費。
 
 交接與更新紀錄見 [HANDOFF.md](HANDOFF.md)、[CHANGELOG.md](CHANGELOG.md)。
+
+## V2.0 模組（2026-12-07）
+每日主管晨報（規則式，非 AI）、房貸／信貸 KPI 儀表板（月增／年增／36 期趨勢，標母體與流量／存量）、政策變更中心＋30 天日曆、同業產品矩陣＋每週快照差異、區域需求數據（買賣移轉、使照、遷入遷出、結婚對數、園區就業、預售屋解約）、資料健康中心、一事件多來源的事件卡、業務重要性（與熱度分開）、AI 重點新鮮度檢查。細節與 `ai.json` schema 見 `HANDOFF.md` 5b／5c。
+
+## Backlog（P2／P3）
+P2：銀行市占（banking65.csv）、逾放比 PDF 自動化、信用卡／現金卡逾放（banking66.csv）、永豐／合庫／華南產品頁、臺北市房價指數（僅臺北）、風險雷達、分行通路情報、定儲利率指數、事件時間軸。
+P3：資產融資、知識庫、試算器、9:16 分享卡、列印版、收藏、更多閱讀模式。詳見 `HANDOFF.md` 第 9 節。

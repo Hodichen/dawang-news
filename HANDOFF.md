@@ -1,6 +1,6 @@
 # HANDOFF — 大王Daily情報戰情室（接手文件）
 
-> 最後更新：2026-12-07（台北時間 UTC+8）。維護者：ODIN-MASTER（夜間 CIP，週一至週六 21:00）。
+> 最後更新：2026-12-07 V2.0（台北時間 UTC+8）。維護者：ODIN-MASTER（夜間 CIP，週一至週六 21:00）。
 > 本檔不含任何金鑰或密碼；本專案「零成本、免 API 金鑰」，不需要任何 secret。
 
 ## 1. 用途與讀者
@@ -17,20 +17,25 @@
 |---|---|
 | `index.html` | 單頁前端（原生 JS，讀 `data/*.json`；無建置步驟） |
 | `config.json` | 11 個新聞分類（id、名稱、優先序 prio、Google News 查詢、exclude／require）、官方 RSS 的保留／剔除關鍵字、外國關鍵字與台灣線索 regex、視窗天數 |
-| `fetch_news.py` | 主程式（進入點）。依序：新聞 → 統計 → 同業比較 → 法規 → 詞雲 → 今日摘要 |
+| `fetch_news.py` | 主程式（進入點）。依序：新聞（事件層去重）→ 統計 → 同業比較 → 法規 → 詞雲 → 今日摘要 → AI 重點保留／備援 → 區域需求 → 情報層（重要性、晨報、KPI、產品快照、政策中心）→ 資料健康 |
 | `fetch_stats.py` | 房貸信貸數據面板（央行附表＋中信官網）；呼叫 `fetch_extra.py`、寫入 `data/stats_history.json` |
 | `fetch_extra.py` | 官方延伸指標：信用管制規則卡、受限貸款、集中度、青安累計、M1B/M2、逾放比／72-2／住宅價格指數（連結或暫缺）＋歷史走勢 |
 | `fetch_bank.py` | 中信 vs 同業：各行公開產品頁解析 → `data/bank_compare.json` |
 | `fetch_reg.py` | 法規更新：金管會法令函釋／法規預告／裁罰、全國法規資料庫、央行新聞稿、聯徵中心、金融評議中心 |
 | `fetch_hot.py` | 熱門話題詞雲：詞庫計數（新聞標題＋Google 新聞／搜尋建議＋PTT home-sale／Loan），並保留 Threads／Dcard 連結卡 |
-| `fetch_ai.py` | 各新聞區塊「AI 重點」3 則（見 5b）；AI 不可用時規則式退回 |
+| `fetch_ai.py` | 各新聞區塊「AI 重點」：保留 ODIN 當日 ai.json，補 `fallback_blocks`（規則式＋影響句）與 `freshness`；`--validate` 檢查（見 5b） |
 | `fetch_summary.py` | 今日摘要（固定規則挑選，**不用 LLM**） |
-| `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary` `ai`（由 Actions 自動提交，**不要手改**） |
+| `fetch_regional.py` | **V2** 區域需求數據 → `data/regional_housing.json`（內政部統計處買賣移轉／使照／遷入遷出／結婚對數、國科會園區就業、實價登錄預售解約；每天只重抓一次，失敗沿用舊值標 stale） |
+| `fetch_intel.py` | **V2** 規則式情報層：業務重要性（寫回 news.json 的 `imp`）、主管晨報、KPI 儀表板、同業產品週快照、政策中心、資料健康 |
+| `impact_rules.json` | **V2** 「對房貸／信貸／銀行／分行／風險意味著什麼」規則模板（Python 與前端共用；非事實、非預測） |
+| `policy_center.json` | **V2** 人工查核的政策變更（舊→新→生效→對象→影響）與 30 天日曆項目；每筆附官方來源與 `verified_at` |
+| `v2.js` `v2.css` | **V2** 前端模組（晨報、KPI、政策中心、產品矩陣、區域需求、資料健康、事件卡、AI 新鮮度、閱讀模式、手機底部導覽）；`index.html` 以 `?v=` 版本號載入，改版請遞增 |
+| `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary` `ai`＋V2 `executive_brief` `market_dashboard` `product_history` `policy_calendar` `regional_housing` `data_health`（Actions `git add data/*.json` 自動提交，**不要手改**；`ai.json` 由 ODIN 寫） |
 | `.github/workflows/daily.yml` | 排程與提交 |
 | `README.md` `HANDOFF.md` `CHANGELOG.md` | 說明／接手／變更紀錄 |
 
 ## 4. 排程與部署
-- GitHub Actions `Daily News`：一天 **3 次**＝台北 **07:00／12:00／18:00**（cron `0 23 * * *`、`0 4 * * *`、`0 10 * * *`，UTC）；可 `workflow_dispatch` 手動執行。每次執行約 1–2 分鐘；`concurrency` 避免重疊。
+- GitHub Actions `Daily News`：一天 **3 次**＝台北 **07:00／12:00／18:00**（cron `0 23 * * *`、`0 4 * * *`、`0 10 * * *`，UTC）；可 `workflow_dispatch` 手動執行。每次執行約 2–3 分鐘（每天第一次會重抓區域需求，再多約 3 分鐘）；`concurrency` 避免重疊。
 - 流程：checkout → Python 3.12 → `apt-get install poppler-utils`（讀財政部青安 PDF 用 `pdftotext`）→ `pip install xlrd`（讀央行 .xls）→ `python fetch_news.py` →→ 把 `data/*.json` 提交回 `main`（`git pull --rebase` 後 push）。
 - Pages 由 `main` 根目錄直接發佈，commit 後約 1 分鐘生效。
 - 任何來源失敗 → 該區塊沿用上次資料並標示「stale／失敗沿用」，不會整站掛掉；只有「所有分類都 0 則」才讓 job 失敗。
@@ -88,23 +93,45 @@
   1. Actions 每天 07:00／12:00／18:00 跑 `fetch_news.py` → `fetch_ai.build_ai()`：若現有 `data/ai.json` 的 `status=="ai"` 且 `date`＝今天（台北）→ **原封不動保留**（同日後續的 workflow／手動重跑不會蓋掉）；否則寫入**規則式備援**（`status:"fallback"`：各區塊熱度最高、互不相同事件的 3 則標題縮到 30 字內，前端顯示「重點速覽」）。
   2. **ODIN-MASTER 例行任務**於台北約 **07:30／12:30／18:30**（各在 workflow 之後）讀最新 `data/news.json`，撰寫每區塊 3 點重點，**只提交 `data/ai.json` 一個檔**（Hodichen GitHub connector）。同一天內後一次覆寫前一次（`date` 不變、`generated_at` 更新）。
   3. 寫完請跑 `python fetch_ai.py --validate`（需 checkout 含最新 news.json）自我檢查。
-- **`ai.json` schema**：
+- **`ai.json` schema（V2，2026-12-07 起）**——ODIN 只寫 ★ 欄位；`fallback_blocks`、`freshness` 由 workflow 每次補上（ODIN 寫了也會被覆蓋）：
 ```json
 {
-  "status": "ai",                              // "ai"＝ODIN 寫的；"fallback"＝規則式備援
-  "generated_by": "ODIN-MASTER",               // 備援為 "fetch_ai.py (rule-based)"
-  "generated_at": "2026-12-07T16:40:00+08:00", // ISO8601，帶 +08:00
-  "date": "2026-12-07",                        // 台北日期；等於「今天」且 status=ai 才會被保留
-  "based_on_news_updated": "2026-12-07T16:19:28+08:00",  // 所依據的 news.json 的 updated
-  "note": "ODIN AI 彙整，請以原文為準",
-  "blocks": {                                  // key＝news.json 的分類 id：ctbc xinqing housing loan peer fsc cbc fraud bank stock ai
-    "ctbc": {"mode": "ai", "points": ["…", "…", "…"]}   // mode: ai | fallback | none；points 剛好 3 則
-  }
+  "schema": 2,                                          // ★ 固定 2
+  "status": "ai",                                       // ★ ODIN 寫 "ai"；"fallback"＝規則式
+  "generated_by": "ODIN-MASTER",                        // ★
+  "generated_at": "2026-12-07T12:31:00+08:00",          // ★ 實際寫檔時間，+08:00
+  "date": "2026-12-07",                                 // ★ 台北日期；＝今天且 status=ai 才保留
+  "based_on_news_updated": "2026-12-07T12:03:10+08:00", // ★ 必填：所讀 data/news.json 的 "updated" 原字串（一字不差）
+  "note": "ODIN AI 彙整，請以原文為準",                   // ★
+  "blocks": {                                           // ★ 11 個 id 全部要有：ctbc xinqing housing loan peer fsc cbc fraud bank stock ai
+    "loan": {
+      "mode": "ai",
+      "points":  ["…", "…", "…"],                       // ★ 剛好 3 則，6–30 字
+      "impacts": ["…", "…", "…"]                        // 選填：與 points 一一對應「對房貸意味著什麼」，每則 ≤40 字，標示為 AI 分析；不填則前端用 impact_rules.json 規則模板
+    }
+  },
+  "fallback_blocks": {"loan": {"mode": "fallback", "points": ["…"], "impacts": ["…"], "impact_label": "規則模板"}},  // workflow 補
+  "freshness": {"news_updated": "…", "based_on": "…", "in_sync": false}                                              // workflow 補
 }
 ```
+- **新鮮度規則（前端）**：`based_on_news_updated`＝目前 `news.json.updated` → 正常顯示「AI 重點」；不相等但 AI 版落後 ≤ 6 小時 → 仍顯示 AI 重點＋黃色徽章「摘要對應 HH:MM 版新聞，待更新」；落後 > 6 小時、或 `date` 不是今天 → 改顯示 `fallback_blocks`（標「重點速覽（規則式）」）。另：若 AI 的新青安區塊出現勞保／紓困、或同業區塊出現勞保紓困／股市字眼 → 該區塊改顯示規則式（分類防呆）。
+- **ODIN 例行任務提示詞（07:30／12:30／18:30，可直接貼用）**：
+  > 讀 Hodichen/dawang-news 最新 `data/news.json`。依上方 schema 寫 `data/ai.json`：`schema`=2、`status`="ai"、`generated_by`="ODIN-MASTER"、`generated_at`=現在（+08:00）、`date`=今天台北日期、`based_on_news_updated`=news.json 的 `updated` 原字串、11 個區塊各剛好 3 點（6–30 字、繁中白話、只依該區塊標題與事件卡 `also` 來源標題、數字必須出現在標題中、無網址、不預測、不給投資建議），可選填 `impacts`（每點一句 ≤40 字「對房貸意味著什麼」，不得含標題沒有的數字）。同一事件只寫在一個區塊（勿把勞保紓困寫進新青安或同業；股市事件不進同業）。只提交 `data/ai.json` 一個檔，提交前用 `python fetch_ai.py --validate` 自查（會檢查數字、長度、跨區塊重複、based_on_news_updated）。
 - **撰寫規則（ODIN）**：每區塊剛好 3 點、每點 6–30 字、繁體中文、白話；只根據該區塊 `news.json` 當天標題／來源，不編造數字或事實、不推測、不給投資建議、不含網址；數字必須出現在該區塊標題中（`--validate` 會檢查）。
 - **前端**：`status=="ai"` 且區塊 `mode=="ai"` → 標題「AI 重點」＋「ODIN AI 彙整，請以原文為準」；否則「重點速覽」＋「依熱度摘錄標題，請以原文為準」。
 - 今日摘要維持固定規則，未使用 AI 改寫。
+
+### 5c. V2 模組（2026-12-07，P0＋P1＋區域需求）
+- **事件層去重**（`fetch_news.py`）：先抓齊各分類池，再以全部標題計算雙字詞文件頻率（DF）；兩則標題「共享 ≥2 個稀有雙字詞且佔較短標題 ≥25%」或「同區塊內同實體＋同事件類型（如 台灣人壽＋資安）」視為同一事件；同義詞先正規化（新青安→青安、勞工紓困→勞保紓困…）。同事件只留 1 張卡，其他媒體放 `item.also[]`（≤10，`cat` 標原屬區塊）；跨區塊同事件掛在優先序較高的區塊。`outlets` 含 also 來源。
+- **分類精準**（`config.json`）：`require_all`（每個 regex 都要命中；官方項目豁免）、`exclude_unless`（命中 `rx` 且未命中 `unless` 才剔除）。新青安排除勞保／紓困；同業需「銀行名＋貸款字」且排除股市／勞保紓困／香港雜訊；金融AI資安需含金融字眼。
+- **業務重要性**（`fetch_intel.importance`，與熱度分開）：`imp = 30×授信相關 + 25×監理 + 20×市場 + 15×風險 + 10×時效`（各因子 0–1，依關鍵字分級），寫回 `news.json` 每則 `imp`、`imp_parts`；前端「重要性 N」徽章與「業務重要性」排序切換。
+- **每日主管晨報** `executive_brief.json`：依重要性挑 5–8 則（每區塊 ≤2、排除廠商行銷稿），欄位：事實（標題原文＋來源）、關鍵數字（擷取自標題，註明未另查核）、背景（未擷取原文→「資料暫缺」）、分析（規則模板：房貸／信貸／銀行／分行／風險）、預測／觀點、待確認、追蹤、來源。**規則式，非 AI**，全部標「僅依標題整理」；「複製晨報文字」按鈕。
+- **KPI 儀表板** `market_dashboard.json`：最新值、月增、年增、近 36 期趨勢；每卡標母體（五大銀行／全體銀行／公股銀行／全國）與口徑（流量／存量／比率／累計）。央行五大銀行附表保留 48 個月歷史（`fetch_extra.HIST_KEEP`）。其他個人消費性貸款 2026/9 減少 61,211 百萬元標「待確認」。暫缺：逾放比（金管會僅 PDF）、全國／六都房價指數、信用卡循環／現金卡、負擔率。
+- **同業產品矩陣**：牌告「起」利率／促銷／總費用年百分率／費用分欄，附揭露日（逾 6 個月標示）、抓取時間、來源；`product_history.json` 每 ISO 週一份快照，與上一週比較差異。
+- **政策變更中心** `policy_calendar.json`：`policy_center.json` 人工查核項目（舊→新→生效→對象→影響，附 `verified_at`）＋自動（法規預告截止日、近期函令）；層級分 法律／主管機關規定／自律規範／政府政策方案；未來 30 天日曆。
+- **區域需求** `regional_housing.json`：買賣移轉棟數、使照（H 類住宅件數＋樓地板）、遷入遷出淨額、結婚對數（各縣市，月增年增，預設顯示全國＋六都）、科學園區從業員工（三園區；資料月以竹科檔推定）、實價登錄預售屋解約（最新季檔、縣市彙總、建案清單）。青安缺口、轉貸量＝資料暫缺（無官方定期統計，不推估）。
+- **資料健康** `data_health.json`：每個來源的狀態（正常／過期／失敗／缺漏／未接入／備援）、資料期、官方公布時間、最後成功、頻率；異常變動規則（利率單期 >0.25 個百分點、餘額月增減 >2%）標「待確認」。
+- **前端**：閱讀模式（3 分鐘速讀＝晨報＋KPI＋政策；10 分鐘研究；完整），手機底部導覽；圖例：紅升綠降（股市慣例）、流量／存量／母體標籤、健康狀態色。
 
 ## 6. 設計規則（請遵守）
 1. 不捏造數據；每個數字都對照官方頁面，驗證不了就顯示「資料暫缺」＋來源連結。
@@ -122,23 +149,38 @@ python fetch_news.py            # 約 1–2 分鐘，會更新 data/*.json
 python -m http.server 8000      # 開 http://localhost:8000
 ```
 部署＝把變更 commit 到 `main`；資料由 Actions 每日更新。手動更新：GitHub → Actions → Daily News → Run workflow。
+V2 驗證：`python -c "import json,glob;[json.load(open(f)) for f in glob.glob('data/*.json')]"`（全部 JSON 合法）、`python fetch_ai.py --validate`、`python fetch_regional.py --force`（單獨重抓區域資料，約 3 分鐘）。
 驗證清單：Actions 綠燈 → 站上「最後更新」時間為今天 → 今日摘要連結可開 → 資料面板各卡有資料期 → 中信 vs 同業有長條圖與表格 → 詞雲點詞會列出相關新聞／討論 → 手機顯示每區塊 3 則。
 
 ## 8. 已知問題
 - Google News 連結是轉址連結（點開會經 news.google.com 再轉到原文）；為避免繞過，不還原。
 - 新聞標題為 Google 新聞聚合，偶有不相關的雜訊；調整 `config.json` 的 `exclude`／`require`。
 - 逾放比、72-2、住宅價格指數、定儲利率指數、台銀、土銀目前無法自動取得（見上）。
+- 內政部統計處（statis.moi.gov.tw）偶發 TLS 中斷，`fetch_regional.py` 每個請求重試 5 次；仍失敗則沿用舊值並在資料健康標「過期」。國科會三園區 CSV 不含資料月份，以竹科檔推定，推不出就顯示「來源檔未標示資料月份」。
+- 事件去重是標題相似度規則，偶有漏併或誤併；調整 `fetch_news.py` 的 `SYN`／`BOILER`／`ENT`／`INC_GROUP`／`DF_LIM`。
+- 晨報與「對房貸意味著什麼」是規則模板，不是 AI，也不是事實；前端已標示。
 - 央行 xlsx／xls、財政部 PDF 若改版（檔名、欄位順序），解析會失敗並標「抓取失敗，沿用舊值」，需人工修 `fetch_stats.py`／`fetch_extra.py`。
 - 證交所重訊 API 只回最新一日；若 Actions 當日失敗會漏掉當天重訊（站上保留 7 天內已抓到者）。
 
-## 9. 待辦／Backlog
-- ODIN-OFFICE 的 8 個點子、FPAI-MACRO 的 10 個指標、FPAI-NEWS 後續品質建議：完整清單請以 Hodi／ODIN-MASTER 傳下來的原文為準（本檔未重抄，以免失真）。其中**已完成**：新青安／詐騙洗錢／同業三類別、信用管制成數卡、受限貸款、集中度、青安累計、M1B/M2、中信 vs 同業、詞雲、法規更新、重訊。**尚未完成**：逾放比、72-2、住宅價格指數的自動化（需找到機器可讀官方檔）、165 反詐騙（RSS 無法取得）、銀行公會自律規範、台銀／土銀利率。
-- 詞雲詞庫維護與同義詞合併。
+## 9. 待辦／Backlog（V2.0 規格中尚未做的 P2／P3，依優先序）
+**P2**
+1. 銀行市占：金管會開放資料 `banking65.csv`（各行購置住宅／房屋修繕貸款餘額，月）→ 各行市占與月變動（來源已確認，尚未接入）。
+2. 逾放比自動化：金管會銀行局 PDF（購置住宅 0.08%、建築 0.11%，115/10）解析；建築貸款金管會（本國銀行）與央行（全體銀行）口徑並列，不當成矛盾。
+3. 信用卡循環信用、現金卡、信貸逾放：金管會 `banking66.csv` 等。
+4. 同業產品頁擴充：永豐、合作金庫、華南；臺灣銀行（PDF 有機器人驗證）、土地銀行（未揭露最低利率）維持連結。
+5. 住宅價格指數：目前只有臺北市季 CSV，接入時必須標「僅臺北市」；全國／六都官方頁需瀏覽器渲染，不使用媒體轉述值。
+6. 風險雷達（逾放、集中度、限貸、詐騙態樣的紅黃綠燈，含圖例）。
+7. 分行通路情報（依縣市需求數據＋新聞地名）。
+8. 中信 定儲利率指數（官網需瀏覽器）、事件時間軸（同事件跨日追蹤）。
+**P3**
+9. 資產融資／車貸、知識庫（法規條文與名詞）、房貸／信貸試算器。
+10. 9:16 分享卡、列印版、收藏／我的關注、更多閱讀模式（目前已有 3 種模式與手機底部導覽）。
+11. 詞雲詞庫維護與同義詞合併；事件去重同義詞表 `fetch_news.SYN` 擴充。
 
 ## 10. 人工／CIP 定期工作（夜間 CIP 週一至週六 21:00）
 - ODIN AI 例行任務（07:30／12:30／18:30）若連續失敗，網站會自動顯示規則式「重點速覽」，不會壞；請檢查該例行任務。
 - 每月 24 日後：檢查資料面板是否更新到上月（央行、財政部 PDF）；若財政部 PDF 檔名改了，修 `fetch_extra.py` 的 `MOF_PDF`。
-- **12/17 理監事會後**：確認「信用管制現行成數」卡已偵測到新決議；若決議變更，更新 `fetch_extra.py` 的 `RULE_*` 常數與 `NEXT_MEETING`。
+- **12/17 理監事會後**：確認「信用管制現行成數」卡已偵測到新決議；若有新措施，人工更新 `policy_center.json`（舊→新→生效→對象→影響＋官方連結＋verified_at）；若決議變更，更新 `fetch_extra.py` 的 `RULE_*` 常數與 `NEXT_MEETING`。
 - 每月：到金管會銀行局統計頁人工查「購屋／建築貸款逾放比」與「72-2」，需要時在 HANDOFF 或卡片備註登記（目前網站只顯示連結）。
 - 每月：到中信官網確認信貸利率頁基準日（2024.05.23 偏舊）；兆豐信貸、國泰房貸同理；臺灣銀行與土地銀行利率人工查。
 - 偶爾：確認 Threads／Dcard 是否有免登入的公開管道（目前無）。
