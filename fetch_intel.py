@@ -415,11 +415,11 @@ def build_health(news, stats, hist, bank, reg, hot, ai, regional, prev, now):
     cs = jload(DATA / "consult.json") or {}
     if cs:
         qg, fr = cs.get("quality_gate") or {}, cs.get("freshness") or {}
-        st = "fallback" if cs.get("status") != "ai" else ("ok" if fr.get("state") == "同步" else "stale")
+        st = "fallback" if cs.get("status") != "ai" else ("ok" if fr.get("state") in ("同步", "待更新") else "stale")
         add("consult", "AI 會診結論（ODIN／Grok）", "AI", st, latest=cs.get("based_on_news_updated"), published=cs.get("analyzed_at"),
             freq="每日 3 次（ODIN 07:30／12:30／18:30）",
             note=(cs.get("fallback_reason") or f"{cs.get('mode')}；交叉查證：{(cs.get('cross_check') or {}).get('status')}；新鮮度：{fr.get('state')}")
-            + ("" if qg.get("passed", True) else "；品質驗證未通過"), ok_now=False)
+            + ("" if qg.get("passed", True) else "；品質驗證未通過"), ok_now=(st == "ok" and qg.get("passed", True)))
     cnt = {}
     for s in S:
         cnt[s["status"]] = cnt.get(s["status"], 0) + 1
