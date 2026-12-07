@@ -197,6 +197,7 @@ def trial_select(pool, cat, cfg, hours, state):
         if len(items) >= per:
             break
     items.sort(key=lambda x: x["time"], reverse=True)
+    items.sort(key=lambda x: x.get("kind") != "重訊")  # 官方重訊置頂（穩定排序，其餘維持新→舊）
     return items, new_bg, seen_url
 
 
