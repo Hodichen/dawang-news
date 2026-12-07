@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: 安裝 pdftotext（poppler-utils；讀財政部青安累計撥貸 PDF）
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
       - name: 安裝 xlrd（僅用來讀央行 .xls 附表；免費、免金鑰）
         run: pip install xlrd
 
@@ -33,7 +36,7 @@ jobs:
         run: |
           git config user.name  "dawang-news-bot"
           git config user.email "dawang-news-bot@users.noreply.github.com"
-          git add data/news.json data/stats.json data/hot.json data/summary.json data/reg.json
+          git add data/news.json data/stats.json data/hot.json data/summary.json data/reg.json data/bank_compare.json data/stats_history.json
           git diff --cached --quiet && { echo "no change"; exit 0; }
           git commit -m "Auto-update: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
           git pull --rebase
