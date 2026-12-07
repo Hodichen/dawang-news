@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238a9a8b'/%3E%3Cpath d='M16 44V20h8l8 12 8-12h8v24h-7V31l-9 13-9-13v13z' fill='%23fbfaf7'/%3E%3C/svg%3E">
 <style>
 :root{
-  --bg:#edf0e9; --card:#fafbf8; --ink:#2f3631; --muted:#78807a; --line:#dde2d8;
+  --bg:#edf0e9; --card:#fafbf8; --ink:#2f3631; --muted:#626a64; --line:#dde2d8;
   --green:#4f8a6b; --red:#c0605a; --radius:18px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -61,7 +61,7 @@ h1{font-size:22px;line-height:1.25;margin:0;letter-spacing:.04em;font-weight:680
 .item:first-child{border-top:0}
 .item:hover,.item:active{background:color-mix(in srgb,var(--c) 9%,var(--card))}
 .t{font-size:16.5px;line-height:1.55;font-weight:540;word-break:break-word}
-.meta{margin-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13.5px;color:var(--muted)}
+.meta{margin-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .src{color:var(--ink);opacity:.78;font-weight:560}
 .tag{background:color-mix(in srgb,var(--c) 22%,transparent);color:color-mix(in srgb,var(--c) 65%,#241f1c);padding:1px 9px;border-radius:999px;font-size:12.5px}
 .extra{display:none}
@@ -89,19 +89,88 @@ mark{background:rgba(192,96,90,.2);color:inherit;border-radius:3px;padding:0 1px
 .sc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px 10px;display:flex;flex-direction:column;gap:3px;min-width:0}
 .sc.stale{border-style:dashed}
 .sc.missing{background:#f6f4ef}
-.st{font-size:13.5px;color:var(--muted);line-height:1.4;font-weight:560}
-.sv{font-size:24px;line-height:1.25;font-weight:700;color:#2a4a38;letter-spacing:.01em;word-break:break-word}
+.st{font-size:14px;color:var(--muted);line-height:1.4;font-weight:560}
+.sv{font-variant-numeric:tabular-nums;font-size:24px;line-height:1.25;font-weight:700;color:#2a4a38;letter-spacing:.01em;word-break:break-word}
 .sc.missing .sv{font-size:15.5px;color:var(--muted);font-weight:600}
-.sp{font-size:13px;color:var(--ink);opacity:.8}
-.sprev{font-size:13px;color:var(--muted);line-height:1.5}
-.chg{font-weight:650;white-space:nowrap}
-.chg.up{color:var(--red)}.chg.down{color:var(--green)}.chg.flat{color:var(--muted)}
-.sn{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:2px}
+.sp{font-variant-numeric:tabular-nums;font-size:14px;color:var(--ink);opacity:.8}
+.sprev{font-variant-numeric:tabular-nums;font-size:14px;color:var(--muted);line-height:1.5}
+.pill{display:inline-flex;align-items:center;gap:5px;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums;border-radius:999px;padding:1px 10px;margin-top:3px;font-size:13.5px;border:1px solid transparent}
+.pill.up{background:#f7e4e2;color:#8a3a35;border-color:#ecc6c2}.pill.down{background:#e1f0e7;color:#2b6748;border-color:#bfdccb}.pill.flat{background:#ececE8;color:#4f5751;border-color:#d6d9d2}
+.sn{font-size:13.5px;color:var(--muted);line-height:1.5;margin-top:2px}
 .warn{display:inline-block;font-size:12px;color:#8a5a2b;background:#f3e6d0;border-radius:999px;padding:0 9px;margin-top:2px;align-self:flex-start}
 .ssrc{margin-top:auto;padding-top:6px;font-size:13px;color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:30px;display:flex;align-items:flex-end}
 .sfoot{padding:2px 18px 14px;font-size:12.5px;color:var(--muted);line-height:1.6}
 @media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}.sg.ctbc .cards{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1120px){.cards{grid-template-columns:repeat(5,1fr)}.sg.ctbc .cards{grid-template-columns:repeat(3,1fr)}}
+
+.per{font-size:14px;color:#2a4a38;background:#e7efe9;border-radius:8px;padding:1px 9px;align-self:flex-start;font-variant-numeric:tabular-nums}
+.per b{font-weight:700}
+.sc.old{border:2px solid #d9a441;background:#fffaf0}
+.oldwarn{font-size:13.5px;font-weight:650;color:#7a4a05;background:#fbe9c4;border-radius:8px;padding:5px 9px;line-height:1.5}
+/* 今日摘要 */
+.summary{margin-top:16px;background:linear-gradient(180deg,#f7faf6,var(--card));border:1px solid #d3e0d6;border-left:6px solid var(--green);border-radius:var(--radius);padding:16px 18px 8px;box-shadow:0 2px 12px rgba(60,80,65,.07);scroll-margin-top:150px}
+.sm-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin-bottom:6px}
+.sm-h h2{margin:0;font-size:19px;letter-spacing:.06em;color:#2a4a38;font-weight:700}
+.sm-h small{font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.sm-list{list-style:none;margin:0;padding:0}
+.sm-list li{padding:11px 0;border-top:1px solid #dfe8e1;display:block}
+.sm-list li:first-child{border-top:0}
+.sm-tag{display:inline-block;min-width:3.6em;text-align:center;font-size:13px;font-weight:650;color:#fff;background:var(--c);border-radius:999px;padding:1px 10px;margin-right:8px;vertical-align:1px}
+.sm-t{font-size:16.5px;font-weight:560;line-height:1.55;word-break:break-word}
+.sm-t:hover{text-decoration:underline;text-underline-offset:3px}
+.sm-m{font-size:14px;color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums}
+.sm-foot{font-size:13px;color:var(--muted);padding:2px 0 10px}
+/* 法規更新 */
+.reg{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;scroll-margin-top:150px;box-shadow:0 2px 10px rgba(60,80,65,.05)}
+.reg .bh{background:linear-gradient(90deg,#5b7f8f,#6f93a3)}
+.reg .bh small{font-size:13px;opacity:.95}
+.rrow{display:block;padding:13px 16px;border-top:1px solid var(--line);min-height:56px}
+.rrow:first-of-type{border-top:0}
+.rrow:hover{background:#f1f6f8}
+.rt{font-size:16px;font-weight:560;line-height:1.55;word-break:break-word}
+.rm{margin-top:5px;display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rty{font-weight:650;font-size:13px;border-radius:999px;padding:0 10px;color:#fff;background:#6f93a3}
+.rty.t-預告{background:#c0958f}.rty.t-修正{background:#b8a883;color:#3b3220}.rty.t-新訂{background:#4f8a6b}.rty.t-廢止{background:#8a8f8c}.rty.t-函令{background:#6f93a3}
+.rnew{background:#f7e4e2;color:#8a3a35;font-weight:700;font-size:12.5px;border-radius:999px;padding:0 8px}
+.rsrc{padding:8px 16px 14px;font-size:13.5px;color:var(--muted);line-height:1.7;border-top:1px solid var(--line)}
+.rsrc b{color:var(--ink)}
+.ok{color:#2f6b4c;font-weight:650}.bad{color:#8a3a35;font-weight:650}.na{color:#7a6a3a;font-weight:650}
+/* 熱門話題 */
+.hot{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;scroll-margin-top:150px;box-shadow:0 2px 10px rgba(60,80,65,.05)}
+.hot .bh{background:linear-gradient(90deg,#6d8b7b,#7f9a8b)}
+.hot .bh small{font-size:13px;opacity:.95}
+.hnote{margin:12px 16px 0;font-size:13.5px;color:#7a4a2a;background:#f6ecdc;border-radius:10px;padding:7px 12px}
+.htabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px 16px 4px}
+.htabs::-webkit-scrollbar{display:none}
+.htab{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.htab.on{background:var(--green);border-color:var(--green);color:#fff}
+.htab em{font-style:normal;font-size:12px;margin-left:5px;opacity:.85}
+.hpane{padding:6px 16px 16px}
+.hpane h4{margin:16px 0 8px;font-size:15.5px;color:#3d5a49;display:flex;align-items:center;gap:8px}
+.hpane h4:before{content:"";width:4px;height:14px;border-radius:2px;background:var(--green)}
+.seedrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-top:1px dashed var(--line)}
+.seedrow:first-of-type{border-top:0}
+.seedrow b{flex:none;min-width:3.4em;color:#2a4a38;font-size:15px}
+.tchips{display:flex;flex-wrap:wrap;gap:7px}
+.tchip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:15px}
+.tchip:hover{border-color:var(--green)}
+.tchip i{font-style:normal;font-size:12px;color:#fff;background:#8aa595;border-radius:50%;width:19px;height:19px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.tchip i.top{background:var(--red)}
+.hrow{display:block;padding:11px 2px;border-top:1px solid var(--line);min-height:48px}
+.hrow:first-of-type{border-top:0}
+.hrow .t2{font-size:16px;font-weight:560;line-height:1.5}
+.hrow .m2{font-size:14px;color:var(--muted);margin-top:3px;display:flex;flex-wrap:wrap;gap:4px 10px;font-variant-numeric:tabular-nums}
+.hl{background:#f7e4e2;color:#8a3a35;border-radius:999px;padding:0 9px;font-size:12.5px;font-weight:600}
+.pp{display:inline-block;min-width:3.2em;text-align:center;font-weight:700;font-variant-numeric:tabular-nums;border-radius:8px;padding:0 8px;margin-right:8px;background:#e9efe9;color:#2f5a44;font-size:14px}
+.pp.hot3{background:#f7e4e2;color:#8a3a35}
+details.more{margin-top:14px}
+details.more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--muted);font-size:15px}
+.badge{display:inline-block;background:#efe9de;color:#6b5a3c;border-radius:999px;padding:1px 10px;font-size:13px;font-weight:600}
+.lo p{font-size:15px;line-height:1.7;margin:10px 0}
+.lbtns{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.lbtn{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 14px;border:1px solid var(--line);background:#fff;border-radius:12px;font-size:15.5px;font-weight:560}
+.lbtn:after{content:"↗";color:var(--green)}
+@media(min-width:760px){.lbtns{flex-direction:row;flex-wrap:wrap}.lbtn{min-width:260px}}
 </style>
 </head>
 <body>
@@ -125,6 +194,9 @@ mark{background:rgba(192,96,90,.2);color:inherit;border-radius:3px;padding:0 1px
   </div>
 </div>
 <div class="wrap">
+  <section class="summary" id="summary" hidden></section>
+  <section class="reg" id="reg" hidden></section>
+  <section class="hot" id="hot" hidden></section>
   <section class="stats" id="stats" hidden></section>
   <main class="grid" id="main"><div class="empty">載入中…</div></main>
   <footer>
@@ -135,7 +207,7 @@ mark{background:rgba(192,96,90,.2);color:inherit;border-radius:3px;padding:0 1px
 </div>
 <script>
 const COLORS={ctbc:'#4f8a6b',fsc:'#7a93a0',cbc:'#9c8d9b',housing:'#c0958f',stock:'#7a9783',loan:'#b8a883',bank:'#ae8b72',ai:'#8f9a75'};
-let STATS=null;
+let STATS=null,SUM=null,REG=null;
 const SHOW=5, TZ='Asia/Taipei';
 const fmt=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
 const fmtD=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,month:'2-digit',day:'2-digit'});
@@ -156,7 +228,7 @@ const match=it=>!query||(it.title+' '+it.source).toLowerCase().includes(query.to
 function render(){
   if(!DATA)return;
   const cats=DATA.categories, vis=cats.map(c=>({c,items:c.items.filter(match)}));
-  $('#chips').innerHTML=(STATS&&!query?`<button class="chip" data-id="stats" style="--c:#4f8a6b"><i></i>房貸信貸數據</button>`:'')+vis.map(({c,items})=>`<button class="chip" data-id="${c.id}" style="--c:${COLORS[c.id]}"><i></i>${c.name}<em>${items.length}</em></button>`).join('');
+  $('#chips').innerHTML=(!query?[SUM&&['summary','今日摘要'],REG&&['reg','法規更新'],HOT&&['hot','熱門話題'],STATS&&['stats','房貸信貸數據']].filter(Boolean).map(([id,n])=>`<button class="chip" data-id="${id}" style="--c:#4f8a6b"><i></i>${n}</button>`).join(''):'')+vis.map(({c,items})=>`<button class="chip" data-id="${c.id}" style="--c:${COLORS[c.id]}"><i></i>${c.name}<em>${items.length}</em></button>`).join('');
   let html='';
   for(const {c,items} of vis){
     if(!items.length)continue;
@@ -172,37 +244,103 @@ function render(){
   $('#clr').style.display=query?'block':'none';
 }
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
-  const el=b.dataset.id==='stats'?$('#stats'):$('#b-'+b.dataset.id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
+  const el=['stats','summary','hot','reg'].includes(b.dataset.id)?$('#'+b.dataset.id):$('#b-'+b.dataset.id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
 $('#main').addEventListener('click',e=>{const b=e.target.closest('.toggle');if(!b)return;
   const id=b.dataset.id,blk=$('#b-'+id);
   if(opened.has(id)){opened.delete(id);blk.classList.remove('open');b.textContent=`看更多（還有 ${blk.querySelectorAll('.extra').length} 則）▼`;blk.scrollIntoView({block:'nearest'});}
   else{opened.add(id);blk.classList.add('open');b.textContent='收合 ▲';}});
 $('#q').addEventListener('input',e=>{query=e.target.value.trim();render();});
+function renderSummary(){
+  const box=$('#summary');if(!SUM||!SUM.bullets||!SUM.bullets.length){box.hidden=true;return;}
+  const col=Object.assign({stats:'#6d8b7b',reg:'#5b7f8f'},COLORS);
+  box.innerHTML=`<div class="sm-h"><h2>今日摘要</h2><small>摘要更新：${fmtFull.format(new Date(SUM.updated))}（台北）</small></div>
+  <ul class="sm-list">${SUM.bullets.map(b=>{
+    const t=b.date_only?fmtD.format(new Date(b.time)):fmt.format(new Date(b.time));
+    return `<li style="--c:${col[b.cat]||'#6d8b7b'}"><span class="sm-tag">${esc(b.tag)}</span><a class="sm-t" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${esc(b.text)}</a>
+    <div class="sm-m">${esc(b.source)} · ${t}${b.official?' · 官方':''}</div></li>`;}).join('')}</ul>
+  <div class="sm-foot">依固定規則自動挑選（不使用 AI 改寫），內容以原文為準。</div>`;
+  box.hidden=false;
+}
+function renderReg(){
+  const box=$('#reg');if(!REG){box.hidden=true;return;}
+  const sname={live:['ok','正常'],stale:['bad','失敗，沿用舊資料'],failed:['bad','失敗'],not_connected:['na','未接入']};
+  const mark=Object.values(REG.sources).map(v=>{const[c,t]=sname[v.status]||['na',v.status];return `<span class="${c}">${esc(v.name)}：${t}</span>`}).join('　');
+  box.innerHTML=`<div class="bh"><h2>法規更新</h2><small>近 ${REG.window_days} 天・官方來源・${fmtFull.format(new Date(REG.updated))} 檢查</small></div>`+
+   (REG.items.length?REG.items.map(i=>`<a class="rrow" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><div class="rt">${esc(i.title)}</div>
+     <div class="rm"><span class="rty t-${esc(i.type)}">${esc(i.type)}</span>${i.new?'<span class="rnew">近3天新增</span>':''}<span>${esc(i.date.replace(/-/g,'/'))}</span><span>${esc(i.issuer)}</span><span>${esc(i.source)}</span>${i.stale?'<span class="bad">沿用舊資料</span>':''}</div></a>`).join(''):'<div class="empty" style="margin:14px">近期沒有符合關鍵字的法規異動。</div>')+
+   `<div class="rsrc"><b>來源狀態：</b>${mark}<br>依 房貸／信貸／授信／消金／信用管制／個資／洗錢防制／公平待客／銀行法 等關鍵字篩選；僅列標題與連結，內容以官方公告為準。</div>`;
+  box.hidden=false;
+}
+let HOT=null,hotTab='google';
+const HT=[['google','Google熱搜'],['ptt','PTT'],['threads','Threads'],['dcard','Dcard'],['kaobei','靠北中信']];
+const lnk=(u,t,c='')=>`<a ${c?`class="${c}" `:''}href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`;
+function hotPane(){
+  const h=HOT;
+  if(hotTab==='google'){
+    const g=h.google;if(!g||g.status==='missing')return '<div class="empty">Google 熱搜暫時抓不到，請稍後再看。</div>';
+    const st=g.status==='stale'?`<div class="warn">本次抓取失敗，沿用 ${fmtFull.format(new Date(g.asof))} 的資料</div>`:'';
+    return st+`<h4>大家正在搜<small style="font-weight:400;color:var(--muted)">（Google 搜尋建議，依 Google 排序；非搜尋量）</small></h4>`+
+      g.searching.map(r=>`<div class="seedrow"><b>${esc(r.seed)}</b><div class="tchips">${r.terms.map(t=>lnk(t.url,`<i class="${t.rank<=3?'top':''}">${t.rank}</i>${esc(t.term)}`,'tchip')).join('')}</div></div>`).join('')+
+      `<h4>今日財經相關熱搜<small style="font-weight:400;color:var(--muted)">（Google 趨勢台灣，已用財經關鍵字篩選）</small></h4>`+
+      (g.trending_fin.length?g.trending_fin.map(t=>`<div class="hrow">${lnk(t.url,`<span class="t2">${esc(t.term)}</span>`)}
+        <div class="m2"><span class="hl">${esc(t.fin||'')}</span><span>${esc(t.traffic)} 次搜尋</span></div>
+        ${t.news_title&&t.news_url?`<div class="m2">${lnk(t.news_url,'相關報導：'+esc(t.news_title))}${t.news_source?`<span>${esc(t.news_source)}</span>`:''}</div>`:''}</div>`).join(''):'<div class="sub">目前熱搜榜沒有財經相關詞。</div>')+
+      (g.news&&g.news.length?`<h4>房貸／信貸／中信 相關新聞搜尋</h4>`+g.news.map(n=>`<a class="hrow" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer"><div class="t2">${esc(n.title)}</div><div class="m2"><span>${esc(n.source)}</span><span>${fmt.format(new Date(n.time))}</span></div></a>`).join(''):'')+
+      `<details class="more"><summary>其他熱搜（一般話題，未篩選，${g.trending_other.length} 則）</summary><div class="tchips">${g.trending_other.map(t=>lnk(t.url,`${esc(t.term)} <small style="color:var(--muted)">${esc(t.traffic)}</small>`,'tchip')).join('')}</div></details>`+
+      `<div class="sub" style="margin-top:10px">資料時間：${fmtFull.format(new Date(g.asof))}（台北）</div>`;
+  }
+  if(hotTab==='ptt'){
+    const p=h.ptt;if(!p||p.status==='missing')return '<div class="empty">PTT 暫時抓不到，請稍後再看。</div>';
+    const st=p.status==='stale'?`<div class="warn">本次抓取失敗，沿用 ${fmtFull.format(new Date(p.asof))} 的資料</div>`:'';
+    return st+p.boards.map(b=>`<h4>${esc(b.label)}（${lnk(b.url,esc(b.board))}）<small style="font-weight:400;color:var(--muted)">近 4 天，依推文數</small></h4>`+
+      (b.items.length?b.items.map(i=>`<a class="hrow" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><div class="t2"><span class="pp ${i.push>=50?'hot3':''}">${i.push>=100?'爆':'推 '+i.push}</span>${esc(i.title)}</div><div class="m2"><span>PTT ${esc(b.board)}</span><span>${esc(i.date)}</span></div></a>`).join(''):'<div class="sub">近期沒有符合的文章。</div>'))
+      .join('')+`<div class="sub" style="margin-top:10px">資料時間：${fmtFull.format(new Date(p.asof))}（台北）· 「爆」＝推文數達 100 以上</div>`;
+  }
+  const o=h[hotTab];if(!o)return '';
+  return `<div class="lo"><span class="badge">僅連結，未擷取內容</span><p>${esc(o.reason)}</p><div class="lbtns">${o.links.map(l=>lnk(l.url,esc(l.label),'lbtn')).join('')}</div></div>`;
+}
+function renderHot(){
+  const box=$('#hot');if(!HOT){box.hidden=true;return;}
+  box.innerHTML=`<div class="bh"><h2>熱門話題</h2><small>${fmtFull.format(new Date(HOT.updated))} 更新</small></div>
+  <div class="hnote">熱搜與社群討論，非查證事實；僅供掌握輿情，請以官方公告與原文為準。</div>
+  <div class="htabs" role="tablist">${HT.map(([k,n])=>`<button class="htab${hotTab===k?' on':''}" role="tab" data-t="${k}">${n}${HOT[k]&&HOT[k].status==='linkout'?'<em>連結</em>':''}</button>`).join('')}</div>
+  <div class="hpane">${hotPane()}</div>`;
+  box.hidden=false;
+}
+$('#hot').addEventListener('click',e=>{const b=e.target.closest('.htab');if(!b)return;hotTab=b.dataset.t;renderHot();});
+function pill(c){
+  const d=c.dir||'flat';
+  const lab=d==='up'?'▲ 升':d==='down'?'▼ 降':'＝ 持平';
+  const body=(d==='flat'&&c.change==='持平')?'':' '+esc(c.change);
+  return `<span class="pill ${d}">${lab}${body}</span>`;
+}
 function renderStats(){
   const box=$('#stats');if(!STATS||!STATS.cards||!STATS.cards.length){box.hidden=true;return;}
   const groups={};STATS.cards.forEach(c=>(groups[c.group]=groups[c.group]||[]).push(c));
+  const short=p=>!p?'':p.replace(/(\d{4})年(\d{1,2})月(\d{1,2})日/,(m,y,mo,d)=>`${y}/${mo.padStart(2,'0')}/${d.padStart(2,'0')}`).replace(/(\d{4})年(\d{1,2})月/,(m,y,mo)=>`${y}/${mo.padStart(2,'0')}`).replace(/(\d{4})\.(\d{2})\.(\d{2})/,'$1/$2/$3');
   const one=c=>{
     const ok=c.status!=='missing';
-    const arrow=c.dir==='up'?'▲':c.dir==='down'?'▼':'＝';
     const asof=c.asof?fmtFull.format(new Date(c.asof)).replace(/\//g,'-'):'';
-    return `<div class="sc ${c.status}">
+    return `<div class="sc ${c.status}${c.warn?' old':''}">
       <div class="st">${esc(c.title)}</div>
-      ${ok?`<div class="sv">${esc(c.value)}</div><div class="sp">${esc(c.period||'')}</div>
-        ${c.prev_value?`<div class="sprev">上期 ${esc(c.prev_period||'')}　${esc(c.prev_value)}${c.change?`<br><span class="chg ${c.dir||'flat'}">${arrow} ${esc(c.change)}</span>`:''}</div>`:(c.change?`<div class="sprev"><span class="chg ${c.dir||'flat'}">${arrow} ${esc(c.change)}</span></div>`:'')}
+      ${ok?`<div class="per">資料期 <b>${esc(short(c.period))}</b></div><div class="sv">${esc(c.value)}</div>
+        ${c.warn?`<div class="oldwarn">⚠ ${esc(c.warn)}</div>`:''}
+        ${c.prev_value?`<div class="sprev">上期 ${esc(short(c.prev_period))}　${esc(c.prev_value)}${c.change?`<br>${pill(c)}`:''}</div>`:(c.change?`<div class="sprev">${pill(c)}</div>`:'')}
         ${c.status==='stale'?`<span class="warn">本次抓取失敗，沿用 ${esc(asof)} 的值</span>`:''}`
-      :`<div class="sv">資料暫缺，請見來源</div>`}
+      :`<div class="per">資料期 <b>—</b></div><div class="sv">資料暫缺，請見來源</div>`}
       ${c.note?`<div class="sn">${esc(c.note)}</div>`:''}
       <a class="ssrc" href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">來源：${esc(c.source)} ↗</a></div>`;};
   const upd=STATS.updated?fmtFull.format(new Date(STATS.updated)).replace(/\//g,'-'):'';
   box.innerHTML=`<div class="bh"><h2>房貸信貸數據</h2><small>官方公開數據・${upd} 檢查</small></div>`+
     Object.entries(groups).map(([g,cs])=>`<div class="sg ${g.includes('中國信託')?'ctbc':''}"><h3>${esc(g)}</h3><div class="cards">${cs.map(one).join('')}</div></div>`).join('')+
-    `<div class="sfoot">金額單位依央行原表換算；▲▼ 為較上期增減（紅升綠降）。「五大銀行」＝台銀、合庫、一銀、華銀、土銀，不含中國信託。數據僅供參考，請以來源頁面為準。</div>`;
+    `<div class="sfoot">流量（當月新承做）與存量（月底餘額）口徑不同，請勿混比；金額單位依央行原表換算；升／降／持平 為較上期增減（紅升綠降）。「五大銀行」＝台銀、合庫、一銀、華銀、土銀，不含中國信託。數據僅供參考，請以來源頁面為準。</div>`;
   box.hidden=false;
 }
 $('#clr').addEventListener('click',()=>{$('#q').value='';query='';render();$('#q').focus();});
 fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   DATA=d;$('#upd').textContent='最後更新 '+fmtFull.format(new Date(d.updated)).replace(/\//g,'-')+'（台北時間 UTC+8）';render();
-  return fetch('data/stats.json?'+Date.now()).then(r=>r.ok?r.json():null).then(x=>{STATS=x;renderStats();render();}).catch(()=>{});
+  const j=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json')]).then(([a,b,c,d])=>{STATS=a;SUM=b;HOT=c;REG=d;renderSummary();renderReg();renderHot();renderStats();render();});
 }).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
 </script>
 </body>

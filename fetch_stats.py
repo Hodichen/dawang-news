@@ -20,7 +20,11 @@ CTBC_MORTGAGE = "https://www.ctbcbank.com/content/dam/minisite/long/loan/mortgag
 CTBC_LOAN = "https://www.ctbcbank.com/content/dam/minisite/long/loan/leader/loan1.html"
 CTBC_RATE_PAGE = "https://www.ctbcbank.com/twrbo/zh_tw/dep_index/dep_ratequery/dep_tw_rate.html?targetTab=tab3"
 MONTHS = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sep.", "Oct.", "Nov.", "Dec."]
-GROUP_CBC, GROUP_CTBC = "央行官方統計", "中國信託公開資訊"
+GROUP_FLOW = "流量｜當月新承做（五大銀行實際承做，不含中信）"
+GROUP_STOCK = "存量｜全體銀行貸款餘額（月底）"
+GROUP_POLICY = "政策利率與房貸定價"
+GROUP_CTBC = "中國信託公開資訊（公告利率，非實際承做）"
+GROUP_CBC = GROUP_FLOW
 
 
 # ---------- 小工具 ----------
@@ -47,7 +51,7 @@ def direction(x, eps=1e-9):
 def card(cid, group, title, source, source_url, **kw):
     c = {"id": cid, "group": group, "title": title, "source": source, "source_url": source_url,
          "status": "missing", "value": None, "period": None, "prev_period": None, "prev_value": None,
-         "change": None, "dir": None, "note": None, "asof": None}
+         "change": None, "dir": None, "note": None, "asof": None, "published": None, "warn": None}
     c.update(kw)
     return c
 
@@ -57,7 +61,9 @@ def rate_card(c, v, pv, period, prev_period, nd=3, note=None):
     c.update(status="ok", value=f"{v:.{nd}f}%", period=period, prev_period=prev_period,
              prev_value=f"{pv:.{nd}f}%" if pv is not None else None,
              change=("持平" if abs(d) < 1e-9 else f"{sign(d, nd)} 個百分點") if d is not None else None,
-             dir=direction(d) if d is not None else None, note=note)
+             dir=direction(d) if d is not None else None)
+    if note is not None:
+        c["note"] = note
 
 
 def fmt_amount(m):  # 百萬元 → 億 / 兆
@@ -72,7 +78,9 @@ def amount_card(c, v, pv, period, prev_period, note=None):
     c.update(status="ok", value=fmt_amount(v), period=period, prev_period=prev_period,
              prev_value=fmt_amount(pv) if pv else None,
              change=("持平" if d == 0 else f"{sign(d / 100, 1)} 億元（{sign(pct, 2)}%）") if d is not None else None,
-             dir=direction(d) if d is not None else None, note=note)
+             dir=direction(d) if d is not None else None)
+    if note is not None:
+        c["note"] = note
 
 
 # ---------- 央行 ----------
@@ -208,6 +216,7 @@ def cbc_cards(cards):
         if prev:
             c["prev_value"] = f"{prev[0]:g}%"
         c["source_url"] = cur["link"]
+        c["published"] = cur["pub"].isoformat(timespec="seconds")
     except Exception as e:
         c["error"] = repr(e)[:200]
     # 五大銀行
@@ -217,6 +226,7 @@ def cbc_cards(cards):
         for cid, ci, kind in (("nb_housing_rate", 2, "r"), ("nb_housing_amt", 1, "a"), ("nb_consumer_rate", 8, "r"), ("nb_total_rate", 10, "r")):
             c = cards[cid]
             c["source_url"] = it["link"]
+            c["published"] = it["pub"].isoformat(timespec="seconds")
             try:
                 if kind == "r":
                     rate_card(c, num(cur[ci]), num(prev[ci]), p, pp)
@@ -234,6 +244,7 @@ def cbc_cards(cards):
         for cid, k in (("bal_house", "house"), ("bal_construct", "construct"), ("bal_consumer", "consumer"), ("bal_other", "other")):
             c = cards[cid]
             c["source_url"] = it["link"]
+            c["published"] = it["pub"].isoformat(timespec="seconds")
             amount_card(c, vals[k][0], vals[k][1], p, pp)
     except Exception as e:
         for cid in ("bal_house", "bal_construct", "bal_consumer", "bal_other"):
@@ -250,7 +261,7 @@ def ctbc_mortgage(c):
     t2 = re.search(r"轉增貸\s*(?:1\.)?\s*本專案利率.{0,60}?貸款年利率\s*([\d.]+)\s*%\s*起", t)
     c.update(status="ok", value=f"{rate:.2f}% 起", period=f"計算基準日 {y}.{mo:02d}.{d:02d}",
              note=f"總費用年百分率 {apr:.2f}% 起（200萬、20年、開辦費2萬試算）" + (f"；轉增貸 {float(t2.group(1)):.2f}% 起" if t2 else "") +
-                  "。採 ARMs 定儲利率指數加碼，實際利率依個人條件核定",
+                  "。公告的是「起」的最低利率（採 ARMs 定儲利率指數加碼），非實際承做平均，與五大銀行實際承做平均不可直接比較",
              _key=f"{rate}|{y}-{mo}-{d}")
 
 
@@ -270,6 +281,11 @@ def ctbc_loan(c):
                   (f"，機動利率範圍 {rng.group(1)}%～{rng.group(2)}%" if rng else "") +
                   "。另有首期優惠利率專案，詳見來源",
              _key=f"{rate}|{y}-{mo}-{d}")
+    age = (datetime.now(TZ).date() - datetime(y, mo, d).date()).days
+    if age > 180:
+        c["warn"] = f"資料較舊：頁面揭露之計算基準日 {y}.{mo:02d}.{d:02d}，已逾 {age // 30} 個月，請至來源確認現行利率"
+    else:
+        c["warn"] = None
 
 
 def ctbc_index(c):
@@ -282,22 +298,25 @@ def build_stats(prev):
     now = datetime.now(TZ)
     old = {c["id"]: c for c in (prev or {}).get("cards", [])}
     spec = [
-        ("rediscount", GROUP_CBC, "央行重貼現率", "中央銀行 理監事會決議新聞稿", CBC_NEWS),
-        ("nb_housing_rate", GROUP_CBC, "五大銀行 新承做購屋貸款利率", "中央銀行 新聞稿附表", CBC_NEWS),
-        ("nb_housing_amt", GROUP_CBC, "五大銀行 新承做購屋貸款金額", "中央銀行 新聞稿附表", CBC_NEWS),
-        ("nb_consumer_rate", GROUP_CBC, "五大銀行 新承做消費性貸款利率", "中央銀行 新聞稿附表", CBC_NEWS),
-        ("nb_total_rate", GROUP_CBC, "五大銀行 新承做放款加權平均利率", "中央銀行 新聞稿附表", CBC_NEWS),
-        ("bal_house", GROUP_CBC, "全體銀行 購置住宅貸款餘額", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
-        ("bal_construct", GROUP_CBC, "全體銀行 建築貸款餘額", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
-        ("bal_consumer", GROUP_CBC, "全體銀行 消費者貸款餘額（小計）", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
-        ("bal_other", GROUP_CBC, "全體銀行 其他個人消費性貸款餘額", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
-        ("ctbc_mortgage", GROUP_CTBC, "中國信託 購屋房貸公告利率", "中國信託銀行官網 房貸注意事項", CTBC_MORTGAGE),
-        ("ctbc_loan", GROUP_CTBC, "中國信託 分期型信貸公告利率", "中國信託銀行官網 信貸產品頁", CTBC_LOAN),
-        ("ctbc_index", GROUP_CTBC, "中國信託 定儲利率指數（月）", "中國信託銀行官網 牌告利率查詢", CTBC_RATE_PAGE),
+        ("nb_housing_rate", GROUP_FLOW, "五大銀行實際新承做購屋貸款平均利率（不含中信）", "中央銀行 新聞稿附表", CBC_NEWS),
+        ("nb_housing_amt", GROUP_FLOW, "五大銀行 新承做購屋貸款金額", "中央銀行 新聞稿附表", CBC_NEWS),
+        ("nb_consumer_rate", GROUP_FLOW, "五大銀行 新承做消費性貸款利率", "中央銀行 新聞稿附表", CBC_NEWS),
+        ("nb_total_rate", GROUP_FLOW, "五大銀行 新承做放款加權平均利率", "中央銀行 新聞稿附表", CBC_NEWS),
+        ("bal_house", GROUP_STOCK, "全體銀行 購置住宅貸款餘額", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
+        ("bal_construct", GROUP_STOCK, "全體銀行 建築貸款餘額", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
+        ("bal_consumer", GROUP_STOCK, "全體銀行 消費者貸款餘額（小計）", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
+        ("bal_other", GROUP_STOCK, "全體銀行 其他個人消費性貸款餘額", "中央銀行 消費者貸款及建築貸款餘額統計表", CBC_NEWS),
+        ("rediscount", GROUP_POLICY, "央行重貼現率", "中央銀行 理監事會決議新聞稿", CBC_NEWS),
+        ("ctbc_index", GROUP_POLICY, "中國信託 定儲利率指數（月）", "中國信託銀行官網 牌告利率查詢", CTBC_RATE_PAGE),
+        ("ctbc_mortgage", GROUP_CTBC, "中信公告購屋房貸利率（起），非實際承做", "中國信託銀行官網 房貸注意事項", CTBC_MORTGAGE),
+        ("ctbc_loan", GROUP_CTBC, "中信公告分期型信貸利率（起），非實際承做", "中國信託銀行官網 信貸產品頁", CTBC_LOAN),
     ]
     cards = {s[0]: card(*s) for s in spec}
+    cards["nb_housing_rate"]["note"] = "實際承做的加權平均，非牌告；與中信公告「起」利率口徑不同，不可直接比較。五大銀行＝台銀、合庫、一銀、華銀、土銀（非中國信託）"
+    cards["bal_consumer"]["note"] = "已含購置住宅貸款等，勿與購置住宅貸款相加"
+    cards["bal_construct"]["note"] = "對象為建商及土地開發，非零售房貸"
     cards["bal_other"]["note"] = "央行未單獨列示信用貸款；此為最接近信貸的分類（不含房貸、車貸、信用卡循環）"
-    cards["nb_housing_rate"]["note"] = "五大銀行＝台銀、合庫、一銀、華銀、土銀（非中國信託）"
+    cards["rediscount"]["note"] = "房貸實際利率多為「定儲利率指數＋個人加碼」，重貼現率不直接決定房貸利率，僅作政策方向參考"
     def run(fn, cids):
         try:
             fn()

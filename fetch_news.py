@@ -189,6 +189,44 @@ def main():
             print(f"  [{k['status']}] {k['title']}: {k['value']} ({k['period']})")
     except Exception as e:  # noqa
         print(f"[warn] stats failed: {e!r}", file=sys.stderr)
+    # 法規更新（官方來源；失敗不影響其他）
+    try:
+        from fetch_reg import build_reg
+        rp = ROOT / "data" / "reg.json"
+        oldr = json.loads(rp.read_text(encoding="utf-8")) if rp.exists() else None
+        try:
+            from fetch_stats import cbc_items
+            cb = cbc_items()
+        except Exception:
+            cb = None
+        reg = build_reg(oldr, cb)
+        rp.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("  [法規]", {k: v["status"] for k, v in reg["sources"].items()}, len(reg["items"]), "則")
+    except Exception as e:  # noqa
+        print(f"[warn] reg failed: {e!r}", file=sys.stderr)
+    # 熱門話題（Google 熱搜／搜尋建議、PTT；失敗不影響其他）
+    try:
+        from fetch_hot import build_hot
+        hp = ROOT / "data" / "hot.json"
+        oldh = json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else None
+        hot = build_hot(oldh)
+        hp.write_text(json.dumps(hot, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("  [熱門] google:", hot["google"]["status"], "ptt:", hot["ptt"]["status"])
+    except Exception as e:  # noqa
+        print(f"[warn] hot failed: {e!r}", file=sys.stderr)
+    # 今日摘要（固定規則，無 LLM）
+    try:
+        from fetch_summary import build_summary
+        stp = ROOT / "data" / "stats.json"
+        stats_now = json.loads(stp.read_text(encoding="utf-8")) if stp.exists() else None
+        rgp = ROOT / "data" / "reg.json"
+        reg_now = json.loads(rgp.read_text(encoding="utf-8")) if rgp.exists() else None
+        sm = build_summary(out, stats_now, reg_now)
+        (ROOT / "data" / "summary.json").write_text(json.dumps(sm, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        for b in sm["bullets"]:
+            print(f"  [摘要:{b['tag']}] {b['text']} — {b['source']}")
+    except Exception as e:  # noqa
+        print(f"[warn] summary failed: {e!r}", file=sys.stderr)
     if all(len(c["items"]) == 0 for c in cats):
         sys.exit(1)
 
