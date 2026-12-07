@@ -137,6 +137,9 @@ def main():
         except Exception as e:
             print(f"[warn] {c['id']} google failed: {e}", file=sys.stderr)
         pool = [p for p in pool if p["source"] not in BLOCK_SOURCES]
+        ex = c.get("exclude")
+        if ex:
+            pool = [p for p in pool if not re.search("|".join(map(re.escape, ex)), p["title"])]
         # 官方公告優先收錄（最多 8 則），其餘依時間新到舊補滿
         pool.sort(key=lambda x: (not x["official"], ""), reverse=False)
         pool.sort(key=lambda x: x["time"], reverse=True)
@@ -175,6 +178,17 @@ def main():
     prev_path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for c in cats:
         print(f"{c['name']}: {len(c['items'])}{' (stale)' if c['stale'] else ''}")
+    # 房貸信貸官方數據（失敗不影響新聞）
+    try:
+        from fetch_stats import build_stats
+        sp = ROOT / "data" / "stats.json"
+        old = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else None
+        st = build_stats(old)
+        sp.write_text(json.dumps(st, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        for k in st["cards"]:
+            print(f"  [{k['status']}] {k['title']}: {k['value']} ({k['period']})")
+    except Exception as e:  # noqa
+        print(f"[warn] stats failed: {e!r}", file=sys.stderr)
     if all(len(c["items"]) == 0 for c in cats):
         sys.exit(1)
 

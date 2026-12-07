@@ -6,6 +6,8 @@
   "gn_window": "when:7d",
   "official_window_days": 30,
   "categories": [
+    {"id": "ctbc",    "name": "中國信託", "query": "中國信託 OR 中信金 OR 中信金控 OR 中信銀行 OR 中國信託銀行 -A股 -601998 -人民幣",
+     "exclude": ["A股", "601998", "人民幣", "港股", "回購專項", "中信證券", "中信建投"]},
     {"id": "fsc",     "name": "金管會", "query": "金管會 OR 金融監督管理委員會", "official": "fsc"},
     {"id": "cbc",     "name": "央行",   "query": "(央行 OR 中央銀行) (台灣 OR 楊金龍 OR 新台幣 OR 理監事會 OR 外匯存底 OR 升息 OR 降息)", "official": "cbc"},
     {"id": "housing", "name": "房市",   "query": "房市 OR 房價 OR 預售屋 OR 實價登錄 OR 新青安"},
