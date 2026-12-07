@@ -1,0 +1,21 @@
+{
+  "site_name": "大王美日情報站",
+  "per_category": 15,
+  "min_target": 10,
+  "max_per_source": 3,
+  "gn_window": "when:7d",
+  "official_window_days": 30,
+  "categories": [
+    {"id": "fsc",     "name": "金管會", "query": "金管會 OR 金融監督管理委員會", "official": "fsc"},
+    {"id": "cbc",     "name": "央行",   "query": "(央行 OR 中央銀行) (台灣 OR 楊金龍 OR 新台幣 OR 理監事會 OR 外匯存底 OR 升息 OR 降息)", "official": "cbc"},
+    {"id": "housing", "name": "房市",   "query": "房市 OR 房價 OR 預售屋 OR 實價登錄 OR 新青安"},
+    {"id": "stock",   "name": "股市",   "query": "台股 OR 加權指數 OR 外資 OR 三大法人 OR 台積電"},
+    {"id": "loan",    "name": "貸款",   "query": "房貸 OR 信貸 OR 貸款利率 OR 青創貸款 OR 紓困貸款 OR 卡債"},
+    {"id": "bank",    "name": "銀行",   "query": "(銀行 OR 金控 OR 信用卡 OR 財富管理 OR 存款利率) (台灣 OR 國銀 OR 玉山 OR 國泰 OR 富邦 OR 台新 OR 中信 OR 兆豐 OR 第一金)"},
+    {"id": "ai",      "name": "AI科技", "query": "AI OR 人工智慧 OR 輝達 OR 生成式AI OR 半導體"}
+  ],
+  "official_feeds": {
+    "fsc": {"url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese", "source": "金融監督管理委員會"},
+    "cbc": {"url": "https://www.cbc.gov.tw/tw/rss-302-1.xml", "source": "中央銀行"}
+  }
+}
