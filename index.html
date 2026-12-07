@@ -258,6 +258,7 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
 .cb.me .ct{outline:2px solid var(--bc);outline-offset:1px}
 .cmpt td:first-child{white-space:nowrap}
 </style>
+<link rel="stylesheet" href="v2.css?v=2.0.2">
 </head>
 <body>
 <div class="wrap">
@@ -280,12 +281,19 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
   </div>
 </div>
 <div class="wrap">
+  <div class="v2tools" id="v2tools"></div>
+  <section class="panel" id="brief" hidden></section>
   <section class="summary" id="summary" hidden></section>
+  <section class="panel" id="kpi" hidden></section>
+  <section class="panel" id="policy" hidden></section>
   <section class="panel reg" id="reg" hidden></section>
   <section class="panel stats" id="stats" hidden></section>
   <section class="panel cmp" id="cmp" hidden></section>
+  <section class="panel" id="matrix" hidden></section>
+  <section class="panel" id="region" hidden></section>
   <main class="grid" id="main"><div class="empty">載入中…</div></main>
   <section class="panel hot" id="hot" hidden></section>
+  <section class="panel" id="health" hidden></section>
   <footer>
     <div class="notice">新聞彙整自公開來源，版權歸原媒體</div>
     <div>每日 07:00／12:00／18:00（台北時間）自動更新 · 時間皆為 UTC+8</div>
@@ -352,7 +360,7 @@ function render(){
   $('#clr').style.display=query?'block':'none';
 }
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
-  const id=b.dataset.id,el=['stats','summary','hot','reg','cmp'].includes(id)?$('#'+id):$('#b-'+id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
+  const id=b.dataset.id,el=$('#b-'+id)||$('#'+id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
 function toggleHandler(e){const b=e.target.closest('.toggle');if(!b)return;
   const id=b.dataset.id,blk=b.closest('.block,.panel');const n=b.dataset.n;
   if(blk.classList.contains('open')){opened.delete(id);blk.classList.remove('open');b.textContent=`展開（還有 ${n} 則）▼`;blk.scrollIntoView({block:'nearest'});}
@@ -508,8 +516,10 @@ $('#hot').addEventListener('click',e=>{
 fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   DATA=d;$('#upd').textContent='最後更新 '+full(d.updated)+'（台北時間 UTC+8）';render();
   const j=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
-  return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json'),j('data/ai.json')]).then(([a,b,c,d2,e,f])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;AI=f;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();});
+  return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json'),j('data/ai.json')]).then(([a,b,c,d2,e,f])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;AI=f;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();if(window.v2after)v2after();});
 }).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
 </script>
+<script src="v2.js?v=2.0.2"></script>
+<nav class="bnav" aria-label="快速導覽"><a href="#brief">晨報</a><a href="#kpi">KPI</a><a href="#policy">政策</a><a href="#region">區域</a><a href="#main">新聞</a><a href="#health">健康</a></nav>
 </body>
 </html>

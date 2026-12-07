@@ -17,7 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -31,14 +31,14 @@ jobs:
       - name: 安裝 xlrd（僅用來讀央行 .xls 附表；免費、免金鑰）
         run: pip install xlrd
 
-      - name: 抓取新聞與房貸信貸官方數據
+      - name: 抓取新聞、官方數據、區域需求（每日一次）並產生晨報／儀表板／資料健康
         run: python fetch_news.py
 
       - name: 提交資料更新
         run: |
           git config user.name  "dawang-news-bot"
           git config user.email "dawang-news-bot@users.noreply.github.com"
-          git add data/news.json data/stats.json data/hot.json data/summary.json data/reg.json data/bank_compare.json data/stats_history.json data/ai.json
+          git add data/*.json
           git diff --cached --quiet && { echo "no change"; exit 0; }
           git commit -m "Auto-update: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
           git pull --rebase
