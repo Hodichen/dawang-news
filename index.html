@@ -334,7 +334,7 @@ function card(it,extra){const r=it.date_only?'':rel(it.time);
 function aiBox(c){
   const b=AI&&AI.blocks&&AI.blocks[c.id];if(!b||!b.points||!b.points.length)return '';
   const ai=b.mode==='ai'&&AI.status==='ai';
-  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽'}</b><em>${ai?'ODIN AI 彙整，請以原文為準':'依熱度摘錄標題，請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
+  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽'}</b><em>${ai?'AI 彙整，請以原文為準':'依熱度摘錄標題，請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
 }
 const match=it=>!query||(it.title+' '+it.source).toLowerCase().includes(query.toLowerCase());
 function chipsHtml(vis){
@@ -520,7 +520,7 @@ fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).
   return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json'),j('data/ai.json')]).then(([a,b,c,d2,e,f])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;AI=f;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();if(window.v2after)v2after();});
 }).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
 </script>
-<script src="v2.js?v=2.1.0"></script>
+<script src="v2.js?v=3.0.0"></script>
 <nav class="bnav" aria-label="快速導覽"><a href="#consult">會診</a><a href="#kpi">KPI</a><a href="#policy">政策</a><a href="#region">區域</a><a href="#main">新聞</a><a href="#health">健康</a></nav>
 </body>
 </html>
