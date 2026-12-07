@@ -1,0 +1,265 @@
+{
+ "updated": "2026-12-07T17:24:48+08:00",
+ "timezone": "Asia/Taipei (UTC+8)",
+ "levels": {
+  "法律": "立法院通過之法律（如銀行法）",
+  "主管機關規定": "金管會、央行等依法訂定之規定、函令、法規命令",
+  "自律規範": "銀行公會等自律組織之規範（非法律，但會員銀行須遵循）",
+  "政府政策方案": "部會推動之政策性貸款或方案（如青安、勞保紓困貸款）",
+  "銀行內規": "各銀行內部規定（本站不揭露、不推測）",
+  "市場慣例": "業界常見做法，無強制力"
+ },
+ "changes": [
+  {
+   "id": "cbc-credit-control-2026-09",
+   "title": "央行選擇性信用管制調整（第2戶成數放寬、購地貸款刪除切結動工規定）",
+   "level": "主管機關規定",
+   "instrument": "中央銀行「對金融機構辦理不動產抵押貸款業務規定」",
+   "items": [
+    {
+     "subject": "自然人第2戶購屋貸款",
+     "old": "最高 6 成，無寬限期",
+     "new": "最高 7 成，無寬限期",
+     "applies_to": "名下已有房屋、再購第2戶的自然人"
+    },
+    {
+     "subject": "購地貸款",
+     "old": "最高 5 成、保留 1 成動工款；檢附具體興建計畫並切結於一定期間內動工興建",
+     "new": "最高 5 成、保留 1 成動工款；檢附具體興建計畫（刪除切結動工規定，回歸銀行授信實務）",
+     "applies_to": "購地貸款借款人"
+    },
+    {
+     "subject": "公司法人購屋、高價住宅、第3戶以上、餘屋、工業區閒置土地",
+     "old": "（略，見官方對照表）",
+     "new": "維持不變",
+     "applies_to": "—"
+    }
+   ],
+   "effective": "2026-09-18",
+   "announced": "2026-09-17",
+   "impact": "第2戶可貸金額上限提高 1 成（例：鑑價 1,000 萬元，上限由 600 萬元增為 700 萬元）；仍無寬限期，月付金需自首期起本息攤還。",
+   "impact_label": "分析｜依官方對照表推算，非官方說明",
+   "source": "中央銀行 115年9月17日理監事會後新聞稿（附件：修正重點對照表）",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-192864-4319f-1.html",
+   "verified_at": "2026-12-07T17:00:00+08:00"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-17",
+   "title": "中央銀行理監事聯席會議（會後記者會）",
+   "level": "主管機關（貨幣政策）",
+   "issuer": "中央銀行",
+   "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
+   "verified_at": "2026-12-07T16:58:00+08:00",
+   "why": "利率與選擇性信用管制的調整多於理監事會後公布",
+   "days": 10,
+   "origin": "人工查核"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "116年勞保紓困貸款開始受理（土地銀行；至 2027/1/4）",
+   "level": "政府政策方案",
+   "issuer": "勞動部勞工保險局",
+   "url": "https://www.bli.gov.tw/0110406.html",
+   "verified_at": "2026-12-07T17:00:00+08:00",
+   "why": "每人最高 10 萬元、年息 2.335%（官方公告）；屬政策性紓困貸款，非新青安、非一般信貸",
+   "days": 11,
+   "origin": "人工查核"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "116年勞保紓困貸款受理截止",
+   "level": "政府政策方案",
+   "issuer": "勞動部勞工保險局",
+   "url": "https://events.bli.gov.tw/Activities/202612_01/",
+   "verified_at": "2026-12-07T17:00:00+08:00",
+   "why": "網路申請至當日 24 時",
+   "days": 28,
+   "origin": "人工查核"
+  },
+  {
+   "date": "2027-01-04",
+   "days": 28,
+   "title": "法規預告期截止（可提意見）：預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第",
+   "level": "主管機關規定（草案）",
+   "issuer": "金管會（法律事務處）",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NoticeLaw",
+   "origin": "自動（法規預告 RSS）"
+  },
+  {
+   "date": "2027-01-04",
+   "days": 28,
+   "title": "法規預告期截止（可提意見）：預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品",
+   "level": "主管機關規定（草案）",
+   "issuer": "金管會（法律事務處）",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
+   "origin": "自動（法規預告 RSS）"
+  }
+ ],
+ "recent_rules": [
+  {
+   "date": "2026-12-07",
+   "title": "公告「勞動部勞工保險局辦理一百十六年勞工保險被保險人紓困貸款」事項，自即日生效",
+   "issuer": "勞動部",
+   "type": "函令",
+   "level": "法律／法規命令（依條文性質判斷）",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169957&log=detailLog",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "司法等機關向銀行查詢客戶存放款等相關資料之規定",
+   "issuer": "金管會（銀行局）",
+   "type": "函令",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NewsLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第11501975362號)--預告期間：2026.12.3~2027.1.4",
+   "issuer": "金管會（法律事務處）",
+   "type": "預告",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NoticeLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品或服務前說明契約重要內容及揭露風險辦法」第六條、第十三條及「金融消費者保護法第二十九條第二項之一定額度」草案(金管法字第11501975363號)---預告期間：2026.12.3~2027.1.4",
+   "issuer": "金管會（法律事務處）",
+   "type": "預告",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "司法、軍法、稅務、監察、審計及其他依法律規定具有調查權之機關，有查詢銀行客戶存款、放款、匯款、保管箱等有關資料之需要者，得依據各該法律規定，正式備文逕洽相關銀行查詢",
+   "issuer": "金融監督管理委員會",
+   "type": "函令",
+   "level": "法律／法規命令（依條文性質判斷）",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169921&log=detailLog",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "防詐警訊宣導：防範個人資料外洩衍生詐騙，請提高警覺、切勿聽信不明指示操作",
+   "issuer": "聯徵中心",
+   "type": "公告",
+   "level": "待確認",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22354",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "公告勁榮企業股份有限公司為金融消費者保護法第三條第一項之金融服務業",
+   "issuer": "金管會（法律事務處）",
+   "type": "新訂",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612020001&toolsflag=Y&dtable=NewsLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "金管會鼓勵企業投保資安保險，強化資安防護韌性",
+   "issuer": "金融消費評議中心",
+   "type": "公告",
+   "level": "待確認",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202610290002&dtable=News",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "預告訂定「穩定幣發行準備金繳存及查核辦法」",
+   "issuer": "中央銀行",
+   "type": "預告",
+   "level": "主管機關規定",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-195226-fa371-1.html",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "金管會「不會」以LINE聯繫民眾，請民眾慎防二次詐騙",
+   "issuer": "金融消費評議中心",
+   "type": "公告",
+   "level": "待確認",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202609220003&dtable=News",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "當事人綜合信用報告之授信餘額月報資料已提供至115年10月底",
+   "issuer": "聯徵中心",
+   "type": "公告",
+   "level": "待確認",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22333",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "修正「金融業申請進駐地方資產管理專區試辦業務作業原則」部分規定及第三十二點附表二，並自即日生效。",
+   "issuer": "金管會（銀行局）",
+   "type": "修正",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611110003&toolsflag=Y&dtable=NewsLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-09",
+   "title": "修正「活期（儲蓄）存款契約附屬金融卡定型化約款範本」第三條，並自即日生效。",
+   "issuer": "金管會（銀行局）",
+   "type": "修正",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611090005&toolsflag=Y&dtable=NewsLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "修正「信用合作社社員代表理事監事經理人應具備資格條件及選聘辦法」第四條、第七條。",
+   "issuer": "金管會（銀行局）",
+   "type": "修正",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=NewsLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "預告「指定穩定幣發行人為洗錢防制法第五條第一項所稱之金融機構」草案。",
+   "issuer": "金管會（銀行局）",
+   "type": "預告",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=NoticeLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "預告修正「金融機構防制洗錢辦法」及修正「銀行業及其他經金融監督管理委員會指定之金融機構防制洗錢及打擊資恐內部控制與稽核制度實施辦法」部分條文。",
+   "issuer": "金管會（銀行局）",
+   "type": "預告",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060003&toolsflag=Y&dtable=NoticeLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "預告訂定「穩定幣發行許可及管理辦法」。",
+   "issuer": "金管會（銀行局）",
+   "type": "預告",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060004&toolsflag=Y&dtable=NoticeLaw",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "本會銀行局辦理本會成立後函令(95年7月1日至96年6月30日)檢討作業之法規下架公告",
+   "issuer": "金管會",
+   "type": "廢止",
+   "level": "主管機關規定",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611040001&toolsflag=Y&dtable=NewsLaw",
+   "basis": "僅依標題整理"
+  }
+ ],
+ "calendar_note": "未來 30 天；只列官方已公告日期。人工查核項目附查核時間與來源。"
+}

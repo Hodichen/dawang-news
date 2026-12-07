@@ -1,0 +1,415 @@
+{
+ "updated": "2026-12-07T17:24:48+08:00",
+ "timezone": "Asia/Taipei (UTC+8)",
+ "news_updated": "2026-12-07T17:22:08+08:00",
+ "mode": "rule",
+ "generated_by": "fetch_intel.py（規則式，非 AI）",
+ "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
+ "events": [
+  {
+   "rank": 1,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "PChome Online 新聞標題：央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "存放款利差與資金成本可能變動",
+    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
+    "credit": "機動計息信貸的利率與月付金可能連動調整",
+    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
+    "risk": "升息時高負債比借款人的還款壓力上升"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "rate",
+   "forecast": [
+    "央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧"
+   ],
+   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
+   "sources": [
+    {
+     "source": "PChome Online 新聞",
+     "title": "央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T16:26:14+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-07T16:26:14+08:00",
+   "latest_time": "2026-12-07T16:26:14+08:00",
+   "importance": 80,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 8
+  },
+  {
+   "rank": 2,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "遠見雜誌標題：2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tUnNWSlpKdXpFd0Y0T3ViLTczSVlibHM5QWQyVnFiZkFFdW8tNm5CZGlDUEl2c1hka1UtQTNQX1dXZVppTkhSMDVUZ3FPZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "Taiwan News標題：勞保紓困貸款12月18日開辦 每人最高可貸10萬元、年利率2.335%",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeUhmN0NSNURFUjRHLTBNMmNydkVQU2QyMFRReDY4eXZZcDBiTmxYUzZSRGt1UVI1eEdiaEF4WHZoc2xqSWlTcEk1UGxYOEFqMUNqME9pZkk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "數位時代標題：勞保紓困貸款12/18開辦！申請資格一次看，借滿10萬元、每月要還多少？",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dm5tbGxIUEVMN19hU3NfUnY3MldCZTh0RnphOGMyWWNYMGUwVDRrRGk0aFVDbENhUmlIN1Z3d0d0Ty1fOXllQ1BnMjNJUG42R0stN3VTVlVvTGlOb2FOQjBTRlBxTzdtTzV0UkxWV2tyREppMHdaN1doSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "12/18",
+    "10萬元",
+    "2.335%"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "承辦銀行作業量增加，其他銀行影響有限",
+    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
+    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
+    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
+    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "relief_loan",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證"
+   ],
+   "track": "勞保局公告受理期間與撥款進度",
+   "sources": [
+    {
+     "source": "遠見雜誌",
+     "title": "2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tUnNWSlpKdXpFd0Y0T3ViLTczSVlibHM5QWQyVnFiZkFFdW8tNm5CZGlDUEl2c1hka1UtQTNQX1dXZVppTkhSMDVUZ3FPZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T15:59:00+08:00",
+     "official": false
+    },
+    {
+     "source": "Taiwan News",
+     "title": "勞保紓困貸款12月18日開辦 每人最高可貸10萬元、年利率2.335%",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeUhmN0NSNURFUjRHLTBNMmNydkVQU2QyMFRReDY4eXZZcDBiTmxYUzZSRGt1UVI1eEdiaEF4WHZoc2xqSWlTcEk1UGxYOEFqMUNqME9pZkk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T15:22:32+08:00",
+     "official": false
+    },
+    {
+     "source": "數位時代",
+     "title": "勞保紓困貸款12/18開辦！申請資格一次看，借滿10萬元、每月要還多少？",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dm5tbGxIUEVMN19hU3NfUnY3MldCZTh0RnphOGMyWWNYMGUwVDRrRGk0aFVDbENhUmlIN1Z3d0d0Ty1fOXllQ1BnMjNJUG42R0stN3VTVlVvTGlOb2FOQjBTRlBxTzdtTzV0UkxWV2tyREppMHdaN1doSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:45:00+08:00",
+     "official": false
+    },
+    {
+     "source": "UDN",
+     "title": "勞工紓困貸款12月18日起開辦 每人最高可貸10萬元",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaVG1jU3RvZEpXOVNwNnU2WlFzOFlfMkJ2Q1lweFJzM0NyakxPWUk3TzVZVG0zR1FDakpjSGdtYmNZTkRtOV95RzFQNlg4WFRa?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T13:29:37+08:00",
+     "official": false
+    },
+    {
+     "source": "LINE TODAY",
+     "title": "年關缺錢快看！勞保紓困貸款這天開辦 最高可借10萬",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lWERBTjhUM3VsMDBFU1EwZEhVUGFVS2QtSGNGWEt6c0NVVG9veDVnSGcyR1pMaTR2WFFUcGhzRm1aS2xIZEhwMVRBVnU4OGdMNHVZMmpB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:52:22+08:00",
+     "official": false
+    },
+    {
+     "source": "東森電視",
+     "title": "救命錢來了！最高可貸10萬元 前半年免還本金",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PUlh3T0x0UlQ5cHpSSVZfZVpudjhveDZpQVVNcW1Pd1RMR2ZHVU0tRmN0d0pOdjBTMjh6TGNVUk5oNURuWjBieXlEWTQtaFNLN1FoMg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:41:00+08:00",
+     "official": false
+    },
+    {
+     "source": "TEEPR 亮新聞",
+     "title": "「勞保紓困貸款」12/18開辦！最高借10萬、年資滿15年，申請資格與還款一次看",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbFVLX0lGWTFVWnc2c09jelplWm91QlZURi0xSFFGLV84SkxpY2xReWZoYjFsYmlyUU9YMmlsOVdyX0E2ZXh2WVNaVm5rN2ZaZXl0c2hlb09NNV9FOUJybXgtcjUwUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:28:39+08:00",
+     "official": false
+    },
+    {
+     "source": "LIFE 生活網",
+     "title": "勞工救命錢！10萬元勞保紓困貸款12/18開辦 申請流程曝",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORVV0WUdXVjNTdTlFUXh1TTFHTXVMb3dIUGdjSjl3OXp0RjhJZXg4NGJtQmo4MXplLVBMem5hTTVvamhILTJLRmJSdnI0Tk9rdHNFWnpyanFnRDE1UWc2bGdyR2VwV2dmYWNmOElBM3p0d1JINjZFTkppa0oxT3VmVnZLV1RNUm9VWDJlLTc1Z21Mb1BRclFzaHRrZGdRTm5WbFdjWDB4bnROX2lCTklHdnpfTURMd3RyU2pPR2R0RFpFNVQtUl8td0lFd0hqWXZxR3hIVHc1bERTSDdqeXZyX2w3LVp1VUxMQjhodm5Ca1hVdWdwcnQwTjJoNmlaOVpqU0I5TjJsVnhtZU5IZGdIckp3OUt5dEdWU2w5OHFxdHR0X3pIek9ZRDZicUZ0UUI5cTBHSWRyUlVWSU9ONEtlQjhR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:10:54+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 11,
+   "event_time": "2026-12-07T11:26:00+08:00",
+   "latest_time": "2026-12-07T15:59:00+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 17
+  },
+  {
+   "rank": 3,
+   "cat": "fsc",
+   "cat_name": "金管會",
+   "title": "錢去哪了？台股大跌、富豪這次不躲存款 金管會數據揭三大新變局",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "UDN標題：錢去哪了？台股大跌、富豪這次不躲存款 金管會數據揭三大新變局",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10WE5hdUlVNmQxOHFDVzJDdXBUX0Y1UHRFSDRTekNMaHB6anpDd1ZiVS00ZndTbVpPODFNcGlNLU43VzJKcEFxcTBMbHI4Q0hJ0gFWQVVfeXFMTnd4cTFSeXRDSXpwenFMVTBPdzNnejlQbUx2Nkg1ZjRNdEJxdFRPRWRnd1pTdWttc0lNZDUwYzZWNG5MRm04QmhIWEE0WjJXNGI0TEVrZWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "財富管理手續費收入與客戶資產規模可能受影響",
+    "mortgage": "股市大跌時部分購屋自備款可能縮水，房貸申貸可能延後",
+    "credit": "",
+    "branch": "股票質押、理財型房貸客戶可能需要追繳或調整",
+    "risk": "股價下跌壓縮股票質押擔保維持率，可能觸發追繳"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "stock_crash",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "加權指數、融資與股票質押相關統計",
+   "sources": [
+    {
+     "source": "UDN",
+     "title": "錢去哪了？台股大跌、富豪這次不躲存款 金管會數據揭三大新變局",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10WE5hdUlVNmQxOHFDVzJDdXBUX0Y1UHRFSDRTekNMaHB6anpDd1ZiVS00ZndTbVpPODFNcGlNLU43VzJKcEFxcTBMbHI4Q0hJ0gFWQVVfeXFMTnd4cTFSeXRDSXpwenFMVTBPdzNnejlQbUx2Nkg1ZjRNdEJxdFRPRWRnd1pTdWttc0lNZDUwYzZWNG5MRm04QmhIWEE0WjJXNGI0TEVrZWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-06T22:03:12+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-06T22:03:12+08:00",
+   "latest_time": "2026-12-06T22:03:12+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 15,
+    "regulation": 20,
+    "market": 12,
+    "risk": 8,
+    "timely": 6
+   },
+   "heat": 4
+  },
+  {
+   "rank": 4,
+   "cat": "fraud",
+   "cat_name": "詐騙、洗錢與盜轉",
+   "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "經濟日報標題：睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUEpfRS1ldnQzRzZ3SlVoVl9MLVJHZ2RNNFFRZV9pYllJTHhrSFZYSTZiRXZ0dHhBU1NnLVIyTU8wcE1Tamp5dktad3JoUU9Lc2hZbUZIUzRMVlhPNVlv0gFfQVVfeXFMTkZQSl9FLWV2dDNHNndKVWhWX0wtUkdnZE00UVFlX2liWUlMeGtIVlhJNmJFdnR0eEFTU2ctUjJNTzBwTVNqanl2S1p3cmhRT0tzaFltRkhTNExWWE81WW8?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "CMoney標題：睡一覺錢就被轉走！金管會莊琇媛示警盜轉案撼動金融信任",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SZ3NoUGx4cm5tNUlyejFWcGdYb1E4VTJzdDNndWl4MVBncFJ5T2hISmljVGhEaEtTa050Mk02ZG9mSUtpTzI2QVllSlJ5V185RGpHR29NRE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "UDN標題：睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VcnRsXzZEZ0Q1Wjkwc2xyUlpmdFdubXM4Zm5yMmJkQ0NIQW9YQ1Z1Y2lOUkdTb0xfR2NxS3NMc0MzbjNLdENVTWhVVlRMUy1i0gFWQVVfeXFMTmp4MGxqUG51WGRFdXFWSUVhamNnVjJhWkQ5ZlB4S1JtLXEybmdKWkRSY2VKTk9oUnJoODRTVUJVcUlWMWRqSmdGajNOczRCWGUtMS1xYmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "防詐與異常交易監控的監理要求持續提高",
+    "mortgage": "撥款與轉帳的異常交易控管趨嚴，可能增加撥款前的確認程序",
+    "credit": "信貸撥款後短時間大額轉出屬高風險態樣，需留意",
+    "branch": "臨櫃關懷提問與高齡客戶保護",
+    "risk": "帳戶遭利用為人頭戶、冒名貸款"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "fraud",
+   "forecast": [
+    "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+    "睡一覺錢就被轉走！金管會莊琇媛示警盜轉案撼動金融信任"
+   ],
+   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證"
+   ],
+   "track": "金管會防詐措施、165 公告、法院判例",
+   "sources": [
+    {
+     "source": "經濟日報",
+     "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUEpfRS1ldnQzRzZ3SlVoVl9MLVJHZ2RNNFFRZV9pYllJTHhrSFZYSTZiRXZ0dHhBU1NnLVIyTU8wcE1Tamp5dktad3JoUU9Lc2hZbUZIUzRMVlhPNVlv0gFfQVVfeXFMTkZQSl9FLWV2dDNHNndKVWhWX0wtUkdnZE00UVFlX2liWUlMeGtIVlhJNmJFdnR0eEFTU2ctUjJNTzBwTVNqanl2S1p3cmhRT0tzaFltRkhTNExWWE81WW8?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:10:48+08:00",
+     "official": false
+    },
+    {
+     "source": "CMoney",
+     "title": "睡一覺錢就被轉走！金管會莊琇媛示警盜轉案撼動金融信任",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SZ3NoUGx4cm5tNUlyejFWcGdYb1E4VTJzdDNndWl4MVBncFJ5T2hISmljVGhEaEtTa050Mk02ZG9mSUtpTzI2QVllSlJ5V185RGpHR29NRE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:17:26+08:00",
+     "official": false
+    },
+    {
+     "source": "UDN",
+     "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VcnRsXzZEZ0Q1Wjkwc2xyUlpmdFdubXM4Zm5yMmJkQ0NIQW9YQ1Z1Y2lOUkdTb0xfR2NxS3NMc0MzbjNLdENVTWhVVlRMUy1i0gFWQVVfeXFMTmp4MGxqUG51WGRFdXFWSUVhamNnVjJhWkQ5ZlB4S1JtLXEybmdKWkRSY2VKTk9oUnJoODRTVUJVcUlWMWRqSmdGajNOczRCWGUtMS1xYmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:10:45+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 3,
+   "event_time": "2026-12-07T14:10:45+08:00",
+   "latest_time": "2026-12-07T14:17:26+08:00",
+   "importance": 50,
+   "imp_parts": {
+    "credit": 3,
+    "regulation": 20,
+    "market": 2,
+    "risk": 15,
+    "timely": 10
+   },
+   "heat": 7
+  },
+  {
+   "rank": 5,
+   "cat": "cbc",
+   "cat_name": "央行",
+   "title": "獨／楊金龍不全面鬆綁限貸令！房貸難、買氣冷 章定煊：房市再爛3、5年",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "三立新聞標題：獨／楊金龍不全面鬆綁限貸令！房貸難、買氣冷 章定煊：房市再爛3、5年",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43Wm5qTFdSQnpyMTVRclhsQ1N5S1hEeHc3RVFSYjZBSUowTkEzc2FXTF9rZDk0ZF9VaDdPMHdEb2hXZjg0TjIyetIBTEFVX3lxTE5xbzFpb2lPWkRMX0dJYW5Xc3dOWEt6dkQxNTdKTGo4M2czd3pNSC15SE1kUnhOZ3g5cXcxN0wybnFjSUVyUEtQcjJFTkY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "5年"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "不動產放款集中度受監理關注，額度配置需保守",
+    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
+    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
+    "branch": "可針對首購與自住換屋客群說明現行成數規定",
+    "risk": "以信貸補自備款會推升整體負債比"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "credit_control",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "央行選擇性信用管制公告、銀行法72-2比率",
+   "sources": [
+    {
+     "source": "三立新聞",
+     "title": "獨／楊金龍不全面鬆綁限貸令！房貸難、買氣冷 章定煊：房市再爛3、5年",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43Wm5qTFdSQnpyMTVRclhsQ1N5S1hEeHc3RVFSYjZBSUowTkEzc2FXTF9rZDk0ZF9VaDdPMHdEb2hXZjg0TjIyetIBTEFVX3lxTE5xbzFpb2lPWkRMX0dJYW5Xc3dOWEt6dkQxNTdKTGo4M2czd3pNSC15SE1kUnhOZ3g5cXcxN0wybnFjSUVyUEtQcjJFTkY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-05T18:21:21+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-05T18:21:21+08:00",
+   "latest_time": "2026-12-05T18:21:21+08:00",
+   "importance": 45,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 12,
+    "risk": 0,
+    "timely": 3
+   },
+   "heat": 4
+  }
+ ],
+ "data_watch": [
+  {
+   "title": "五大銀行實際新承做購屋貸款平均利率（不含中信）",
+   "value": "2.312%",
+   "period": "2026年10月",
+   "change": "−0.003 個百分點",
+   "source": "中央銀行 新聞稿附表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
+   "group": "流量｜當月新承做（五大銀行實際承做，不含中信）"
+  },
+  {
+   "title": "五大銀行 新承做購屋貸款金額",
+   "value": "727.89 億元",
+   "period": "2026年10月",
+   "change": "+30.1 億元（+4.31%）",
+   "source": "中央銀行 新聞稿附表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
+   "group": "流量｜當月新承做（五大銀行實際承做，不含中信）"
+  },
+  {
+   "title": "全體銀行 購置住宅貸款餘額",
+   "value": "12.09 兆元",
+   "period": "2026年10月",
+   "change": "+713.1 億元（+0.59%）",
+   "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
+   "group": "存量｜全體銀行貸款餘額（月底）"
+  },
+  {
+   "title": "全體銀行 其他個人消費性貸款餘額",
+   "value": "1.57 兆元",
+   "period": "2026年10月",
+   "change": "+127.6 億元（+0.82%）",
+   "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
+   "group": "存量｜全體銀行貸款餘額（月底）"
+  },
+  {
+   "title": "全體銀行 不動產貸款集中度（不動產貸款／總放款）",
+   "value": "33.73%",
+   "period": "2026年10月底",
+   "change": "−0.71 個百分點",
+   "source": "中央銀行 不動產貸款相關資訊",
+   "url": "https://www.cbc.gov.tw/tw/cp-4215-124958-228b5-1.html",
+   "group": "政策與風險｜選擇性信用管制、不動產授信與政策性貸款"
+  }
+ ]
+}
