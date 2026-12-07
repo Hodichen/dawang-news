@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:18:46+08:00",
+ "updated": "2026-12-07T15:49:15+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -42,6 +42,21 @@
    "name": "全國法規資料庫 最新訊息",
    "status": "live",
    "count": 20
+  },
+  "fsc_penalty": {
+   "name": "金管會 裁罰案件 RSS",
+   "status": "live",
+   "count": 10
+  },
+  "jcic": {
+   "name": "聯徵中心 重要事項公告 RSS",
+   "status": "live",
+   "count": 28
+  },
+  "foi": {
+   "name": "金融消費評議中心 最新消息 RSS",
+   "status": "live",
+   "count": 49
   },
   "cbc": {
    "name": "中央銀行新聞稿（信用管制等）",
@@ -96,6 +111,16 @@
    "new": true
   },
   {
+   "date": "2026-12-04",
+   "issuer": "聯徵中心",
+   "title": "防詐警訊宣導：防範個人資料外洩衍生詐騙，請提高警覺、切勿聽信不明指示操作",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22354",
+   "source": "聯徵中心公告",
+   "match": true,
+   "new": true
+  },
+  {
    "date": "2026-12-01",
    "issuer": "金管會（法律事務處）",
    "title": "公告勁榮企業股份有限公司為金融消費者保護法第三條第一項之金融服務業",
@@ -106,12 +131,42 @@
    "new": false
   },
   {
+   "date": "2026-11-30",
+   "issuer": "金融消費評議中心",
+   "title": "金管會鼓勵企業投保資安保險，強化資安防護韌性",
+   "type": "公告",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202610290002&dtable=News",
+   "source": "金融評議中心公告",
+   "match": true,
+   "new": false
+  },
+  {
    "date": "2026-11-24",
    "issuer": "中央銀行",
    "title": "預告訂定「穩定幣發行準備金繳存及查核辦法」",
    "type": "預告",
    "url": "https://www.cbc.gov.tw/tw/cp-302-195226-fa371-1.html",
    "source": "中央銀行新聞稿",
+   "match": true,
+   "new": false
+  },
+  {
+   "date": "2026-11-13",
+   "issuer": "金融消費評議中心",
+   "title": "金管會「不會」以LINE聯繫民眾，請民眾慎防二次詐騙",
+   "type": "公告",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202609220003&dtable=News",
+   "source": "金融評議中心公告",
+   "match": true,
+   "new": false
+  },
+  {
+   "date": "2026-11-12",
+   "issuer": "聯徵中心",
+   "title": "當事人綜合信用報告之授信餘額月報資料已提供至115年10月底",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22333",
+   "source": "聯徵中心公告",
    "match": true,
    "new": false
   },

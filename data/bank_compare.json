@@ -1,0 +1,230 @@
+{
+ "updated": "2026-12-07T15:48:48+08:00",
+ "timezone": "Asia/Taipei (UTC+8)",
+ "disclaimer": "公告／宣傳利率（起），非實際承做；各行對象、成數、期間、費用條件不同，不可直接比較。",
+ "reference": {
+  "mortgage": {
+   "rate": 2.312,
+   "label": "央行：五大銀行實際新承做購屋貸款平均（不含中信）",
+   "period": "2026年10月",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html"
+  },
+  "credit": {
+   "rate": 2.598,
+   "label": "央行：五大銀行實際新承做消費性貸款平均（口徑較廣）",
+   "period": "2026年10月",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html"
+  }
+ },
+ "rows": [
+  {
+   "bank": "ctbc",
+   "name": "中國信託",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.98,
+   "apr": "3.09%起",
+   "basis": "2026-11-23",
+   "fee": "見來源（200萬、20年、開辦費2萬試算）",
+   "url": "https://www.ctbcbank.com/content/dam/minisite/long/loan/mortgage/info.html"
+  },
+  {
+   "bank": "ctbc",
+   "name": "中國信託",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.99,
+   "promo": "首期 0.01% 固定",
+   "apr": "4.13%~16.29%",
+   "basis": "2024-05-23",
+   "url": "https://www.ctbcbank.com/content/dam/minisite/long/loan/leader/loan1.html",
+   "warn": "頁面揭露計算基準日 2024/05/23，已逾 30 個月，請至來源確認現行利率"
+  },
+  {
+   "bank": "cathay",
+   "name": "國泰世華",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.82,
+   "ltv": "最高8成",
+   "apr": "2.93%~4.28%",
+   "fee": "帳務管理費 20,000 元",
+   "basis": "2025-05-24",
+   "url": "https://www.cathaybk.com.tw/cathaybk/personal/loan/product/mortgage/",
+   "warn": "頁面揭露計算基準日 2025/05/24，已逾 18 個月，請至來源確認現行利率"
+  },
+  {
+   "bank": "cathay",
+   "name": "國泰世華",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 4.73,
+   "promo": "前6期固定 1.88% 起",
+   "amount": "最高500萬",
+   "basis": "2026-09-01",
+   "url": "https://www.cathaybk.com.tw/cathaybk/personal/loan/product/personal-loan/"
+  },
+  {
+   "bank": "fubon",
+   "name": "台北富邦",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.85,
+   "ltv": "最高80%",
+   "apr": "2.88%~4.19%",
+   "fee": "帳戶管理費 5,000 元",
+   "basis": "2026-11-05",
+   "url": "https://www.fubon.com/banking/Personal/mortgage/home_loan/home_loan.htm"
+  },
+  {
+   "bank": "fubon",
+   "name": "台北富邦",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 3.9,
+   "amount": "最高800萬",
+   "basis": "2026-12-07",
+   "url": "https://www.fubon.com/banking/Personal/personal_loan/personal_loan01/personal_loan01.htm"
+  },
+  {
+   "bank": "esun",
+   "name": "玉山",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.88,
+   "ltv": "7～8成",
+   "apr": "2.96%~3.38%起",
+   "fee": "貸款費用 15,000 元",
+   "url": "https://www.esunbank.com/zh-tw/personal/loan/house/adjustable-rate-mortgages"
+  },
+  {
+   "bank": "esun",
+   "name": "玉山",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 4.75,
+   "promo": "首期 0.01%（限活動期間）",
+   "apr": "5.14%~16.01%",
+   "fee": "貸款費用 4,000 元",
+   "url": "https://event.esunbank.com.tw/mkt/loan/DG/index.html"
+  },
+  {
+   "bank": "taishin",
+   "name": "台新",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.75,
+   "apr": "2.79%~4.55%",
+   "fee": "相關費用 8,000～10,000 元／筆",
+   "basis": "2026-11-21",
+   "url": "https://www.taishinbank.com.tw/TSB/personal/loan/important-notice/TSBankImportantNotice-000010-00001/"
+  },
+  {
+   "bank": "taishin",
+   "name": "台新",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.58,
+   "apr": "4.12%~16.39%",
+   "amount": "1～500萬",
+   "promo": "頁面標示最低利率，實際依核貸條件",
+   "url": "https://richart.tw/TSDIB_RichartWeb/loan/all-personal-loan"
+  },
+  {
+   "bank": "mega",
+   "name": "兆豐",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.6,
+   "ltv": "最高8成",
+   "apr": "2.63%起",
+   "fee": "開辦費 0.1%（最低 5,000 元）＋徵信 300 元",
+   "basis": "2026-10-21",
+   "url": "https://www.megabank.com.tw/personal/loan/mrge-loan/mortgage/mortgage-diversity"
+  },
+  {
+   "bank": "mega",
+   "name": "兆豐",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.7,
+   "apr": "3.15%起",
+   "fee": "開辦手續費 3,000～9,000 元＋信用查詢費 300 元",
+   "basis": "2024-04-23",
+   "url": "https://www.megabank.com.tw/personal/loan/credit-loan/personal-project-loan",
+   "warn": "頁面揭露計算基準日 2024/04/23，已逾 31 個月，請至來源確認現行利率"
+  },
+  {
+   "bank": "first",
+   "name": "第一",
+   "product": "mortgage",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.7,
+   "apr": "2.73%起",
+   "fee": "相關費用合計 5,300 元",
+   "basis": "2026-10-15",
+   "url": "https://www.firstbank.com.tw/sites/fcb/Mortgage"
+  },
+  {
+   "bank": "first",
+   "name": "第一",
+   "product": "credit",
+   "status": "ok",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "rate": 2.95,
+   "amount": "最高300萬",
+   "promo": "公教信貸 2.60% 起（限公教）",
+   "fee": "開辦費 6,300 元",
+   "url": "https://ibank.firstbank.com.tw/NetBankNonTxn/ConsumerLoans/index.html"
+  },
+  {
+   "bank": "bot",
+   "name": "臺灣銀行",
+   "product": "mortgage",
+   "status": "missing",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "error": "臺灣銀行利率表（PDF）受機器人驗證保護（Challenge Validation），依規則不繞過；請至來源查閱",
+   "url": "https://www.bot.com.tw/tw/footer/information-disclosure/legal-disclaimers/consumer-loan"
+  },
+  {
+   "bank": "bot",
+   "name": "臺灣銀行",
+   "product": "credit",
+   "status": "missing",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "error": "臺灣銀行利率表（PDF）受機器人驗證保護（Challenge Validation），依規則不繞過；請至來源查閱",
+   "url": "https://www.bot.com.tw/tw/footer/information-disclosure/legal-disclaimers/consumer-loan"
+  },
+  {
+   "bank": "land",
+   "name": "土地銀行",
+   "product": "mortgage",
+   "status": "missing",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "error": "土銀官網產品頁未在公開 HTML 揭露最低利率（僅公告指數型房貸指標利率 1.72%），不自行推算",
+   "url": "https://www.landbank.com.tw/Info/IndexRate/"
+  },
+  {
+   "bank": "land",
+   "name": "土地銀行",
+   "product": "credit",
+   "status": "missing",
+   "fetched_at": "2026-12-07T15:48:48+08:00",
+   "error": "土銀官網產品頁未在公開 HTML 揭露最低利率（僅公告指數型房貸指標利率 1.72%），不自行推算",
+   "url": "https://www.landbank.com.tw/Info/IndexRate/"
+  }
+ ]
+}
