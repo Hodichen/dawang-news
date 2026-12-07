@@ -2,7 +2,7 @@ name: Daily News
 
 on:
   schedule:
-    - cron: '43 22 * * *'  # 台北 06:43（UTC 22:43）
+    - cron: '30 23 * * *'  # 台北 07:30（UTC 前一日 23:30）
     - cron: '43 3 * * *'   # 台北 11:43（UTC 03:43）
     - cron: '43 9 * * *'   # 台北 17:43（UTC 09:43）
   workflow_dispatch:        # 可在 Actions 頁面手動執行
