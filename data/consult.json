@@ -492,5 +492,19 @@
     }
    ]
   }
- ]
+ ],
+ "freshness": {
+  "news_updated": "2026-12-07T21:19:40+08:00",
+  "based_on": "2026-12-07T18:29:20+08:00",
+  "in_sync": false,
+  "lag_hours": 2.84,
+  "state": "待更新"
+ },
+ "quality_gate": {
+  "passed": true,
+  "checked_at": "2026-12-07T21:21:19+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
+  "errors": [],
+  "warnings": []
+ }
 }

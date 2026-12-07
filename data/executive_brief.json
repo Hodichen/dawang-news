@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T18:31:00+08:00",
+ "updated": "2026-12-07T21:21:19+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-07T18:29:20+08:00",
+ "news_updated": "2026-12-07T21:19:40+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -60,52 +60,111 @@
     "risk": 0,
     "timely": 10
    },
-   "heat": 8
+   "heat": 7
   },
   {
    "rank": 2,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
+   "cat": "xinqing",
+   "cat_name": "新青安與政策房貸",
+   "title": "2026年房市代表字「凍」！年度頭條：新青安3.0上路！",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "udn房地產標題：股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka0NON0E1cHdBQkNXTG5Wc3R1TURIeUUwbHRUYTBzRGNzbDlXZjBSTkdKdV92NGtXQ1dheWlGMWc3c2dxQ0JQeW1jZ2VpX2VEWWRuekFnM01rVWJH0gFiQVVfeXFMUDFEQmpyeGYwZHQ1bmJDaVVQMjVVeHdwTkwwZzdmcFU1eWlXeUNzWEppZzkzWTduTGxPcVVlVnpFNVpGMlVVUW5xbFFMTDFJeU5FS1ZxbVZkSTIyM19DeVNzcUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "蕃新聞標題：2026年房市代表字「凍」！年度頭條：新青安3.0上路！",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZ1V0VEJqR2RMbHBpQzlQZHc3dWZiV3dUVGllVnlURnVfVS1sbS1jNU8zV3NlNVZWWVRseU9SbDgyRFExV25pVG43Q05JR3NERkE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "591新聞標題：2026年房市代表字出爐：超過4成選擇「凍」",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sNEtyMjhqZFAyMkVhbEZvcDU0cnJYam9pVlE5NWdnUERYTmp0eWJiNlUtTUd2VGNzSlpMM1NlYUk0a1dtY25Ta1gtLXZOb1HSAU9BVV95cUxPbDRLcjI4amRQMjJFYWxGb3A1NHJyWGpvaVZROTVnZ1BEWE5qdHliYjZVLU1HdlRjc0paTDNTZWFJNGtXbWNuU2tYLS12Tm9R?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "ETtoday房產雲標題：去年是「限」！2026房市代表字出爐 時隔15年再度出現",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wSXpuZmJ0SHZDaXpfQ0xwV1FodnZmNlVycUlRUjktSmFSTy04OUNBRFAxSzhCSkstdmVTcXdTRW4xYXRIRDRkeFRQX0R5ZTDSAU5BVV95cUxOb3d5ZjA4dllHQW9ydFAyUEJMYTB6LXNFaW9zcFc2TklDcW1pcmVuNU1uWGE5MnNaTkNUZUs1dXdxY21UZ2toOVU1N3hrSUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [],
+   "key_numbers": [
+    "4成",
+    "15年"
+   ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "不動產放款集中度受監理關注，額度配置需保守",
-    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
-    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
-    "branch": "可針對首購與自住換屋客群說明現行成數規定",
-    "risk": "以信貸補自備款會推升整體負債比"
+    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
+    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
+    "credit": "",
+    "branch": "首購族為主要客群，可準備資格與試算說明",
+    "risk": "寬限期屆滿後月付金上升"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "credit_control",
+   "rule": "qingan",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
+    "尚未見官方公告或重訊佐證"
    ],
-   "track": "央行選擇性信用管制公告、銀行法72-2比率",
+   "track": "財政部青安撥貸統計、相關條件調整",
    "sources": [
     {
+     "source": "蕃新聞",
+     "title": "2026年房市代表字「凍」！年度頭條：新青安3.0上路！",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZ1V0VEJqR2RMbHBpQzlQZHc3dWZiV3dUVGllVnlURnVfVS1sbS1jNU8zV3NlNVZWWVRseU9SbDgyRFExV25pVG43Q05JR3NERkE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T19:41:36+08:00",
+     "official": false
+    },
+    {
+     "source": "591新聞",
+     "title": "2026年房市代表字出爐：超過4成選擇「凍」",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sNEtyMjhqZFAyMkVhbEZvcDU0cnJYam9pVlE5NWdnUERYTmp0eWJiNlUtTUd2VGNzSlpMM1NlYUk0a1dtY25Ta1gtLXZOb1HSAU9BVV95cUxPbDRLcjI4amRQMjJFYWxGb3A1NHJyWGpvaVZROTVnZ1BEWE5qdHliYjZVLU1HdlRjc0paTDNTZWFJNGtXbWNuU2tYLS12Tm9R?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:43:18+08:00",
+     "official": false
+    },
+    {
+     "source": "ETtoday房產雲",
+     "title": "去年是「限」！2026房市代表字出爐 時隔15年再度出現",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wSXpuZmJ0SHZDaXpfQ0xwV1FodnZmNlVycUlRUjktSmFSTy04OUNBRFAxSzhCSkstdmVTcXdTRW4xYXRIRDRkeFRQX0R5ZTDSAU5BVV95cUxOb3d5ZjA4dllHQW9ydFAyUEJMYTB6LXNFaW9zcFc2TklDcW1pcmVuNU1uWGE5MnNaTkNUZUs1dXdxY21UZ2toOVU1N3hrSUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T17:55:00+08:00",
+     "official": false
+    },
+    {
+     "source": "工商時報",
+     "title": "房市低迷、觀望氛圍濃 台灣房屋：今年房市代表字「凍」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03bUlySHFMOHVHenIxVGx2LU9lQzhaY3VjM2tISlhCNjkzY1Zic2haWUNRNlY3NmVaRmVqR1FPX05hTmYxbHJ2UlhhTURsV0VkQVdUdmtZV2VhWWQzdHR3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:58:00+08:00",
+     "official": false
+    },
+    {
+     "source": "經濟日報",
+     "title": "股市資金排擠及銀行排撥夾擊 2026年房市代表字「凍」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00bldMbVJVMWlucUNyZnlDdGdHa0l2WkRmM2xveDJmN3Y4LTBHdjF0U1RSZEd4US1sZWVpb1BXRHFqaUtaX0JxcExjNGswOHFiUmNCaEZmNHBsUVFHTTRn0gFfQVVfeXFMTTRuV0xtUlUxaW5xQ3JmeUN0Z0drSXZaRGYzbG94MmY3djgtMEd2MXRTVFJkR3hRLWxlZWlvUFdEcWppS1pfQnFwTGM0azA4cWJSY0JoRmY0cGxRUUdNNGc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:45:45+08:00",
+     "official": false
+    },
+    {
+     "source": "AN不動產新聞網",
+     "title": "2026年房市代表字「凍」，票選頭條新聞是這個",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44RjEtYjhISVFFaUM3VDN2aGUyYlZXcTBiUGNSRnItc2NOSGFnX0VrdzEwb2xUTE1YSHFUZ2MyZ2kwVUx0Rk04YkpobG1wZWRYOTltdWg2ZHBmUUctWF9aYjhGcw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:13:34+08:00",
+     "official": false
+    },
+    {
+     "source": "CMoney",
+     "title": "限貸+股市卡住房市 台灣房屋2026年房市代表字「凍」",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xc2VucGVQOXNqZElyOUVLeU9peVhMNlBBbXQwbzRONENHVnZXVVd5VGJuem5STVJCVzA0RENmSF9jWDlrbjU4N2EzemJmOHJMNTI0TWtSVGE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T11:28:48+08:00",
+     "official": false
+    },
+    {
      "source": "udn房地產",
-     "title": "股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka0NON0E1cHdBQkNXTG5Wc3R1TURIeUUwbHRUYTBzRGNzbDlXZjBSTkdKdV92NGtXQ1dheWlGMWc3c2dxQ0JQeW1jZ2VpX2VEWWRuekFnM01rVWJH0gFiQVVfeXFMUDFEQmpyeGYwZHQ1bmJDaVVQMjVVeHdwTkwwZzdmcFU1eWlXeUNzWEppZzkzWTduTGxPcVVlVnpFNVpGMlVVUW5xbFFMTDFJeU5FS1ZxbVZkSTIyM19DeVNzcUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:39:49+08:00",
+     "title": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tZFZwWjlzYkFoTkVkcjdreXVlekhiTk9CLWF5bk1pb2dGUmlzanpLMHV4cVpvUDFncFJPMUZiTlFvRUMyRGc1UWFSZ0NjSnR0aW9laEtNbXBjdGx40gFiQVVfeXFMTzFjUWFjaFdDQkVhLXFQMTgxblpOV1FHSGlKMDVPSmJGU21PUlpfTjJ5MEw4SHY5QlctNmhFTkMxSE9xQ1FndWozZi1HLVQ4VUlOVVFTczVSRFRYTHJOZ0MtZlE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T10:54:33+08:00",
      "official": false
     }
    ],
-   "n_sources": 1,
-   "event_time": "2026-12-07T14:39:49+08:00",
-   "latest_time": "2026-12-07T14:39:49+08:00",
+   "n_sources": 8,
+   "event_time": "2026-12-07T10:54:33+08:00",
+   "latest_time": "2026-12-07T19:41:36+08:00",
    "importance": 60,
    "imp_parts": {
     "credit": 30,
@@ -114,120 +173,10 @@
     "risk": 8,
     "timely": 10
    },
-   "heat": 6
+   "heat": 8
   },
   {
    "rank": 3,
-   "cat": "fsc",
-   "cat_name": "金管會",
-   "title": "錢去哪了？台股大跌、富豪這次不躲存款 金管會數據揭三大新變局",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "UDN標題：錢去哪了？台股大跌、富豪這次不躲存款 金管會數據揭三大新變局",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10WE5hdUlVNmQxOHFDVzJDdXBUX0Y1UHRFSDRTekNMaHB6anpDd1ZiVS00ZndTbVpPODFNcGlNLU43VzJKcEFxcTBMbHI4Q0hJ0gFWQVVfeXFMTnd4cTFSeXRDSXpwenFMVTBPdzNnejlQbUx2Nkg1ZjRNdEJxdFRPRWRnd1pTdWttc0lNZDUwYzZWNG5MRm04QmhIWEE0WjJXNGI0TEVrZWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "財富管理手續費收入與客戶資產規模可能受影響",
-    "mortgage": "股市大跌時部分購屋自備款可能縮水，房貸申貸可能延後",
-    "credit": "",
-    "branch": "股票質押、理財型房貸客戶可能需要追繳或調整",
-    "risk": "股價下跌壓縮股票質押擔保維持率，可能觸發追繳"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "stock_crash",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "加權指數、融資與股票質押相關統計",
-   "sources": [
-    {
-     "source": "UDN",
-     "title": "錢去哪了？台股大跌、富豪這次不躲存款 金管會數據揭三大新變局",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10WE5hdUlVNmQxOHFDVzJDdXBUX0Y1UHRFSDRTekNMaHB6anpDd1ZiVS00ZndTbVpPODFNcGlNLU43VzJKcEFxcTBMbHI4Q0hJ0gFWQVVfeXFMTnd4cTFSeXRDSXpwenFMVTBPdzNnejlQbUx2Nkg1ZjRNdEJxdFRPRWRnd1pTdWttc0lNZDUwYzZWNG5MRm04QmhIWEE0WjJXNGI0TEVrZWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-06T22:03:12+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-06T22:03:12+08:00",
-   "latest_time": "2026-12-06T22:03:12+08:00",
-   "importance": 60,
-   "imp_parts": {
-    "credit": 15,
-    "regulation": 20,
-    "market": 12,
-    "risk": 8,
-    "timely": 6
-   },
-   "heat": 4
-  },
-  {
-   "rank": 4,
-   "cat": "housing",
-   "cat_name": "房市",
-   "title": "比房仲業、建商還慘！1表揭房貸違約率 專家：斷頭、崩盤等明年",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "5168實價登錄比價王標題：比房仲業、建商還慘！1表揭房貸違約率 專家：斷頭、崩盤等明年",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45WS1YRk5DQ1R1Tk9lZ2hBMmNFeGFDaGRBUHZfVEo3dkhuc1U5bEF6eUZfc0JLUTQyQ1pnNzZ0cXpPRVRZWGhNZQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "建築貸款與餘屋貸款的回收風險需留意",
-    "mortgage": "預售屋簽約量與解約情形，影響未來 1–3 年交屋撥款量",
-    "credit": "",
-    "branch": "可留意交屋期接近的建案作為整批房貸來源",
-    "risk": "解約增加可能代表買方資金或貸款條件吃緊"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "presale",
-   "forecast": [
-    "比房仲業、建商還慘！1表揭房貸違約率 專家：斷頭、崩盤等明年"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "實價登錄預售屋解約註記、建案交屋時程",
-   "sources": [
-    {
-     "source": "5168實價登錄比價王",
-     "title": "比房仲業、建商還慘！1表揭房貸違約率 專家：斷頭、崩盤等明年",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45WS1YRk5DQ1R1Tk9lZ2hBMmNFeGFDaGRBUHZfVEo3dkhuc1U5bEF6eUZfc0JLUTQyQ1pnNzZ0cXpPRVRZWGhNZQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T11:36:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-07T11:36:00+08:00",
-   "latest_time": "2026-12-07T11:36:00+08:00",
-   "importance": 53,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 0,
-    "market": 2,
-    "risk": 15,
-    "timely": 6
-   },
-   "heat": 6
-  },
-  {
-   "rank": 5,
    "cat": "xinqing",
    "cat_name": "新青安與政策房貸",
    "title": "青安3.0將上路！房貸補貼3＋3年 1圖看懂新舊制7年利率變化",
@@ -286,20 +235,78 @@
    "heat": 4
   },
   {
-   "rank": 6,
-   "cat": "fsc",
-   "cat_name": "金管會",
-   "title": "迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點",
+   "rank": 4,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "最新逾放比曝光 屋主、建商都撐住了 唯一撐不住的是他們",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "鉅亨網標題：迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZ1hNWlQxNUZqN014VUdud2xHUTJ3dVBvX2M5Qnc0clB0MTBEaWdYU0M1VHMtMVBOUXQyUVkxU3pMV2lfdXZtVlVtQ1V0SFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "udn房地產標題：最新逾放比曝光 屋主、建商都撐住了 唯一撐不住的是他們",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpZG40Tjl2S3ZDcGtLcGp1cTlUOWtSZEtON21LZUpIc01Ja1lMYTk2VHljSVVGUWdoSTZUYnREQk9FXzBuSk9wOTJZYWVYY29lZGpEd1VCN0owaUNV0gFiQVVfeXFMUDlvUFZiWDZpV0xYdGhJUWxodXM4RU5XeGl5RmJFNkJ5ekFUWkZWZHhzekJZRHFRZVRpTGQ0aFp5SkYweVdjSTRkZUVmcjFMYU9pOC1sV29UM2s1MXR1NXkwY2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "建築貸款與餘屋貸款的回收風險需留意",
+    "mortgage": "預售屋簽約量與解約情形，影響未來 1–3 年交屋撥款量",
+    "credit": "",
+    "branch": "可留意交屋期接近的建案作為整批房貸來源",
+    "risk": "解約增加可能代表買方資金或貸款條件吃緊"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "presale",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "實價登錄預售屋解約註記、建案交屋時程",
+   "sources": [
+    {
+     "source": "udn房地產",
+     "title": "最新逾放比曝光 屋主、建商都撐住了 唯一撐不住的是他們",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpZG40Tjl2S3ZDcGtLcGp1cTlUOWtSZEtON21LZUpIc01Ja1lMYTk2VHljSVVGUWdoSTZUYnREQk9FXzBuSk9wOTJZYWVYY29lZGpEd1VCN0owaUNV0gFiQVVfeXFMUDlvUFZiWDZpV0xYdGhJUWxodXM4RU5XeGl5RmJFNkJ5ekFUWkZWZHhzekJZRHFRZVRpTGQ0aFp5SkYweVdjSTRkZUVmcjFMYU9pOC1sV29UM2s1MXR1NXkwY2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T10:25:29+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-07T10:25:29+08:00",
+   "latest_time": "2026-12-07T10:25:29+08:00",
+   "importance": 53,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 2,
+    "risk": 15,
+    "timely": 6
+   },
+   "heat": 4
+  },
+  {
+   "rank": 5,
+   "cat": "fraud",
+   "cat_name": "詐騙、洗錢與盜轉",
+   "title": "金融資安連環爆！ 金管會：網銀OTP驗證 明年Q1底逐步退場",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "鏡新聞標題：金融資安連環爆！ 金管會：網銀OTP驗證 明年Q1底逐步退場",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5cXI4Ml83X09nb1B0T284N09QbGg1d3V3TmhMX3RuTlRjR2t5V29SX1hETHYzT0pQOHZnbUU4YUpYUGMzYm8yM0hCbm1DSkFJYWE5V2dLQUc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "聚財網標題：金管會：明年金檢重點資安 網銀非約轉OTP第1季底逐步退場",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KbXZRaDA3d1NmMllZUWphSFpUWmZLQ0FULTdXSjU5cHQxbUVJM0RRSzVyMXdWSExlMzN6eVMtWEo4T3ZNYXVZVzNWdXQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "鏡週刊Mirror Media標題：資安拉警報！金管會：明年Q1底OTP退場",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LaGlDMGxJNjZIX1YzdnlDVVN5eV9DaVltbHhsVXNqc3BEbGpVdkFBT0NXbHFYNDhkTzF4RC1vc0lYLU9jVW5JeGhMbUhlSWxKUU1fSEhTQTlLMzR1?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "壹蘋新聞網標題：金管會宣布網銀OTP明年Q1退場 身分驗證擴及這2行業",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHFwNHJ5S0NGRkp1WFczaUJSNTdKa3BjZk56clNCZVE5dEJnVHdJTkxIb3F6TEdlR1BaSF85R3NKeklCMk5xMTJqc3VaTllzcEE1WHRKcWMtdkgzMkR5TWZSWnN0SXhUcC1vLW02QnNKak50bFpmMHdncm0wUlI0eGx3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -314,6 +321,7 @@
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
    "rule": "security",
    "forecast": [
+    "迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點",
     "迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點"
    ],
    "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
@@ -324,80 +332,10 @@
    "track": "金管會後續要求、受影響客戶通知與查詢專線",
    "sources": [
     {
-     "source": "鉅亨網",
-     "title": "迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZ1hNWlQxNUZqN014VUdud2xHUTJ3dVBvX2M5Qnc0clB0MTBEaWdYU0M1VHMtMVBOUXQyUVkxU3pMV2lfdXZtVlVtQ1V0SFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T18:14:39+08:00",
-     "official": false
-    },
-    {
-     "source": "聚財網",
-     "title": "金管會：明年金檢重點資安 網銀非約轉OTP第1季底逐步退場",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KbXZRaDA3d1NmMllZUWphSFpUWmZLQ0FULTdXSjU5cHQxbUVJM0RRSzVyMXdWSExlMzN6eVMtWEo4T3ZNYXVZVzNWdXQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T18:10:53+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-07T18:10:53+08:00",
-   "latest_time": "2026-12-07T18:14:39+08:00",
-   "importance": 50,
-   "imp_parts": {
-    "credit": 3,
-    "regulation": 20,
-    "market": 2,
-    "risk": 15,
-    "timely": 10
-   },
-   "heat": 18
-  },
-  {
-   "rank": 7,
-   "cat": "fraud",
-   "cat_name": "詐騙、洗錢與盜轉",
-   "title": "金融業資安拉警報金管會列明年檢查重點",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "PChome Online 新聞標題：金融業資安拉警報金管會列明年檢查重點",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmRGVWlrVVhHbW1rWTJ6dDJkWDFVaEVCUFdnbWVQVnJJbUczZk0tOXRfQ2hJa095MHRZbEpvZ2hBTmROM2NwcU1rX3pUazlMeV80UXVvMXItX2F1bzN4RWp5aGw5N0ZBWHFSZlRQOVAwdHBucXA2NDMyanRtYV9WSUVBZzNzYW1LZ3JZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "鏡週刊Mirror Media標題：資安拉警報！金管會：明年Q1底OTP退場",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LaGlDMGxJNjZIX1YzdnlDVVN5eV9DaVltbHhsVXNqc3BEbGpVdkFBT0NXbHFYNDhkTzF4RC1vc0lYLU9jVW5JeGhMbUhlSWxKUU1fSEhTQTlLMzR1?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "財訊標題：盜轉、個資外洩頻傳 金管會：資安列明年金檢重點",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bkpOY1phT2ZiX3REajNKeFM0QktpQjlRek91TE1RUXlnNFdDR2wtRXlxQkhmemhwV2hOWlkyT0FjcFRZTWNZSTdIS3Y0QzU0cDdZdUJiWU1pZnY2YkVneUVHc1MzT2pWZFlzMEhralZFV3JVSHZRU09uWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "主管機關可能要求檢討身分驗證與資安控管",
-    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
-    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
-    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
-    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "security",
-   "forecast": [
-    "資安拉警報！金管會：明年Q1底OTP退場 刷臉、蓋指紋將成日常"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "金管會後續要求、受影響客戶通知與查詢專線",
-   "sources": [
-    {
-     "source": "PChome Online 新聞",
-     "title": "金融業資安拉警報金管會列明年檢查重點",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmRGVWlrVVhHbW1rWTJ6dDJkWDFVaEVCUFdnbWVQVnJJbUczZk0tOXRfQ2hJa095MHRZbEpvZ2hBTmROM2NwcU1rX3pUazlMeV80UXVvMXItX2F1bzN4RWp5aGw5N0ZBWHFSZlRQOVAwdHBucXA2NDMyanRtYV9WSUVBZzNzYW1LZ3JZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T17:49:40+08:00",
+     "source": "鏡新聞",
+     "title": "金融資安連環爆！ 金管會：網銀OTP驗證 明年Q1底逐步退場",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5cXI4Ml83X09nb1B0T284N09QbGg1d3V3TmhMX3RuTlRjR2t5V29SX1hETHYzT0pQOHZnbUU4YUpYUGMzYm8yM0hCbm1DSkFJYWE5V2dLQUc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:44:00+08:00",
      "official": false
     },
     {
@@ -408,37 +346,51 @@
      "official": false
     },
     {
-     "source": "財訊",
-     "title": "盜轉、個資外洩頻傳 金管會：資安列明年金檢重點",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bkpOY1phT2ZiX3REajNKeFM0QktpQjlRek91TE1RUXlnNFdDR2wtRXlxQkhmemhwV2hOWlkyT0FjcFRZTWNZSTdIS3Y0QzU0cDdZdUJiWU1pZnY2YkVneUVHc1MzT2pWZFlzMEhralZFV3JVSHZRU09uWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T18:07:04+08:00",
+     "source": "壹蘋新聞網",
+     "title": "金管會宣布網銀OTP明年Q1退場 身分驗證擴及這2行業",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHFwNHJ5S0NGRkp1WFczaUJSNTdKa3BjZk56clNCZVE5dEJnVHdJTkxIb3F6TEdlR1BaSF85R3NKeklCMk5xMTJqc3VaTllzcEE1WHRKcWMtdkgzMkR5TWZSWnN0SXhUcC1vLW02QnNKak50bFpmMHdncm0wUlI0eGx3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T20:16:00+08:00",
      "official": false
     },
     {
-     "source": "經濟日報",
-     "title": "金管會：明年金檢重點資安 網銀非約轉OTP第1季底逐步退場",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqdkx1MUdMa1pqUTJqUklsY3AtVVpZamFuM0dHV25JQnIxUjFHR2xZMDNiRml4NGo2MEpIZUNHWTk5RmhFcjBVWFd4UU5pNmVGZ0ZYTHY0UWRod9IBX0FVX3lxTE9VUjh1UUZTUHBjRURINWVrNWxfVmNSREFKTVRwbVktYnZPbHJzVHRsRVUya01sMXg3ZWg4cEloSWdVaDB2aF81ZTFmT0JGMlJ6cWRWOUNCb29iQ1IwMlNN?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T18:01:43+08:00",
+     "source": "品傳媒",
+     "title": "金管會：資安列2027年金檢重點 網銀非約轉簡訊OTP明年第1季底逐步退場",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMRFBDdzh4MXFFWGhCZ1EtZGtyVlVpWTBYWDViQVhyNm4tZjdHX1Njd2dxWUZ0M0lmb1ZyUVBuLTJqYnhnSmEtcUpoRkU2Vnc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T19:56:42+08:00",
      "official": false
     },
     {
      "source": "UDN",
-     "title": "網銀轉帳方式要變了 金管會：明年首季簡訊OTP退場",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xUXRmLWpMa2k3NGpuemwxaFlJLTNaR09VRk5Jbkx5eUs3WjJWMC1rVGpoNVc1QUVMeVlKWTBHRmdqYkN4WmtJTGduRUVTYjhw0gFWQVVfeXFMTmR3bE5LT1FBVlJwYTVwQWJZbTNsMEJPanNTMXZBaDhMWi02RXFTOWp1aXl5TkExQnc4dnZFZVdrWC1ra0sxbDBJTTJpMTg3bTUyejZzQ1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T17:55:07+08:00",
+     "title": "金管會：業者14項資安自評先從四大面向補破口 OTP明年首季底開始退場",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oLW9HTTIzR1EyMUJybG40MDFnem81UWNGdDFHeGx0WjlYWEN5ZkFqcmd4QXRhc0xrZzQ4QlRQSWNnZkFxdGpjQmF3WUU3WEJF0gFWQVVfeXFMTzEyRU11TjFZejVrMXJqYThteWVnRjFGbUwzNFphSHN6SlFSYTh4WXBPS1JoNEpRTnBrd1BBaG1uczNjUFVjQWZsWFIzbmMxSUQ1T1NaS0E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T19:24:03+08:00",
      "official": false
     },
     {
-     "source": "三立新聞",
-     "title": "資安拉警報！金管會：明年Q1底OTP退場 刷臉、蓋指紋將成日常",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42TmltTHZWRTlOQkxYVUtmM1ZPejlUODBjc2hLeWZ3MlU5ZnVhT0lLV0loeG11WEpDamRYM1dKb2dlVW5HcnAxOFl4bmHSAUxBVV95cUxONk5pbUx2VkU5TkJMWFVLZjNWT3o5VDgwY3NoS3lmdzJVOWZ1YU9JS1dJaHhtdVhKQ2pkWDNXSm9nZVVuR3JwMThZeG5h?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T17:37:00+08:00",
+     "source": "東森新聞",
+     "title": "網銀轉帳要變天！金管會祭4大措施 1制度明年Q1退場",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3NXJLT3M5Q1ZDLWp3MU1UOVJRMTJ1U2tTVVkyQ0JGNlNEZlhBdFBld20xM3RiOWNDUFBDR0F5MlA3M1Q0cTM2c3dRSFZTb3JSN3FrbA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T19:07:00+08:00",
+     "official": false
+    },
+    {
+     "source": "CMoney",
+     "title": "迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByaUlfVHZVTHQ4UkJDMDZhLVVSMWh3VDVxU2pRbWM3VGhhc0pYa0lOLXZGb1NBOHJ3WDJKWjBsTUZsMV9PanhGZUJCVGhPdUpHY1h1a0NZUE4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:58:56+08:00",
+     "official": false
+    },
+    {
+     "source": "鉅亨網",
+     "title": "迎戰AI駭客 金管會：非約定轉帳簡訊OTP明年Q1退場 資安將列金檢重點",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZ1hNWlQxNUZqN014VUdud2xHUTJ3dVBvX2M5Qnc0clB0MTBEaWdYU0M1VHMtMVBOUXQyUVkxU3pMV2lfdXZtVlVtQ1V0SFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:14:39+08:00",
      "official": false
     }
    ],
-   "n_sources": 6,
+   "n_sources": 11,
    "event_time": "2026-12-07T17:37:00+08:00",
-   "latest_time": "2026-12-07T18:07:04+08:00",
+   "latest_time": "2026-12-07T20:16:00+08:00",
    "importance": 50,
    "imp_parts": {
     "credit": 3,
@@ -450,73 +402,105 @@
    "heat": 10
   },
   {
-   "rank": 8,
+   "rank": 6,
    "cat": "fraud",
    "cat_name": "詐騙、洗錢與盜轉",
-   "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
+   "title": "金融業資安拉警報金管會列明年檢查重點",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "經濟日報標題：睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUEpfRS1ldnQzRzZ3SlVoVl9MLVJHZ2RNNFFRZV9pYllJTHhrSFZYSTZiRXZ0dHhBU1NnLVIyTU8wcE1Tamp5dktad3JoUU9Lc2hZbUZIUzRMVlhPNVlv0gFfQVVfeXFMTkZQSl9FLWV2dDNHNndKVWhWX0wtUkdnZE00UVFlX2liWUlMeGtIVlhJNmJFdnR0eEFTU2ctUjJNTzBwTVNqanl2S1p3cmhRT0tzaFltRkhTNExWWE81WW8?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "CMoney標題：睡一覺錢就被轉走！金管會莊琇媛示警盜轉案撼動金融信任",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SZ3NoUGx4cm5tNUlyejFWcGdYb1E4VTJzdDNndWl4MVBncFJ5T2hISmljVGhEaEtTa050Mk02ZG9mSUtpTzI2QVllSlJ5V185RGpHR29NRE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "UDN標題：睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VcnRsXzZEZ0Q1Wjkwc2xyUlpmdFdubXM4Zm5yMmJkQ0NIQW9YQ1Z1Y2lOUkdTb0xfR2NxS3NMc0MzbjNLdENVTWhVVlRMUy1i0gFWQVVfeXFMTmp4MGxqUG51WGRFdXFWSUVhamNnVjJhWkQ5ZlB4S1JtLXEybmdKWkRSY2VKTk9oUnJoODRTVUJVcUlWMWRqSmdGajNOczRCWGUtMS1xYmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "PChome Online 新聞標題：金融業資安拉警報金管會列明年檢查重點",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmRGVWlrVVhHbW1rWTJ6dDJkWDFVaEVCUFdnbWVQVnJJbUczZk0tOXRfQ2hJa095MHRZbEpvZ2hBTmROM2NwcU1rX3pUazlMeV80UXVvMXItX2F1bzN4RWp5aGw5N0ZBWHFSZlRQOVAwdHBucXA2NDMyanRtYV9WSUVBZzNzYW1LZ3JZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "防詐與異常交易監控的監理要求持續提高",
-    "mortgage": "撥款與轉帳的異常交易控管趨嚴，可能增加撥款前的確認程序",
-    "credit": "信貸撥款後短時間大額轉出屬高風險態樣，需留意",
-    "branch": "臨櫃關懷提問與高齡客戶保護",
-    "risk": "帳戶遭利用為人頭戶、冒名貸款"
+    "bank": "主管機關可能要求檢討身分驗證與資安控管",
+    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
+    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
+    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
+    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "fraud",
-   "forecast": [
-    "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
-    "睡一覺錢就被轉走！金管會莊琇媛示警盜轉案撼動金融信任"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
+   "rule": "security",
+   "forecast": [],
+   "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
    ],
-   "track": "金管會防詐措施、165 公告、法院判例",
+   "track": "金管會後續要求、受影響客戶通知與查詢專線",
    "sources": [
     {
-     "source": "經濟日報",
-     "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUEpfRS1ldnQzRzZ3SlVoVl9MLVJHZ2RNNFFRZV9pYllJTHhrSFZYSTZiRXZ0dHhBU1NnLVIyTU8wcE1Tamp5dktad3JoUU9Lc2hZbUZIUzRMVlhPNVlv0gFfQVVfeXFMTkZQSl9FLWV2dDNHNndKVWhWX0wtUkdnZE00UVFlX2liWUlMeGtIVlhJNmJFdnR0eEFTU2ctUjJNTzBwTVNqanl2S1p3cmhRT0tzaFltRkhTNExWWE81WW8?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:10:48+08:00",
-     "official": false
-    },
-    {
-     "source": "CMoney",
-     "title": "睡一覺錢就被轉走！金管會莊琇媛示警盜轉案撼動金融信任",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SZ3NoUGx4cm5tNUlyejFWcGdYb1E4VTJzdDNndWl4MVBncFJ5T2hISmljVGhEaEtTa050Mk02ZG9mSUtpTzI2QVllSlJ5V185RGpHR29NRE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:17:26+08:00",
-     "official": false
-    },
-    {
-     "source": "UDN",
-     "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VcnRsXzZEZ0Q1Wjkwc2xyUlpmdFdubXM4Zm5yMmJkQ0NIQW9YQ1Z1Y2lOUkdTb0xfR2NxS3NMc0MzbjNLdENVTWhVVlRMUy1i0gFWQVVfeXFMTmp4MGxqUG51WGRFdXFWSUVhamNnVjJhWkQ5ZlB4S1JtLXEybmdKWkRSY2VKTk9oUnJoODRTVUJVcUlWMWRqSmdGajNOczRCWGUtMS1xYmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:10:45+08:00",
+     "source": "PChome Online 新聞",
+     "title": "金融業資安拉警報金管會列明年檢查重點",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmRGVWlrVVhHbW1rWTJ6dDJkWDFVaEVCUFdnbWVQVnJJbUczZk0tOXRfQ2hJa095MHRZbEpvZ2hBTmROM2NwcU1rX3pUazlMeV80UXVvMXItX2F1bzN4RWp5aGw5N0ZBWHFSZlRQOVAwdHBucXA2NDMyanRtYV9WSUVBZzNzYW1LZ3JZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T17:49:40+08:00",
      "official": false
     }
    ],
-   "n_sources": 3,
-   "event_time": "2026-12-07T14:10:45+08:00",
-   "latest_time": "2026-12-07T14:17:26+08:00",
+   "n_sources": 1,
+   "event_time": "2026-12-07T17:49:40+08:00",
+   "latest_time": "2026-12-07T17:49:40+08:00",
+   "importance": 50,
+   "imp_parts": {
+    "credit": 3,
+    "regulation": 20,
+    "market": 2,
+    "risk": 15,
+    "timely": 10
+   },
+   "heat": 9
+  },
+  {
+   "rank": 7,
+   "cat": "fsc",
+   "cat_name": "金管會",
+   "title": "54萬保戶個資外洩驚動中央！金管會聯手數發部 急下令補4大缺口",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "Yahoo股市標題：54萬保戶個資外洩驚動中央！金管會聯手數發部 急下令補4大缺口",
+     "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNSDY2VmhRZ2dlRVRKUTB6ZnR6YlhPU0NOQWxDYkllTnVEM3NqejBZd0FrQ3p4TlQ2ZU5jTWNxRktaaE4xTm0tYk1WSWJ2NjdXdGJ3cElNQXFrNndZU3JuQm1GcnM5VUdtdWFhZVoyS3BnTkRRaUtyVjUwZ0V0WGJOcGlqLVBpYjVNb1c4Y2lZelhmckt0dGJ0UmZNOGRkTzFYLWg1NTFRUE5XTlloLWZrci1FUVlZdU9pYnpzZ2JtWUdhWlFKWUdxOHRpNTNHY2d4TW1MeHFqVHZ6SENJY2JILWk1WVgyYjFSU1Jhck5EQ3g5U0o0RU1NdUp1ajJkaVdZbEJzNkFVTlBaazdyTEpRR05ibXI0R1puc242Mlp0VjA5YmpJVkxlbG5IUDJxNXp3T2dsWlhnRzhXTTZrQXpSQXprd0Utc1lNWTQ3UnREdl9Cam9lX1dBYWtYTzFtTWR6cjh0SnAyX2szeVByNlU4UHE0MF9qZHE2bnRIdV8wM0pEUmFZNVB1LVkwbmFSZHltQ2kyLXczU0I4YndBVTlVRDFQaVg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "54萬"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "主管機關可能要求檢討身分驗證與資安控管",
+    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
+    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
+    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
+    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "security",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "金管會後續要求、受影響客戶通知與查詢專線",
+   "sources": [
+    {
+     "source": "Yahoo股市",
+     "title": "54萬保戶個資外洩驚動中央！金管會聯手數發部 急下令補4大缺口",
+     "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNSDY2VmhRZ2dlRVRKUTB6ZnR6YlhPU0NOQWxDYkllTnVEM3NqejBZd0FrQ3p4TlQ2ZU5jTWNxRktaaE4xTm0tYk1WSWJ2NjdXdGJ3cElNQXFrNndZU3JuQm1GcnM5VUdtdWFhZVoyS3BnTkRRaUtyVjUwZ0V0WGJOcGlqLVBpYjVNb1c4Y2lZelhmckt0dGJ0UmZNOGRkTzFYLWg1NTFRUE5XTlloLWZrci1FUVlZdU9pYnpzZ2JtWUdhWlFKWUdxOHRpNTNHY2d4TW1MeHFqVHZ6SENJY2JILWk1WVgyYjFSU1Jhck5EQ3g5U0o0RU1NdUp1ajJkaVdZbEJzNkFVTlBaazdyTEpRR05ibXI0R1puc242Mlp0VjA5YmpJVkxlbG5IUDJxNXp3T2dsWlhnRzhXTTZrQXpSQXprd0Utc1lNWTQ3UnREdl9Cam9lX1dBYWtYTzFtTWR6cjh0SnAyX2szeVByNlU4UHE0MF9qZHE2bnRIdV8wM0pEUmFZNVB1LVkwbmFSZHltQ2kyLXczU0I4YndBVTlVRDFQaVg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:22:17+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-07T18:22:17+08:00",
+   "latest_time": "2026-12-07T18:22:17+08:00",
    "importance": 50,
    "imp_parts": {
     "credit": 3,
@@ -526,6 +510,60 @@
     "timely": 10
    },
    "heat": 7
+  },
+  {
+   "rank": 8,
+   "cat": "fsc",
+   "cat_name": "金管會",
+   "title": "新莊副都心「宏泰高境」流標 宏泰人壽遭金管會裁罰",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "三立新聞標題：新莊副都心「宏泰高境」流標 宏泰人壽遭金管會裁罰",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SQWFRQVBVTmJaWnpmdml6UTlHOVRCSU9rWWlyY3lpX1pRQ2kwZF9fZ3IzRDBjTlQ4TDc4cEpCZ2NTTVpKOTVn0gFLQVVfeXFMTXk2RmxlNmxmQTJEbVRHQ2ZhOWVIRFc1em5pWVNITXc2YkZmOEVHQ2QydXFlUE83S3NSQmFCRmtpeE9aYlk0YkhpOEs0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "合規作業與內規可能需配合修正",
+    "mortgage": "需確認新規是否涉及授信、徵審、契約或消費者保護作業調整",
+    "credit": "需確認新規是否涉及信貸徵審、契約揭露或催收作業",
+    "branch": "",
+    "risk": "未及時配合新規可能有裁罰風險"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "regulation",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "金管會法令函釋、法規預告期限",
+   "sources": [
+    {
+     "source": "三立新聞",
+     "title": "新莊副都心「宏泰高境」流標 宏泰人壽遭金管會裁罰",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SQWFRQVBVTmJaWnpmdml6UTlHOVRCSU9rWWlyY3lpX1pRQ2kwZF9fZ3IzRDBjTlQ4TDc4cEpCZ2NTTVpKOTVn0gFLQVVfeXFMTXk2RmxlNmxmQTJEbVRHQ2ZhOWVIRFc1em5pWVNITXc2YkZmOEVHQ2QydXFlUE83S3NSQmFCRmtpeE9aYlk0YkhpOEs0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-06T23:14:21+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-06T23:14:21+08:00",
+   "latest_time": "2026-12-06T23:14:21+08:00",
+   "importance": 46,
+   "imp_parts": {
+    "credit": 3,
+    "regulation": 20,
+    "market": 2,
+    "risk": 15,
+    "timely": 6
+   },
+   "heat": 4
   }
  ],
  "data_watch": [
