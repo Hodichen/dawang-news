@@ -1,0 +1,687 @@
+{
+  "type": "flex",
+  "altText": "大王Daily早報 2026-12-07｜單一 AI 分析（Grok）\n①當日重要金融新聞：金管會宣布將資安列為2027年金融檢查重點→數位申貸、撥款帳戶變更的驗證流程宜提早盤點調整\n②房貸市場動態：五大銀行10月新承做購屋貸款727.89億元、年增32.02%→新承做量回溫但利率未動，若12月升息，新承做定價將有上調壓力\n③信貸市場動態：聯徵今年4月資料顯示同時背房貸與信貸的雙貸族達42.3萬人、占…→台股急跌後，以信貸投入股市者的償債能力轉弱，信貸徵審宜加強資金用途與總負債比檢視\n④中國信託及同業競爭：中信金子公司台灣人壽12/4發現行動投保建議書系統遭異常存取→冒名詐騙風險升高，集團共同客戶的身分驗證需同步加強\n⑤央行及金管會政策：央行12/17理監事會前，多家金控與學者預期升息半碼→台灣利率傳遞快，若升息，房貸定價與既有戶月付金會很快連動\n⑥分行通路經營商機：金管會統計10月國銀高資產客戶存款占比降至38.3%→分行理財與授信可交叉經營，以金融資產融資取代賣出，但要控管擔保品價格波動\n⑦個人金融授信風險：台股12/7單日跌約5%、跌破4萬點→建議追蹤信貸與股票擔保放款的逾期、提前清償與追繳變化\n⑧AI 綜合研判及主管行動建議：12/17理監事會前，請房貸、信貸部門備妥升息半碼情境的既有戶…→會後依決議即時更新官網利率與分行說明\n閱讀完整情報戰情室：https://hodichen.github.io/dawang-news/",
+  "contents": {
+    "type": "bubble",
+    "size": "giga",
+    "header": {
+      "type": "box",
+      "layout": "vertical",
+      "backgroundColor": "#0B2545",
+      "paddingAll": "16px",
+      "spacing": "xs",
+      "contents": [
+        {
+          "type": "text",
+          "text": "大王Daily 情報戰情室",
+          "color": "#FFFFFF",
+          "weight": "bold",
+          "size": "lg"
+        },
+        {
+          "type": "text",
+          "text": "早報｜今日經營方向",
+          "color": "#E9D8A6",
+          "size": "sm",
+          "weight": "bold"
+        },
+        {
+          "type": "text",
+          "text": "2026-12-07（一）　18:46 台北時間",
+          "color": "#CBD5E1",
+          "size": "xs"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#13315C",
+          "cornerRadius": "6px",
+          "paddingAll": "6px",
+          "margin": "sm",
+          "contents": [
+            {
+              "type": "text",
+              "text": "單一 AI 分析（Grok）",
+              "color": "#FFFFFF",
+              "size": "xs",
+              "weight": "bold",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "交叉查證：ChatGPT 進行中，結果未併入本則",
+              "color": "#CBD5E1",
+              "size": "xxs",
+              "wrap": true
+            }
+          ]
+        }
+      ]
+    },
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "paddingAll": "16px",
+      "contents": [
+        {
+          "type": "text",
+          "text": "今日經營方向：以下 8 項依公開資料與 AI 會診結論整理，每項附分析與管理結論。",
+          "size": "xs",
+          "color": "#5B6473",
+          "wrap": true
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "①",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "當日重要金融新聞",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "事實",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "金管會宣布將資安列為2027年金融檢查重點",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜網銀與行動銀行非約定轉帳的簡訊OTP預計明年第1季底前逐步退場、改採生物辨識，並要求業者年底前完成14項資安自評",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜數位申貸、撥款帳戶變更的驗證流程宜提早盤點調整",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "②",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "房貸市場動態",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "分析",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "五大銀行10月新承做購屋貸款727.89億元、年增32.02%",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜利率2.312%與上月幾乎持平；全體銀行購置住宅貸款餘額12.095兆元",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜新承做量回溫但利率未動，若12月升息，新承做定價將有上調壓力",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "③",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "信貸市場動態",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "分析",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "聯徵今年4月資料顯示同時背房貸與信貸的雙貸族達42.3萬人、占…",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜雙貸族與股市連動是信貸風險的主要觀察點；本站無本行客群資料，不推估本行比例。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜台股急跌後，以信貸投入股市者的償債能力轉弱，信貸徵審宜加強資金用途與總負債比檢視",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "④",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "中國信託及同業競爭",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "事實",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "中信金子公司台灣人壽12/4發現行動投保建議書系統遭異常存取",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜初估約54萬筆客戶資料（姓名、身分證字號、地址、電話）外洩",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜冒名詐騙風險升高，集團共同客戶的身分驗證需同步加強",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑤",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "央行及金管會政策",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "預測",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "央行12/17理監事會前，多家金控與學者預期升息半碼",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜國泰世華認為12月與明年3月都具條件，惠譽則預估今明兩年不升息",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜台灣利率傳遞快，若升息，房貸定價與既有戶月付金會很快連動",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑥",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "分行通路經營商機",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "分析",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "金管會統計10月國銀高資產客戶存款占比降至38.3%",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜債券與保險占比上升，資產融資需求增加",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜分行理財與授信可交叉經營，以金融資產融資取代賣出，但要控管擔保品價格波動",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑦",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "個人金融授信風險",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "分析",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "台股12/7單日跌約5%、跌破4萬點",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜若續跌，股票質借、理財週轉金與以信貸投資者的擔保品與還款能力將承壓",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜建議追蹤信貸與股票擔保放款的逾期、提前清償與追繳變化",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑧",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "AI 綜合研判及主管行動建議",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "分析",
+                  "size": "xxs",
+                  "color": "#6B7280",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "12/17理監事會前，請房貸、信貸部門備妥升息半碼情境的既有戶…",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜確認指數型房貸調整通知流程",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜會後依決議即時更新官網利率與分行說明",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "sm",
+      "paddingAll": "16px",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#0B2545",
+          "height": "sm",
+          "action": {
+            "type": "uri",
+            "label": "閱讀完整情報戰情室",
+            "uri": "https://hodichen.github.io/dawang-news/"
+          }
+        },
+        {
+          "type": "text",
+          "text": "https://hodichen.github.io/dawang-news/",
+          "size": "xxs",
+          "color": "#1D4ED8",
+          "wrap": true,
+          "decoration": "underline",
+          "action": {
+            "type": "uri",
+            "label": "網站",
+            "uri": "https://hodichen.github.io/dawang-news/"
+          }
+        },
+        {
+          "type": "button",
+          "style": "link",
+          "height": "sm",
+          "action": {
+            "type": "uri",
+            "label": "GitHub 原始碼",
+            "uri": "https://github.com/Hodichen/dawang-news"
+          }
+        },
+        {
+          "type": "text",
+          "text": "資料版本｜新聞 12/07 18:29｜AI 12/07 18:45｜DAWANG-20261207-AM",
+          "size": "xxs",
+          "color": "#9CA3AF",
+          "wrap": true
+        },
+        {
+          "type": "text",
+          "text": "AI 分析僅供內部參考，非中國信託官方意見，不構成投資建議；僅使用公開資料。",
+          "size": "xxs",
+          "color": "#9CA3AF",
+          "wrap": true
+        }
+      ]
+    },
+    "styles": {
+      "header": {
+        "backgroundColor": "#0B2545"
+      },
+      "footer": {
+        "separator": true
+      }
+    }
+  }
+}

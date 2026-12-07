@@ -1,0 +1,687 @@
+{
+  "type": "flex",
+  "altText": "大王Daily午報 2026-12-07｜單一 AI 分析（Grok）\n①當日重要金融新聞：早報後無新增公開事件→維持早報判斷：數位申貸、撥款帳戶變更的驗證流程宜提早盤點調整\n②房貸市場動態：早報後無新增公開事件→維持早報判斷：新承做量回溫但利率未動，若12月升息，新承做定價將有上調壓力\n③信貸市場動態：早報後無新增公開事件→維持早報判斷：台股急跌後，以信貸投入股市者的償債能力轉弱，信貸徵審宜加強資金用途與總負債比檢視\n④中國信託及同業競爭：早報後無新增公開事件→維持早報判斷：冒名詐騙風險升高，集團共同客戶的身分驗證需同步加強\n⑤央行及金管會政策：早報後無新增公開事件→維持早報判斷：台灣利率傳遞快，若升息，房貸定價與既有戶月付金會很快連動\n⑥分行通路經營商機：早報後無新增公開事件→維持早報判斷：分行理財與授信可交叉經營，以金融資產融資取代賣出，但要控管擔保品價格波動\n⑦個人金融授信風險：早報後無新增公開事件→維持早報判斷：建議追蹤信貸與股票擔保放款的逾期、提前清償與追繳變化\n⑧AI 綜合研判及主管行動建議：早報後無新增公開事件→維持早報判斷：會後依決議即時更新官網利率與分行說明\n閱讀完整情報戰情室：https://hodichen.github.io/dawang-news/",
+  "contents": {
+    "type": "bubble",
+    "size": "giga",
+    "header": {
+      "type": "box",
+      "layout": "vertical",
+      "backgroundColor": "#1B3A5C",
+      "paddingAll": "16px",
+      "spacing": "xs",
+      "contents": [
+        {
+          "type": "text",
+          "text": "大王Daily 情報戰情室",
+          "color": "#FFFFFF",
+          "weight": "bold",
+          "size": "lg"
+        },
+        {
+          "type": "text",
+          "text": "午報｜早報後新增事件與變化",
+          "color": "#E9D8A6",
+          "size": "sm",
+          "weight": "bold"
+        },
+        {
+          "type": "text",
+          "text": "2026-12-07（一）　18:47 台北時間",
+          "color": "#CBD5E1",
+          "size": "xs"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#13315C",
+          "cornerRadius": "6px",
+          "paddingAll": "6px",
+          "margin": "sm",
+          "contents": [
+            {
+              "type": "text",
+              "text": "單一 AI 分析（Grok）",
+              "color": "#FFFFFF",
+              "size": "xs",
+              "weight": "bold",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "交叉查證：ChatGPT 進行中，結果未併入本則",
+              "color": "#CBD5E1",
+              "size": "xxs",
+              "wrap": true
+            }
+          ]
+        }
+      ]
+    },
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "paddingAll": "16px",
+      "contents": [
+        {
+          "type": "text",
+          "text": "午報只列早報（18:46）之後的新增事件與變化：本次 0 項有更新，其餘維持早報判斷。",
+          "size": "xs",
+          "color": "#5B6473",
+          "wrap": true
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "①",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "當日重要金融新聞",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：數位申貸、撥款帳戶變更的驗證流程宜提早盤點調整",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "②",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "房貸市場動態",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：新承做量回溫但利率未動，若12月升息，新承做定價將有上調壓力",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "③",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "信貸市場動態",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：台股急跌後，以信貸投入股市者的償債能力轉弱，信貸徵審宜加強資金用途與總負債比檢視",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "④",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "中國信託及同業競爭",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：冒名詐騙風險升高，集團共同客戶的身分驗證需同步加強",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑤",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "央行及金管會政策",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：台灣利率傳遞快，若升息，房貸定價與既有戶月付金會很快連動",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑥",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "分行通路經營商機",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：分行理財與授信可交叉經營，以金融資產融資取代賣出，但要控管擔保品價格波動",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑦",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "個人金融授信風險",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：建議追蹤信貸與股票擔保放款的逾期、提前清償與追繳變化",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "margin": "lg",
+          "color": "#E5E7EB"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "margin": "lg",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "⑧",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#C9A227",
+                  "flex": 0
+                },
+                {
+                  "type": "text",
+                  "text": "AI 綜合研判及主管行動建議",
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#0B2545",
+                  "flex": 1,
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "無新變化",
+                  "size": "xxs",
+                  "color": "#B45309",
+                  "flex": 0,
+                  "align": "end",
+                  "gravity": "center"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "早報後無新增公開事件",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#1F2937",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "分析｜早報後 AI 會診未發現此類新事件或數據變化。",
+              "size": "xs",
+              "color": "#5B6473",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "管理結論｜維持早報判斷：會後依決議即時更新官網利率與分行說明",
+              "size": "xs",
+              "color": "#7A5C12",
+              "weight": "bold",
+              "wrap": true
+            }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "sm",
+      "paddingAll": "16px",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#0B2545",
+          "height": "sm",
+          "action": {
+            "type": "uri",
+            "label": "閱讀完整情報戰情室",
+            "uri": "https://hodichen.github.io/dawang-news/"
+          }
+        },
+        {
+          "type": "text",
+          "text": "https://hodichen.github.io/dawang-news/",
+          "size": "xxs",
+          "color": "#1D4ED8",
+          "wrap": true,
+          "decoration": "underline",
+          "action": {
+            "type": "uri",
+            "label": "網站",
+            "uri": "https://hodichen.github.io/dawang-news/"
+          }
+        },
+        {
+          "type": "button",
+          "style": "link",
+          "height": "sm",
+          "action": {
+            "type": "uri",
+            "label": "GitHub 原始碼",
+            "uri": "https://github.com/Hodichen/dawang-news"
+          }
+        },
+        {
+          "type": "text",
+          "text": "資料版本｜新聞 12/07 18:29｜AI 12/07 18:45｜DAWANG-20261207-PM",
+          "size": "xxs",
+          "color": "#9CA3AF",
+          "wrap": true
+        },
+        {
+          "type": "text",
+          "text": "AI 分析僅供內部參考，非中國信託官方意見，不構成投資建議；僅使用公開資料。",
+          "size": "xxs",
+          "color": "#9CA3AF",
+          "wrap": true
+        }
+      ]
+    },
+    "styles": {
+      "header": {
+        "backgroundColor": "#1B3A5C"
+      },
+      "footer": {
+        "separator": true
+      }
+    }
+  }
+}
