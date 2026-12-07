@@ -325,7 +325,7 @@ function card(it,extra){const r=it.date_only?'':rel(it.time);
 function aiBox(c){
   const b=AI&&AI.blocks&&AI.blocks[c.id];if(!b||!b.points||!b.points.length)return '';
   const ai=b.mode==='ai';
-  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>AI 重點</b><em>${ai?'AI 彙整，請以原文為準':'依熱度摘錄標題（AI 暫不可用），請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
+  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽'}</b><em>${ai?'AI 彙整，請以原文為準':'依熱度摘錄標題（AI 暫不可用），請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
 }
 const match=it=>!query||(it.title+' '+it.source).toLowerCase().includes(query.toLowerCase());
 function chipsHtml(vis){

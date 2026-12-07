@@ -36,9 +36,15 @@ def shorten(title, n=MAXLEN):
     t = re.sub(r"^[【\[（(][^】\]）)]{1,8}[】\]）)]\s*", "", t)  # 去掉開頭【即時】之類標籤
     if len(t) <= n:
         return t
-    cut = max((t.rfind(ch, 0, n) for ch in "，、：；！？ ｜|,"), default=-1)
-    if cut >= 12:
-        return t[:cut].rstrip("，、：；,")
+    toks = re.split(r"([ 　，：；！？｜|])", t)
+    out = ""
+    for tk in toks:
+        if len(out) + len(tk) > n:
+            break
+        out += tk
+    out = out.strip(" 　，：；！？｜|")
+    if len(out) >= 10:
+        return out
     return t[:n - 1].rstrip() + "…"
 
 
@@ -85,6 +91,10 @@ def validate(points, titles):
     return None
 
 
+class ApiDown(Exception):
+    pass
+
+
 def call_model(token, lines):
     body = json.dumps({"model": MODEL, "temperature": 0.2, "max_tokens": 300, "messages": [
         {"role": "system", "content": SYSTEM},
@@ -93,7 +103,12 @@ def call_model(token, lines):
         "Authorization": "Bearer " + token, "Content-Type": "application/json", "Accept": "application/json",
         "X-GitHub-Api-Version": "2022-11-28"})
     with urllib.request.urlopen(req, timeout=60) as r:
-        d = json.loads(r.read().decode("utf-8"))
+        raw = r.read().decode("utf-8", "replace")
+        status = r.status
+    try:
+        d = json.loads(raw)
+    except ValueError:
+        raise ApiDown(f"回應不是 JSON（HTTP {status}）：{raw[:120]!r}")
     return d["choices"][0]["message"]["content"]
 
 
@@ -123,7 +138,7 @@ def build_ai(news, prev):
         if not token:
             err = "沒有 GITHUB_TOKEN（本機執行）"
         elif quota_hit:
-            err = "已遇到配額／限流，略過其餘區塊"
+            err = "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
         else:
             try:
                 txt = call_model(token, titles)
@@ -135,15 +150,19 @@ def build_ai(news, prev):
                     pts = cand
             except urllib.error.HTTPError as e:
                 err = f"HTTP {e.code}"
-                if e.code in (429, 403, 401):
-                    quota_hit = e.code == 429
                 try:
                     err += "：" + e.read().decode("utf-8", "replace")[:120]
                 except Exception:  # noqa
                     pass
+                quota_hit = True      # 配額／權限／服務已停用：不再浪費時間打其餘區塊
+            except ApiDown as e:
+                err = str(e)[:200]
+                quota_hit = True
             except Exception as e:  # noqa
                 err = repr(e)[:150]
-            time.sleep(PAUSE)
+                quota_hit = True
+            if not quota_hit:
+                time.sleep(PAUSE)
         if pts:
             n_ai += 1
             blocks[cat["id"]] = {"mode": "ai", "model": MODEL, "points": pts}
@@ -152,7 +171,7 @@ def build_ai(news, prev):
             blocks[cat["id"]] = {"mode": "fallback", "points": rule_based(cat), "error": err}
     status = "ai" if n_ai == len([b for b in blocks.values() if b["mode"] != "none"]) else ("partial" if n_ai else "fallback")
     return {"updated": now, "timezone": "Asia/Taipei (UTC+8)", "model": MODEL, "status": status, "ai_blocks": n_ai,
-            "note": "AI 彙整，請以原文為準；AI 不可用時改為依熱度摘錄標題。", "blocks": blocks}
+            "note": "AI 彙整，請以原文為準；AI 不可用時改為依熱度摘錄標題。", "first_error": next((b.get("error") for b in blocks.values() if b.get("error")), None), "blocks": blocks}
 
 
 if __name__ == "__main__":
