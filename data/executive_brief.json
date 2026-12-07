@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T17:24:48+08:00",
+ "updated": "2026-12-07T17:32:00+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-07T17:22:08+08:00",
+ "news_updated": "2026-12-07T17:30:26+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -66,115 +66,55 @@
    "rank": 2,
    "cat": "loan",
    "cat_name": "貸款",
-   "title": "2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
+   "title": "股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "遠見雜誌標題：2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tUnNWSlpKdXpFd0Y0T3ViLTczSVlibHM5QWQyVnFiZkFFdW8tNm5CZGlDUEl2c1hka1UtQTNQX1dXZVppTkhSMDVUZ3FPZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "Taiwan News標題：勞保紓困貸款12月18日開辦 每人最高可貸10萬元、年利率2.335%",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeUhmN0NSNURFUjRHLTBNMmNydkVQU2QyMFRReDY4eXZZcDBiTmxYUzZSRGt1UVI1eEdiaEF4WHZoc2xqSWlTcEk1UGxYOEFqMUNqME9pZkk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "數位時代標題：勞保紓困貸款12/18開辦！申請資格一次看，借滿10萬元、每月要還多少？",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dm5tbGxIUEVMN19hU3NfUnY3MldCZTh0RnphOGMyWWNYMGUwVDRrRGk0aFVDbENhUmlIN1Z3d0d0Ty1fOXllQ1BnMjNJUG42R0stN3VTVlVvTGlOb2FOQjBTRlBxTzdtTzV0UkxWV2tyREppMHdaN1doSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "udn房地產標題：股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12bllHTXcta3I2MGJOSGpCRWtWdnZIcjNSeDRFMm9iUjZCODcxSEZvX1lTYldtd3M1YmI0aXg1WnpSQ01DNjYwZUhOMHR6Y3B6ODhINE5EeWdHUzR4dFJrWEVNVEJsbkhVaU1EUzVIdkFvclNUM2lGV0pXREdRTlnSAWJBVV95cUxQMURCanJ4ZjBkdDVuYkNpVVAyNVV4d3BOTDBnN2ZwVTV5aVd5Q3NYSmlnOTNZN25MbE9xVWVWekU1WkYyVVVRbnFsUUxMMUl5TkVLVnFtVmRJMjIzX0N5U3NxQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [
-    "12/18",
-    "10萬元",
-    "2.335%"
-   ],
+   "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "承辦銀行作業量增加，其他銀行影響有限",
-    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
-    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
-    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
-    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
+    "bank": "不動產放款集中度受監理關注，額度配置需保守",
+    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
+    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
+    "branch": "可針對首購與自住換屋客群說明現行成數規定",
+    "risk": "以信貸補自備款會推升整體負債比"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "relief_loan",
+   "rule": "credit_control",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
    ],
-   "track": "勞保局公告受理期間與撥款進度",
+   "track": "央行選擇性信用管制公告、銀行法72-2比率",
    "sources": [
     {
-     "source": "遠見雜誌",
-     "title": "2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tUnNWSlpKdXpFd0Y0T3ViLTczSVlibHM5QWQyVnFiZkFFdW8tNm5CZGlDUEl2c1hka1UtQTNQX1dXZVppTkhSMDVUZ3FPZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T15:59:00+08:00",
-     "official": false
-    },
-    {
-     "source": "Taiwan News",
-     "title": "勞保紓困貸款12月18日開辦 每人最高可貸10萬元、年利率2.335%",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeUhmN0NSNURFUjRHLTBNMmNydkVQU2QyMFRReDY4eXZZcDBiTmxYUzZSRGt1UVI1eEdiaEF4WHZoc2xqSWlTcEk1UGxYOEFqMUNqME9pZkk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T15:22:32+08:00",
-     "official": false
-    },
-    {
-     "source": "數位時代",
-     "title": "勞保紓困貸款12/18開辦！申請資格一次看，借滿10萬元、每月要還多少？",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dm5tbGxIUEVMN19hU3NfUnY3MldCZTh0RnphOGMyWWNYMGUwVDRrRGk0aFVDbENhUmlIN1Z3d0d0Ty1fOXllQ1BnMjNJUG42R0stN3VTVlVvTGlOb2FOQjBTRlBxTzdtTzV0UkxWV2tyREppMHdaN1doSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:45:00+08:00",
-     "official": false
-    },
-    {
-     "source": "UDN",
-     "title": "勞工紓困貸款12月18日起開辦 每人最高可貸10萬元",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaVG1jU3RvZEpXOVNwNnU2WlFzOFlfMkJ2Q1lweFJzM0NyakxPWUk3TzVZVG0zR1FDakpjSGdtYmNZTkRtOV95RzFQNlg4WFRa?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T13:29:37+08:00",
-     "official": false
-    },
-    {
-     "source": "LINE TODAY",
-     "title": "年關缺錢快看！勞保紓困貸款這天開辦 最高可借10萬",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lWERBTjhUM3VsMDBFU1EwZEhVUGFVS2QtSGNGWEt6c0NVVG9veDVnSGcyR1pMaTR2WFFUcGhzRm1aS2xIZEhwMVRBVnU4OGdMNHVZMmpB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T12:52:22+08:00",
-     "official": false
-    },
-    {
-     "source": "東森電視",
-     "title": "救命錢來了！最高可貸10萬元 前半年免還本金",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PUlh3T0x0UlQ5cHpSSVZfZVpudjhveDZpQVVNcW1Pd1RMR2ZHVU0tRmN0d0pOdjBTMjh6TGNVUk5oNURuWjBieXlEWTQtaFNLN1FoMg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T12:41:00+08:00",
-     "official": false
-    },
-    {
-     "source": "TEEPR 亮新聞",
-     "title": "「勞保紓困貸款」12/18開辦！最高借10萬、年資滿15年，申請資格與還款一次看",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbFVLX0lGWTFVWnc2c09jelplWm91QlZURi0xSFFGLV84SkxpY2xReWZoYjFsYmlyUU9YMmlsOVdyX0E2ZXh2WVNaVm5rN2ZaZXl0c2hlb09NNV9FOUJybXgtcjUwUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T12:28:39+08:00",
-     "official": false
-    },
-    {
-     "source": "LIFE 生活網",
-     "title": "勞工救命錢！10萬元勞保紓困貸款12/18開辦 申請流程曝",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORVV0WUdXVjNTdTlFUXh1TTFHTXVMb3dIUGdjSjl3OXp0RjhJZXg4NGJtQmo4MXplLVBMem5hTTVvamhILTJLRmJSdnI0Tk9rdHNFWnpyanFnRDE1UWc2bGdyR2VwV2dmYWNmOElBM3p0d1JINjZFTkppa0oxT3VmVnZLV1RNUm9VWDJlLTc1Z21Mb1BRclFzaHRrZGdRTm5WbFdjWDB4bnROX2lCTklHdnpfTURMd3RyU2pPR2R0RFpFNVQtUl8td0lFd0hqWXZxR3hIVHc1bERTSDdqeXZyX2w3LVp1VUxMQjhodm5Ca1hVdWdwcnQwTjJoNmlaOVpqU0I5TjJsVnhtZU5IZGdIckp3OUt5dEdWU2w5OHFxdHR0X3pIek9ZRDZicUZ0UUI5cTBHSWRyUlVWSU9ONEtlQjhR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T12:10:54+08:00",
+     "source": "udn房地產",
+     "title": "股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12bllHTXcta3I2MGJOSGpCRWtWdnZIcjNSeDRFMm9iUjZCODcxSEZvX1lTYldtd3M1YmI0aXg1WnpSQ01DNjYwZUhOMHR6Y3B6ODhINE5EeWdHUzR4dFJrWEVNVEJsbkhVaU1EUzVIdkFvclNUM2lGV0pXREdRTlnSAWJBVV95cUxQMURCanJ4ZjBkdDVuYkNpVVAyNVV4d3BOTDBnN2ZwVTV5aVd5Q3NYSmlnOTNZN25MbE9xVWVWekU1WkYyVVVRbnFsUUxMMUl5TkVLVnFtVmRJMjIzX0N5U3NxQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:39:49+08:00",
      "official": false
     }
    ],
-   "n_sources": 11,
-   "event_time": "2026-12-07T11:26:00+08:00",
-   "latest_time": "2026-12-07T15:59:00+08:00",
+   "n_sources": 1,
+   "event_time": "2026-12-07T14:39:49+08:00",
+   "latest_time": "2026-12-07T14:39:49+08:00",
    "importance": 60,
    "imp_parts": {
     "credit": 30,
     "regulation": 0,
-    "market": 20,
-    "risk": 0,
+    "market": 12,
+    "risk": 8,
     "timely": 10
    },
-   "heat": 17
+   "heat": 7
   },
   {
    "rank": 3,
