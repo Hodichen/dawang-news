@@ -288,7 +288,7 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
   <section class="panel hot" id="hot" hidden></section>
   <footer>
     <div class="notice">新聞彙整自公開來源，版權歸原媒體</div>
-    <div>每日台北時間約 07:00 自動更新 · 時間皆為 UTC+8</div>
+    <div>每日 07:00／12:00／18:00（台北時間）自動更新 · 時間皆為 UTC+8</div>
     <div>本站為個人資訊彙整，非中國信託或任何金融機構官方網站，內容不構成投資建議</div>
   </footer>
 </div>
@@ -324,8 +324,8 @@ function card(it,extra){const r=it.date_only?'':rel(it.time);
     <div class="meta">${isNew(it)?'<span class="new">新</span>':''}${heatChip(it)}${it.kind==='重訊'?'<span class="tag hz">官方重訊</span>':it.official?'<span class="tag">官方公告</span>':''}<span class="src">${hl(it.source)}</span><span>${when(it)}</span>${r?`<span>· ${r}</span>`:''}</div></a>`;}
 function aiBox(c){
   const b=AI&&AI.blocks&&AI.blocks[c.id];if(!b||!b.points||!b.points.length)return '';
-  const ai=b.mode==='ai';
-  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽'}</b><em>${ai?'AI 彙整，請以原文為準':'依熱度摘錄標題（AI 暫不可用），請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
+  const ai=b.mode==='ai'&&AI.status==='ai';
+  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽'}</b><em>${ai?'ODIN AI 彙整，請以原文為準':'依熱度摘錄標題，請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
 }
 const match=it=>!query||(it.title+' '+it.source).toLowerCase().includes(query.toLowerCase());
 function chipsHtml(vis){
@@ -490,7 +490,7 @@ function renderHot(){
   else det=`<div class="cmeta" style="text-align:center">↑ 點任一個詞，這裡會列出今天相關的新聞與討論</div>`;
   const st=['google','ptt'].map(k=>{const b=HOT[k];if(!b)return '';const n={google:'Google 搜尋建議／新聞',ptt:'PTT home-sale・Loan'}[k];
     return `${n}：${b.status==='live'?'<span class="ok">正常</span>':b.status==='stale'?'<span class="bad">失敗，沿用舊資料</span>':'<span class="bad">暫缺</span>'}`}).join('　');
-  const lo=['threads','dcard','kaobei'].filter(k=>HOT[k]).map(k=>{const o=HOT[k],nm={threads:'Threads',dcard:'Dcard',kaobei:'靠北中信'}[k];const [m,...rest]=o.links;
+  const lo=['threads','dcard'].filter(k=>HOT[k]).map(k=>{const o=HOT[k],nm={threads:'Threads',dcard:'Dcard'}[k];const [m,...rest]=o.links;
     return `<div class="lcard"><a class="lmain" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer"><span class="lname">${nm}</span><span class="lgo">點此前往（需登入，無法自動抓取）</span><span class="larr">↗</span></a>
     <p class="lreason">${esc(o.reason)}</p><div class="lsub">${[m,...rest].map(l=>lnk(l.url,esc(l.label))).join('')}</div></div>`}).join('');
   box.innerHTML=`<div class="bh"><h2>熱門話題</h2><small>${full(HOT.updated)} 更新</small></div>

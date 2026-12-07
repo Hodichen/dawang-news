@@ -22,7 +22,7 @@
 | `fetch_extra.py` | 官方延伸指標：信用管制規則卡、受限貸款、集中度、青安累計、M1B/M2、逾放比／72-2／住宅價格指數（連結或暫缺）＋歷史走勢 |
 | `fetch_bank.py` | 中信 vs 同業：各行公開產品頁解析 → `data/bank_compare.json` |
 | `fetch_reg.py` | 法規更新：金管會法令函釋／法規預告／裁罰、全國法規資料庫、央行新聞稿、聯徵中心、金融評議中心 |
-| `fetch_hot.py` | 熱門話題詞雲：詞庫計數（新聞標題＋Google 新聞／搜尋建議＋PTT home-sale／Loan），並保留 Threads／Dcard／靠北中信連結卡 |
+| `fetch_hot.py` | 熱門話題詞雲：詞庫計數（新聞標題＋Google 新聞／搜尋建議＋PTT home-sale／Loan），並保留 Threads／Dcard 連結卡 |
 | `fetch_ai.py` | 各新聞區塊「AI 重點」3 則（見 5b）；AI 不可用時規則式退回 |
 | `fetch_summary.py` | 今日摘要（固定規則挑選，**不用 LLM**） |
 | `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary` `ai`（由 Actions 自動提交，**不要手改**） |
@@ -30,8 +30,8 @@
 | `README.md` `HANDOFF.md` `CHANGELOG.md` | 說明／接手／變更紀錄 |
 
 ## 4. 排程與部署
-- GitHub Actions `Daily News`：cron `0 23 * * *`（UTC）＝**台北 07:00**；可 `workflow_dispatch` 手動執行。
-- 流程：checkout → Python 3.12 → `apt-get install poppler-utils`（讀財政部青安 PDF 用 `pdftotext`）→ `pip install xlrd`（讀央行 .xls）→ `python fetch_news.py` →（`GITHUB_TOKEN` 傳給 `fetch_ai.py`，workflow 有 `permissions: models: read`）→ 把 `data/*.json` 提交回 `main`（`git pull --rebase` 後 push）。
+- GitHub Actions `Daily News`：一天 **3 次**＝台北 **07:00／12:00／18:00**（cron `0 23 * * *`、`0 4 * * *`、`0 10 * * *`，UTC）；可 `workflow_dispatch` 手動執行。每次執行約 1–2 分鐘；`concurrency` 避免重疊。
+- 流程：checkout → Python 3.12 → `apt-get install poppler-utils`（讀財政部青安 PDF 用 `pdftotext`）→ `pip install xlrd`（讀央行 .xls）→ `python fetch_news.py` →→ 把 `data/*.json` 提交回 `main`（`git pull --rebase` 後 push）。
 - Pages 由 `main` 根目錄直接發佈，commit 後約 1 分鐘生效。
 - 任何來源失敗 → 該區塊沿用上次資料並標示「stale／失敗沿用」，不會整站掛掉；只有「所有分類都 0 則」才讓 job 失敗。
 
@@ -78,14 +78,33 @@
 ### 熱門話題詞雲（`data/hot.json`）
 - 詞庫（`fetch_hot.py` 的 `TERMS`／`ALIAS`）限 房貸／信貸／銀行／房市／政策／詐騙；權重 = 今日各分類新聞標題（不含股市）＋Google 新聞與搜尋建議＋PTT home-sale／Loan 標題（推文數加成）出現次數。**詞庫要人工維護**（新政策名詞出現時請加進 `TERMS`）。
 - 可用：Google 搜尋建議（`suggestqueries.google.com`）、Google News、PTT 看板索引頁。
-- 僅連結（不擷取）：**Threads**（公開頁只是需登入的 JS 外殼）、**Dcard**（對程式回 403 機器人驗證）、**靠北中信**（只有需員工驗證的 LINE 開放聊天，另有跨行庫「靠北銀行員」FB 專頁）。依規則不登入、不繞過。
+- 僅連結（不擷取）：**Threads**（公開頁只是需登入的 JS 外殼）、**Dcard**（對程式回 403 機器人驗證）。依規則不登入、不繞過。
 
 
-### 5b. 各區塊「重點」與熱度排序（2026-12-07 第三輪）
-- **熱度排序**：每則新聞 `heat = 2×同一事件的不同媒體數（上限 6）＋時效（≤3h 4、≤6h 3、≤12h 2、≤24h 1）＋官方重訊 10＋官方公告 2＋詞雲熱詞命中（PTT／搜尋建議／新聞共同熱詞，最多 2）`；`outlets` 是同一事件被幾家媒體報導（在該分類候選池內以標題 bigram 相似度計）。每區塊依熱度排序，前端預設只顯示 **Top 3**（桌機手機皆是），其餘按「展開」；🔥 數：heat ≥5／≥9／≥14 → 1／2／3 個，並標「N家報導」。
-- **AI 重點（`fetch_ai.py`）**：設計為在 Actions 內用內建 `GITHUB_TOKEN` 呼叫 **GitHub Models**（`https://models.github.ai/inference/chat/completions`，模型預設 `openai/gpt-4o-mini`，可用環境變數 `AI_MODEL` 覆寫），只餵該區塊前 8 則「標題＋來源」，提示不得編造；輸出要剛好 3 則、每則 6–30 字、無網址、數字必須出現在標題、與標題至少重疊 2 組雙字詞，否則視為失敗。
-- **現況：GitHub Models 已於 2026/7/30 全面停用**（官方文件：playground、catalog、inference API 皆關閉）。實測 Actions 內呼叫 endpoint 回 `HTTP 200`、內容只有 `OK`（非 JSON），所以目前**所有區塊都走規則式退回**：取該區塊熱度最高、互不相同事件的 3 則標題，縮短到 30 字內（在空白或標點處斷句，不改寫、不編造），前端標題顯示「重點速覽」＋「依熱度摘錄標題（AI 暫不可用），請以原文為準」，**不假冒 AI**。`data/ai.json` 內有 `status`（ai／partial／fallback）、`first_error` 與每區塊 `mode`。
-- 若日後要恢復真正的 AI：需要另一個免費且免新增金鑰的模型來源（目前沒有；Azure AI Foundry、Copilot API 都需要金鑰／訂閱），改 `fetch_ai.py` 的 `ENDPOINT`／`MODEL`／驗證即可，前端不用改（`mode: "ai"` 時自動顯示「AI 重點」與「AI 彙整，請以原文為準」）。今日摘要目前維持固定規則，未使用 AI 改寫。
+### 5b. 各區塊「重點」（`data/ai.json`）與熱度排序（2026-12-07）
+- **熱度排序**：每則新聞 `heat = 2×同一事件的不同媒體數（上限 6）＋時效（≤3h 4、≤6h 3、≤12h 2、≤24h 1）＋官方重訊 10＋官方公告 2＋詞雲熱詞命中（最多 2）`；`outlets`＝同一事件被幾家媒體報導。每區塊依熱度排序，前端預設只顯示 **Top 3**（桌機手機皆是），其餘按「展開」；🔥 數：heat ≥5／≥9／≥14 → 1／2／3 個，並標「N家報導」。
+- **GitHub Models 已於 2026/7/30 停用**（實測 Actions 內呼叫回 HTTP 200／`OK`），`fetch_ai.py` **不再呼叫任何 AI／網路 API**。
+- **流程**：
+  1. Actions 每天 07:00／12:00／18:00 跑 `fetch_news.py` → `fetch_ai.build_ai()`：若現有 `data/ai.json` 的 `status=="ai"` 且 `date`＝今天（台北）→ **原封不動保留**（同日後續的 workflow／手動重跑不會蓋掉）；否則寫入**規則式備援**（`status:"fallback"`：各區塊熱度最高、互不相同事件的 3 則標題縮到 30 字內，前端顯示「重點速覽」）。
+  2. **ODIN-MASTER 例行任務**於台北約 **07:30／12:30／18:30**（各在 workflow 之後）讀最新 `data/news.json`，撰寫每區塊 3 點重點，**只提交 `data/ai.json` 一個檔**（Hodichen GitHub connector）。同一天內後一次覆寫前一次（`date` 不變、`generated_at` 更新）。
+  3. 寫完請跑 `python fetch_ai.py --validate`（需 checkout 含最新 news.json）自我檢查。
+- **`ai.json` schema**：
+```json
+{
+  "status": "ai",                              // "ai"＝ODIN 寫的；"fallback"＝規則式備援
+  "generated_by": "ODIN-MASTER",               // 備援為 "fetch_ai.py (rule-based)"
+  "generated_at": "2026-12-07T16:40:00+08:00", // ISO8601，帶 +08:00
+  "date": "2026-12-07",                        // 台北日期；等於「今天」且 status=ai 才會被保留
+  "based_on_news_updated": "2026-12-07T16:19:28+08:00",  // 所依據的 news.json 的 updated
+  "note": "ODIN AI 彙整，請以原文為準",
+  "blocks": {                                  // key＝news.json 的分類 id：ctbc xinqing housing loan peer fsc cbc fraud bank stock ai
+    "ctbc": {"mode": "ai", "points": ["…", "…", "…"]}   // mode: ai | fallback | none；points 剛好 3 則
+  }
+}
+```
+- **撰寫規則（ODIN）**：每區塊剛好 3 點、每點 6–30 字、繁體中文、白話；只根據該區塊 `news.json` 當天標題／來源，不編造數字或事實、不推測、不給投資建議、不含網址；數字必須出現在該區塊標題中（`--validate` 會檢查）。
+- **前端**：`status=="ai"` 且區塊 `mode=="ai"` → 標題「AI 重點」＋「ODIN AI 彙整，請以原文為準」；否則「重點速覽」＋「依熱度摘錄標題，請以原文為準」。
+- 今日摘要維持固定規則，未使用 AI 改寫。
 
 ## 6. 設計規則（請遵守）
 1. 不捏造數據；每個數字都對照官方頁面，驗證不了就顯示「資料暫缺」＋來源連結。
@@ -117,9 +136,10 @@ python -m http.server 8000      # 開 http://localhost:8000
 - 詞雲詞庫維護與同義詞合併。
 
 ## 10. 人工／CIP 定期工作（夜間 CIP 週一至週六 21:00）
+- ODIN AI 例行任務（07:30／12:30／18:30）若連續失敗，網站會自動顯示規則式「重點速覽」，不會壞；請檢查該例行任務。
 - 每月 24 日後：檢查資料面板是否更新到上月（央行、財政部 PDF）；若財政部 PDF 檔名改了，修 `fetch_extra.py` 的 `MOF_PDF`。
 - **12/17 理監事會後**：確認「信用管制現行成數」卡已偵測到新決議；若決議變更，更新 `fetch_extra.py` 的 `RULE_*` 常數與 `NEXT_MEETING`。
 - 每月：到金管會銀行局統計頁人工查「購屋／建築貸款逾放比」與「72-2」，需要時在 HANDOFF 或卡片備註登記（目前網站只顯示連結）。
 - 每月：到中信官網確認信貸利率頁基準日（2024.05.23 偏舊）；兆豐信貸、國泰房貸同理；臺灣銀行與土地銀行利率人工查。
-- 偶爾：確認 Threads／Dcard／靠北中信是否有免登入的公開管道（目前無）。
+- 偶爾：確認 Threads／Dcard 是否有免登入的公開管道（目前無）。
 - 看 Actions 紀錄中的 `[外國相關剔除]` 清單，確認沒有誤刪台灣新聞。
