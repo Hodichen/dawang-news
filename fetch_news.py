@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""大王美日情報站 — 每日新聞彙整（僅用標準函式庫，無需 API 金鑰）。
+"""大王Daily情報戰情室 — 每日新聞彙整（僅用標準函式庫，無需 API 金鑰）。
 來源：Google News RSS（zh-TW/TW）＋ 金管會、央行官方 RSS。
 只改寫 data/news.json。
 """
