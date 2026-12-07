@@ -154,7 +154,7 @@ mark{background:rgba(192,96,90,.2);color:inherit;border-radius:3px;padding:0 1px
 .ctab.on{background:var(--green);border-color:var(--green);color:#fff}
 .cwarn{margin:10px 16px 0;font-size:13.5px;color:#7a4a2a;background:#f6ecdc;border-radius:10px;padding:8px 12px;line-height:1.6}
 .cbars{padding:10px 16px 6px;display:grid;gap:8px;position:relative}
-.cb{display:grid;grid-template-columns:5.6em 1fr;align-items:center;gap:8px;font-size:14px}
+.cb{display:grid;grid-template-columns:6.4em 1fr;align-items:center;gap:8px;font-size:14px}
 .cb .cn{font-weight:600;line-height:1.25}
 .cb .ct{position:relative;height:24px;background:#e8ece4;border-radius:7px}
 .cb .cf{position:absolute;left:0;top:0;bottom:0;border-radius:7px;background:#9bb8a6;display:flex;align-items:center;justify-content:flex-end;padding-right:7px;color:#1f2e25;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -203,6 +203,60 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:20px}h1{font-size:26px}.bar .wrap{flex-direction:row;align-items:center;gap:14px}.search{width:340px;flex:none}.chips{margin:0;padding:1px 0}.sub{font-size:14px}.search input{min-height:44px}.chip{min-height:40px;font-size:15px}.bh{padding:12px 18px}.lbtns{flex-direction:row;flex-wrap:wrap}.lbtn{min-width:240px}.lo{grid-template-columns:repeat(3,1fr);align-items:start}}
 @media(min-width:1120px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:759px){header{padding:14px 0 6px}.mark{width:38px;height:38px;font-size:18px;border-radius:12px}h1{font-size:19px}.sub{display:none}.updated{font-size:12.5px;padding:4px 11px}.t{font-size:16px}}
+
+/* ===== round3：方框磚、AI 重點、熱度、緊湊版 ===== */
+.tiles{display:grid;grid-template-columns:1fr;gap:10px;padding:12px 14px 6px}
+@media(min-width:620px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.tiles{grid-template-columns:repeat(3,1fr)}}
+.tile{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--c,var(--green));border-radius:14px;padding:10px 13px 10px;min-width:0;transition:box-shadow .15s,transform .12s}
+.tile:hover{box-shadow:0 4px 14px rgba(60,80,65,.14)}
+.tile:active{transform:scale(.99)}
+.tile.extra{display:none}
+.open .tile.extra{display:flex}
+.tchip2{align-self:flex-start;font-size:12.5px;font-weight:650;color:#fff;background:var(--c,var(--green));border-radius:999px;padding:0 10px;line-height:1.7;display:inline-flex;gap:6px;align-items:center}
+.tt{font-size:15.5px;font-weight:600;line-height:1.5;word-break:break-word;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tm{margin-top:auto;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:3px 9px;font-variant-numeric:tabular-nums;align-items:center}
+.summary2{--c:#4f8a6b}
+.tilefoot{font-size:12.5px;color:var(--muted);padding:2px 16px 12px}
+.panel .toggle{margin-top:6px}
+.aibox{margin:10px 12px 4px;padding:8px 11px 8px;border-radius:12px;background:color-mix(in srgb,var(--c) 10%,#fff);border:1px solid color-mix(in srgb,var(--c) 28%,#fff)}
+.aih{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 8px;margin-bottom:3px}
+.aih b{font-size:13.5px;color:color-mix(in srgb,var(--c) 70%,#222);letter-spacing:.05em}
+.aih b:before{content:"✦ ";color:var(--c)}
+.aih em{font-style:normal;font-size:11.5px;color:var(--muted)}
+.aibox ul{margin:0;padding-left:1.15em}
+.aibox li{font-size:14.5px;line-height:1.55;margin:1px 0;font-weight:520}
+.aibox.fb li{font-weight:480}
+.heat{font-size:12.5px;font-weight:650;color:#9a4b12;background:#fdecd6;border-radius:999px;padding:0 8px;white-space:nowrap}
+.block .bh{padding:9px 14px}
+.block .bh h2{font-size:17px}
+.block .item{padding:9px 14px 8px;min-height:0}
+.block .t{font-size:15.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.block .meta{margin-top:3px;font-size:13px;gap:3px 8px}
+.block .toggle{min-height:40px;font-size:14.5px}
+.grid{gap:14px;padding-top:14px}
+/* 連結卡 */
+.lcard{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.lmain{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 10px;padding:11px 14px;background:color-mix(in srgb,var(--green) 10%,#fff);border-bottom:1px solid var(--line);min-height:62px;transition:background .15s}
+.lmain:hover{background:color-mix(in srgb,var(--green) 20%,#fff)}
+.lname{font-size:17px;font-weight:700;color:#2a4a38}
+.lgo{grid-column:1;font-size:13.5px;color:#7a4a05;font-weight:600}
+.larr{grid-row:1/3;grid-column:2;font-size:22px;color:var(--green);font-weight:700}
+.lreason{margin:8px 14px 4px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.lsub{display:flex;flex-wrap:wrap;gap:6px;padding:4px 14px 12px}
+.lsub a{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:#fafbf8;color:#2a4a38;text-decoration:underline;text-underline-offset:3px}
+.lo{padding:6px 14px 14px;display:grid;gap:10px}
+@media(min-width:760px){.lo{grid-template-columns:repeat(3,1fr);align-items:start}}
+/* 銀行配色（色盲友善 Okabe-Ito 為主） */
+.bleg{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 16px 0;font-size:13px}
+.bleg span{display:inline-flex;align-items:center;gap:5px}
+.bdot{width:11px;height:11px;border-radius:50%;background:var(--bc,#999);display:inline-block;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
+.cb .cn{display:flex;align-items:center;gap:6px}
+.cb .cf{background:var(--bc)!important;color:#fff!important;text-shadow:0 1px 1px rgba(0,0,0,.35)}
+.cb.stl .cf{background:repeating-linear-gradient(135deg,var(--bc) 0 7px,color-mix(in srgb,var(--bc) 45%,#fff) 7px 14px)!important}
+.cb.me .cn{font-weight:800}
+.cb.me .ct{outline:2px solid var(--bc);outline-offset:1px}
+.cmpt td:first-child{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -240,10 +294,10 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
 </div>
 <script>
 const COLORS={ctbc:'#4f8a6b',xinqing:'#5e9a9a',housing:'#c0958f',loan:'#b8a883',peer:'#7f8fb5',fsc:'#7a93a0',cbc:'#a58fa0',fraud:'#c0605a',bank:'#ae8b72',stock:'#7a9783',ai:'#8f9a75'};
-let STATS=null,SUM=null,REG=null,BANK=null,HOT=null,DATA=null,query='',cmpTab='mortgage',selTerm=null;
+let STATS=null,SUM=null,REG=null,BANK=null,HOT=null,AI=null,DATA=null,query='',cmpTab='mortgage',selTerm=null;
 const opened=new Set();
 const isM=()=>window.matchMedia('(max-width:759px)').matches;
-const SHOW=()=>isM()?3:5;
+const SHOW=()=>3;
 const TZ='Asia/Taipei';
 const fmt=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
 const fmtD=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,month:'2-digit',day:'2-digit'});
@@ -258,10 +312,21 @@ const when=it=>it.date_only?fmtD.format(new Date(it.time)):fmt.format(new Date(i
 const isNew=it=>!it.date_only&&(Date.now()-new Date(it.time))<86400000&&(Date.now()-new Date(it.time))>-3600000;
 function hl(t){const s=esc(t);if(!query)return s;
   const re=new RegExp('('+esc(query).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');return s.replace(re,'<mark>$1</mark>');}
+function heatChip(it){
+  const h=it.heat||0,o=it.outlets||1;
+  const f=h>=14?'🔥🔥🔥':h>=9?'🔥🔥':h>=5?'🔥':'';
+  if(!f&&o<2)return '';
+  return `<span class="heat" title="熱度：${o} 家媒體報導同一事件＋時效＋官方加權">${f}${o>=2?` ${o}家報導`:''}</span>`;
+}
 function card(it,extra){const r=it.date_only?'':rel(it.time);
   return `<a class="item${extra?' extra':''}" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">
     <div class="t">${hl(it.title)}</div>
-    <div class="meta">${isNew(it)?'<span class="new">新</span>':''}${it.kind==='重訊'?'<span class="tag hz">官方重訊</span>':it.official?'<span class="tag">官方公告</span>':''}<span class="src">${hl(it.source)}</span><span>${when(it)}</span>${r?`<span>· ${r}</span>`:''}</div></a>`;}
+    <div class="meta">${isNew(it)?'<span class="new">新</span>':''}${heatChip(it)}${it.kind==='重訊'?'<span class="tag hz">官方重訊</span>':it.official?'<span class="tag">官方公告</span>':''}<span class="src">${hl(it.source)}</span><span>${when(it)}</span>${r?`<span>· ${r}</span>`:''}</div></a>`;}
+function aiBox(c){
+  const b=AI&&AI.blocks&&AI.blocks[c.id];if(!b||!b.points||!b.points.length)return '';
+  const ai=b.mode==='ai';
+  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>AI 重點</b><em>${ai?'AI 彙整，請以原文為準':'依熱度摘錄標題（AI 暫不可用），請以原文為準'}</em></div><ul>${b.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`;
+}
 const match=it=>!query||(it.title+' '+it.source).toLowerCase().includes(query.toLowerCase());
 function chipsHtml(vis){
   const pre=!query?[SUM&&['summary','今日摘要'],REG&&['reg','法規更新'],STATS&&['stats','房貸信貸數據'],BANK&&['cmp','中信vs同業']].filter(Boolean).map(([id,n])=>`<button class="chip" data-id="${id}" style="--c:#4f8a6b"><i></i>${n}</button>`).join(''):'';
@@ -278,7 +343,7 @@ function render(){
     const open=query||opened.has(c.id), more=items.length-S;
     html+=`<section class="block${open?' open':''}" id="b-${c.id}" style="--c:${COLORS[c.id]||'#888'}">
       <div class="bh"><h2>${esc(c.name)}</h2><span>${items.length} 則</span></div>
-      <div class="list">${items.map((i,k)=>card(i,k>=S)).join('')}</div>
+      ${query?'':aiBox(c)}<div class="list">${items.map((i,k)=>card(i,k>=S)).join('')}</div>
       ${c.stale?'<div class="stale">※ 本類別今日抓取失敗，顯示上次資料</div>':''}
       ${more>0&&!query?`<button class="toggle" data-id="${c.id}" data-n="${more}">${open?'收合 ▲':`展開（還有 ${more} 則）▼`}</button>`:''}
     </section>`;
@@ -301,12 +366,13 @@ let lastM=isM();window.addEventListener('resize',()=>{if(isM()!==lastM){lastM=is
 function renderSummary(){
   const box=$('#summary');if(!SUM||!SUM.bullets||!SUM.bullets.length){box.hidden=true;return;}
   const col=Object.assign({stats:'#6d8b7b',reg:'#5b7f8f'},COLORS);
-  box.innerHTML=`<div class="sm-h"><h2>今日摘要</h2><small>摘要更新：${fmtFull.format(new Date(SUM.updated))}（台北）</small></div>
-  <ul class="sm-list">${SUM.bullets.map(b=>{
+  box.className='panel summary2';
+  box.innerHTML=`<div class="bh"><h2>今日摘要</h2><small>摘要更新：${fmtFull.format(new Date(SUM.updated))}（台北）</small></div>
+  <div class="tiles">${SUM.bullets.map(b=>{
     const t=b.date_only?fmtD.format(new Date(b.time)):fmt.format(new Date(b.time));
-    return `<li style="--c:${col[b.cat]||'#6d8b7b'}"><span class="sm-tag">${esc(b.tag)}</span><a class="sm-t" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${esc(b.text)}</a>
-    <div class="sm-m">${esc(b.source)} · ${t}${b.official?' · 官方':''}</div></li>`;}).join('')}</ul>
-  <div class="sm-foot">依固定規則自動挑選（不使用 AI 改寫），內容以原文為準。</div>`;
+    return `<a class="tile" style="--c:${col[b.cat]||'#6d8b7b'}" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer"><span class="tchip2">${esc(b.tag)}</span><span class="tt">${esc(b.text)}</span>
+    <span class="tm"><span>${esc(b.source)}</span><span>${t}</span>${b.official?'<span class="tag" style="--c:#4f8a6b">官方</span>':''}</span></a>`;}).join('')}</div>
+  <div class="tilefoot">依固定規則自動挑選（不使用 AI 改寫），內容以原文為準。</div>`;
   box.hidden=false;
 }
 /* ---------- 法規更新 ---------- */
@@ -314,11 +380,13 @@ function renderReg(){
   const box=$('#reg');if(!REG){box.hidden=true;return;}
   const sname={live:['ok','正常'],stale:['bad','失敗，沿用舊資料'],failed:['bad','失敗'],not_connected:['na','未接入']};
   const mark=Object.values(REG.sources).map(v=>{const[c,t]=sname[v.status]||['na',v.status];return `<span class="${c}">${esc(v.name)}：${t}</span>`}).join('　');
-  const S=isM()?3:6, open=opened.has('reg'), more=REG.items.length-S;
+  const TC={'預告':'#c0958f','修正':'#a8946a','新訂':'#4f8a6b','廢止':'#8a8f8c','函令':'#6f93a3','裁罰':'#8a3a35','公告':'#7e8aa8'};
+  const S=isM()?4:6, open=opened.has('reg'), more=REG.items.length-S;
   box.className='panel reg'+(open?' open':'');
   box.innerHTML=`<div class="bh"><h2>法規更新</h2><small>近 ${REG.window_days} 天（裁罰 90 天）・${full(REG.updated)} 檢查</small></div>`+
-   (REG.items.length?REG.items.map((i,k)=>`<a class="rrow${k>=S?' extra':''}" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><div class="rt">${esc(i.title)}</div>
-     <div class="rm"><span class="rty t-${esc(i.type)}">${esc(i.type)}</span>${i.new?'<span class="new">新</span><span class="rnew">近3天新增</span>':''}${i.hl?'<span class="rnew">與銀行／中信體系相關</span>':''}<span>${esc(i.date.replace(/-/g,'/'))}</span><span>${esc(i.issuer)}</span><span>${esc(i.source)}</span>${i.stale?'<span class="bad">沿用舊資料</span>':''}</div></a>`).join(''):'<div class="empty" style="margin:14px">近期沒有符合關鍵字的法規異動。</div>')+
+   (REG.items.length?`<div class="tiles">${REG.items.map((i,k)=>`<a class="tile${k>=S?' extra':''}" style="--c:${TC[i.type]||'#6f93a3'}" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">
+     <span class="tchip2">${esc(i.type)}${i.new?'<span class="new" style="background:#fff;color:#c0605a">新</span>':''}</span><span class="tt">${esc(i.title)}</span>
+     <span class="tm">${i.hl?'<span class="rnew">與銀行／中信體系相關</span>':''}<span>${esc(i.date.replace(/-/g,'/'))}</span><span>${esc(i.issuer)}</span>${i.stale?'<span class="bad">沿用舊資料</span>':''}</span></a>`).join('')}</div>`:'<div class="empty" style="margin:14px">近期沒有符合關鍵字的法規異動。</div>')+
    (more>0?`<button class="toggle" data-id="reg" data-n="${more}">${open?'收合 ▲':`展開（還有 ${more} 則）▼`}</button>`:'')+
    `<div class="rsrc"><b>來源狀態：</b>${mark}<br>依 房貸／信貸／授信／消金／信用管制／個資／洗錢防制／公平待客／銀行法 等關鍵字篩選；僅列標題與連結，內容以官方公告為準。</div>`;
   box.hidden=false;
@@ -369,6 +437,8 @@ function renderStats(){
   box.hidden=false;
 }
 /* ---------- 中信 vs 同業 ---------- */
+const BCOL={ctbc:'#009E73',cathay:'#0072B2',fubon:'#E69F00',esun:'#CC79A7',taishin:'#D55E00',mega:'#56B4E9',first:'#6A51A3',bot:'#6b6b6b',land:'#A68A00'};
+const bdot=k=>`<i class="bdot" style="--bc:${BCOL[k]||'#999'}"></i>`;
 function renderCmp(){
   const box=$('#cmp');if(!BANK||!BANK.rows){box.hidden=true;return;}
   const rows=BANK.rows.filter(r=>r.product===cmpTab);
@@ -377,10 +447,10 @@ function renderCmp(){
   const ref=BANK.reference&&BANK.reference[cmpTab];
   const maxv=Math.max(5,Math.ceil(Math.max(...ok.map(r=>r.rate),ref?ref.rate:0)+0.5));
   const pctw=v=>(v/maxv*100).toFixed(2);
-  const bar=r=>`<div class="cb${r.bank==='ctbc'?' me':''}${r.warn?' stl':''}"><span class="cn">${esc(r.name)}</span><span class="ct"><span class="cf" style="width:${pctw(r.rate)}%">${r.rate.toFixed(2)}%${r.warn?' ⚠':''}</span></span></div>`;
-  const mbar=r=>`<div class="cb mis"><span class="cn">${esc(r.name)}</span><span class="ct">資料暫缺（${esc(r.error||'')}）</span></div>`;
+  const bar=r=>`<div class="cb${r.bank==='ctbc'?' me':''}${r.warn?' stl':''}" style="--bc:${BCOL[r.bank]||'#999'}"><span class="cn">${bdot(r.bank)}${esc(r.name)}</span><span class="ct"><span class="cf" style="width:${pctw(r.rate)}%">${r.rate.toFixed(2)}%${r.warn?' ⚠':''}</span></span></div>`;
+  const mbar=r=>`<div class="cb mis" style="--bc:${BCOL[r.bank]||'#999'}"><span class="cn">${bdot(r.bank)}${esc(r.name)}</span><span class="ct">資料暫缺（${esc(r.error||'')}）</span></div>`;
   const label=cmpTab==='mortgage'?'房貸':'信貸';
-  const tr=r=>`<tr class="${r.bank==='ctbc'?'me':''}"><td><b>${esc(r.name)}</b></td>
+  const tr=r=>`<tr class="${r.bank==='ctbc'?'me':''}"><td>${bdot(r.bank)} <b>${esc(r.name)}</b></td>
     <td class="r">${r.rate!=null?r.rate.toFixed(2)+'% 起':'資料暫缺'}${r.promo?`<span class="w" style="color:var(--muted)">${esc(r.promo)}</span>`:''}${r.apr?`<span class="w" style="color:var(--muted)">年百分率 ${esc(r.apr)}</span>`:''}</td>
     <td>${esc(r.ltv||r.amount||'—')}</td><td>${esc(r.fee||'—')}</td>
     <td>${r.basis?esc(r.basis.replace(/-/g,'/')):'頁面未標示'}${r.warn?`<span class="w">⚠ ${esc(r.warn)}</span>`:''}${r.error?`<span class="w">${esc(r.error)}</span>`:''}</td>
@@ -389,8 +459,9 @@ function renderCmp(){
   box.innerHTML=`<div class="bh"><h2>中信 vs 同業：${label}公告利率</h2><small>${full(BANK.updated)} 擷取</small></div>
   <div class="ctabs"><button class="ctab${cmpTab==='mortgage'?' on':''}" data-p="mortgage">房貸</button><button class="ctab${cmpTab==='credit'?' on':''}" data-p="credit">信貸</button></div>
   <div class="cwarn"><b>公告／宣傳利率（起），非實際承做；各行條件（對象、成數、期間、費用、首期優惠）不同，不可直接比較。</b> 取自各行公開產品頁文字，不登入、不繞過驗證；抓不到的標「資料暫缺」。⚠＝頁面揭露的計算基準日已久，請至官網確認現行利率。</div>
+  <div class="bleg">${[...new Map(rows.map(r=>[r.bank,r.name])).entries()].map(([k,n])=>`<span>${bdot(k)}${esc(n)}</span>`).join('')}<span style="color:var(--muted)">色塊＝同一家銀行在圖與表中的顏色；斜紋＝基準日偏舊</span></div>
   <div class="cbars" id="cbars">${ok.map(bar).join('')}${miss.map(mbar).join('')}
-    ${ref?`<span class="refline" style="left:calc(5.6em + 8px + (100% - 5.6em - 8px) * ${refpos/100})"></span>`:''}</div>
+    ${ref?`<span class="refline" style="left:calc(6.4em + 8px + (100% - 6.4em - 8px) * ${refpos/100})"></span>`:''}</div>
   ${ref?`<div class="reflab">藍虛線＝${esc(ref.label)} ${ref.rate.toFixed(3)}%（${esc(ref.period)}，實際承做加權平均；${cmpTab==='credit'?'口徑為「消費性貸款」較信貸寬，僅供參考；':''}<a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">央行來源</a>）</div>`:''}
   <div class="tw"><table class="cmpt"><thead><tr><th>銀行</th><th>最低利率（起）</th><th>額度／成數</th><th>費用</th><th>資料日期</th><th>來源</th></tr></thead><tbody>${[...ok,...miss].map(tr).join('')}</tbody></table></div>
   <div class="sfoot">資料每日自動重新擷取，擷取失敗的銀行沿用上次資料並標示。臺灣銀行利率表需通過機器人驗證、土地銀行官網未公開最低利率，依規則不繞過、不自行推算。</div>`;
@@ -419,8 +490,9 @@ function renderHot(){
   else det=`<div class="cmeta" style="text-align:center">↑ 點任一個詞，這裡會列出今天相關的新聞與討論</div>`;
   const st=['google','ptt'].map(k=>{const b=HOT[k];if(!b)return '';const n={google:'Google 搜尋建議／新聞',ptt:'PTT home-sale・Loan'}[k];
     return `${n}：${b.status==='live'?'<span class="ok">正常</span>':b.status==='stale'?'<span class="bad">失敗，沿用舊資料</span>':'<span class="bad">暫缺</span>'}`}).join('　');
-  const lo=['threads','dcard','kaobei'].filter(k=>HOT[k]).map(k=>{const o=HOT[k],nm={threads:'Threads',dcard:'Dcard',kaobei:'靠北中信'}[k];
-    return `<details><summary>${nm} <span class="badge">僅連結，未擷取</span></summary><p>${esc(o.reason)}</p><div class="lbtns">${o.links.map(l=>lnk(l.url,esc(l.label),'lbtn')).join('')}</div></details>`}).join('');
+  const lo=['threads','dcard','kaobei'].filter(k=>HOT[k]).map(k=>{const o=HOT[k],nm={threads:'Threads',dcard:'Dcard',kaobei:'靠北中信'}[k];const [m,...rest]=o.links;
+    return `<div class="lcard"><a class="lmain" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer"><span class="lname">${nm}</span><span class="lgo">點此前往（需登入，無法自動抓取）</span><span class="larr">↗</span></a>
+    <p class="lreason">${esc(o.reason)}</p><div class="lsub">${[m,...rest].map(l=>lnk(l.url,esc(l.label))).join('')}</div></div>`}).join('');
   box.innerHTML=`<div class="bh"><h2>熱門話題</h2><small>${full(HOT.updated)} 更新</small></div>
   <div class="hnote">社群討論，非查證事實；僅供掌握輿情，請以官方公告與原文為準。詞庫僅含 房貸／信貸／銀行／房市／政策／詐騙。</div>
   ${cloud}${det}
@@ -436,7 +508,7 @@ $('#hot').addEventListener('click',e=>{
 fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   DATA=d;$('#upd').textContent='最後更新 '+full(d.updated)+'（台北時間 UTC+8）';render();
   const j=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
-  return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json')]).then(([a,b,c,d2,e])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();});
+  return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json'),j('data/ai.json')]).then(([a,b,c,d2,e,f])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;AI=f;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();});
 }).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
 </script>
 </body>

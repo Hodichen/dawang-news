@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  models: read      # GitHub Models 免費額度（AI 重點），使用內建 GITHUB_TOKEN，無新增 secret
 
 concurrency:
   group: daily-news
@@ -30,13 +31,15 @@ jobs:
         run: pip install xlrd
 
       - name: 抓取新聞與房貸信貸官方數據
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python fetch_news.py
 
       - name: 提交資料更新
         run: |
           git config user.name  "dawang-news-bot"
           git config user.email "dawang-news-bot@users.noreply.github.com"
-          git add data/news.json data/stats.json data/hot.json data/summary.json data/reg.json data/bank_compare.json data/stats_history.json
+          git add data/news.json data/stats.json data/hot.json data/summary.json data/reg.json data/bank_compare.json data/stats_history.json data/ai.json
           git diff --cached --quiet && { echo "no change"; exit 0; }
           git commit -m "Auto-update: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
           git pull --rebase

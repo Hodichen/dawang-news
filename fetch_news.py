@@ -152,6 +152,12 @@ def fetch_twse(codes):
     return out
 
 
+def heat_score(it, now):
+    age = (now - datetime.fromisoformat(it["time"])).total_seconds() / 3600
+    rec = 4 if age <= 3 else 3 if age <= 6 else 2 if age <= 12 else 1 if age <= 24 else 0
+    return 2 * min(it.get("outlets", 1), 6) + rec + (10 if it.get("kind") == "重訊" else 0) + (2 if it.get("official") else 0)
+
+
 def trial_select(pool, cat, cfg, hours, state):
     """在不改動全域狀態下試選；回傳 (items, new_bigrams, new_urls)。"""
     now = datetime.now(TZ)
@@ -196,8 +202,14 @@ def trial_select(pool, cat, cfg, hours, state):
         seen_url.add(it["url"])
         if len(items) >= per:
             break
+    # 熱度：同一事件被幾家媒體報導（以整個候選池計，不只被選上的）＋時效＋官方／重訊加權
+    cb = [(p["source"], bigrams(p["title"])) for p in cand]
+    for it in items:
+        b0 = bigrams(it["title"])
+        it["outlets"] = len({src for src, b in cb if b is b0 or (len(b & b0) >= 5 and len(b & b0) / max(1, min(len(b), len(b0))) >= 0.25)} | {it["source"]})
+        it["heat"] = heat_score(it, now)
     items.sort(key=lambda x: x["time"], reverse=True)
-    items.sort(key=lambda x: x.get("kind") != "重訊")  # 官方重訊置頂（穩定排序，其餘維持新→舊）
+    items.sort(key=lambda x: -x["heat"])
     return items, new_bg, seen_url
 
 
@@ -324,6 +336,7 @@ def main():
     except Exception as e:  # noqa
         print(f"[warn] reg failed: {e!r}", file=sys.stderr)
     # 熱門話題（詞雲；失敗不影響其他）
+    hot = None
     try:
         from fetch_hot import build_hot
         hp = ROOT / "data" / "hot.json"
@@ -333,6 +346,20 @@ def main():
         print("  [熱門] cloud:", len(hot.get("cloud", [])), "terms; status", {k: hot[k]["status"] for k in ("google", "ptt") if k in hot})
     except Exception as e:  # noqa
         print(f"[warn] hot failed: {e!r}", file=sys.stderr)
+    # 熱度加權：標題命中今日詞雲前 20 大詞（PTT／搜尋建議／新聞共同熱詞）者 +1~2，並依熱度重排後寫回
+    try:
+        from fetch_hot import find_terms
+        top = {c["term"] for c in (hot.get("cloud") or [])[:20]} if hot else set()
+        for c in cats:
+            for it in c["items"]:
+                it["mention"] = min(2, len(find_terms(it["title"]) & top)) if top else 0
+                it["heat"] = it.get("heat", 0) + it["mention"]
+            c["items"].sort(key=lambda x: x["time"], reverse=True)
+            c["items"].sort(key=lambda x: -x.get("heat", 0))
+        prev_path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("  [熱度] 各分類 Top3：", {c["id"]: [(i.get("heat"), i.get("outlets")) for i in c["items"][:3]] for c in cats})
+    except Exception as e:  # noqa
+        print(f"[warn] heat rank failed: {e!r}", file=sys.stderr)
     # 今日摘要（固定規則，無 LLM）
     try:
         from fetch_summary import build_summary
@@ -346,6 +373,16 @@ def main():
             print(f"  [摘要:{b['tag']}] {b['text']} — {b['source']}")
     except Exception as e:  # noqa
         print(f"[warn] summary failed: {e!r}", file=sys.stderr)
+    # 各區塊「AI 重點」（GitHub Models 免費額度；失敗退回規則式摘要）
+    try:
+        from fetch_ai import build_ai
+        ap = ROOT / "data" / "ai.json"
+        olda = json.loads(ap.read_text(encoding="utf-8")) if ap.exists() else None
+        ai = build_ai(out, olda)
+        ap.write_text(json.dumps(ai, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("  [AI重點]", ai["status"], ai.get("model"), {k: v["mode"] for k, v in ai["blocks"].items()})
+    except Exception as e:  # noqa
+        print(f"[warn] ai failed: {e!r}", file=sys.stderr)
     if all(len(c["items"]) == 0 for c in cats):
         sys.exit(1)
 
