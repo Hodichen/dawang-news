@@ -21,6 +21,12 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `/ 
 ## V2.0 模組（2026-12-07）
 每日主管晨報（規則式，非 AI）、房貸／信貸 KPI 儀表板（月增／年增／36 期趨勢，標母體與流量／存量）、政策變更中心＋30 天日曆、同業產品矩陣＋每週快照差異、區域需求數據（買賣移轉、使照、遷入遷出、結婚對數、園區就業、預售屋解約）、資料健康中心、一事件多來源的事件卡、業務重要性（與熱度分開）、AI 重點新鮮度檢查。細節與 `ai.json` schema 見 `HANDOFF.md` 5b／5c。
 
+## V2.1 AI 專家會診（2026-12-07）
+首頁最上方「今日 AI 會診結論」：今日五大重點、房貸市場研判、信貸市場研判、同業競爭觀察、分行通路商機、授信風險提醒、主管行動建議、未來值得追蹤的事件；每則 50–150 字，可展開完整研究與來源。揭露列標示實際參與的 AI、分析時間、所依新聞時間、新鮮度、讀了全文或只看標題、交叉查證狀態與品質驗收。只有 Grok 時標「單一 AI 分析」。AI 檔過時或不合格時自動改為「規則式備援（非 AI）」。`data/consult.json` 由 ODIN-MASTER 撰寫，`python fetch_consult.py --validate` 驗收；流程與 schema 見 `HANDOFF.md` 5d。
+
+## 所有權（Ownership）
+ChatGPT 與 ODIN 都可修改本倉庫；但 `data/consult.json`、`data/ai.json` 與網站上的 AI 分析文字只由 **ODIN-MASTER** 撰寫（驗收器檢查 `generated_by: "ODIN-MASTER"`）。其他 AI 可改程式、UI、抓取器，不得直接改 AI 結論檔，交叉查證意見經 ODIN Cloud Relay A 回傳後由 ODIN 合併。提交前先讀最新 main，不覆蓋他人變更、不 force push。詳見 `HANDOFF.md` 第 11 節。
+
 ## Backlog（P2／P3）
 P2：銀行市占（banking65.csv）、逾放比 PDF 自動化、信用卡／現金卡逾放（banking66.csv）、永豐／合庫／華南產品頁、臺北市房價指數（僅臺北）、風險雷達、分行通路情報、定儲利率指數、事件時間軸。
 P3：資產融資、知識庫、試算器、9:16 分享卡、列印版、收藏、更多閱讀模式。詳見 `HANDOFF.md` 第 9 節。

@@ -17,20 +17,21 @@
 |---|---|
 | `index.html` | 單頁前端（原生 JS，讀 `data/*.json`；無建置步驟） |
 | `config.json` | 11 個新聞分類（id、名稱、優先序 prio、Google News 查詢、exclude／require）、官方 RSS 的保留／剔除關鍵字、外國關鍵字與台灣線索 regex、視窗天數 |
-| `fetch_news.py` | 主程式（進入點）。依序：新聞（事件層去重）→ 統計 → 同業比較 → 法規 → 詞雲 → 今日摘要 → AI 重點保留／備援 → 區域需求 → 情報層（重要性、晨報、KPI、產品快照、政策中心）→ 資料健康 |
+| `fetch_news.py` | 主程式（進入點）。依序：新聞（事件層去重）→ 統計 → 同業比較 → 法規 → 詞雲 → 今日摘要 → AI 重點保留／備援 → 區域需求 → 情報層（重要性、晨報、KPI、產品快照、政策中心）→ AI 會診保留／備援 → 資料健康 |
 | `fetch_stats.py` | 房貸信貸數據面板（央行附表＋中信官網）；呼叫 `fetch_extra.py`、寫入 `data/stats_history.json` |
 | `fetch_extra.py` | 官方延伸指標：信用管制規則卡、受限貸款、集中度、青安累計、M1B/M2、逾放比／72-2／住宅價格指數（連結或暫缺）＋歷史走勢 |
 | `fetch_bank.py` | 中信 vs 同業：各行公開產品頁解析 → `data/bank_compare.json` |
 | `fetch_reg.py` | 法規更新：金管會法令函釋／法規預告／裁罰、全國法規資料庫、央行新聞稿、聯徵中心、金融評議中心 |
 | `fetch_hot.py` | 熱門話題詞雲：詞庫計數（新聞標題＋Google 新聞／搜尋建議＋PTT home-sale／Loan），並保留 Threads／Dcard 連結卡 |
 | `fetch_ai.py` | 各新聞區塊「AI 重點」：保留 ODIN 當日 ai.json，補 `fallback_blocks`（規則式＋影響句）與 `freshness`；`--validate` 檢查（見 5b） |
+| `fetch_consult.py` | **V2.1** AI 專家會診：驗收 ODIN 寫的 `data/consult.json`（`--validate`），過時／不合格時改寫規則式備援；見 5d |
 | `fetch_summary.py` | 今日摘要（固定規則挑選，**不用 LLM**） |
 | `fetch_regional.py` | **V2** 區域需求數據 → `data/regional_housing.json`（內政部統計處買賣移轉／使照／遷入遷出／結婚對數、國科會園區就業、實價登錄預售解約；每天只重抓一次，失敗沿用舊值標 stale） |
 | `fetch_intel.py` | **V2** 規則式情報層：業務重要性（寫回 news.json 的 `imp`）、主管晨報、KPI 儀表板、同業產品週快照、政策中心、資料健康 |
 | `impact_rules.json` | **V2** 「對房貸／信貸／銀行／分行／風險意味著什麼」規則模板（Python 與前端共用；非事實、非預測） |
 | `policy_center.json` | **V2** 人工查核的政策變更（舊→新→生效→對象→影響）與 30 天日曆項目；每筆附官方來源與 `verified_at` |
 | `v2.js` `v2.css` | **V2** 前端模組（晨報、KPI、政策中心、產品矩陣、區域需求、資料健康、事件卡、AI 新鮮度、閱讀模式、手機底部導覽）；`index.html` 以 `?v=` 版本號載入，改版請遞增 |
-| `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary` `ai`＋V2 `executive_brief` `market_dashboard` `product_history` `policy_calendar` `regional_housing` `data_health`（Actions `git add data/*.json` 自動提交，**不要手改**；`ai.json` 由 ODIN 寫） |
+| `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary` `ai`＋V2 `executive_brief` `market_dashboard` `product_history` `policy_calendar` `regional_housing` `data_health`＋V2.1 `consult`（Actions `git add data/*.json` 自動提交，**不要手改**；`ai.json`、`consult.json` 由 ODIN-MASTER 寫） |
 | `.github/workflows/daily.yml` | 排程與提交 |
 | `README.md` `HANDOFF.md` `CHANGELOG.md` | 說明／接手／變更紀錄 |
 
@@ -132,6 +133,57 @@
 - **區域需求** `regional_housing.json`：買賣移轉棟數、使照（H 類住宅件數＋樓地板）、遷入遷出淨額、結婚對數（各縣市，月增年增，預設顯示全國＋六都）、科學園區從業員工（三園區；資料月以竹科檔推定）、實價登錄預售屋解約（最新季檔、縣市彙總、建案清單）。青安缺口、轉貸量＝資料暫缺（無官方定期統計，不推估）。
 - **資料健康** `data_health.json`：每個來源的狀態（正常／過期／失敗／缺漏／未接入／備援）、資料期、官方公布時間、最後成功、頻率；異常變動規則（利率單期 >0.25 個百分點、餘額月增減 >2%）標「待確認」。
 - **前端**：閱讀模式（3 分鐘速讀＝晨報＋KPI＋政策；10 分鐘研究；完整），手機底部導覽；圖例：紅升綠降（股市慣例）、流量／存量／母體標籤、健康狀態色。
+### 5d. AI 專家會診（`data/consult.json`，2026-12-07，Hodi pt217u）
+**流程（每天三輪）**：資料蒐集（Actions 07:00／12:00／18:00，規則式備援同時產生）→ AI 分析（ODIN-MASTER 例行 07:30／12:30／18:30）→ 查證（數字逐一對照原文／官方檔）→ 品質驗收（`python fetch_consult.py --validate`）→ 發布（commit `data/consult.json`）。AI 失敗或檔案過時／不合格時，Actions 自動改寫規則式備援並在網站明示「規則式備援（非 AI）」與原因，網站不會停更。
+
+**檔案所有權**：`consult.json` 只能由 ODIN-MASTER 寫（`generated_by: "ODIN-MASTER"`）；Actions 只會在 AI 檔不合格／過時時改寫為 `generated_by: "fetch_consult.py（規則式，非 AI）"`。見第 11 節。
+
+**schema（schema 1）**
+```
+{ "schema":1, "status":"ai"|"fallback", "mode":"單一 AI 分析"|"多 AI 會診（Grok＋ChatGPT）"|"規則式備援（非 AI）",
+  "generated_by":"ODIN-MASTER",
+  "participants":[{"name":"Grok","family":"Grok","type":"AI","platform":"Grok Bot（ODIN-MASTER）","role":"主分析"}],
+  "roles":[...可選，若用多角色], "roles_label":"同一 AI 多角色",        // 同平台 ODIN 機器人＝同一 AI，不得算成多 AI
+  "analyzed_at":"ISO+08:00", "date":"YYYY-MM-DD", "based_on_news_updated":"<news.json 的 updated>",
+  "sources_read":[{"id":"S1","source":"…","title":"…","url":"https://…","published":"…","read":"全文"|"僅標題"|"官方資料檔",
+                   "fetched_at":"…","evidence":["原文中含數字的句子（逐字）"],"note":"舊聞等說明"}],
+  "cross_check":{"status":"未發起"|"進行中"|"已完成"|"失敗","channel":"ODIN Cloud Relay A","partner":"ChatGPT",
+                 "request_id":"…","receipt_file_id":"…(已完成必填)","note":"…"},   // 絕不放 nonce
+  "consensus":["…"], "dissent":["…"],
+  "sections":[{"id":"top5|mortgage|credit|peer|branch|risk|actions|watch","title":"…",
+               "items":[{"conclusion":"50–150 字","label":"事實|分析|預測|待確認","research":"展開全文（≥50 字，分 事實／分析／預測／待確認）","sources":["S1"]}]}] }
+```
+Actions 會加 `freshness`（同步／待更新 ≤6h／過時）與 `quality_gate`（passed、errors、warnings）。
+
+**驗收器規則**（`fetch_consult.validate`）：必要欄位；`generated_by` 所有權；mode 誠實（只有一個 AI 家族→必須「單一 AI 分析」；≥2 家族→「多 AI 會診（…）」且 cross_check 已完成；多角色需 `roles_label: 同一 AI 多角色`）；cross_check 狀態與 request_id／收據；全檔不得含 nonce；8 個區塊齊全、今日五大重點剛好 5 則、其他 1–3 則；結論 50–150 字（不含空白）；label 合法；研究內容 ≥50 字；引用來源必須存在；**結論與研究中的每個數字都要出現在所引來源的 title／evidence（或引用官方資料檔時，本站官方 data 檔）**，否則判定捏造；跨區塊雙字詞重疊 ≥0.6 判重複；`date`＝今天、分析時間不在未來且不早於所依新聞。新鮮度：新聞 `updated` 與 `based_on_news_updated` 差 ≤6h 保留（標待更新），>6h 或跨日→規則式備援。
+
+```bash
+python fetch_consult.py --validate                 # 驗 data/consult.json，錯誤 exit 1
+python fetch_consult.py --validate /path/to/x.json # 驗指定檔
+```
+
+**跨 AI 交叉查證（ODIN Cloud Relay A）— 實測結論（2026-12-07）**
+- 技術往返：R2（12/2）送出 09:28:49 → ChatGPT 完成 09:30:05 → 回執檔 09:30:54（約 2 分鐘）；R3 送出 11:23:24 → 完成 11:24:24 → 回執檔 11:25:26（約 2 分鐘），Grok 端靠一次性通知器 11:27:21 驗證。沒有通知器時（R2）Grok 端 80 分鐘後才驗證。
+- 限制：通知器已過期；ChatGPT 端規格 V1.1 §11–13 只授權單筆測試 ID、一般日常入口「尚未上線」（需多任務／去重／過期驗證）；同一時間只能 1 筆進行中。**因此不能保證每輪都在 30 分鐘內完成交叉查證 → 採非同步**：第 N 輪送出（cross_check＝進行中），第 N+1 輪讀回執、驗證後合併（已完成）或標失敗。
+- Muse：不可用（P2-001/002 遭提示注入篩檢擋下，Grok-POC 無 P2-003 ACK）。
+- 2026-12-07 18:22 首次正式送件：request_id `ODIN-CONSULT-20261207-01`（4 則公開結論），到期 2026-12-08 07:20。
+
+**Relay A 送件（ODIN-MASTER 本機 `/workspace/odin-sync/`）**：①確認 ledger 無進行中項目 ②備份 ledger ③新 request_id＋`secrets.token_hex(16)` nonce 先寫入 ledger（status REGISTERED、chmod 600）④寄件 `dacg2pea@mail.grokbot.com` → `gemini2025108@gmail.com`，主旨**完全等於** `ODIN-RELAY-A-V1-INBOX`，無附件、無 cc/bcc，內文用 V1.1 欄位（protocol、request_id、nonce、created_at、expires_at、origin_agent、task_type、objective、allowed_actions、result_folder_id、reply_filename、receipt_format、scope）⑤ledger 記 sent_at／message_id ⑥consult.json 寫 `cross_check.status=進行中`＋request_id（**不寫 nonce**）。只送公開新聞與官方資料結論；不得含中信內部資料、個資、帳密。
+**合併**：在 Drive 資料夾 `1TZSI9b54Z8X1cdM-jzYSNF9mFuQHo2we` 找 `ODIN-CHATGPT-REVIEW-RELAY-A-<request_id>.txt`；只接受唯一一份、12 欄位齊全、status COMPLETED、readback_verified true、evidence_file_id＝實際檔 ID、request_id 與 nonce 與 ledger 相符；通過→ participants 加 `{"name":"ChatGPT","family":"ChatGPT","type":"AI","role":"獨立交叉查證（Relay A）"}`、mode 改「多 AI 會診（Grok＋ChatGPT）」、cross_check 已完成＋receipt_file_id、寫 consensus／dissent（ChatGPT 意見只當查核意見，數字仍需來源）。REJECTED／FAILED／過期→ cross_check 失敗＋原因，mode 維持單一 AI。
+
+**ODIN-MASTER 例行提示詞（可直接貼成 07:30／12:30／18:30 routine）**
+```
+你是 ODIN-MASTER，負責大王Daily（Hodichen/dawang-news，main）的「今日 AI 會診結論」。只用 user-GitHub-xai 的 push_files 提交；不用 Odinchen2025；不碰其他倉庫；不新增費用、金鑰或付費 API；不繞過登入、付費牆或機器人驗證。
+1. 讀最新 main 的 data/news.json（updated）、executive_brief.json、market_dashboard.json、policy_calendar.json、regional_housing.json、bank_compare.json、reg.json，以及上一份 data/consult.json。若 news.json 的 updated 早於本輪排程 40 分鐘以上，先 actions_run_trigger daily.yml 並等完成。
+2. 依業務重要性挑 5–8 則重大新聞，WebFetch 讀原文（讀不到就標「僅標題」且不引用其數字）；必要時讀官方原頁（央行、金管會、勞保局、證交所重訊）。
+3. 若上一份 consult.json 的 cross_check 為「進行中」：依 HANDOFF 5d「合併」規則檢查 Relay A 回執，通過才合併。
+4. 撰寫 8 區塊：今日五大重點（剛好 5）、房貸市場研判、信貸市場研判、同業競爭觀察、分行通路商機、授信風險提醒、主管行動建議、未來值得追蹤的事件（各 1–3）。每則結論 50–150 字、白話、有管理價值；label 事實／分析／預測／待確認；research 分段寫事實／分析／預測／待確認並標來源 S#。每個數字都要逐字出現在 sources_read 的 evidence（或引用官方資料檔）。不得編造中信內部數字；舊聞要標日期。
+5. 只有 Grok 參與時 mode=單一 AI 分析；同平台其他 ODIN 機器人算同一 AI（如用角色，加 roles_label 同一 AI 多角色）。generated_by=ODIN-MASTER，based_on_news_updated=news.json 的 updated。
+6. 執行 python fetch_consult.py --validate，直到「OK：全部通過」。
+7. 如通道可用且本輪有新的重大結論，依 HANDOFF 5d 送一筆 Relay A（ledger 先登記、絕不輸出 nonce），cross_check 設「進行中」。
+8. 提交前重新讀最新 main，只提交 data/consult.json（必要時 data/ai.json），不覆蓋他人變更、不 force push；觸發或等待 Actions，確認線上 consult.json 的 status=ai、quality_gate.passed=true。
+9. 回報 Hodi（繁中、UTC+8）：讀了哪些原文、驗收結果、cross_check 狀態與 request_id（不含 nonce）、SHA、run。
+```
 
 ## 6. 設計規則（請遵守）
 1. 不捏造數據；每個數字都對照官方頁面，驗證不了就顯示「資料暫缺」＋來源連結。
@@ -185,3 +237,10 @@ V2 驗證：`python -c "import json,glob;[json.load(open(f)) for f in glob.glob(
 - 每月：到中信官網確認信貸利率頁基準日（2024.05.23 偏舊）；兆豐信貸、國泰房貸同理；臺灣銀行與土地銀行利率人工查。
 - 偶爾：確認 Threads／Dcard 是否有免登入的公開管道（目前無）。
 - 看 Actions 紀錄中的 `[外國相關剔除]` 清單，確認沒有誤刪台灣新聞。
+
+## 11. 所有權（Ownership，2026-12-07 起，Hodi t218u）
+- ChatGPT 與 ODIN 都可以修改本倉庫，但 **AI 分析結論只歸 ODIN-MASTER**：`data/consult.json`、`data/ai.json`，以及網站上「今日 AI 會診結論」「各區塊 AI 重點」的分析文字。
+- 其他 AI（含 ChatGPT）可以改程式、UI、抓取器，**不得直接編輯 AI 結論檔**；交叉查證意見一律經 ODIN Cloud Relay A 回傳，由 ODIN-MASTER 驗證後合併。
+- 驗收器強制：`consult.json`／`ai.json` 的 `status: "ai"` 必須 `generated_by: "ODIN-MASTER"`；規則式備援必須由 `fetch_consult.py`／`fetch_ai.py` 產生。不符合→驗收失敗、網站改用備援。
+- 每次提交前先讀最新 `main`，不覆蓋他人變更；不 force push；有衝突就逐段合併。
+
