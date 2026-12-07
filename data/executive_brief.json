@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T17:32:00+08:00",
+ "updated": "2026-12-07T18:17:27+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-07T17:30:26+08:00",
+ "news_updated": "2026-12-07T18:15:44+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -66,55 +66,115 @@
    "rank": 2,
    "cat": "loan",
    "cat_name": "貸款",
-   "title": "股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
+   "title": "2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "udn房地產標題：股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12bllHTXcta3I2MGJOSGpCRWtWdnZIcjNSeDRFMm9iUjZCODcxSEZvX1lTYldtd3M1YmI0aXg1WnpSQ01DNjYwZUhOMHR6Y3B6ODhINE5EeWdHUzR4dFJrWEVNVEJsbkhVaU1EUzVIdkFvclNUM2lGV0pXREdRTlnSAWJBVV95cUxQMURCanJ4ZjBkdDVuYkNpVVAyNVV4d3BOTDBnN2ZwVTV5aVd5Q3NYSmlnOTNZN25MbE9xVWVWekU1WkYyVVVRbnFsUUxMMUl5TkVLVnFtVmRJMjIzX0N5U3NxQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "遠見雜誌標題：2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tUnNWSlpKdXpFd0Y0T3ViLTczSVlibHM5QWQyVnFiZkFFdW8tNm5CZGlDUEl2c1hka1UtQTNQX1dXZVppTkhSMDVUZ3FPZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "Taiwan News標題：勞保紓困貸款12月18日開辦 每人最高可貸10萬元、年利率2.335%",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeUhmN0NSNURFUjRHLTBNMmNydkVQU2QyMFRReDY4eXZZcDBiTmxYUzZSRGt1UVI1eEdiaEF4WHZoc2xqSWlTcEk1UGxYOEFqMUNqME9pZkk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "數位時代標題：勞保紓困貸款12/18開辦！申請資格一次看，借滿10萬元、每月要還多少？",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dm5tbGxIUEVMN19hU3NfUnY3MldCZTh0RnphOGMyWWNYMGUwVDRrRGk0aFVDbENhUmlIN1Z3d0d0Ty1fOXllQ1BnMjNJUG42R0stN3VTVlVvTGlOb2FOQjBTRlBxTzdtTzV0UkxWV2tyREppMHdaN1doSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [],
+   "key_numbers": [
+    "12/18",
+    "10萬元",
+    "2.335%"
+   ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "不動產放款集中度受監理關注，額度配置需保守",
-    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
-    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
-    "branch": "可針對首購與自住換屋客群說明現行成數規定",
-    "risk": "以信貸補自備款會推升整體負債比"
+    "bank": "承辦銀行作業量增加，其他銀行影響有限",
+    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
+    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
+    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
+    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "credit_control",
+   "rule": "relief_loan",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
+    "尚未見官方公告或重訊佐證"
    ],
-   "track": "央行選擇性信用管制公告、銀行法72-2比率",
+   "track": "勞保局公告受理期間與撥款進度",
    "sources": [
     {
-     "source": "udn房地產",
-     "title": "股市卡房市又限貸 今年不動產代表字「凍」 民眾最關注市場新聞是這事",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12bllHTXcta3I2MGJOSGpCRWtWdnZIcjNSeDRFMm9iUjZCODcxSEZvX1lTYldtd3M1YmI0aXg1WnpSQ01DNjYwZUhOMHR6Y3B6ODhINE5EeWdHUzR4dFJrWEVNVEJsbkhVaU1EUzVIdkFvclNUM2lGV0pXREdRTlnSAWJBVV95cUxQMURCanJ4ZjBkdDVuYkNpVVAyNVV4d3BOTDBnN2ZwVTV5aVd5Q3NYSmlnOTNZN25MbE9xVWVWekU1WkYyVVVRbnFsUUxMMUl5TkVLVnFtVmRJMjIzX0N5U3NxQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:39:49+08:00",
+     "source": "遠見雜誌",
+     "title": "2027勞工紓困貸款12/18開辦！「每人最高10萬元」 申請資格、利率、入帳時間方式一文看",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tUnNWSlpKdXpFd0Y0T3ViLTczSVlibHM5QWQyVnFiZkFFdW8tNm5CZGlDUEl2c1hka1UtQTNQX1dXZVppTkhSMDVUZ3FPZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T15:59:00+08:00",
+     "official": false
+    },
+    {
+     "source": "Taiwan News",
+     "title": "勞保紓困貸款12月18日開辦 每人最高可貸10萬元、年利率2.335%",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CeUhmN0NSNURFUjRHLTBNMmNydkVQU2QyMFRReDY4eXZZcDBiTmxYUzZSRGt1UVI1eEdiaEF4WHZoc2xqSWlTcEk1UGxYOEFqMUNqME9pZkk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T15:22:32+08:00",
+     "official": false
+    },
+    {
+     "source": "數位時代",
+     "title": "勞保紓困貸款12/18開辦！申請資格一次看，借滿10萬元、每月要還多少？",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dm5tbGxIUEVMN19hU3NfUnY3MldCZTh0RnphOGMyWWNYMGUwVDRrRGk0aFVDbENhUmlIN1Z3d0d0Ty1fOXllQ1BnMjNJUG42R0stN3VTVlVvTGlOb2FOQjBTRlBxTzdtTzV0UkxWV2tyREppMHdaN1doSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T14:45:00+08:00",
+     "official": false
+    },
+    {
+     "source": "UDN",
+     "title": "勞工紓困貸款12月18日起開辦 每人最高可貸10萬元",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaVG1jU3RvZEpXOVNwNnU2WlFzOFlfMkJ2Q1lweFJzM0NyakxPWUk3TzVZVG0zR1FDakpjSGdtYmNZTkRtOV95RzFQNlg4WFRa?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T13:29:37+08:00",
+     "official": false
+    },
+    {
+     "source": "LINE TODAY",
+     "title": "年關缺錢快看！勞保紓困貸款這天開辦 最高可借10萬",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lWERBTjhUM3VsMDBFU1EwZEhVUGFVS2QtSGNGWEt6c0NVVG9veDVnSGcyR1pMaTR2WFFUcGhzRm1aS2xIZEhwMVRBVnU4OGdMNHVZMmpB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:52:22+08:00",
+     "official": false
+    },
+    {
+     "source": "東森電視",
+     "title": "救命錢來了！最高可貸10萬元 前半年免還本金",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PUlh3T0x0UlQ5cHpSSVZfZVpudjhveDZpQVVNcW1Pd1RMR2ZHVU0tRmN0d0pOdjBTMjh6TGNVUk5oNURuWjBieXlEWTQtaFNLN1FoMg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:41:00+08:00",
+     "official": false
+    },
+    {
+     "source": "TEEPR 亮新聞",
+     "title": "「勞保紓困貸款」12/18開辦！最高借10萬、年資滿15年，申請資格與還款一次看",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbFVLX0lGWTFVWnc2c09jelplWm91QlZURi0xSFFGLV84SkxpY2xReWZoYjFsYmlyUU9YMmlsOVdyX0E2ZXh2WVNaVm5rN2ZaZXl0c2hlb09NNV9FOUJybXgtcjUwUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:28:39+08:00",
+     "official": false
+    },
+    {
+     "source": "LIFE 生活網",
+     "title": "勞工救命錢！10萬元勞保紓困貸款12/18開辦 申請流程曝",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORVV0WUdXVjNTdTlFUXh1TTFHTXVMb3dIUGdjSjl3OXp0RjhJZXg4NGJtQmo4MXplLVBMem5hTTVvamhILTJLRmJSdnI0Tk9rdHNFWnpyanFnRDE1UWc2bGdyR2VwV2dmYWNmOElBM3p0d1JINjZFTkppa0oxT3VmVnZLV1RNUm9VWDJlLTc1Z21Mb1BRclFzaHRrZGdRTm5WbFdjWDB4bnROX2lCTklHdnpfTURMd3RyU2pPR2R0RFpFNVQtUl8td0lFd0hqWXZxR3hIVHc1bERTSDdqeXZyX2w3LVp1VUxMQjhodm5Ca1hVdWdwcnQwTjJoNmlaOVpqU0I5TjJsVnhtZU5IZGdIckp3OUt5dEdWU2w5OHFxdHR0X3pIek9ZRDZicUZ0UUI5cTBHSWRyUlVWSU9ONEtlQjhR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T12:10:54+08:00",
      "official": false
     }
    ],
-   "n_sources": 1,
-   "event_time": "2026-12-07T14:39:49+08:00",
-   "latest_time": "2026-12-07T14:39:49+08:00",
+   "n_sources": 11,
+   "event_time": "2026-12-07T11:26:00+08:00",
+   "latest_time": "2026-12-07T15:59:00+08:00",
    "importance": 60,
    "imp_parts": {
     "credit": 30,
     "regulation": 0,
-    "market": 12,
-    "risk": 8,
+    "market": 20,
+    "risk": 0,
     "timely": 10
    },
-   "heat": 7
+   "heat": 17
   },
   {
    "rank": 3,
@@ -172,6 +232,177 @@
   },
   {
    "rank": 4,
+   "cat": "xinqing",
+   "cat_name": "新青安與政策房貸",
+   "title": "青安3.0將上路！房貸補貼3＋3年 1圖看懂新舊制7年利率變化",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "三立新聞標題：青安3.0將上路！房貸補貼3＋3年 1圖看懂新舊制7年利率變化",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfSnBCaHo4SzV0dmNBMm52d1lJZ1hnZXpWNUwycGs2UGIzTUJKc3lici1vUm1PRVlydjZYQkhPcXJacnZpWVFMcNIBTEFVX3lxTFBaSXlZN1RhWDVxTXJqRW1uYjR1NXlieUdRbnFKUEhlWXNBWDItMU95cGlRWkVvLUVVNFdMejI0Y1lpdUFzUEVDQ3ZjTjE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "3年",
+    "7年"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
+    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
+    "credit": "",
+    "branch": "首購族為主要客群，可準備資格與試算說明",
+    "risk": "寬限期屆滿後月付金上升"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "qingan",
+   "forecast": [
+    "青安3.0將上路！房貸補貼3＋3年 1圖看懂新舊制7年利率變化"
+   ],
+   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "財政部青安撥貸統計、相關條件調整",
+   "sources": [
+    {
+     "source": "三立新聞",
+     "title": "青安3.0將上路！房貸補貼3＋3年 1圖看懂新舊制7年利率變化",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfSnBCaHo4SzV0dmNBMm52d1lJZ1hnZXpWNUwycGs2UGIzTUJKc3lici1vUm1PRVlydjZYQkhPcXJacnZpWVFMcNIBTEFVX3lxTFBaSXlZN1RhWDVxTXJqRW1uYjR1NXlieUdRbnFKUEhlWXNBWDItMU95cGlRWkVvLUVVNFdMejI0Y1lpdUFzUEVDQ3ZjTjE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-06T15:43:47+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-06T15:43:47+08:00",
+   "latest_time": "2026-12-06T15:43:47+08:00",
+   "importance": 53,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 3
+   },
+   "heat": 4
+  },
+  {
+   "rank": 5,
+   "cat": "fraud",
+   "cat_name": "詐騙、洗錢與盜轉",
+   "title": "資安拉警報！金管會：明年Q1底OTP退場",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "鏡週刊Mirror Media標題：資安拉警報！金管會：明年Q1底OTP退場",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LaGlDMGxJNjZIX1YzdnlDVVN5eV9DaVltbHhsVXNqc3BEbGpVdkFBT0NXbHFYNDhkTzF4RC1vc0lYLU9jVW5JeGhMbUhlSWxKUU1fSEhTQTlLMzR1?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "Techritual標題：網銀盜轉事件持續升溫，金管會考慮以生物識別技術取代簡訊 OTP 驗證",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2Wk1EZG5ZeXdUUUNtZDN4TkY0cnFWQ09TNFBzeVlScUZWb1A4QVVIeGVteU05X0RDYjF2LU9fVzV5QTZsZXF1QWp5Q0c4TU5VS3JVc3Fnbjc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "鏡新聞標題：網銀盜轉延燒2／木馬程式攔截OTP盜轉 金管會研議改採生物辨識",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsR0xlV3k3MUFIMWRvaUo5c1lKZ0lEV25yZWt6WGNSUlJUa2dNcGVmd25IMmxIWkhobjJkTDBKbEZkUUwzejZQbTlpdGV3TkE4bko5Wm1aT0RhYUM0bGpCVEx6c09SRVXSAWdBVV95cUxQbEdMZVd5NzFBSDFkb2lKOXNZSmdJRFducmVrelhjUlJSVGtnTXBlZnduSDJsSFpIaG4yZEwwSmxGZFFMM3o2UG05aXRld05BOG5KOVptWk9EYWFDNGxqQlRMenNPUkVV?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "主管機關可能要求檢討身分驗證與資安控管",
+    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
+    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
+    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
+    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "security",
+   "forecast": [
+    "資安拉警報！金管會：明年Q1底OTP退場 刷臉、蓋指紋將成日常"
+   ],
+   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證"
+   ],
+   "track": "金管會後續要求、受影響客戶通知與查詢專線",
+   "sources": [
+    {
+     "source": "鏡週刊Mirror Media",
+     "title": "資安拉警報！金管會：明年Q1底OTP退場",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LaGlDMGxJNjZIX1YzdnlDVVN5eV9DaVltbHhsVXNqc3BEbGpVdkFBT0NXbHFYNDhkTzF4RC1vc0lYLU9jVW5JeGhMbUhlSWxKUU1fSEhTQTlLMzR1?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T17:37:00+08:00",
+     "official": false
+    },
+    {
+     "source": "Techritual",
+     "title": "網銀盜轉事件持續升溫，金管會考慮以生物識別技術取代簡訊 OTP 驗證",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2Wk1EZG5ZeXdUUUNtZDN4TkY0cnFWQ09TNFBzeVlScUZWb1A4QVVIeGVteU05X0RDYjF2LU9fVzV5QTZsZXF1QWp5Q0c4TU5VS3JVc3Fnbjc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-06T06:51:24+08:00",
+     "official": false
+    },
+    {
+     "source": "鏡新聞",
+     "title": "網銀盜轉延燒2／木馬程式攔截OTP盜轉 金管會研議改採生物辨識",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsR0xlV3k3MUFIMWRvaUo5c1lKZ0lEV25yZWt6WGNSUlJUa2dNcGVmd25IMmxIWkhobjJkTDBKbEZkUUwzejZQbTlpdGV3TkE4bko5Wm1aT0RhYUM0bGpCVEx6c09SRVXSAWdBVV95cUxQbEdMZVd5NzFBSDFkb2lKOXNZSmdJRFducmVrelhjUlJSVGtnTXBlZnduSDJsSFpIaG4yZEwwSmxGZFFMM3o2UG05aXRld05BOG5KOVptWk9EYWFDNGxqQlRMenNPUkVV?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-06T06:40:00+08:00",
+     "official": false
+    },
+    {
+     "source": "聚財網",
+     "title": "金管會：明年金檢重點資安 網銀非約轉OTP第1季底逐步退場",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KbXZRaDA3d1NmMllZUWphSFpUWmZLQ0FULTdXSjU5cHQxbUVJM0RRSzVyMXdWSExlMzN6eVMtWEo4T3ZNYXVZVzNWdXQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:10:53+08:00",
+     "official": false
+    },
+    {
+     "source": "財訊",
+     "title": "盜轉、個資外洩頻傳 金管會：資安列明年金檢重點",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bkpOY1phT2ZiX3REajNKeFM0QktpQjlRek91TE1RUXlnNFdDR2wtRXlxQkhmemhwV2hOWlkyT0FjcFRZTWNZSTdIS3Y0QzU0cDdZdUJiWU1pZnY2YkVneUVHc1MzT2pWZFlzMEhralZFV3JVSHZRU09uWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:07:04+08:00",
+     "official": false
+    },
+    {
+     "source": "經濟日報",
+     "title": "金管會：明年金檢重點資安 網銀非約轉OTP第1季底逐步退場",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQmxXNUhwQlBZT0dVbWFKM190Z1FuTEEtTzhBNmM5aTQxQ3ViemRPTWd6ZTd1cXQzWXY3S0pxbkIzbmJTUHhnaDREWFpfek8zeTJqWGpIdlJWNEdILU9udTlpRUZVSVV0MjVjQUlDZWpBQ3lXeHpFMW5GbGVwQk00dmoyOUtRdkxDc3IwdDdhaXjSAV9BVV95cUxPOEQ0bWpvWGE2bERzR19tRkI4LThGaDFWc0MxMktDQkg2eWNCdGtUMEZNQVFUS2JkRlY3dTFoamFheFJkNGNEYzcwTFQ2OTRnOEhpdXR0X3dxclJKZ2hscw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T18:01:43+08:00",
+     "official": false
+    },
+    {
+     "source": "UDN",
+     "title": "網銀轉帳方式要變了 金管會：明年首季簡訊OTP退場",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xUXRmLWpMa2k3NGpuemwxaFlJLTNaR09VRk5Jbkx5eUs3WjJWMC1rVGpoNVc1QUVMeVlKWTBHRmdqYkN4WmtJTGduRUVTYjhw0gFWQVVfeXFMTmR3bE5LT1FBVlJwYTVwQWJZbTNsMEJPanNTMXZBaDhMWi02RXFTOWp1aXl5TkExQnc4dnZFZVdrWC1ra0sxbDBJTTJpMTg3bTUyejZzQ1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T17:55:07+08:00",
+     "official": false
+    },
+    {
+     "source": "Yahoo新聞",
+     "title": "資安拉警報！金管會：明年Q1底OTP退場 刷臉、蓋指紋將成日常",
+     "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQaHlzcWJiN2ZnRGRkTGVHMmZaanpmNXY1MmYxckdEcWhWdVFlYWFES2ZDaTNib0hsWmdxdDhNUmlsbEZEZXJlNm8yNTJ3Tm4xY2xKVUY5cGY1THk4UFZuajhxZmo3RHhkOExHNmxGdktEVmd0THlydVlMb0dqRElHcjA1Q1FoZ0FGczdCam0tc0V4dXlvRDIwYlZfUjRncjFhbnBaVHRmRGRaMFNrb0x5OUVBZDVXeFNmTGhNa0xGTURnbTEzbkctQ2xuMGRPR1NVUDJCUVBmMExVWXlxb0RnQ1QyTnJMMW5TTHRURVFxTkhKdXN1T3lkWDJWOTV2WWttdU9xVUk2TVQzeWt3NTdoRXFpR3RBdi0zaDBBUzI4cVZzU19ZSEJjVEZGaTJuNnF3SjhZU09QT2tsT2loajFLdi1UV2JhX2dCZ19tWFhuYm1RN1lNS0p2Z0p0MVZOWFJuOU1jYnJmcw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T17:42:00+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 8,
+   "event_time": "2026-12-06T06:40:00+08:00",
+   "latest_time": "2026-12-07T18:10:53+08:00",
+   "importance": 50,
+   "imp_parts": {
+    "credit": 3,
+    "regulation": 20,
+    "market": 2,
+    "risk": 15,
+    "timely": 10
+   },
+   "heat": 12
+  },
+  {
+   "rank": 6,
    "cat": "fraud",
    "cat_name": "詐騙、洗錢與盜轉",
    "title": "睡一覺錢就被轉走！金管會莊琇媛示警 盜轉案撼動金融信任",
@@ -249,7 +480,7 @@
    "heat": 7
   },
   {
-   "rank": 5,
+   "rank": 7,
    "cat": "cbc",
    "cat_name": "央行",
    "title": "獨／楊金龍不全面鬆綁限貸令！房貸難、買氣冷 章定煊：房市再爛3、5年",
