@@ -1,25 +1,55 @@
-# 大王Daily LINE 推播（說明與模板範例）
+# 大王Daily LINE 推播
 
-本資料夾只放說明與 Flex 模板範例，**不含任何 Token、LINE userId／groupId 或接收名單**。
-推播程式（Apps Script）與接收名單保存在中繼帳號的 Apps Script「指令碼屬性」，不進 GitHub。
+本資料夾只放說明與範例，**不含任何 Token、LINE userId／groupId 或接收名單**。
 
-## 推播規則
+## 正式流程（2026-12-07 t222u 起）：純文字 Gmail
 
-- 只在台灣上班日推播，依行政院人事行政總處「中華民國政府行政機關辦公日曆表」（data.gov.tw 資料集 14718）；抓不到時暫以週一到週五判斷並通知管理員。
-- 每天兩次（台北時間）：早報在 07:30 後 AI 分析驗收完成才推（時窗至 10:30），午報在 12:30 後（時窗至 15:30）。18:00 那輪只更新網站，不推。
-- 內容 8 項：當日重要金融新聞、房貸、信貸、中國信託及同業競爭、央行及金管會政策、分行通路商機、個人金融授信風險、AI 綜合研判及主管行動建議；每項含標題、分析、管理結論。
-- 早報談今日經營方向；午報只列早報之後的新增事件與變化，沒變化的項目標「無新變化」。
-- 推播前核對：`data/consult.json`、`data/ai.json` 的 `based_on_news_updated` 必須等於 `data/news.json` 的 `updated`，且線上網站已是同一版本。
-- 標示實際參與的 AI；只有 Grok 時標「單一 AI 分析（Grok）」，交叉查證結果未驗證前不併入、不標多 AI。
-- 防重複：每則推播有 `push_id`（`DAWANG-YYYYMMDD-AM|PM`），同一 `push_id` 只推一次；LINE 端另帶 `X-Line-Retry-Key`。
-- 額度：每次推播前讀 LINE `/v2/bot/message/quota` 與 `/quota/consumption`，不足時停推並通知管理員，不升級付費方案。
-- 大王Daily 與 FPAI 的接收名單分開保存與管理。
+Hodi 已自建 LINE 群組與 Apps Script 接收端，群組實測成功。ODIN 端不需要 Token 或 Group ID，只要在網站部署成功後寄出一封純文字 Gmail。接收端會自行驗證寄件來源、日期、時段、上班日及剩餘額度。
 
-## 檔案
+### 寄信規格
+
+- 寄件人：`dacg2pea@mail.grokbot.com`
+- 收件人：`gemini2025108@gmail.com`
+- 主旨必須完全等於 `DAWANG-LINE TEXT YYYYMMDD AM` 或 `DAWANG-LINE TEXT YYYYMMDD PM`（日期為台灣時間，例如 `DAWANG-LINE TEXT 20261208 AM`）
+- 內文：繁體中文純文字，不超過 1600 字元（Python `len`），不附加任何附件
+- 必須含「完整網站：https://hodichen.github.io/dawang-news/」
+- 標示實際參與的 AI（例如「單一 AI 分析（Grok）」）；不得虛構多 AI 會診
+
+### 時段（僅台灣上班日，依人事行政總處辦公日曆）
+
+- 早報：07:30–12:29
+- 午報：12:30–17:59
+- 晚報只更新網站，不寄 LINE
+
+### 執行順序
+
+蒐集情報 → AI 分析與必要會診 → 品質查證 → GitHub 網站更新 → 確認部署成功 → 寄送 Gmail。
+
+### 內文 8 段（依序；午報以早報之後的新增與變化為主，有更新的段落排在前面）
+
+重要金融情報、房貸信貸市場、同業競爭、央行金管會政策、分行通路商機、授信風險、AI綜合研判、主管行動建議。每段須有簡短分析與管理結論。
+
+### 組稿指令（程式在本機 `/workspace/dawang-line/build_line_text.py`，不進本倉庫）
+
+```
+python3 build_line_text.py --edition AM --repo <dawang-news clone> --out state/AM.txt
+python3 build_line_text.py --check-deploy --repo <dawang-news clone>
+# 驗證通過且網站已部署後才寄信；寄出成功後：
+python3 build_line_text.py --mark-sent <message_id> --out state/AM.txt
+```
+
+- `--dry-run` 略過時段與上班日檢查，供測試用。
+- 驗證未通過時結束碼為 1，且不輸出內文檔。
+- 去重帳本預設為 `/workspace/dawang-line/sent-ledger.json`（含內文快照，供午報比對）。
+- 不影響原有 FPAI 投資推播，不新增付費服務。
+
+## 舊版 Flex 方案（已不採用）
+
+以下 Flex 模板僅保留作歷史範例，**不再作為正式推播格式**。
 
 | 檔案 | 說明 |
 | --- | --- |
 | `flex_am.example.json` | 早報 Flex Message 範例（以 2026-12-07 18:45 公開資料產生） |
-| `flex_pm.example.json` | 午報 Flex Message 範例（同一份資料，示範「無新變化」去重） |
+| `flex_pm.example.json` | 午報 Flex Message 範例（同一份資料，示範去重） |
 
 AI 分析僅供內部參考，非中國信託官方意見，不構成投資建議；本站無任何中信內部資料。
