@@ -2,10 +2,10 @@
 
 分工（零成本、不新增 AI 通道）：
   * GitHub Actions（07:00／12:00／18:00）只做資料蒐集＋規則式備援；本檔在 fetch_news.py 最後被呼叫：
-      - data/consult.json 是 ODIN-MASTER（Grok）例行任務（07:30／12:30／18:30）讀原文與官方資料後寫的 AI 分析；
+      - data/consult.json 是 CHATGPT-DAWANG（ChatGPT）例行任務（07:30／12:30／18:30）讀原文與官方資料後寫的 AI 分析；
       - 通過驗證且新鮮（依據的新聞版本落後 ≤ 6 小時、日期為今天）→ 保留，補上 freshness 與 quality_gate；
       - 缺檔、過時、或驗證未通過 → 改寫成「規則式備援（非 AI）」，並在 fallback_reason 說明原因。
-  * 跨 AI 交叉查證只走既有 ODIN Cloud Relay A（非同步），結果由下一次 ODIN 例行任務合併。
+  * 日常營運由 ChatGPT 單一 AI 執行，不啟動跨 AI 查證。
 
 用法：
   python fetch_consult.py --validate          # 驗證 data/consult.json（ODIN 提交前必跑；非 0 結束碼＝不可發布）
@@ -28,7 +28,7 @@ MIN_C, MAX_C = 50, 150
 MAX_LAG_H = 6
 OFFICIAL_FILES = ["stats.json", "market_dashboard.json", "policy_calendar.json", "regional_housing.json",
                   "bank_compare.json", "reg.json", "executive_brief.json"]
-# 同平台的 ODIN 機器人（ODIN-MASTER、FPAI-*、MGC-* …）都算同一個 AI（Grok）
+# 依實際 AI 家族辨識參與者；日常營運僅允許 ChatGPT。
 FAMILY = {"grok": "Grok", "odin": "Grok", "fpai": "Grok", "mgc": "Grok", "chatgpt": "ChatGPT", "gpt": "ChatGPT",
           "openai": "ChatGPT", "gemini": "Gemini", "claude": "Claude", "muse": "Muse"}
 
@@ -85,9 +85,9 @@ def validate(c, news, root=ROOT, now=None):
         return E, W, {}
     if c["status"] not in ("ai", "fallback"):
         E.append("status 必須是 ai 或 fallback")
-    # 所有權：AI 會診結論只能由 ODIN-MASTER 產生（HANDOFF「所有權」）；備援只能由本程式產生
-    if c["status"] == "ai" and c.get("generated_by") != "ODIN-MASTER":
-        E.append(f"generated_by 必須是 ODIN-MASTER（目前 {c.get('generated_by')}）；其他 AI 不得直接寫 consult.json")
+    # 所有權：AI 會診結論只能由 CHATGPT-DAWANG 產生（HANDOFF「所有權」）；備援只能由本程式產生
+    if c["status"] == "ai" and c.get("generated_by") != "CHATGPT-DAWANG":
+        E.append(f"generated_by 必須是 CHATGPT-DAWANG（目前 {c.get('generated_by')}）；其他 AI 不得直接寫 consult.json")
     if c["status"] == "fallback" and not str(c.get("generated_by", "")).startswith("fetch_consult.py"):
         E.append("fallback 的 generated_by 必須是 fetch_consult.py")
     # —— 參與者誠實標示 ——
@@ -95,6 +95,10 @@ def validate(c, news, root=ROOT, now=None):
     fams = {family(p) for p in parts if p.get("type", "AI") == "AI"}
     xc = c.get("cross_check") or {}
     if c["status"] == "ai":
+        if fams != {"ChatGPT"}:
+            E.append("現行大王Daily僅允許 ChatGPT AI 參與")
+        if xc.get("status") != "未發起":
+            E.append("現行日常營運不啟動跨 AI 查證")
         if not parts:
             E.append("participants 不可空白")
         if len(fams) == 1 and c["mode"] != "單一 AI 分析":
@@ -214,6 +218,8 @@ def validate(c, news, root=ROOT, now=None):
         fr["state"] = "過時"
         W.append(f"date={c.get('date')} 不是今天")
     pa = parse(c.get("analyzed_at") or "")
+    if c["status"] == "ai" and pa is None:
+        E.append("analyzed_at 無法解析")
     if pa and pa > now + timedelta(minutes=10):
         E.append("analyzed_at 是未來時間")
     if pa and pb and pa < pb:
@@ -282,7 +288,7 @@ def build_consult(news, now=None):
             prev = json.loads(p.read_text(encoding="utf-8"))
         except Exception as e:  # noqa
             prev, reason = None, f"consult.json 無法解析：{e!r}"[:160]
-    reason = "尚未產生今日 AI 會診（ODIN 例行任務 07:30／12:30／18:30）"
+    reason = "尚未產生今日 AI 會診（ChatGPT 例行任務 07:30／12:30／18:30）"
     out = None
     if prev and prev.get("status") == "ai":
         E, W, fr = validate(prev, news, now=now)
@@ -316,7 +322,7 @@ if __name__ == "__main__":
         for w in W:
             print("⚠", w)
         print("OK：全部通過" if not E else "\n".join("✗ " + e for e in E))
-        sys.exit(1 if E else 0)
+        sys.exit(1 if E or fr.get("state") != "同步" else 0)
     news = json.loads((DATA / "news.json").read_text(encoding="utf-8"))
     o = build_consult(news)
     print(o["status"], o["mode"], o.get("fallback_reason", ""), o["quality_gate"]["passed"])

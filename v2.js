@@ -33,7 +33,7 @@ aiBox=function(c){
   const oldN=st.k==='old'?`<div class="il">AI 重點對應 ${hm(st.b)} 版新聞，已落後最新新聞，暫以規則式顯示</div>`:'';
   const li=b.points.map((p,i)=>{const own=b.impacts&&b.impacts[i];const im=own||ruleImpact(p,c.id);
     return `<li>${esc(p)}${im?`<span class="il"><b>對房貸：</b>${esc(im)}（${own&&ai?'AI 分析':'規則模板'}）</span>`:''}</li>`;}).join('');
-  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽（規則式）'}</b>${badge}<em>${ai?'ODIN AI 彙整，請以原文為準':'依熱度摘錄標題，非 AI，請以原文為準'}</em></div>${oldN}${mis}<ul>${li}</ul></div>`;
+  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽（規則式）'}</b>${badge}<em>${ai?'AI 彙整，請以原文為準（實際分析者見會診揭露列）':'依熱度摘錄標題，非 AI，請以原文為準'}</em></div>${oldN}${mis}<ul>${li}</ul></div>`;
 };
 
 /* ---------- 新聞事件卡（一事件多來源；重要性與熱度分開） ---------- */
@@ -57,7 +57,7 @@ chipsHtml=function(vis){
 };
 
 
-/* ---------- 今日 AI 會診結論（consult.json；ODIN-MASTER 產生，Actions 驗證） ---------- */
+/* ---------- 今日 AI 會診結論（consult.json；CHATGPT-DAWANG 產生，Actions 驗證） ---------- */
 const LBLC={'事實':'fact','分析':'ana','預測':'fc','待確認':'tbc'};
 const XC={'未發起':'nc','進行中':'stale','已完成':'ok','失敗':'fail'};
 function renderConsult(){
@@ -85,7 +85,7 @@ function renderConsult(){
   ${!ai&&C.fallback_reason?`<div class="anom" style="margin:8px 14px 0">⚠ ${esc(C.fallback_reason)}</div>`:''}
   ${xc.note?`<div class="km" style="margin:6px 14px 0;font-size:12.5px;color:var(--muted)">交叉查證說明：${esc(xc.note)}</div>`:''}
   <div class="v2body">${secs}${cons}</div>
-  <div class="foot">${ai?`由 ${esc(C.generated_by||'')} 閱讀原文與官方資料後撰寫，Actions 以 fetch_consult.py 驗證長度、來源、數字、新鮮度與參與者標示。`:'AI 會診缺檔、過時或未通過驗證時，改顯示規則式備援，不冒充 AI。'}標籤：<span class="lbl fact">事實</span><span class="lbl ana">分析</span><span class="lbl fc">預測</span><span class="lbl tbc">待確認</span>。同平台的 ODIN 機器人視為同一個 AI；只有 Grok 參與時標示「單一 AI 分析」。內容不構成投資建議。</div>`;
+  <div class="foot">${ai?`由 ${esc(C.generated_by||'')} 閱讀原文與官方資料後撰寫，Actions 以 fetch_consult.py 驗證長度、來源、數字、新鮮度與參與者標示。`:'AI 會診缺檔、過時或未通過驗證時，改顯示規則式備援，不冒充 AI。'}標籤：<span class="lbl fact">事實</span><span class="lbl ana">分析</span><span class="lbl fc">預測</span><span class="lbl tbc">待確認</span>。同一 AI 的多角色分析不等同獨立多 AI 會診；實際參與者以上方揭露為準。內容不構成投資建議。</div>`;
   box.hidden=false;
   const br=$('#brief');if(br&&ai){br.dataset.collapsed='1';}
 }

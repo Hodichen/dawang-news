@@ -5,9 +5,9 @@
   * GitHub Models 已於 2026/7/30 停用，本程式**不再呼叫任何 AI／網路 API**。
   * 台北 07:00／12:00／18:00 的 workflow 跑 `fetch_news.py` 時呼叫 build_ai()：
       - 若現有 data/ai.json 的 status == "ai" 且 date == 今天（台北）→ **原封不動保留**
-        （ODIN-MASTER 當天寫的 AI 重點；同一天的後續 workflow／手動重跑都不會蓋掉，下一次 ODIN 例行任務再以新新聞更新）
+        （CHATGPT-DAWANG 當天寫的 AI 重點；同一天的後續 workflow／手動重跑都不會蓋掉，下一次 ODIN 例行任務再以新新聞更新）
       - 否則（舊日期或沒有）→ 寫入「規則式」備援：各區塊熱度最高、互不相同事件的 3 則標題縮短至 30 字內
-  * 台北約 07:30／12:30／18:30 由 ODIN-MASTER 例行任務（每天 3 次，各自在 workflow 之後）讀 data/news.json，依下列 schema 寫 data/ai.json 並透過
+  * 台北約 07:30／12:30／18:30 由 CHATGPT-DAWANG 例行任務（每天 3 次，各自在 workflow 之後）讀 data/news.json，依下列 schema 寫 data/ai.json 並透過
     Hodichen GitHub connector 只提交這一個檔案。
   * 驗證：`python fetch_ai.py --validate`（檢查 data/ai.json 對照 data/news.json：每區塊剛好 3 則、
     6–30 字、無網址、數字必須出現在該區塊當天的標題中、與標題至少重疊 2 組雙字詞）。
@@ -15,12 +15,12 @@
 ai.json schema（V2，2026-12-07 起；ODIN 只需寫 ★ 欄位，其餘由 workflow 補）：
 {
   "schema": 2,                                             ★ 固定 2
-  "status": "ai" | "fallback",                             ★ ODIN 寫 "ai"
-  "generated_by": "ODIN-MASTER" | "fetch_ai.py (rule-based)",   ★
+  "status": "ai" | "fallback",                             ★ ChatGPT 寫 "ai"
+  "generated_by": "CHATGPT-DAWANG" | "fetch_ai.py (rule-based)",   ★
   "generated_at": "2026-12-07T12:31:00+08:00",             ★ 實際寫檔時間（台北，不可填未來時間）
   "date": "2026-12-07",                                    ★ 台北日期；與「今天」相同才會被保留
   "based_on_news_updated": "2026-12-07T12:03:10+08:00",    ★ 必填：所依據 data/news.json 的 "updated" 原字串
-  "note": "ODIN AI 彙整，請以原文為準",                      ★
+  "note": "ChatGPT AI 彙整，請以原文為準",                      ★
   "blocks": { "<category id>": {                           ★ 11 個區塊 id 全部要有
       "mode": "ai",
       "points": ["…", "…", "…"],                          ★ 剛好 3 則、6–30 字、無網址、數字須出現在該區塊標題（含事件卡 also 來源標題）
@@ -136,7 +136,7 @@ def build_ai(news, prev):
     now = datetime.now(TZ)
     today = now.date().isoformat()
     fb = fallback_blocks(news)
-    if prev and prev.get("status") == "ai" and prev.get("date") == today:
+    if prev and prev.get("status") == "ai" and prev.get("generated_by") == "CHATGPT-DAWANG" and prev.get("date") == today:
         print(f"[ai] 保留 {prev.get('generated_by')} 於 {prev.get('generated_at')} 寫的 AI 重點（補上最新規則式備援與新鮮度）")
         keep = dict(prev)
         keep["fallback_blocks"] = fb
@@ -146,7 +146,7 @@ def build_ai(news, prev):
     blocks = fb
     return {"schema": 2, "status": "fallback", "generated_by": "fetch_ai.py (rule-based)", "generated_at": now.isoformat(timespec="seconds"),
             "date": today, "based_on_news_updated": news.get("updated"),
-            "note": "依熱度摘錄標題；當日 AI 重點（ODIN-MASTER）尚未產生", "blocks": blocks, "fallback_blocks": fb,
+            "note": "依熱度摘錄標題；當日 AI 重點（CHATGPT-DAWANG）尚未產生", "blocks": blocks, "fallback_blocks": fb,
             "freshness": {"news_updated": news.get("updated"), "based_on": news.get("updated"), "in_sync": True}}
 
 
@@ -180,8 +180,8 @@ def validate_file(root):
             seen.append((cid, p, bp))
     if ai.get("based_on_news_updated") != news.get("updated"):
         bad.append(("freshness", f"based_on_news_updated={ai.get('based_on_news_updated')} ≠ news.json updated={news.get('updated')}"))
-    if ai.get("status") == "ai" and ai.get("generated_by") != "ODIN-MASTER":
-        bad.append(("ownership", f"generated_by 必須是 ODIN-MASTER（目前 {ai.get('generated_by')}）；其他 AI 不得直接寫 ai.json"))
+    if ai.get("status") == "ai" and ai.get("generated_by") != "CHATGPT-DAWANG":
+        bad.append(("ownership", f"generated_by 必須是 CHATGPT-DAWANG（目前 {ai.get('generated_by')}）；其他 AI 不得直接寫 ai.json"))
     if ai.get("status") == "fallback" and not str(ai.get("generated_by", "")).startswith("fetch_ai.py"):
         bad.append(("ownership", "fallback 的 generated_by 必須是 fetch_ai.py"))
     for k in ("status", "generated_by", "generated_at", "date", "based_on_news_updated"):
