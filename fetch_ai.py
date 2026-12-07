@@ -180,6 +180,10 @@ def validate_file(root):
             seen.append((cid, p, bp))
     if ai.get("based_on_news_updated") != news.get("updated"):
         bad.append(("freshness", f"based_on_news_updated={ai.get('based_on_news_updated')} ≠ news.json updated={news.get('updated')}"))
+    if ai.get("status") == "ai" and ai.get("generated_by") != "ODIN-MASTER":
+        bad.append(("ownership", f"generated_by 必須是 ODIN-MASTER（目前 {ai.get('generated_by')}）；其他 AI 不得直接寫 ai.json"))
+    if ai.get("status") == "fallback" and not str(ai.get("generated_by", "")).startswith("fetch_ai.py"):
+        bad.append(("ownership", "fallback 的 generated_by 必須是 fetch_ai.py"))
     for k in ("status", "generated_by", "generated_at", "date", "based_on_news_updated"):
         if k not in ai:
             bad.append(("schema", "缺欄位 " + k))

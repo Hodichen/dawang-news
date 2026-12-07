@@ -506,6 +506,14 @@ def main():
         print("  [晨報]", [(e["importance"], e["title"][:24]) for e in intel.get("executive_brief.json", {}).get("events", [])])
     except Exception as e:  # noqa
         print(f"[warn] intel failed: {e!r}", file=sys.stderr)
+    # V2：AI 會診結論（保留 ODIN 寫的有效 consult.json；缺檔／過時／未通過驗證 → 規則式備援）
+    try:
+        from fetch_consult import build_consult
+        cs = build_consult(out)
+        print("  [AI會診]", cs["status"], cs["mode"], cs.get("fallback_reason", ""), (cs.get("freshness") or {}).get("state"),
+              "品質驗證", "通過" if cs["quality_gate"]["passed"] else cs["quality_gate"]["errors"][:3])
+    except Exception as e:  # noqa
+        print(f"[warn] consult failed: {e!r}", file=sys.stderr)
     try:
         from fetch_intel import build_health_file
         h = build_health_file(out)

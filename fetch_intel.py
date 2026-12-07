@@ -411,6 +411,15 @@ def build_health(news, stats, hist, bank, reg, hot, ai, regional, prev, now):
     add("ai", "AI 重點（ODIN）", "AI", "ok" if ai.get("status") == "ai" and insync else ("fallback" if ai.get("status") != "ai" else "stale"),
         latest=ai.get("based_on_news_updated"), published=ai.get("generated_at"), freq="每日 3 次（ODIN 07:30／12:30／18:30）",
         note=None if insync else f"AI 依據的新聞版本 {ai.get('based_on_news_updated')}，最新新聞 {news.get('updated')}", ok_now=False)
+    # AI 會診（consult.json）
+    cs = jload(DATA / "consult.json") or {}
+    if cs:
+        qg, fr = cs.get("quality_gate") or {}, cs.get("freshness") or {}
+        st = "fallback" if cs.get("status") != "ai" else ("ok" if fr.get("state") == "同步" else "stale")
+        add("consult", "AI 會診結論（ODIN／Grok）", "AI", st, latest=cs.get("based_on_news_updated"), published=cs.get("analyzed_at"),
+            freq="每日 3 次（ODIN 07:30／12:30／18:30）",
+            note=(cs.get("fallback_reason") or f"{cs.get('mode')}；交叉查證：{(cs.get('cross_check') or {}).get('status')}；新鮮度：{fr.get('state')}")
+            + ("" if qg.get("passed", True) else "；品質驗證未通過"), ok_now=False)
     cnt = {}
     for s in S:
         cnt[s["status"]] = cnt.get(s["status"], 0) + 1
