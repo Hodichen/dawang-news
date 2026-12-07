@@ -1,37 +1,38 @@
 {
- "updated": "2026-12-07T16:15:02+08:00",
+ "updated": "2026-12-07T16:20:42+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "model": "openai/gpt-4o-mini",
  "status": "fallback",
  "ai_blocks": 0,
  "note": "AI 彙整，請以原文為準；AI 不可用時改為依熱度摘錄標題。",
+ "first_error": "回應不是 JSON（HTTP 200）：'OK\\r\\n'",
  "blocks": {
   "ctbc": {
    "mode": "fallback",
    "points": [
     "中信金（2891）：代子公司台灣人壽公告發生資通安全事件",
-    "台灣人壽行動投保建議書系統遭未授權查詢 姓名",
+    "台灣人壽行動投保建議書系統遭未授權查詢",
     "台壽爆資安事件！54萬筆保戶資料疑遭外洩"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "回應不是 JSON（HTTP 200）：'OK\\r\\n'"
   },
   "xinqing": {
    "mode": "fallback",
    "points": [
     "2026年房市代表字出爐：超過4成選擇「凍」",
-    "年關救命錢來了！勞保紓困貸款「這天」開辦 最高10萬元",
-    "最新逾放比曝光 屋主、建商都撐住了 唯一撐不住的是他們"
+    "太太出頭期款、先生負責房貸",
+    "年關救命錢來了！勞保紓困貸款「這天」開辦 最高10萬元"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "housing": {
    "mode": "fallback",
    "points": [
     "房市低迷、觀望氛圍濃 台灣房屋：今年房市代表字「凍」",
-    "房市交易情報／北市拚AI廊帶、加速都更",
-    "房市迎曙光？國泰建設：股市資金活水有望挹注"
+    "豪宅市場天花板走勢分化：七都房價最新趨勢分析",
+    "房市交易情報／北市拚AI廊帶、加速都更"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "loan": {
    "mode": "fallback",
@@ -40,7 +41,7 @@
     "《此刻的生活》唐嫣婚變原因曝光！硬擠上流社會 豪宅房貸繳不出",
     "股市卡房市又限貸 今年不動產代表字「凍」"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "peer": {
    "mode": "fallback",
@@ -49,7 +50,7 @@
     "AI行情還沒結束 國泰世華林啟超：台股明年獲利拚10兆元",
     "台股回檔修正資金流入債市 十年期公債最高得標利率1.899%"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "fsc": {
    "mode": "fallback",
@@ -58,16 +59,16 @@
     "普鴻資訊整合全棧資安與後量子防護因應金管會新制",
     "近5年低點！高資產客戶配置調整"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "cbc": {
    "mode": "fallback",
    "points": [
     "2027經濟展望／國泰世華銀行首席經濟學家林啟超",
     "國內金融：央行公布，11月底外匯存底為5896.38億美元",
-    "〈台股盤前要聞〉11月外資匯出逾1兆元創紀錄"
+    "〈台股盤前要聞〉11月外資匯出逾1兆元創紀錄、0050換股…"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "fraud": {
    "mode": "fallback",
@@ -76,34 +77,34 @@
     "蘋果用戶注意！詐團假冒Apple客服傳「授權失敗」假訊息",
     "愛情攻勢藏陷阱！小港警及時攔阻「網戀詐騙」"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "bank": {
    "mode": "fallback",
    "points": [
-    "〈財經週報-財經焦點〉國泰金控氣候與自然治理再突破",
+    "〈財經週報-財經焦點〉兆豐金控榮獲CDP「3A」最高評級",
     "玉山金:玉山金控代子公司玉山銀行公告取得玉山金控一一五年度…",
     "玉山培育人才獎學金 鼓勵傑出學子持續精進"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "stock": {
    "mode": "fallback",
    "points": [
-    "台股天崩重挫逾2000點！哲哲仍喊「台股收盤站上四萬」",
-    "台股暴跌2,077點 三大法人竟僅賣超207億元",
-    "盤中零股交易新制首日台積電、0050奪成交金額與股數冠軍"
+    "黃仁勳風暴未息！台股7日重挫2,077.18點收38,88…",
+    "台股重摔2077點市場聚焦海外布局",
+    "【12/7 台股收盤】跌逾 2,000 點，0050"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   },
   "ai": {
    "mode": "fallback",
    "points": [
-    "佳能攜宏羚搶攻AI資安商機 策略投資誠雲科技",
+    "佳能攜宏羚搶攻AI資安商機策略投資誠雲科技",
     "全球銀行恐砸250億美元補漏洞！戴蒙怒斥大型科技公司",
     "AI攻擊加速滲透 資安通訊示警73萬張信用卡遭竊"
    ],
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "AI 服務不可用（見第一個區塊的錯誤），略過其餘區塊"
   }
  }
 }
