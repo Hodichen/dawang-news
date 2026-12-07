@@ -2,22 +2,216 @@
   "site_name": "大王Daily情報戰情室",
   "per_category": 15,
   "min_target": 10,
-  "max_per_source": 3,
-  "gn_window": "when:7d",
-  "official_window_days": 30,
+  "max_per_source": 2,
+  "gn_windows_hours": [
+    24,
+    48
+  ],
+  "official_window_days": 7,
+  "twse_window_days": 7,
+  "foreign_rx": "日本央行|日銀|日本|聯準會|Fed|美國|韓國|英國|歐洲央行|ECB|歐盟|歐洲",
+  "taiwan_cue_rx": "台灣|臺灣|新台幣|台股|楊金龍|國銀|金管會|國內|央行理監事|台北|新北|桃園|台中|高雄|台南|新竹",
   "categories": [
-    {"id": "ctbc",    "name": "中國信託", "query": "中國信託 OR 中信金 OR 中信金控 OR 中信銀行 OR 中國信託銀行 -A股 -601998 -人民幣",
-     "exclude": ["A股", "601998", "人民幣", "港股", "回購專項", "中信證券", "中信建投"]},
-    {"id": "fsc",     "name": "金管會", "query": "金管會 OR 金融監督管理委員會", "official": "fsc"},
-    {"id": "cbc",     "name": "央行",   "query": "(央行 OR 中央銀行) (台灣 OR 楊金龍 OR 新台幣 OR 理監事會 OR 外匯存底 OR 升息 OR 降息)", "official": "cbc"},
-    {"id": "housing", "name": "房市",   "query": "房市 OR 房價 OR 預售屋 OR 實價登錄 OR 新青安"},
-    {"id": "stock",   "name": "股市",   "query": "台股 OR 加權指數 OR 外資 OR 三大法人 OR 台積電"},
-    {"id": "loan",    "name": "貸款",   "query": "房貸 OR 信貸 OR 貸款利率 OR 青創貸款 OR 紓困貸款 OR 卡債"},
-    {"id": "bank",    "name": "銀行",   "query": "(銀行 OR 金控 OR 信用卡 OR 財富管理 OR 存款利率) (台灣 OR 國銀 OR 玉山 OR 國泰 OR 富邦 OR 台新 OR 中信 OR 兆豐 OR 第一金)"},
-    {"id": "ai",      "name": "AI科技", "query": "AI OR 人工智慧 OR 輝達 OR 生成式AI OR 半導體"}
+    {
+      "id": "ctbc",
+      "name": "中國信託",
+      "prio": 1,
+      "twse": [
+        "2891"
+      ],
+      "query": "中國信託 OR 中信金 OR 中信金控 OR 中信銀行 OR 中國信託銀行 -A股 -601998 -人民幣 -中國信託證券",
+      "exclude": [
+        "A股",
+        "601998",
+        "人民幣",
+        "港股",
+        "回購專項",
+        "中信證券",
+        "中信建投",
+        "中國信託證券",
+        "中信證",
+        "投信旗下各基金",
+        "刷卡攻略",
+        "基金淨值"
+      ]
+    },
+    {
+      "id": "xinqing",
+      "name": "新青安與政策房貸",
+      "prio": 2,
+      "official": "mof",
+      "query": "新青安 OR 青安3.0 OR 青年安心成家 OR 政策性房貸 OR 青安貸款 OR 築巢優利貸 -日本 -美國 -韓國 -英國",
+      "foreign": true
+    },
+    {
+      "id": "housing",
+      "name": "房市",
+      "prio": 6,
+      "query": "房市 OR 房價 OR 預售屋 OR 實價登錄 OR 房地合一 -日本 -美國 -韓國 -英國 -中國房市",
+      "foreign": true,
+      "exclude": [
+        "人民幣",
+        "大陸",
+        "香港",
+        "澳門",
+        "美國銀行",
+        "中國房",
+        "樓市"
+      ]
+    },
+    {
+      "id": "loan",
+      "name": "貸款",
+      "prio": 5,
+      "query": "房貸 OR 信貸 OR 貸款利率 OR 青創貸款 OR 紓困貸款 OR 卡債 -日本 -美國 -韓國 -英國",
+      "foreign": true,
+      "exclude": [
+        "人民幣",
+        "大陸",
+        "香港",
+        "澳門",
+        "美國銀行",
+        "學生貸款"
+      ]
+    },
+    {
+      "id": "peer",
+      "name": "同業房貸信貸動態",
+      "prio": 3,
+      "twse": [
+        "2880",
+        "2881",
+        "2882",
+        "2884",
+        "2886",
+        "2887",
+        "2892",
+        "5880"
+      ],
+      "query": "(國泰世華 OR 台新 OR 玉山 OR 台北富邦 OR 富邦銀行 OR 兆豐 OR 第一銀行 OR 臺灣銀行 OR 台灣銀行 OR 土地銀行 OR 合庫 OR 華南銀行 OR 彰銀) (房貸 OR 信貸 OR 利率 OR 成數 OR 貸款)",
+      "exclude": [
+        "中信",
+        "中國信託"
+      ]
+    },
+    {
+      "id": "fsc",
+      "name": "金管會",
+      "prio": 7,
+      "official": "fsc",
+      "query": "金管會 OR 金融監督管理委員會"
+    },
+    {
+      "id": "cbc",
+      "name": "央行",
+      "prio": 8,
+      "official": "cbc",
+      "query": "(央行 OR 中央銀行) (台灣 OR 楊金龍 OR 新台幣 OR 理監事會 OR 外匯存底 OR 升息 OR 降息) -日本央行 -日銀 -韓國 -英國 -歐洲央行",
+      "foreign": true,
+      "require_cue": true,
+      "exclude": [
+        "印度",
+        "人民銀行",
+        "人民幣",
+        "俄羅斯",
+        "澳洲",
+        "紐西蘭",
+        "加拿大",
+        "印尼",
+        "泰國",
+        "土耳其",
+        "巴西",
+        "美國銀行",
+        "聯準會",
+        "美聯準會",
+        "波蘭",
+        "瑞典",
+        "挪威",
+        "墨西哥",
+        "南非"
+      ]
+    },
+    {
+      "id": "fraud",
+      "name": "詐騙、洗錢與盜轉",
+      "prio": 4,
+      "official": "fsc_fraud",
+      "query": "(詐騙 OR 洗錢防制 OR 盜轉 OR 假貸款 OR 人頭帳戶 OR 人頭戶 OR 165反詐騙 OR 金融詐騙) (台灣 OR 金管會 OR 警政署 OR 銀行 OR 刑事局 OR 檢警) -日本 -美國 -韓國 -英國",
+      "foreign": true,
+      "exclude": [
+        "人民幣",
+        "大陸",
+        "香港"
+      ]
+    },
+    {
+      "id": "bank",
+      "name": "銀行",
+      "prio": 9,
+      "query": "(銀行 OR 金控 OR 信用卡 OR 財富管理 OR 存款利率) (台灣 OR 國銀 OR 玉山 OR 國泰 OR 富邦 OR 台新 OR 中信 OR 兆豐 OR 第一金)",
+      "exclude": [
+        "旅遊",
+        "KBO",
+        "職棒",
+        "Chosun",
+        "畫家",
+        "信用卡推薦",
+        "刷卡攻略",
+        "人民幣",
+        "澳洲",
+        "日本",
+        "韓國"
+      ]
+    },
+    {
+      "id": "stock",
+      "name": "股市",
+      "prio": 10,
+      "cap_terms": {
+        "台積": 3
+      },
+      "query": "台股 OR 加權指數 OR 外資 OR 三大法人 OR 台積電"
+    },
+    {
+      "id": "ai",
+      "name": "AI與資安（金融）",
+      "prio": 11,
+      "query": "(AI OR 人工智慧 OR 生成式AI OR 金融AI OR AI防詐) (銀行 OR 金融 OR 金管會 OR 資安 OR 防詐 OR 金控 OR 資安事件 OR 個資外洩)",
+      "require": "金融|銀行|金管會|防詐|詐騙|資安|個資|駭|外洩|金控|證券|保險|支付",
+      "exclude": [
+        "營收",
+        "訂單",
+        "財報",
+        "股價",
+        "目標價",
+        "法說",
+        "輝達",
+        "半導體",
+        "晶片"
+      ]
+    }
   ],
   "official_feeds": {
-    "fsc": {"url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese", "source": "金融監督管理委員會"},
-    "cbc": {"url": "https://www.cbc.gov.tw/tw/rss-302-1.xml", "source": "中央銀行"}
+    "fsc": {
+      "url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese",
+      "source": "金融監督管理委員會",
+      "keep": "銀行|房貸|信貸|授信|貸款|消費金融|金融消費|洗錢|個資|公平待客|詐|盜轉|信用卡|利率|金控|金融機構|穩定幣|虛擬資產|資本|檢查缺失|裁罰|不動產|金融業"
+    },
+    "fsc_fraud": {
+      "url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese",
+      "source": "金融監督管理委員會",
+      "keep": "詐|洗錢|盜轉|人頭|假冒|防詐|冒名"
+    },
+    "cbc": {
+      "url": "https://www.cbc.gov.tw/tw/rss-302-1.xml",
+      "source": "中央銀行",
+      "keep": "理監事|五大銀行|消費者貸款及建築貸款|信用管制|不動產|購屋|房貸|信貸|金融情況|重貼現|利率|新台幣匯率|詐騙|冒用",
+      "drop": "公債|博物館|開標|標售|紀念|硬幣|券幣|銀行券|人民幣|衍生性|退票|拆款|流動準備|外匯業務|準備貨幣"
+    },
+    "mof": {
+      "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
+      "source": "財政部",
+      "keep": "青安|房貸|房屋|不動產|貸款|房地合一|房屋稅|平均地權|囤房|預售屋|公股|住宅|信用|利率|國庫署"
+    }
   }
 }
