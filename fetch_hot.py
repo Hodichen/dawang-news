@@ -9,7 +9,6 @@
 僅連結（不擷取）：
   * Threads：公開頁面是需登入的 JS 外殼，抓不到貼文
   * Dcard：回 403 機器人驗證，依規定不繞過
-  * 靠北中信：無公開免登入動態（LINE 開放聊天，需員工驗證），只放連結
 任何來源失敗 → 沿用上次成功資料並標示時間。
 """
 import re, json, time, html, urllib.parse
@@ -159,11 +158,6 @@ LINKOUT = {
               "links": [{"label": "Dcard 理財板", "url": "https://www.dcard.tw/f/money"},
                         {"label": "Dcard 搜尋：中信", "url": "https://www.dcard.tw/search?query=" + q("中信")},
                         {"label": "Dcard 搜尋：房貸", "url": "https://www.dcard.tw/search?query=" + q("房貸")}]},
-    "kaobei": {"status": "linkout",
-               "reason": "「靠北中信」目前公開可找到的是 LINE 開放聊天室（需員工資訊驗證才能加入），沒有免登入的公開動態，無法擷取；另有跨行庫的「靠北銀行員」Facebook 專頁（非中信專屬，需自行開啟）。這些只提供連結，不顯示任何個人資料。",
-               "links": [{"label": "LINE 開放聊天：靠北中信（需驗證）", "url": "https://openchat.line.me/tw/cover/RHyRCh4SerxV47MhpKsxorRwwVXeYZY6e0J-y-R0Wod2rjb06FB0CWzMx9c"},
-                         {"label": "LINE 開放聊天：靠北金融業", "url": "https://openchat.line.me/tw/cover/gOhEiKenzzVElweBKOEyYS1dRJqpy2mWRbi4QbpggQGAsNiYaujH5BGYuiI"},
-                         {"label": "Facebook：靠北銀行員（跨銀行）", "url": "https://www.facebook.com/CowBaBanker"}]},
 }
 
 
