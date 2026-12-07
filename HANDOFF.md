@@ -23,14 +23,15 @@
 | `fetch_bank.py` | 中信 vs 同業：各行公開產品頁解析 → `data/bank_compare.json` |
 | `fetch_reg.py` | 法規更新：金管會法令函釋／法規預告／裁罰、全國法規資料庫、央行新聞稿、聯徵中心、金融評議中心 |
 | `fetch_hot.py` | 熱門話題詞雲：詞庫計數（新聞標題＋Google 新聞／搜尋建議＋PTT home-sale／Loan），並保留 Threads／Dcard／靠北中信連結卡 |
+| `fetch_ai.py` | 各新聞區塊「AI 重點」3 則（見 5b）；AI 不可用時規則式退回 |
 | `fetch_summary.py` | 今日摘要（固定規則挑選，**不用 LLM**） |
-| `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary`（由 Actions 自動提交，**不要手改**） |
+| `data/*.json` | 產出：`news` `stats` `stats_history` `bank_compare` `reg` `hot` `summary` `ai`（由 Actions 自動提交，**不要手改**） |
 | `.github/workflows/daily.yml` | 排程與提交 |
 | `README.md` `HANDOFF.md` `CHANGELOG.md` | 說明／接手／變更紀錄 |
 
 ## 4. 排程與部署
 - GitHub Actions `Daily News`：cron `0 23 * * *`（UTC）＝**台北 07:00**；可 `workflow_dispatch` 手動執行。
-- 流程：checkout → Python 3.12 → `apt-get install poppler-utils`（讀財政部青安 PDF 用 `pdftotext`）→ `pip install xlrd`（讀央行 .xls）→ `python fetch_news.py` → 把 `data/*.json` 提交回 `main`（`git pull --rebase` 後 push）。
+- 流程：checkout → Python 3.12 → `apt-get install poppler-utils`（讀財政部青安 PDF 用 `pdftotext`）→ `pip install xlrd`（讀央行 .xls）→ `python fetch_news.py` →（`GITHUB_TOKEN` 傳給 `fetch_ai.py`，workflow 有 `permissions: models: read`）→ 把 `data/*.json` 提交回 `main`（`git pull --rebase` 後 push）。
 - Pages 由 `main` 根目錄直接發佈，commit 後約 1 分鐘生效。
 - 任何來源失敗 → 該區塊沿用上次資料並標示「stale／失敗沿用」，不會整站掛掉；只有「所有分類都 0 則」才讓 job 失敗。
 
@@ -79,10 +80,17 @@
 - 可用：Google 搜尋建議（`suggestqueries.google.com`）、Google News、PTT 看板索引頁。
 - 僅連結（不擷取）：**Threads**（公開頁只是需登入的 JS 外殼）、**Dcard**（對程式回 403 機器人驗證）、**靠北中信**（只有需員工驗證的 LINE 開放聊天，另有跨行庫「靠北銀行員」FB 專頁）。依規則不登入、不繞過。
 
+
+### 5b. 各區塊「重點」與熱度排序（2026-12-07 第三輪）
+- **熱度排序**：每則新聞 `heat = 2×同一事件的不同媒體數（上限 6）＋時效（≤3h 4、≤6h 3、≤12h 2、≤24h 1）＋官方重訊 10＋官方公告 2＋詞雲熱詞命中（PTT／搜尋建議／新聞共同熱詞，最多 2）`；`outlets` 是同一事件被幾家媒體報導（在該分類候選池內以標題 bigram 相似度計）。每區塊依熱度排序，前端預設只顯示 **Top 3**（桌機手機皆是），其餘按「展開」；🔥 數：heat ≥5／≥9／≥14 → 1／2／3 個，並標「N家報導」。
+- **AI 重點（`fetch_ai.py`）**：設計為在 Actions 內用內建 `GITHUB_TOKEN` 呼叫 **GitHub Models**（`https://models.github.ai/inference/chat/completions`，模型預設 `openai/gpt-4o-mini`，可用環境變數 `AI_MODEL` 覆寫），只餵該區塊前 8 則「標題＋來源」，提示不得編造；輸出要剛好 3 則、每則 6–30 字、無網址、數字必須出現在標題、與標題至少重疊 2 組雙字詞，否則視為失敗。
+- **現況：GitHub Models 已於 2026/7/30 全面停用**（官方文件：playground、catalog、inference API 皆關閉）。實測 Actions 內呼叫 endpoint 回 `HTTP 200`、內容只有 `OK`（非 JSON），所以目前**所有區塊都走規則式退回**：取該區塊熱度最高、互不相同事件的 3 則標題，縮短到 30 字內（在空白或標點處斷句，不改寫、不編造），前端標題顯示「重點速覽」＋「依熱度摘錄標題（AI 暫不可用），請以原文為準」，**不假冒 AI**。`data/ai.json` 內有 `status`（ai／partial／fallback）、`first_error` 與每區塊 `mode`。
+- 若日後要恢復真正的 AI：需要另一個免費且免新增金鑰的模型來源（目前沒有；Azure AI Foundry、Copilot API 都需要金鑰／訂閱），改 `fetch_ai.py` 的 `ENDPOINT`／`MODEL`／驗證即可，前端不用改（`mode: "ai"` 時自動顯示「AI 重點」與「AI 彙整，請以原文為準」）。今日摘要目前維持固定規則，未使用 AI 改寫。
+
 ## 6. 設計規則（請遵守）
 1. 不捏造數據；每個數字都對照官方頁面，驗證不了就顯示「資料暫缺」＋來源連結。
 2. 每張數據卡都有「資料期」與來源連結；流量（當月新承做）與存量（月底餘額）分組、口徑不同不可混比；五大銀行實際承做 ≠ 中信公告利率。
-3. 配色：Morandi 莫蘭迪；`--green #4f8a6b`、`--red #c0605a`、背景 `#edf0e9`；區塊標題白底＋4px 色條；手機每區塊先顯示 3 則（桌機 5 則）＋「展開」；24 小時內的新聞標「新」。
+3. 配色：Morandi 莫蘭迪；`--green #4f8a6b`、`--red #c0605a`、背景 `#edf0e9`；區塊標題白底＋4px 色條；每區塊預設只顯示熱度 Top 3（桌機手機皆是）＋「展開」；今日摘要與法規更新用方框磚（桌機 2–3 欄、手機 1 欄）；銀行比較圖每家銀行固定顏色（中信綠 #009E73，其餘 Okabe-Ito 色盲友善色）；24 小時內的新聞標「新」。
 4. 社群內容永遠標示「社群討論，非查證事實」。
 5. 不用 LLM、不用付費 API、不用金鑰；遇到機器人驗證／登入牆一律只放連結。
 6. 時間一律台北時間 UTC+8。

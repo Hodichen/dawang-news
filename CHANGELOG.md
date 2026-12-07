@@ -18,6 +18,7 @@
 | 同上 | **中信 vs 同業**：`data/bank_compare.json`＋`fetch_bank.py`；房貸／信貸橫條圖＋表格（最低利率起、額度／成數、費用、資料日期、來源）、央行五大銀行實際承做參考線、「公告／宣傳利率（起），非實際承做」警語；台銀（機器人驗證）、土銀（未公開）標資料暫缺；基準日過舊標 ⚠ | Hodi 要求同業比較 | 同上 | 各行頁面文字逐項比對 |
 | 同上 | **熱門話題改為詞雲**（詞庫計數：新聞標題＋Google 新聞／搜尋建議＋PTT home-sale／Loan；不含股市與一般財經），點詞列出相關新聞與討論；Threads／Dcard／靠北中信保留小型連結卡（附不擷取原因）；移除 Google 熱搜榜 | Hodi 要求（原熱門話題太分散） | 同上 | 截圖＋點詞互動 |
 | 同上 | **版面**：「新」徽章（24 小時內）、手機每區塊 3 則＋展開、縮小黏頂列、白底標題＋4px 色條；`HANDOFF.md`、`CHANGELOG.md` 建立；workflow 安裝 poppler-utils 並提交新資料檔 | Hodi widget 回覆；Hodi 取消 Google Drive，改用倉庫文件交接 | 見下方「本輪提交」 | 手機／桌機截圖 |
+| 2026-12-07 16:10–16:25 | **第三輪（t204u）**：①熱門話題連結卡改為整張可點、標示「點此前往（需登入，無法自動抓取）」；②今日摘要／法規更新改方框磚（桌機 2–3 欄、手機 1 欄，附分類／類型標籤）；③每個新聞區塊頂端加 3 點重點框（`fetch_ai.py`：GitHub Models＋驗證＋規則式退回）——**GitHub Models 已停用，目前全部走規則式退回，不假冒 AI**；④中信 vs 同業每家銀行固定色（圖例、橫條、表格色點一致，中信綠＋外框）；⑤新聞區塊改熱度 Top 3＋展開（桌機手機皆是）、🔥與「N家報導」、版面更緊湊 | Hodi t204u | [6934688](https://github.com/Hodichen/dawang-news/commit/6934688c5b248f49cb5891e22982288e91bdc8b4)、[5d3fcfd](https://github.com/Hodichen/dawang-news/commit/5d3fcfde746ee445faadbd308ea8c152147bcdf8) | Actions run #5、#6 成功（#6 16:18–16:20）；線上 `ai.json`：`status=fallback`，first_error＝`回應不是 JSON（HTTP 200）：'OK'`；截圖 `screenshots-keep/round3-*.png` |
 
 ## 本輪提交（2026-12-07 15:4x–15:5x）
 - [cf01d69](https://github.com/Hodichen/dawang-news/commit/cf01d69374fe8e848cf67500b2b3eea45e1760e4)：config、fetch_news、fetch_extra、fetch_bank
