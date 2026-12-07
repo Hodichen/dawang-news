@@ -349,4 +349,28 @@ def build_stats(prev):
             c = keep
         c.setdefault("error", None)
         out.append(c)
+    # ---- 延伸指標＋歷史走勢（官方月資料）----
+    try:
+        from pathlib import Path
+        import fetch_extra as fx
+        hp = Path(__file__).parent / "data" / "stats_history.json"
+        hist = json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else {}
+        items = cbc_items()
+        try:
+            for cid, pts in fx.series_cbc(items).items():
+                fx.hist_merge(hist, cid, pts)
+        except Exception as e:  # noqa
+            print(f"[warn] history backfill failed: {e!r}")
+        extra, _st = fx.build_extra(items, hist, old)
+        out += extra
+        scale = {"nb_housing_amt": 0.01, "bal_house": 1e-6, "bal_construct": 1e-6, "bal_consumer": 1e-6, "bal_other": 1e-6}
+        for c in out:
+            if c["id"] in hist:
+                fx.attach_spark(c, hist, nd=4, scale=scale.get(c["id"], 1.0))
+        hp.parent.mkdir(exist_ok=True)
+        hp.write_text(json.dumps(hist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    except Exception as e:  # noqa
+        print(f"[warn] extra stats failed: {e!r}")
+    order = [GROUP_FLOW, GROUP_STOCK, "政策與風險｜選擇性信用管制、不動產授信與政策性貸款", "貨幣與信用", GROUP_POLICY, GROUP_CTBC]
+    out.sort(key=lambda c: order.index(c["group"]) if c["group"] in order else 99)
     return {"updated": now.isoformat(timespec="seconds"), "timezone": "Asia/Taipei (UTC+8)", "cards": out}

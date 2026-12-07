@@ -22,7 +22,7 @@ SEEDS = ["房貸", "信貸", "中信", "央行", "新青安", "利率", "金管�
 SUGGEST_EXCLUDE = ["兄弟", "售票", "商城", "房屋", "英文", "怎麼算", "是什麼"]  # 棒球隊、他牌公司、無資訊量的泛問句
 FIN_KW = ["房", "貸", "利率", "央行", "金管會", "股", "銀行", "中信", "AI", "ETF", "台積電", "加權", "匯率", "新台幣",
           "升息", "降息", "金控", "保險", "證券", "基金", "黃金", "比特幣", "輝達", "稅", "存款", "信用卡", "理財", "債"]
-PTT_BOARDS = [("home-sale", "房屋買賣"), ("Loan", "貸款"), ("Stock", "股票")]
+PTT_BOARDS = [("home-sale", "房屋買賣"), ("Loan", "貸款")]  # 不收股票板：詞雲只談 房貸／信貸／銀行／房市／政策／詐騙
 GOOGLE_NEWS_Q = "房貸 OR 信貸 OR 中信 OR 中國信託 when:2d"
 NS = {"ht": "https://trends.google.com/trending/rss"}
 
@@ -79,15 +79,10 @@ def suggestions():
 
 def google_block():
     now = datetime.now(TZ).isoformat(timespec="seconds")
-    trends = google_trends()
-    fin = [t for t in trends if t["fin"]]
-    fin.sort(key=lambda x: -traffic_num(x["traffic"]))
-    other = sorted([t for t in trends if not t["fin"]], key=lambda x: -traffic_num(x["traffic"]))
     sug = suggestions()
     news = [{"title": i["title"], "source": i["source"], "url": i["url"], "time": i["time"]}
-            for i in fetch_google(GOOGLE_NEWS_Q, "")[:8]]
-    return {"status": "live", "asof": now, "searching": sug, "trending_fin": fin[:10], "trending_other": other[:15],
-            "news": news, "trend_total": len(trends)}
+            for i in fetch_google(GOOGLE_NEWS_Q, "")[:12]]
+    return {"status": "live", "asof": now, "searching": sug, "news": news}
 
 
 # ---------- PTT ----------
@@ -136,7 +131,8 @@ def ptt_board(board, label, pages=3):
             continue
         seen.add(k)
         uniq.append(p)
-    return {"board": board, "label": label, "items": uniq[:6], "url": f"{base}/bbs/{board}/index.html"}
+    return {"board": board, "label": label, "items": uniq[:6], "all": [{"title": p["title"], "push": p["push"], "url": p["url"], "date": p["date"]} for p in uniq],
+            "url": f"{base}/bbs/{board}/index.html"}
 
 
 def ptt_block():
@@ -171,10 +167,94 @@ LINKOUT = {
 }
 
 
-def build_hot(prev):
+# ---------- 詞雲（只收 房貸／信貸／銀行／房市／政策／詐騙 相關詞；固定詞庫＋別名合併，不用 AI） ----------
+TERMS = {
+    "房貸": ["房貸", "房屋貸款", "購屋貸款", "新青安", "青安", "青安3.0", "轉貸", "增貸", "寬限期", "首購", "第2戶", "第二戶", "貸款成數", "成數",
+           "房貸利率", "指數型房貸", "定儲利率指數", "總費用年百分率", "斷頭", "法拍", "房貸壓力", "築巢優利貸", "房屋增貸", "不動產貸款"],
+    "信貸": ["信貸", "信用貸款", "卡債", "債務協商", "前置協商", "整合負債", "紓困貸款", "青創貸款", "貸款利率", "循環利率"],
+    "銀行": ["中國信託", "中信", "國泰世華", "玉山", "台新", "富邦", "兆豐", "第一銀行", "臺灣銀行", "台灣銀行", "土地銀行", "土銀", "合庫", "華南", "彰銀",
+           "銀行", "金控", "信用卡", "存款利率", "定存", "數位銀行", "公股銀行"],
+    "房市": ["房市", "房價", "預售屋", "實價登錄", "成屋", "建商", "餘屋", "囤房", "房地合一", "房屋稅", "鬼城", "交易量", "新成屋", "中古屋"],
+    "政策": ["選擇性信用管制", "信用管制", "央行", "理監事會", "金管會", "重貼現率", "集中度", "銀行法", "國庫署", "財政部", "平均地權", "升息", "降息",
+           "利率", "洗錢防制法", "公平待客"],
+    "詐騙": ["詐騙", "洗錢", "洗錢防制", "盜轉", "假貸款", "人頭帳戶", "人頭戶", "防詐", "165", "個資外洩", "資安", "釣魚", "假冒", "金融AI", "AI防詐"],
+}
+ALIAS = {"中信": "中國信託", "青安": "新青安", "青安3.0": "新青安", "房屋貸款": "房貸", "購屋貸款": "房貸", "房貸利率": "房貸利率",
+         "第二戶": "第2戶", "臺灣銀行": "台灣銀行", "土地銀行": "土銀", "洗錢防制": "洗錢", "洗錢防制法": "洗錢", "信用貸款": "信貸",
+         "信用管制": "選擇性信用管制", "指數型房貸": "房貸利率", "定儲利率指數": "房貸利率", "築巢優利貸": "新青安", "AI防詐": "防詐", "人頭戶": "人頭帳戶"}
+TERM_CAT = {t: c for c, ts in TERMS.items() for t in ts}
+ALL_TERMS = sorted(TERM_CAT, key=len, reverse=True)
+CLOUD_CATS = ("ctbc", "xinqing", "housing", "loan", "peer", "fsc", "cbc", "fraud", "bank", "ai")  # 不含股市
+
+
+def term_cat(term):
+    if term in TERM_CAT:
+        return TERM_CAT[term]
+    for k, v in ALIAS.items():
+        if v == term and k in TERM_CAT:
+            return TERM_CAT[k]
+    return "房貸"
+
+
+def find_terms(text):
+    hits, rest = set(), text
+    for t in ALL_TERMS:  # 長詞優先，命中後從文字剔除，避免「房貸利率」同時算進「房貸」「利率」
+        if t in rest:
+            hits.add(ALIAS.get(t, t))
+            rest = rest.replace(t, " ")
+    return hits
+
+
+def build_cloud(news, google, ptt):
+    from collections import defaultdict
+    agg = defaultdict(lambda: {"w": 0.0, "n": {"news": 0, "ptt": 0, "google": 0}, "items": []})
+
+    def add(term, w, kind, item):
+        a = agg[term]
+        a["w"] += w
+        a["n"][kind] += 1
+        a["items"].append(item)
+    for c in (news or {}).get("categories", []):
+        if c["id"] not in CLOUD_CATS:
+            continue
+        for it in c["items"]:
+            for t in find_terms(it["title"]):
+                add(t, 1.0 + (0.5 if it.get("official") else 0), "news", {"type": "news", "title": it["title"], "source": it["source"], "url": it["url"], "time": it["time"], "official": bool(it.get("official"))})
+    if google and google.get("status") in ("live", "stale"):
+        for it in google.get("news", []):
+            for t in find_terms(it["title"]):
+                add(t, 0.8, "google", {"type": "news", "title": it["title"], "source": it["source"] + "（Google新聞）", "url": it["url"], "time": it["time"]})
+        for blk in google.get("searching", []):
+            for s in blk["terms"]:
+                for t in find_terms(s["term"]):
+                    add(t, 0.6, "google", {"type": "google", "title": "大家正在搜：" + s["term"], "source": "Google 搜尋建議", "url": s["url"]})
+    if ptt and ptt.get("status") in ("live", "stale"):
+        for b in ptt.get("boards", []):
+            for p in b.get("all", b.get("items", [])):
+                bonus = min(1.0, (p.get("push") or 0) / 60)
+                for t in find_terms(p["title"]):
+                    add(t, 1.2 + bonus, "ptt", {"type": "ptt", "title": p["title"], "source": "PTT " + b["board"], "url": p["url"], "push": p.get("push", 0), "date": p.get("date")})
+    out = []
+    for term, a in agg.items():
+        cnt = sum(a["n"].values())
+        if cnt < 2 and a["w"] < 1.5:
+            continue
+        seen, its = set(), []
+        for it in sorted(a["items"], key=lambda x: (x["type"] != "news", -(x.get("push") or 0))):
+            k = re.sub(r"\W+", "", it["title"])[:30]
+            if k in seen:
+                continue
+            seen.add(k)
+            its.append(it)
+        out.append({"term": term, "cat": term_cat(term), "weight": round(a["w"], 2), "count": cnt, "n": a["n"], "items": its[:10]})
+    out.sort(key=lambda x: -x["weight"])
+    return out[:60]
+
+
+def build_hot(prev, news=None):
     prev = prev or {}
     out = {"updated": datetime.now(TZ).isoformat(timespec="seconds"), "timezone": "Asia/Taipei (UTC+8)",
-           "disclaimer": "熱搜與社群討論，非查證事實"}
+           "disclaimer": "社群討論與搜尋建議，非查證事實"}
     for key, fn in (("google", google_block), ("ptt", ptt_block)):
         try:
             blk = fn()
@@ -191,5 +271,7 @@ def build_hot(prev):
                 out[key] = old
             else:
                 out[key] = {"status": "missing", "error": repr(e)[:160]}
+    out["cloud"] = build_cloud(news, out.get("google"), out.get("ptt"))
+    out["cloud_note"] = "詞庫：房貸／信貸／銀行／房市／政策／詐騙（不含股市與一般財經）；權重＝今日新聞標題、Google 新聞與搜尋建議、PTT home-sale／Loan 討論中出現的次數（PTT 另加推文數加成）。"
     out.update(LINKOUT)
     return out
