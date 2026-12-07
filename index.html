@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3efe9">
+<title>大王美日情報站｜每日財經新聞彙整</title>
+<meta name="description" content="房市、股市、金管會、央行、貸款、銀行、AI科技，每日自動彙整台灣財經新聞。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238a9a8b'/%3E%3Cpath d='M16 44V20h8l8 12 8-12h8v24h-7V31l-9 13-9-13v13z' fill='%23fbfaf7'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f3efe9; --card:#fbfaf7; --ink:#3b3835; --muted:#8a847b; --line:#e4ded5;
+  --sage:#8a9a8b; --blue:#8d9eab; --rose:#c4a29e; --sand:#cdbfa6; --mauve:#a99aa6; --clay:#b8977e; --moss:#a3a58a;
+  --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:28px 0 14px}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:42px;height:42px;border-radius:13px;background:var(--sage);display:grid;place-items:center;color:#fbfaf7;font-weight:700;font-size:20px;letter-spacing:-1px;flex:none}
+h1{font-size:21px;line-height:1.2;margin:0;letter-spacing:.04em;font-weight:650}
+.sub{color:var(--muted);font-size:12.5px;margin-top:3px}
+.updated{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:12.5px;color:var(--muted);background:var(--card);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--sage)}
+.bar{position:sticky;top:0;z-index:10;background:linear-gradient(var(--bg) 85%,rgba(243,239,233,0));padding:8px 0 10px}
+.search{position:relative}
+.search input{width:100%;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:11px 40px 11px 40px;font:inherit;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--sage);box-shadow:0 0 0 3px rgba(138,154,139,.18)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:var(--muted);fill:none;stroke-width:2;stroke-linecap:round}
+.search button{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--muted);font-size:20px;line-height:1;padding:4px 8px;cursor:pointer;display:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none;margin:0 -16px;padding-left:16px;padding-right:16px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .18s}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--c,var(--sage))}
+.chip em{font-style:normal;font-size:11.5px;color:var(--muted)}
+.chip.on{background:var(--c,var(--sage));border-color:var(--c,var(--sage));color:#fff}
+.chip.on i{background:#fff}.chip.on em{color:rgba(255,255,255,.85)}
+section{margin:22px 0}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;margin:0 2px 10px}
+.sec-h h2{margin:0;font-size:17px;font-weight:650;display:flex;align-items:center;gap:9px;letter-spacing:.03em}
+.sec-h h2:before{content:"";width:4px;height:17px;border-radius:2px;background:var(--c)}
+.sec-h small{color:var(--muted);font-size:12px}
+.more{border:0;background:none;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;padding:4px 2px}
+.list{display:flex;flex-direction:column;gap:9px}
+.item{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:13px 15px 11px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.item:hover{border-color:var(--c);box-shadow:0 4px 14px rgba(80,70,60,.07)}
+.item:active{transform:scale(.995)}
+.t{font-size:15.5px;line-height:1.5;font-weight:520;word-break:break-word}
+.meta{margin-top:7px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;font-size:12px;color:var(--muted)}
+.src{color:var(--ink);opacity:.75;font-weight:520}
+.tag{background:color-mix(in srgb,var(--c) 18%,transparent);color:color-mix(in srgb,var(--c) 70%,#2c2a28);padding:1px 8px;border-radius:999px;font-size:11px}
+.empty,.err{text-align:center;color:var(--muted);padding:40px 10px;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:12px;line-height:1.8}
+footer .notice{color:var(--ink);opacity:.7}
+mark{background:rgba(205,191,166,.5);color:inherit;border-radius:3px;padding:0 1px}
+@media(min-width:640px){h1{font-size:25px}.t{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="mark">王</div>
+      <div><h1>大王美日情報站</h1><div class="sub">房市・股市・金管會・央行・貸款・銀行・AI科技</div></div>
+    </div>
+    <div class="updated"><span class="dot"></span><span id="upd">載入中…</span></div>
+  </header>
+  <div class="bar">
+    <label class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜尋標題或來源，例如：升息、台積電" autocomplete="off" enterkeyhint="search">
+      <button id="clr" type="button" aria-label="清除">×</button>
+    </label>
+    <nav class="chips" id="chips" aria-label="分類"></nav>
+  </div>
+  <main id="main"><div class="empty">載入中…</div></main>
+  <footer>
+    <div class="notice">新聞彙整自公開來源，版權歸原媒體</div>
+    <div>每日台北時間約 07:00 自動更新 · 時間皆為 UTC+8</div>
+    <div>本站為個人資訊整理，非任何金融機構官方網站，內容不構成投資建議</div>
+  </footer>
+</div>
+<script>
+const COLORS={fsc:'#8d9eab',cbc:'#a99aa6',housing:'#c4a29e',stock:'#8a9a8b',loan:'#cdbfa6',bank:'#b8977e',ai:'#a3a58a'};
+const TZ='Asia/Taipei';
+const fmt=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
+const fmtD=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,month:'2-digit',day:'2-digit'});
+const fmtFull=new Intl.DateTimeFormat('zh-TW',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
+let DATA=null,active=localStorage.getItem('dw-cat')||'all',query='';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function rel(iso){
+  const m=Math.round((Date.now()-new Date(iso))/60000);
+  if(m<1)return'剛剛'; if(m<60)return m+' 分鐘前'; if(m<1440)return Math.floor(m/60)+' 小時前';
+  if(m<10080)return Math.floor(m/1440)+' 天前'; return '';
+}
+function when(it){
+  if(it.date_only)return fmtD.format(new Date(it.time)).replace('/','/');
+  return fmt.format(new Date(it.time));
+}
+function hl(t){
+  const s=esc(t); if(!query)return s;
+  const re=new RegExp('('+query.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/&/g,'&amp;')+')','gi');
+  return s.replace(re,'<mark>$1</mark>');
+}
+function card(it,c){
+  const r=it.date_only?'':rel(it.time);
+  return `<a class="item" style="--c:${c}" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">
+    <div class="t">${hl(it.title)}</div>
+    <div class="meta">${it.official?'<span class="tag">官方公告</span>':''}<span class="src">${hl(it.source)}</span><span>${when(it)}</span>${r?`<span>· ${r}</span>`:''}</div></a>`;
+}
+function match(it){ if(!query)return true; const q=query.toLowerCase(); return (it.title+' '+it.source).toLowerCase().includes(q); }
+function render(){
+  if(!DATA)return;
+  const cats=DATA.categories;
+  $('#chips').innerHTML=[{id:'all',name:'全部'},...cats].map(c=>{
+    const n=c.id==='all'?cats.reduce((a,x)=>a+x.items.filter(match).length,0):c.items.filter(match).length;
+    return `<button class="chip${active===c.id?' on':''}" data-id="${c.id}" style="--c:${COLORS[c.id]||'#8a9a8b'}"><i></i>${c.name}<em>${n}</em></button>`;
+  }).join('');
+  const show=active==='all'?cats:cats.filter(c=>c.id===active);
+  let html='',total=0;
+  for(const c of show){
+    let items=c.items.filter(match); if(!items.length)continue; total+=items.length;
+    const col=COLORS[c.id]; const cut=active==='all'&&!query?5:items.length;
+    html+=`<section id="s-${c.id}" style="--c:${col}"><div class="sec-h"><h2>${c.name}</h2>${
+      active==='all'&&!query&&items.length>cut?`<button class="more" data-go="${c.id}">看全部 ${items.length} 則 ›</button>`:`<small>${items.length} 則</small>`}</div>
+      <div class="list">${items.slice(0,cut).map(i=>card(i,col)).join('')}</div>${c.stale?'<div class="sub" style="margin-top:8px">※ 本類別今日抓取失敗，顯示上次資料</div>':''}</section>`;
+  }
+  $('#main').innerHTML=html||`<div class="empty">找不到符合「${esc(query)}」的新聞</div>`;
+  $('#clr').style.display=query?'block':'none';
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;active=b.dataset.id;localStorage.setItem('dw-cat',active);render();window.scrollTo({top:0});});
+$('#main').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;active=b.dataset.go;localStorage.setItem('dw-cat',active);render();window.scrollTo({top:0});});
+$('#q').addEventListener('input',e=>{query=e.target.value.trim();render();});
+$('#clr').addEventListener('click',()=>{$('#q').value='';query='';render();$('#q').focus();});
+fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  DATA=d;
+  if(active!=='all'&&!d.categories.some(c=>c.id===active))active='all';
+  $('#upd').textContent='最後更新 '+fmtFull.format(new Date(d.updated)).replace(/\//g,'-')+'（台北時間 UTC+8）';
+  render();
+}).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
+</script>
+</body>
+</html>
