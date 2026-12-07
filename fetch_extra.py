@@ -16,7 +16,7 @@ from datetime import datetime
 from fetch_stats import (http_get, TZ, text_of, read_xlsx_rows, num, MONTHS, roc_ym, sign, direction, card,
                          attachment_url, fmt_amount)
 
-HIST_KEEP = 24
+HIST_KEEP = 48  # V2：保留 48 個月，供 36 個月走勢與年增率
 SPARK_N = 12
 GROUP_CREDIT = "政策與風險｜選擇性信用管制、不動產授信與政策性貸款"
 GROUP_MONEY = "貨幣與信用"
@@ -57,7 +57,7 @@ def attach_spark(c, hist, nd=3, scale=1.0):
 
 
 def series_cbc(items):
-    """由央行附表（含完整月序列）取最近 12 個月的官方月資料，回傳 {card_id: [[YYYY-MM, value], ...]}。"""
+    """由央行附表（含完整月序列）取最近 HIST_KEEP（48）個月的官方月資料，回傳 {card_id: [[YYYY-MM, value], ...]}。"""
     from fetch_stats import latest_monthly
     out = {}
     # 五大銀行
@@ -65,7 +65,7 @@ def series_cbc(items):
     rows = read_xlsx_rows(http_get(attachment_url(it["link"], "xls")))
     mrows = [r for r in rows if str(r.get(13, "")).strip().split(" ")[0].rstrip(".") in [x.rstrip(".") for x in MONTHS]
              and r.get(2) is not None and re.match(r"^\s*\d", str(r.get(0, "")))]
-    last = mrows[-12:]
+    last = mrows[-HIST_KEEP:]
     ay, am = y + 1911, m
     seq = []
     for r in reversed(last):
@@ -84,7 +84,7 @@ def series_cbc(items):
         (y, m), it = latest_monthly(items, r"(\d+)年(\d+)月消費者貸款及建築貸款餘額統計")
         sh = xlrd.open_workbook(file_contents=http_get(attachment_url(it["link"], "xls"))).sheet_by_index(0)
         lab = lambda r: str(sh.cell_value(r, 11)).strip().split(" ")[0]
-        mr = [r for r in range(sh.nrows) if lab(r) in MONTHS and isinstance(sh.cell_value(r, 2), float)][-12:]
+        mr = [r for r in range(sh.nrows) if lab(r) in MONTHS and isinstance(sh.cell_value(r, 2), float)][-HIST_KEEP:]
         ay, am = y + 1911, m
         seq = []
         for r in reversed(mr):
