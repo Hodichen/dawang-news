@@ -2,9 +2,9 @@ name: Daily News
 
 on:
   schedule:
-    - cron: '0 23 * * *'   # 台北 07:00（UTC 23:00）
-    - cron: '0 4 * * *'    # 台北 12:00（UTC 04:00）
-    - cron: '0 10 * * *'   # 台北 18:00（UTC 10:00）
+    - cron: '43 22 * * *'  # 台北 06:43（UTC 22:43）
+    - cron: '43 3 * * *'   # 台北 11:43（UTC 03:43）
+    - cron: '43 9 * * *'   # 台北 17:43（UTC 09:43）
   workflow_dispatch:        # 可在 Actions 頁面手動執行
 
 permissions:

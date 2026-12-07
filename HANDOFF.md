@@ -36,7 +36,7 @@
 | `README.md` `HANDOFF.md` `CHANGELOG.md` | 說明／接手／變更紀錄 |
 
 ## 4. 排程與部署
-- GitHub Actions `Daily News`：一天 **3 次**＝台北 **07:00／12:00／18:00**（cron `0 23 * * *`、`0 4 * * *`、`0 10 * * *`，UTC）；可 `workflow_dispatch` 手動執行。每次執行約 2–3 分鐘（每天第一次會重抓區域需求，再多約 3 分鐘）；`concurrency` 避免重疊。
+- GitHub Actions `Daily News`：一天 **3 次**＝台北 **06:43／11:43／17:43**（cron `43 22 * * *`、`43 3 * * *`、`43 9 * * *`，UTC）。錯開整點是因為 GitHub 官方文件指出，整點負載高時 `schedule` 可能延遲或被丟棄。可 `workflow_dispatch` 手動執行。每次執行約 2–3 分鐘（每天第一次會重抓區域需求，再多約 3 分鐘）；`concurrency` 避免重疊。
 - 流程：checkout → Python 3.12 → `apt-get install poppler-utils`（讀財政部青安 PDF 用 `pdftotext`）→ `pip install xlrd`（讀央行 .xls）→ `python fetch_news.py` →→ 把 `data/*.json` 提交回 `main`（`git pull --rebase` 後 push）。
 - Pages 由 `main` 根目錄直接發佈，commit 後約 1 分鐘生效。
 - 任何來源失敗 → 該區塊沿用上次資料並標示「stale／失敗沿用」，不會整站掛掉；只有「所有分類都 0 則」才讓 job 失敗。
@@ -91,7 +91,7 @@
 - **熱度排序**：每則新聞 `heat = 2×同一事件的不同媒體數（上限 6）＋時效（≤3h 4、≤6h 3、≤12h 2、≤24h 1）＋官方重訊 10＋官方公告 2＋詞雲熱詞命中（最多 2）`；`outlets`＝同一事件被幾家媒體報導。每區塊依熱度排序，前端預設只顯示 **Top 3**（桌機手機皆是），其餘按「展開」；🔥 數：heat ≥5／≥9／≥14 → 1／2／3 個，並標「N家報導」。
 - **GitHub Models 已於 2026/7/30 停用**（實測 Actions 內呼叫回 HTTP 200／`OK`），`fetch_ai.py` **不再呼叫任何 AI／網路 API**。
 - **流程**：
-  1. Actions 每天 07:00／12:00／18:00 跑 `fetch_news.py` → `fetch_ai.build_ai()`：若現有 `data/ai.json` 的 `status=="ai"` 且 `date`＝今天（台北）→ **原封不動保留**（同日後續的 workflow／手動重跑不會蓋掉）；否則寫入**規則式備援**（`status:"fallback"`：各區塊熱度最高、互不相同事件的 3 則標題縮到 30 字內，前端顯示「重點速覽」）。
+  1. Actions 每天 06:43／11:43／17:43 跑 `fetch_news.py` → `fetch_ai.build_ai()`：若現有 `data/ai.json` 的 `status=="ai"` 且 `date`＝今天（台北）→ **原封不動保留**（同日後續的 workflow／手動重跑不會蓋掉）；否則寫入**規則式備援**（`status:"fallback"`：各區塊熱度最高、互不相同事件的 3 則標題縮到 30 字內，前端顯示「重點速覽」）。
   2. **ODIN-MASTER 例行任務**於台北約 **07:30／12:30／18:30**（各在 workflow 之後）讀最新 `data/news.json`，撰寫每區塊 3 點重點，**只提交 `data/ai.json` 一個檔**（Hodichen GitHub connector）。同一天內後一次覆寫前一次（`date` 不變、`generated_at` 更新）。
   3. 寫完請跑 `python fetch_ai.py --validate`（需 checkout 含最新 news.json）自我檢查。
 - **`ai.json` schema（V2，2026-12-07 起）**——ODIN 只寫 ★ 欄位；`fallback_blocks`、`freshness` 由 workflow 每次補上（ODIN 寫了也會被覆蓋）：
@@ -134,7 +134,9 @@
 - **資料健康** `data_health.json`：每個來源的狀態（正常／過期／失敗／缺漏／未接入／備援）、資料期、官方公布時間、最後成功、頻率；異常變動規則（利率單期 >0.25 個百分點、餘額月增減 >2%）標「待確認」。
 - **前端**：閱讀模式（3 分鐘速讀＝晨報＋KPI＋政策；10 分鐘研究；完整），手機底部導覽；圖例：紅升綠降（股市慣例）、流量／存量／母體標籤、健康狀態色。
 ### 5d. AI 專家會診（`data/consult.json`，2026-12-07，Hodi pt217u）
-**流程（每天三輪）**：資料蒐集（Actions 07:00／12:00／18:00，規則式備援同時產生）→ AI 分析（ODIN-MASTER 例行 07:30／12:30／18:30）→ 查證（數字逐一對照原文／官方檔）→ 品質驗收（`python fetch_consult.py --validate`）→ 發布（commit `data/consult.json`）。AI 失敗或檔案過時／不合格時，Actions 自動改寫規則式備援並在網站明示「規則式備援（非 AI）」與原因，網站不會停更。
+**流程（每天三輪）**：資料蒐集（Actions 06:43／11:43／17:43，規則式備援同時產生）→ AI 分析（ODIN-MASTER 例行 07:30／12:30／18:30）→ 查證（數字逐一對照原文／官方檔）→ 品質驗收（`python fetch_consult.py --validate`）→ 發布（commit `data/consult.json`）。AI 失敗或檔案過時／不合格時，Actions 自動改寫規則式備援並在網站明示「規則式備援（非 AI）」與原因，網站不會停更。
+
+**排程補跑（routine 流程，2026-12-07 CIP）**：GitHub Actions 的 `schedule` 在整點高負載時可能延遲或被丟棄。ODIN-MASTER 於 07:30／12:30／18:30 例行開始時，先檢查當日該時段是否已有 `event=schedule` 的 Daily News run。若沒有，且 `data/news.json` 的 `updated` 距今已超過 6 小時，則以 `workflow_dispatch` **補跑一次**並等完成後再寫 AI 結論。已有該時段的 schedule run、或 news.json 仍在 6 小時內，則不補跑；同一時段不得重複 dispatch。
 
 **檔案所有權**：`consult.json` 只能由 ODIN-MASTER 寫（`generated_by: "ODIN-MASTER"`）；Actions 只會在 AI 檔不合格／過時時改寫為 `generated_by: "fetch_consult.py（規則式，非 AI）"`。見第 11 節。
 
@@ -174,7 +176,7 @@ python fetch_consult.py --validate /path/to/x.json # 驗指定檔
 **ODIN-MASTER 例行提示詞（可直接貼成 07:30／12:30／18:30 routine）**
 ```
 你是 ODIN-MASTER，負責大王Daily（Hodichen/dawang-news，main）的「今日 AI 會診結論」。只用 user-GitHub-xai 的 push_files 提交；不用 Odinchen2025；不碰其他倉庫；不新增費用、金鑰或付費 API；不繞過登入、付費牆或機器人驗證。
-1. 讀最新 main 的 data/news.json（updated）、executive_brief.json、market_dashboard.json、policy_calendar.json、regional_housing.json、bank_compare.json、reg.json，以及上一份 data/consult.json。若 news.json 的 updated 早於本輪排程 40 分鐘以上，先 actions_run_trigger daily.yml 並等完成。
+1. 讀最新 main 的 data/news.json（updated）、executive_brief.json、market_dashboard.json、policy_calendar.json、regional_housing.json、bank_compare.json、reg.json，以及上一份 data/consult.json。補跑規則：若當天該時段沒有 event=schedule 的 Daily News run，且 news.json 已超過 6 小時沒更新，才用 workflow_dispatch 補跑一次並等完成；已有該時段的 schedule run、或資料仍在 6 小時內，則不補跑，同一時段不得重複 dispatch。
 2. 依業務重要性挑 5–8 則重大新聞，WebFetch 讀原文（讀不到就標「僅標題」且不引用其數字）；必要時讀官方原頁（央行、金管會、勞保局、證交所重訊）。
 3. 若上一份 consult.json 的 cross_check 為「進行中」：依 HANDOFF 5d「合併」規則檢查 Relay A 回執，通過才合併。
 4. 撰寫 8 區塊：今日五大重點（剛好 5）、房貸市場研判、信貸市場研判、同業競爭觀察、分行通路商機、授信風險提醒、主管行動建議、未來值得追蹤的事件（各 1–3）。每則結論 50–150 字、白話、有管理價值；label 事實／分析／預測／待確認；research 分段寫事實／分析／預測／待確認並標來源 S#。每個數字都要逐字出現在 sources_read 的 evidence（或引用官方資料檔）。不得編造中信內部數字；舊聞要標日期。
