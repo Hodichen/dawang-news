@@ -5,6 +5,13 @@ on:
     - cron: '15 0 * * *'   # 台北 08:15（UTC 00:15）
     - cron: '43 3 * * *'   # 台北 11:43（UTC 03:43）
     - cron: '43 9 * * *'   # 台北 17:43（UTC 09:43）
+    # Backup slots skip collection if this edition already has fresh data.
+    - cron: '23 0 * * *'
+    - cron: '53 3 * * *'
+    - cron: '53 9 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily.yml']
   workflow_dispatch:        # 可在 Actions 頁面手動執行
 
 permissions:
@@ -16,6 +23,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -31,15 +39,50 @@ jobs:
       - name: 安裝 xlrd（僅用來讀央行 .xls 附表；免費、免金鑰）
         run: pip install xlrd
 
-      - name: 抓取新聞、官方數據、區域需求（每日一次）並產生晨報／儀表板／資料健康
-        run: python fetch_news.py
-
-      - name: 提交資料更新
+      - name: 抓取新聞與提交資料（遇到並行更新時重新產生，不合併產出檔）
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
-          git config user.name  "dawang-news-bot"
+          git config user.name "dawang-news-bot"
           git config user.email "dawang-news-bot@users.noreply.github.com"
-          git add data/*.json
-          git diff --cached --quiet && { echo "no change"; exit 0; }
-          git commit -m "Auto-update: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
-          git pull --rebase
-          git push
+          export TZ=Asia/Taipei
+          case "$SCHEDULE" in
+            '15 0 * * *'|'23 0 * * *') start=08:15; stop=11:43 ;;
+            '43 3 * * *'|'53 3 * * *') start=11:43; stop=17:43 ;;
+            '43 9 * * *'|'53 9 * * *') start=17:43; stop=24:00 ;;
+            '') start=; stop= ;; # Manual dispatch or a change to this workflow.
+            *) echo "::error::Unexpected schedule"; exit 1 ;;
+          esac
+          slot_day=$(date +%F)
+          for attempt in 1 2; do
+            git fetch --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+            git checkout --detach origin/main
+            base=$(git rev-parse HEAD)
+            if [[ -n "$start" ]]; then
+              now=$(date +%H:%M)
+              if [[ $(date +%F) != "$slot_day" || "$now" < "$start" || ! "$now" < "$stop" ]]; then
+                echo "Scheduled run is outside its edition window; skipping."
+                exit 0
+              fi
+              if python -c 'import json,sys; from datetime import datetime; from zoneinfo import ZoneInfo; t=ZoneInfo("Asia/Taipei"); s=datetime.fromisoformat(sys.argv[1]).replace(tzinfo=t); d=datetime.fromisoformat(json.load(open("data/news.json", encoding="utf-8"))["updated"]).astimezone(t); sys.exit(not s <= d <= datetime.now(t))' "${slot_day}T${start}"; then
+                echo "Fresh news already committed for this edition; skipping."
+                exit 0
+              fi
+            fi
+            python fetch_news.py
+            git add data/*.json
+            if git diff --cached --quiet; then
+              echo "No change."
+              exit 0
+            fi
+            git commit -m "Auto-update: $(date '+%Y-%m-%d %H:%M')"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+            remote=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+            if [[ "$remote" == "$base" || "$attempt" == 2 ]]; then
+              echo "::error::Could not push generated news to main."
+              exit 1
+            fi
+            echo "::warning::main advanced; regenerating from its latest version."
+          done
