@@ -1,10 +1,11 @@
 # CHANGELOG — 大王Daily情報戰情室
 
-時間皆為台北時間（UTC+8）；提交者皆為 Hodichen 帳號（由 Grok Bot 代為提交，依 Hodi 的需求）。Commit 連結：`https://github.com/Hodichen/dawang-news/commit/<sha>`。
+時間皆為台北時間（UTC+8）；提交者皆為 Hodichen 帳號（歷史項目保留當時的提交流程）。Commit 連結：`https://github.com/Hodichen/dawang-news/commit/<sha>`。
 （自動更新提交 `Auto-update: …` 由 Actions 產生，不逐筆列出。）
 
 | 日期時間 | 變更 | 原因／提出者 | Commit | 驗證 |
 |---|---|---|---|---|
+| 2026-12-08 12:50 | **修復新聞更新**：保留 08:15／11:43／17:43，增設 08:23／11:53／17:53 備援；同一時段已有新版本時不重抓。若抓取期間 main 有並行更新，從最新 main 重抓一次，不合併舊產出，也不強制推送。 | 早午抓取未見排程執行；先前 #15 產出檔提交衝突。 | [e51b1a7](https://github.com/Hodichen/dawang-news/commit/e51b1a77a89da65f6d50502d1a096cab9465a851) | YAML、Bash、並行寫入重試與備援跳過測試通過；[#16](https://github.com/Hodichen/dawang-news/actions/runs/47989344590) 成功提交 12:48:42 台北版本。#16 由修正提交觸發，定時觸發仍待驗證。 |
 | 2026-12-07 21:19 | **CIP 排程錯開**：`daily.yml` cron 由整點 `0 23 * * *`／`0 4 * * *`／`0 10 * * *`（台北 07:00／12:00／18:00）改為 `43 22 * * *`／`43 3 * * *`／`43 9 * * *`（台北 06:43／11:43／17:43）；HANDOFF 第 4 節與 5b／5d 同步更新時間，並在 5d routine 流程加入補跑規則（當日該時段無 `event=schedule` 的 run，且 `news.json` 超過 6 小時未更新，才 `workflow_dispatch` 一次） | CIP 2026-12-07 議題 2：GitHub 官方文件指出整點負載高時 `schedule` 可能延遲或被丟棄；實測今日 schedule 篩選 runs=0，全為 `workflow_dispatch` | [fcbe6b0](https://github.com/Hodichen/dawang-news/commit/fcbe6b02ef790b1a61c97ee90e3576b1075c1704) | YAML 可解析（PyYAML；`on` 鍵為 Actions 常見布林別名）；raw 檔 cron 已對照為 `43 22 * * *`／`43 3 * * *`／`43 9 * * *`；Actions run #13（[47829296090](https://github.com/Hodichen/dawang-news/actions/runs/47829296090)，`workflow_dispatch`，head fcbe6b0，21:19:25–21:21:24 台北時間）success，並產生 Auto-update [604bf71](https://github.com/Hodichen/dawang-news/commit/604bf71778ec50cdd7a9c2560300e35de503cf24) |
 | 2026-12-07 14:35 | 初版：前端、抓取程式、workflow、首批資料；Google 新聞＋金管會／央行官方 RSS，7 個分類 | Hodi 要求建置每日自動更新的財經新聞站 | [e424708](https://github.com/Hodichen/dawang-news/commit/e424708)、[3daf074](https://github.com/Hodichen/dawang-news/commit/3daf074)、[2abe028](https://github.com/Hodichen/dawang-news/commit/2abe028) | Actions 成功、Pages 上線、手機截圖 |
 | 2026-12-07 14:45 | 網站更名為「大王Daily情報戰情室」 | Hodi 指定名稱 | [2ef723f](https://github.com/Hodichen/dawang-news/commit/2ef723f) | 線上標題確認 |
