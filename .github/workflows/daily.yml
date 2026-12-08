@@ -11,7 +11,7 @@ on:
     - cron: '53 9 * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/daily.yml']
+    paths: ['ops/collect-request.txt']
   workflow_dispatch:        # 可在 Actions 頁面手動執行
 
 permissions:
@@ -42,6 +42,7 @@ jobs:
       - name: 抓取新聞與提交資料（遇到並行更新時重新產生，不合併產出檔）
         env:
           SCHEDULE: ${{ github.event.schedule }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
           git config user.name "dawang-news-bot"
           git config user.email "dawang-news-bot@users.noreply.github.com"
@@ -54,6 +55,16 @@ jobs:
             *) echo "::error::Unexpected schedule"; exit 1 ;;
           esac
           slot_day=$(date +%F)
+          if [[ "$EVENT_NAME" == push ]]; then
+            request=$(cat ops/collect-request.txt)
+            case "$request" in
+              "${slot_day}T08:15") start=08:15; stop=11:43 ;;
+              "${slot_day}T11:43") start=11:43; stop=17:43 ;;
+              "${slot_day}T17:43") start=17:43; stop=24:00 ;;
+              "${slot_day}T19:00") if [[ "$slot_day" != 2026-12-08 ]]; then echo 'Expired one-off request; skipping.'; exit 0; fi; start=19:00; stop=19:45 ;;
+              *) echo "No matching recovery request for this date; skipping."; exit 0 ;;
+            esac
+          fi
           for attempt in 1 2; do
             git fetch --depth=1 origin +refs/heads/main:refs/remotes/origin/main
             git checkout --detach origin/main
@@ -101,3 +112,4 @@ jobs:
             fi
             echo "::warning::main advanced; regenerating from its latest version."
           done
+
