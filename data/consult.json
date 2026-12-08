@@ -3,9 +3,9 @@
  "status": "fallback",
  "mode": "規則式備援（非 AI）",
  "participants": [],
- "analyzed_at": "2026-12-08T18:42:06+08:00",
+ "analyzed_at": "2026-12-08T19:05:14+08:00",
  "date": "2026-12-08",
- "based_on_news_updated": "2026-12-08T18:40:37+08:00",
+ "based_on_news_updated": "2026-12-08T19:04:04+08:00",
  "generated_by": "fetch_consult.py（規則式，非 AI）",
  "fallback_reason": "尚未產生今日 AI 會診（ChatGPT 例行任務 07:30／12:30／18:30）",
  "note": "規則式備援不產生研判、風險判讀與行動建議；今日五大重點請見下方「主管晨報」事件清單。",
@@ -181,15 +181,15 @@
   }
  ],
  "freshness": {
-  "news_updated": "2026-12-08T18:40:37+08:00",
-  "based_on": "2026-12-08T18:40:37+08:00",
+  "news_updated": "2026-12-08T19:04:04+08:00",
+  "based_on": "2026-12-08T19:04:04+08:00",
   "in_sync": true,
   "lag_hours": 0.0,
   "state": "同步"
  },
  "quality_gate": {
   "passed": false,
-  "checked_at": "2026-12-08T18:42:06+08:00",
+  "checked_at": "2026-12-08T19:05:14+08:00",
   "checked_by": "fetch_consult.py（Actions）",
   "errors": [
    "跨區塊重複：房貸市場研判#1 ／ 信貸市場研判#1"

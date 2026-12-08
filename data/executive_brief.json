@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T18:42:06+08:00",
+ "updated": "2026-12-08T19:05:14+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-08T18:40:37+08:00",
+ "news_updated": "2026-12-08T19:04:04+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -268,98 +268,57 @@
   },
   {
    "rank": 5,
-   "cat": "fraud",
-   "cat_name": "詐騙、洗錢與盜轉",
-   "title": "涉詐騙房委會及銀行貸款500萬 集團骨幹判囚35個月",
+   "cat": "cbc",
+   "cat_name": "央行",
+   "title": "央行楊金龍宣布鬆綁信用管制！第二戶可貸款六成 莊思敏：換屋族有福了",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "信報網站標題：涉詐騙房委會及銀行貸款500萬 集團骨幹判囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxObnA1UWFydHFRWDNLem4zNzlNSUF5U2NTNUNMNUFsTnhoeXc5ZjcyYU8xdUpQTFREbXJMNFlkNWpkT1pIUkRqVGtTQklDZHhXZndLcEN3UUQ3TE4zNXVDeUI2bnQ5SEtYWkltMGJlb3doMmE4U2RJc2tRamFMUHd5bVU0LXktTzlFQW0tNVBaWWdsUmRqMjZMQkZ5QVNiR01HclJKbGpsaVdGaUVGeWplRFg0OUZSMGFSaThqYzVMMy1adnZiZXJaOWliakZjTDZxN0xNaTBxdWMwZkRJa20zWExWT20wc0M2UjY4NXFxN1l0dGNaOHRvMzU3azRBbllCaVM1YlctcXozWVNGT1VMRFFTU3JjZ1EtT3lsMjlMQzBTT3Z2THZxbmtEU2I2OTVTNG9UN2p1R2JqZWprOW9BM1ZoZnhpRzdJdWhNTWlIMV9yTTdJNHM5eVhhNk5WM3VG?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "香港文匯報標題：房委會置業資助貸款500萬元詐騙案 集團骨幹罪成判囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RU1zT09JcG96TG9ON2dJSF9tWU82MUQ2eFpSR0VEUmwxRGtGMEtKQUlCSHVkQjVVb3k4OE1MLUN4ZVM3c0JmUlhyMUw1eklnc1VfMUtXMUJMMUVTVFp5Ykxkb0lIM2xSaU5TTlZUZFFsRDdzX2FZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "on.cc東網標題：呃房委會銀行貸款 潛逃返港就逮 詐騙首腦認罪判囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU29nTXFxOS1vNDgxX1FNazlPSDQ0V0t3SG1zZjI1aEpaeUhWSmNMVEdFSU5OU09tTllRZXJrdWF6M3VZX21nTTk3dG9LRkpYVkdjVnFqOGVISVR4RjY5SjluTlRDMzdSSDloT0lhd2hxTW1ySk83Xzd0N3hEalJLRThzc1dsQTZuaHJ3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "三立新聞標題：央行楊金龍宣布鬆綁信用管制！第二戶可貸款六成 莊思敏：換屋族有福了",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82UEptUkZ5aDZEajMtQklUTk1WUFRHbHFZX2lVd1BYaElPajBmV1RzS3RmYTdLaTVmdlFDR0tldVJRY0dDMnptbNIBTEFVX3lxTE1WdWk5cEczcFFYUm5BeHRnTG9TR2pZSzQ5N0lSM1ZzbGdyekNkSG0wOEI0dWdiOWExVjFDb2RxMlFFc3ZlVExtWXFWZHM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [
-    "500萬",
-    "35個月",
-    "500萬元",
-    "100萬元",
-    "20年"
-   ],
+   "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "防詐與異常交易監控的監理要求持續提高",
-    "mortgage": "撥款與轉帳的異常交易控管趨嚴，可能增加撥款前的確認程序",
-    "credit": "信貸撥款後短時間大額轉出屬高風險態樣，需留意",
-    "branch": "臨櫃關懷提問與高齡客戶保護",
-    "risk": "帳戶遭利用為人頭戶、冒名貸款"
+    "bank": "不動產放款集中度受監理關注，額度配置需保守",
+    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
+    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
+    "branch": "可針對首購與自住換屋客群說明現行成數規定",
+    "risk": "以信貸補自備款會推升整體負債比"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "fraud",
+   "rule": "credit_control",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
    ],
-   "track": "金管會防詐措施、165 公告、法院判例",
+   "track": "央行選擇性信用管制公告、銀行法72-2比率",
    "sources": [
     {
-     "source": "信報網站",
-     "title": "涉詐騙房委會及銀行貸款500萬 集團骨幹判囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxObnA1UWFydHFRWDNLem4zNzlNSUF5U2NTNUNMNUFsTnhoeXc5ZjcyYU8xdUpQTFREbXJMNFlkNWpkT1pIUkRqVGtTQklDZHhXZndLcEN3UUQ3TE4zNXVDeUI2bnQ5SEtYWkltMGJlb3doMmE4U2RJc2tRamFMUHd5bVU0LXktTzlFQW0tNVBaWWdsUmRqMjZMQkZ5QVNiR01HclJKbGpsaVdGaUVGeWplRFg0OUZSMGFSaThqYzVMMy1adnZiZXJaOWliakZjTDZxN0xNaTBxdWMwZkRJa20zWExWT20wc0M2UjY4NXFxN1l0dGNaOHRvMzU3azRBbllCaVM1YlctcXozWVNGT1VMRFFTU3JjZ1EtT3lsMjlMQzBTT3Z2THZxbmtEU2I2OTVTNG9UN2p1R2JqZWprOW9BM1ZoZnhpRzdJdWhNTWlIMV9yTTdJNHM5eVhhNk5WM3VG?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T17:36:59+08:00",
-     "official": false
-    },
-    {
-     "source": "香港文匯報",
-     "title": "房委會置業資助貸款500萬元詐騙案 集團骨幹罪成判囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RU1zT09JcG96TG9ON2dJSF9tWU82MUQ2eFpSR0VEUmwxRGtGMEtKQUlCSHVkQjVVb3k4OE1MLUN4ZVM3c0JmUlhyMUw1eklnc1VfMUtXMUJMMUVTVFp5Ykxkb0lIM2xSaU5TTlZUZFFsRDdzX2FZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T17:03:34+08:00",
-     "official": false
-    },
-    {
-     "source": "on.cc東網",
-     "title": "呃房委會銀行貸款 潛逃返港就逮 詐騙首腦認罪判囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU29nTXFxOS1vNDgxX1FNazlPSDQ0V0t3SG1zZjI1aEpaeUhWSmNMVEdFSU5OU09tTllRZXJrdWF6M3VZX21nTTk3dG9LRkpYVkdjVnFqOGVISVR4RjY5SjluTlRDMzdSSDloT0lhd2hxTW1ySk83Xzd0N3hEalJLRThzc1dsQTZuaHJ3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T15:55:14+08:00",
-     "official": false
-    },
-    {
-     "source": "singtao.ca",
-     "title": "招攬多人虛報收入詐騙房委會及銀行貸款100萬元 男子潛逃逾20年落網認罪囚35個月",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODhNQnNaZ3I3N1BGR01MOE45V0ZwUG4wSTBtS1lucUV6aV9XWlpTbmlOWXlPMjhfbW01ZTcxMUtPbzUyeF9yOTlnaHo4VnRFdVhDWUZQWHRfdzVubWhIRlYyaDdNdGNwRmZ2OUE5Z0Q2VkZ0MXVvcjN0cXFweEI3aFRROV9ETGlkV1ZBY9IBjAFBVV95cUxPODhNQnNaZ3I3N1BGR01MOE45V0ZwUG4wSTBtS1lucUV6aV9XWlpTbmlOWXlPMjhfbW01ZTcxMUtPbzUyeF9yOTlnaHo4VnRFdVhDWUZQWHRfdzVubWhIRlYyaDdNdGNwRmZ2OUE5Z0Q2VkZ0MXVvcjN0cXFweEI3aFRROV9ETGlkV1ZBYw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T14:56:55+08:00",
-     "official": false
-    },
-    {
-     "source": "明報新聞網",
-     "title": "涉詐騙房委會及銀行貸款 首腦潛逃廿年回港被捕 判囚35個月 (13:44)",
-     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOajFvZkFxaTI5VGpFdHZzRFNRSF9fdmx1NUFxNG5oSzJiZGdCSjNzOTlwd283NkFKRksySzIzanpPMDdRYVJXbnRfQzdqVmlWNTFWeV9pS0g4RU0tTUxWZFAxamdYNWE1dm9XQ2pYYzBMRlNtblVwUlBzaFZlT2IzSUQ3RkQycU5WNkxPbGtZSlNUaUR0UkIza1ZhaFNmMnBiM3k2bXpCU05JTVk0SXctc1BxaG43YTV0dlBSdG5GLWJGZS1hdGI5dU5BRVcwUmZPc2NhUmpwWVVIYTllRFU4RUJXbFZtSE5TVlJhYUk0VWV5Q3hXTG9XN2ZXMXZsajVJUFhsWjNMZUNCeGZyWjQzbkJLZkF5RjN5dHg5Y1A5RFRRdU9JTDZkR2thMXMzblVwdXdoNzgwOVlWeFl4TWFPOTBDZmxVUVR6aTl3bU52Mk5TMzU0ME4yWkxSSkdoXzV5ZmdEbVhtdWpXbVd3NXV1ZzlLUms0SDg5MnV2c1dnUTdfR0xiQUM5ZldzY1ZLb0NickRpbkNEU2FjT25mMjNiRDlvejJjQnlPSVZVcXR6NzA1amRZWTBpRlhDdjNiN3Rk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T13:44:10+08:00",
+     "source": "三立新聞",
+     "title": "央行楊金龍宣布鬆綁信用管制！第二戶可貸款六成 莊思敏：換屋族有福了",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82UEptUkZ5aDZEajMtQklUTk1WUFRHbHFZX2lVd1BYaElPajBmV1RzS3RmYTdLaTVmdlFDR0tldVJRY0dDMnptbNIBTEFVX3lxTE1WdWk5cEczcFFYUm5BeHRnTG9TR2pZSzQ5N0lSM1ZzbGdyekNkSG0wOEI0dWdiOWExVjFDb2RxMlFFc3ZlVExtWXFWZHM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-07T23:40:37+08:00",
      "official": false
     }
    ],
-   "n_sources": 5,
-   "event_time": "2026-12-08T13:44:10+08:00",
-   "latest_time": "2026-12-08T17:36:59+08:00",
-   "importance": 57,
+   "n_sources": 1,
+   "event_time": "2026-12-07T23:40:37+08:00",
+   "latest_time": "2026-12-07T23:40:37+08:00",
+   "importance": 58,
    "imp_parts": {
     "credit": 30,
-    "regulation": 0,
+    "regulation": 20,
     "market": 2,
-    "risk": 15,
-    "timely": 10
+    "risk": 0,
+    "timely": 6
    },
-   "heat": 16
+   "heat": 4
   },
   {
    "rank": 6,
@@ -560,8 +519,8 @@
      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQRElfOEZwTEpIT2xwemExczV0TUg3RGhubFJSTy1ZRHFzdHFTb3d1NmRqUWRDbThMOHpmMFp5cXJ1ZXlWMFpkMEhlSnZVbTFFU0tMeERTTXJHYjVNcUpUOU5wRUhPdjFqVkZMWHc2ZU9nNW15TUgtd2xvUXB0by1IN3h6bmJoNzlSd0pHdDZva0FuNmJpTFJhT0cwUmgyMzBpNGp1eWZ2NDhMbFAxYnZwRFJBYnoyX2h0T0QxckNjazE0S2V4XzhEX1JfVjByWUE1QmFrMVhFQ1BuSzhxTWMtOWZ2b3F2SUYyR0prcC1XZ3U4LVZRbkJVS05ZcVZnQS1zLUJ0NGJZb05Zcl90TFdpOUNnSE4tb2Y5U3lzZW1sVE9rNy1oT3NOZ0hXaWtBaGQ2aW9telp5VnExdnZsRFVEM1NXeGF0WDZfX3NscjBDRlM4SnV6RDNid1ppN1N0RGpLbXJKb3hjQ2NIRUJ4VGVXRjlra3JWeUV1RlNhcUstaWV5ZWFEa2N5Y3JTSkZxYUJnbWFrV0R6V3hkdXJZU0xMWG9CNm94ZnBa?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "udn標題：金管會開明年金檢清單...資安打頭陣 四貸同堂和負責人兼職列金檢",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCbnVqenZyNE4zbHhEaUpIMl9VUklnLVpPWjZxcTlXWEptU3NSMloxSVljaXd0bHJVZHprWVpGTDB6VG5taTJvRzhUNjlnSnUy0gFWQVVfeXFMTUpGdzh6VjVSeWdHdGxYZG00ZWhiX3JUZ3NDNGJzTm9ja0VLV1FWN0xRbjliY2NKR3pUcEU3S0Jzd3dILWlyU3RoNnJwaHIwLWJDOXI0SVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "經濟日報標題：金管會開明年金檢清單 資安打頭陣 四貸同堂和負責人兼職列金檢",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaUxGVG5obmZnUmZmNzRHQzd2cENvRzdUSS14ODdLSnlhX3hJdG9kMU9CeW15STRicFJTNVBsenlJbnRLSnpUdnpLcVVCT0JobUNNUXFUdUFPSlcxQnU40gFfQVVfeXFMT29pTEZUbmhuZmdSZmY3NEdDN3ZwQ29HN1RJLXg4N0tKeWFfeEl0b2QxT0J5bXlJNGJwUlM1UGx6eUludEtKelR2ektxVUJPQmhtQ01RcVR1QU9KVzFCdTg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -598,13 +557,6 @@
      "official": false
     },
     {
-     "source": "udn",
-     "title": "金管會開明年金檢清單...資安打頭陣 四貸同堂和負責人兼職列金檢",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCbnVqenZyNE4zbHhEaUpIMl9VUklnLVpPWjZxcTlXWEptU3NSMloxSVljaXd0bHJVZHprWVpGTDB6VG5taTJvRzhUNjlnSnUy0gFWQVVfeXFMTUpGdzh6VjVSeWdHdGxYZG00ZWhiX3JUZ3NDNGJzTm9ja0VLV1FWN0xRbjliY2NKR3pUcEU3S0Jzd3dILWlyU3RoNnJwaHIwLWJDOXI0SVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T16:52:55+08:00",
-     "official": false
-    },
-    {
      "source": "經濟日報",
      "title": "金管會開明年金檢清單 資安打頭陣 四貸同堂和負責人兼職列金檢",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaUxGVG5obmZnUmZmNzRHQzd2cENvRzdUSS14ODdLSnlhX3hJdG9kMU9CeW15STRicFJTNVBsenlJbnRLSnpUdnpLcVVCT0JobUNNUXFUdUFPSlcxQnU40gFfQVVfeXFMT29pTEZUbmhuZmdSZmY3NEdDN3ZwQ29HN1RJLXg4N0tKeWFfeEl0b2QxT0J5bXlJNGJwUlM1UGx6eUludEtKelR2ektxVUJPQmhtQ01RcVR1QU9KVzFCdTg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
@@ -612,8 +564,8 @@
      "official": false
     }
    ],
-   "n_sources": 4,
-   "event_time": "2026-12-08T16:52:55+08:00",
+   "n_sources": 3,
+   "event_time": "2026-12-08T16:52:56+08:00",
    "latest_time": "2026-12-08T18:13:38+08:00",
    "importance": 50,
    "imp_parts": {
@@ -623,7 +575,7 @@
     "risk": 15,
     "timely": 10
    },
-   "heat": 12
+   "heat": 10
   }
  ],
  "data_watch": [
