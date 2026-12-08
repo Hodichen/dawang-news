@@ -69,7 +69,22 @@ jobs:
                 exit 0
               fi
             fi
+            collect_started=$(date +%s)
             python fetch_news.py
+            # A failed upstream fetch can reuse old items and still change the timestamp.
+            python - "$collect_started" <<'PY'
+          import json
+          import sys
+          from datetime import datetime
+          from pathlib import Path
+
+          news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
+          updated = datetime.fromisoformat(news["updated"])
+          if updated.tzinfo is None or not int(sys.argv[1]) <= updated.timestamp() <= datetime.now().timestamp():
+              sys.exit("::error::News timestamp is not from this run")
+          if not any(category.get("items") and category.get("stale") is False for category in news["categories"]):
+              sys.exit("::error::No non-stale news categories; leaving the previous edition in place")
+          PY
             git add data/*.json
             if git diff --cached --quiet; then
               echo "No change."
