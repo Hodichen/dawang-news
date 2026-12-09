@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:01:31+08:00",
+ "updated": "2026-12-09T14:04:19+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -151,16 +151,6 @@
    "new": true
   },
   {
-   "date": "2026-12-08",
-   "issuer": "農業部",
-   "title": "修正「農民組織及農企業產銷經營及研發創新貸款要點」第3點、第5點規定，自115年12月9日生效",
-   "type": "修正",
-   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169995&log=detailLog",
-   "source": "全國法規資料庫",
-   "match": true,
-   "new": true
-  },
-  {
    "date": "2026-12-04",
    "issuer": "金管會（銀行局）",
    "title": "司法等機關向銀行查詢客戶存放款等相關資料之規定",
@@ -247,6 +237,16 @@
    "type": "公告",
    "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22333",
    "source": "聯徵中心公告",
+   "match": true,
+   "new": false
+  },
+  {
+   "date": "2026-11-11",
+   "issuer": "金管會（銀行局）",
+   "title": "修正「金融業申請進駐地方資產管理專區試辦業務作業原則」部分規定及第三十二點附表二，並自即日生效。",
+   "type": "修正",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611110003&toolsflag=Y&dtable=NewsLaw",
+   "source": "金管會法令函釋",
    "match": true,
    "new": false
   }
