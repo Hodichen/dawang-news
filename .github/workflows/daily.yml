@@ -61,6 +61,8 @@ jobs:
               "${slot_day}T08:15") start=08:15; stop=11:43 ;;
               "${slot_day}T11:43") start=11:43; stop=17:43 ;;
               "${slot_day}T17:43") start=17:43; stop=24:00 ;;
+              "2026-12-09T14:00") if [[ "$slot_day" != 2026-12-09 ]]; then echo 'Expired first afternoon acceptance; skipping.'; exit 0; fi; start=14:00; stop=15:00 ;;
+              "2026-12-09T16:00") if [[ "$slot_day" != 2026-12-09 ]]; then echo 'Expired second afternoon acceptance; skipping.'; exit 0; fi; start=16:00; stop=17:00 ;;
               "${slot_day}T19:00") if [[ "$slot_day" != 2026-12-08 ]]; then echo 'Expired one-off request; skipping.'; exit 0; fi; start=19:00; stop=19:45 ;;
               *) echo "No matching recovery request for this date; skipping."; exit 0 ;;
             esac
