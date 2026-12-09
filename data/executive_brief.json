@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T08:44:44+08:00",
+ "updated": "2026-12-09T12:02:22+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-09T08:42:38+08:00",
+ "news_updated": "2026-12-09T11:53:58+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -50,15 +50,15 @@
    "n_sources": 1,
    "event_time": "2026-12-08T11:30:00+08:00",
    "latest_time": "2026-12-08T11:30:00+08:00",
-   "importance": 84,
+   "importance": 80,
    "imp_parts": {
     "credit": 30,
     "regulation": 20,
     "market": 20,
     "risk": 8,
-    "timely": 6
+    "timely": 3
    },
-   "heat": 5
+   "heat": 7
   },
   {
    "rank": 2,
@@ -125,7 +125,7 @@
     "risk": 0,
     "timely": 3
    },
-   "heat": 6
+   "heat": 8
   },
   {
    "rank": 3,
@@ -138,14 +138,6 @@
     {
      "text": "臺灣證券交易所 重大訊息（官方）標題：【官方重訊】中信金（2891）：代子公司中國信託商業銀行公告授信資產之轉讓",
      "url": "https://mops.twse.com.tw/mops/#/web/t05st02"
-    },
-    {
-     "text": "CMoney標題：中信金(2891) 個股概覽",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1UzFzc2F3anNHUEpmN0JCV2h2V1dWbmIzMzNkQXdlbzFvel9nVXFwWWU0cjBLek5iYkFtX2xCWmFvOEowbngtQXEwRG4wbklMMVRz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "鉅亨網標題：中信金:代子公司中國信託商業銀行公告授信資產之轉讓",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBULXBzMktPd1NxNU9yT01uWUJndkgtbmNhM0Z0TzBfOWpQa0pZc05yVWh2TEFIbXM4eFViY21maE56Wk4wZ1l0SzM4VXVYNDQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -162,7 +154,8 @@
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）"
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "目前僅單一來源報導"
    ],
    "track": "",
    "sources": [
@@ -172,39 +165,11 @@
      "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
      "time": "2026-12-08T19:07:46+08:00",
      "official": true
-    },
-    {
-     "source": "CMoney",
-     "title": "中信金(2891) 個股概覽",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1UzFzc2F3anNHUEpmN0JCV2h2V1dWbmIzMzNkQXdlbzFvel9nVXFwWWU0cjBLek5iYkFtX2xCWmFvOEowbngtQXEwRG4wbklMMVRz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T23:55:21+08:00",
-     "official": false
-    },
-    {
-     "source": "鉅亨網",
-     "title": "中信金:代子公司中國信託商業銀行公告授信資產之轉讓",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBULXBzMktPd1NxNU9yT01uWUJndkgtbmNhM0Z0TzBfOWpQa0pZc05yVWh2TEFIbXM4eFViY21maE56Wk4wZ1l0SzM4VXVYNDQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T19:07:46+08:00",
-     "official": false
-    },
-    {
-     "source": "富聯網",
-     "title": "《投信賣超5-2》中信金(1185)、遠百(799)、南電(743)",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3lVanAtVU85VFg5bmlwTTFIVE1HUlNDV0VKN3FPUGx6d2RxMXFRUzRwd2Y3VnhVTl9HbWtrYmZVUzNpRU53cHBSY0JTdWp3WTRmcUp1Q01ETEdqNXZvbGljQzVnd3hQZ2ZISW9IOU1EbF9wQjJDd2tHa0tBOXd0cVBqdWcxTEJB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T07:37:00+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo股市",
-     "title": "避風港也不避風了？這金融股「連5天崩跌」登弱勢股王、71萬存股族慘哭 富邦金、中信金也進榜",
-     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOblVPNlptaEpTNm9Cc1M2U2dBUmY4WVc5N2xibE1lMWE0Sl8zLXMtSjJ3ZjkwVmllbHkzLUpOOUFmWHItS0hRSE9VSXI0Z1pxbjR2cVp0cm5nWnZ0NEJEal9IYWNrN0xsZVNpYk9iQXZBSktSRTJnUVdXM1hiTWZqSmtEamdNYkJKT0M1eGpyVDRwbHhiTEprQ0xmMFJlUE0zNldtRnNFM1czZGN0eU5sR1ZMMjM0NWxjSng3Tzhoc0N2eXRaUDNuU2E3X2FEdnA1RGQtY0RpWFNkWjNsa0JCeWhkLWxteFZtTFpLY1loWlExXzdwSlpYaGQ0T28tdEItQ0RaaXEySmc0bGFzVkxOa0lZWml0YnpCQ01ZbUZTNThpaG4zcVNBRzZaYXVDN3FSdlcxU0NEbFQ0ZFJFdjY3aXc0Q0F6R0F5WWs5UzNyaTFHU3pCNFZCUDhIM3hlTzBsaGFNbkF1NTIyRWtPZWxSTmhHbUljVmFGalVBZ0M4dVNGWGR0alJITzNiR0NmdjdvdEd2U0J2TUtXVlBGSERXZ25ILWVXLW12?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T22:30:00+08:00",
-     "official": false
     }
    ],
-   "n_sources": 5,
-   "event_time": "2026-12-07T22:30:00+08:00",
-   "latest_time": "2026-12-08T23:55:21+08:00",
+   "n_sources": 1,
+   "event_time": "2026-12-08T19:07:46+08:00",
+   "latest_time": "2026-12-08T19:07:46+08:00",
    "importance": 71,
    "imp_parts": {
     "credit": 30,
@@ -213,7 +178,7 @@
     "risk": 0,
     "timely": 6
    },
-   "heat": 25
+   "heat": 17
   },
   {
    "rank": 4,
@@ -322,7 +287,7 @@
     "risk": 15,
     "timely": 6
    },
-   "heat": 10
+   "heat": 12
   },
   {
    "rank": 5,
@@ -376,269 +341,7 @@
     "risk": 15,
     "timely": 6
    },
-   "heat": 6
-  },
-  {
-   "rank": 6,
-   "cat": "xinqing",
-   "cat_name": "新青安與政策房貸",
-   "title": "新青安寬限期滿會爆「斷頭潮」？房貸逾放比持平0.08％ 專家揭誰先承壓",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "好房網News標題：新青安寬限期滿會爆「斷頭潮」？房貸逾放比持平0.08％ 專家揭誰先承壓",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxcHFvVk9HTFdWUE5HTmRvTzVfSFlwczUtUjJfRTRscnVqdldBN0VwUEh3WE92bWVQeUxqakIzSVFubkNFWUdhNHRWM1ZuVlRSa0lacVg3UkgwdjRkcy1oS19Kbml2YzBSNmlpM1BGSlPSAXBBVV95cUxQMXBxb1ZPR0xXVlBOR05kb081X0hZcHM1LVIyX0U0bHJ1anZXQTdFcFBId1hPdm1lUHlMampCM0lRbm5DRVlHYTR0VjNWblZUUmtJWnFYN1JIMHY0ZHMtaEtfSm5pdmMwUjZpaTNQRkpT?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "0.08％"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
-    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
-    "credit": "",
-    "branch": "首購族為主要客群，可準備資格與試算說明",
-    "risk": "寬限期屆滿後月付金上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "qingan",
-   "forecast": [
-    "新青安寬限期滿會爆「斷頭潮」？房貸逾放比持平0.08％ 專家揭誰先承壓"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "財政部青安撥貸統計、相關條件調整",
-   "sources": [
-    {
-     "source": "好房網News",
-     "title": "新青安寬限期滿會爆「斷頭潮」？房貸逾放比持平0.08％ 專家揭誰先承壓",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxcHFvVk9HTFdWUE5HTmRvTzVfSFlwczUtUjJfRTRscnVqdldBN0VwUEh3WE92bWVQeUxqakIzSVFubkNFWUdhNHRWM1ZuVlRSa0lacVg3UkgwdjRkcy1oS19Kbml2YzBSNmlpM1BGSlPSAXBBVV95cUxQMXBxb1ZPR0xXVlBOR05kb081X0hZcHM1LVIyX0U0bHJ1anZXQTdFcFBId1hPdm1lUHlMampCM0lRbm5DRVlHYTR0VjNWblZUUmtJWnFYN1JIMHY0ZHMtaEtfSm5pdmMwUjZpaTNQRkpT?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T09:57:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-08T09:57:00+08:00",
-   "latest_time": "2026-12-08T09:57:00+08:00",
-   "importance": 53,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 0,
-    "market": 2,
-    "risk": 15,
-    "timely": 6
-   },
-   "heat": 5
-  },
-  {
-   "rank": 7,
-   "cat": "xinqing",
-   "cat_name": "新青安與政策房貸",
-   "title": "2026年房市代表字「凍」！年度頭條：新青安3.0上路！",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "蕃新聞標題：2026年房市代表字「凍」！年度頭條：新青安3.0上路！",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZ1V0VEJqR2RMbHBpQzlQZHc3dWZiV3dUVGllVnlURnVfVS1sbS1jNU8zV3NlNVZWWVRseU9SbDgyRFExV25pVG43Q05JR3NERkE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "591新聞標題：2026年房市代表字出爐：超過4成選擇「凍」",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sNEtyMjhqZFAyMkVhbEZvcDU0cnJYam9pVlE5NWdnUERYTmp0eWJiNlUtTUd2VGNzSlpMM1NlYUk0a1dtY25Ta1gtLXZOb1HSAU9BVV95cUxPbDRLcjI4amRQMjJFYWxGb3A1NHJyWGpvaVZROTVnZ1BEWE5qdHliYjZVLU1HdlRjc0paTDNTZWFJNGtXbWNuU2tYLS12Tm9R?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "富比士地產王標題：政策微鬆仍難解「凍」？2026房市代表字出爐 購屋族焦點全面轉向財務實戰",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT2F6dVFpNUhScnVDNVR3MXpFMzR0Ym1rRno4a3QxSGlDYU1YRjMtaF9USVY4UkNVLTgxVk9fVGQwaW1zZU10NlhFeTBCTG12c3dBaXZoQU5rODdGMTByYlJTNFJlNTZueXViSkhma0s3SFVramlndjgyOThBb0RyM3FMb1MtN2d0dlhPcEFpX1RSVnlxb3F0b19n?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "4成"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
-    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
-    "credit": "",
-    "branch": "首購族為主要客群，可準備資格與試算說明",
-    "risk": "寬限期屆滿後月付金上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "qingan",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "財政部青安撥貸統計、相關條件調整",
-   "sources": [
-    {
-     "source": "蕃新聞",
-     "title": "2026年房市代表字「凍」！年度頭條：新青安3.0上路！",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UZ1V0VEJqR2RMbHBpQzlQZHc3dWZiV3dUVGllVnlURnVfVS1sbS1jNU8zV3NlNVZWWVRseU9SbDgyRFExV25pVG43Q05JR3NERkE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T19:41:36+08:00",
-     "official": false
-    },
-    {
-     "source": "591新聞",
-     "title": "2026年房市代表字出爐：超過4成選擇「凍」",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sNEtyMjhqZFAyMkVhbEZvcDU0cnJYam9pVlE5NWdnUERYTmp0eWJiNlUtTUd2VGNzSlpMM1NlYUk0a1dtY25Ta1gtLXZOb1HSAU9BVV95cUxPbDRLcjI4amRQMjJFYWxGb3A1NHJyWGpvaVZROTVnZ1BEWE5qdHliYjZVLU1HdlRjc0paTDNTZWFJNGtXbWNuU2tYLS12Tm9R?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-07T14:43:18+08:00",
-     "official": false
-    },
-    {
-     "source": "富比士地產王",
-     "title": "政策微鬆仍難解「凍」？2026房市代表字出爐 購屋族焦點全面轉向財務實戰",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT2F6dVFpNUhScnVDNVR3MXpFMzR0Ym1rRno4a3QxSGlDYU1YRjMtaF9USVY4UkNVLTgxVk9fVGQwaW1zZU10NlhFeTBCTG12c3dBaXZoQU5rODdGMTByYlJTNFJlNTZueXViSkhma0s3SFVramlndjgyOThBb0RyM3FMb1MtN2d0dlhPcEFpX1RSVnlxb3F0b19n?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T10:48:13+08:00",
-     "official": false
-    },
-    {
-     "source": "台灣房屋",
-     "title": "台灣房屋2026年房市代表字「凍」",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jamZSb0M4eUVGaVJGOXNmNjJVODV3Y1E2VVJ0X0pYbFpYOXBpeExOQ0FOanRGREZkajdfcmNZYXhVeW9zVDNpaElucWd6S1BkdTM0aEF3TFM2bXBvSHlGcGJPaHo?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T09:37:07+08:00",
-     "official": false
-    },
-    {
-     "source": "好房網News",
-     "title": "2026年房市代表字 「凍」字排第一名",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2UWFTU0JWOWc4UjZEUWpPTnhPcHB0NTkyMHlaRXpYM3lsc3h0VHFteExuRDFsU2JoRWJxcVZkTEIxVGloWFk0UDJYSTJGXzZlLVBjQWhnaTFfZUM5MV9DZDIyd0lCak04WG56YTg4UkjSAXBBVV95cUxQdlFhU1NCVjlnOFI2RFFqT054T3BwdDU5MjB5WkV6WDN5bHN4dFRxbXhMbkQxbFNiaEVicXFWZExCMVRpaFhZNFAyWEkyRl82ZS1QY0FoZ2kxX2VDOTFfQ2QyMndJQmpNOFhuemE4OFJI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T09:10:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 5,
-   "event_time": "2026-12-07T14:43:18+08:00",
-   "latest_time": "2026-12-08T10:48:13+08:00",
-   "importance": 52,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 0,
-    "market": 12,
-    "risk": 8,
-    "timely": 3
-   },
-   "heat": 4
-  },
-  {
-   "rank": 8,
-   "cat": "fsc",
-   "cat_name": "金管會",
-   "title": "金融資安連環爆2》金融資安拉警報61件通報金管會 資安成明年金檢重點",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "民報標題：金融資安連環爆2》金融資安拉警報61件通報金管會 資安成明年金檢重點",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxN2cxSDBrN2xDSlk5aFgxRVlkR1dfTXNTUDQzNTgxa3JhNmhNTFY2T0tRazhvN3E2eTNLcmowaGU4NVB3SktoZFZzd2N0RTZWVkQwQXpWUEhSanlqR3VIRnNTb2Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "Yahoo股市標題：金管會因應金融業資安連環事件",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ekhhMGUyU0Z5TVhIVzFOcFFqczV1QkU5NmVTbnlYbmE1bzd3V3FzR3ZKVFRzWk9EUmtyU01qR1dxaFU0VEg4RndfYTNkUlY3NU4wWFBja0wzckJ6WVM2dGJ2ZWNkSTJsb00zVThGUTVScGRiZXJVLThBMEVCeVk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "Yahoo新聞標題：金管會因應金融業資安連環事件",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBISVpuYVRPUjVqZng4eGFma3hsYmlPdFVPTGZvX3laVUpQUmV0RjA3TTZSR2ROSUhjNldPWDBGVFp4WGFUbVV4U0JkMDRCYkNoRFFIYVJUdzRoUWV3M29NLUNLYW5XdTR4UUZIZjc3R2lqZnJLOXFQdW5KRTJVZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "61件",
-    "4443萬"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "主管機關可能要求檢討身分驗證與資安控管",
-    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
-    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
-    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
-    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "security",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "金管會後續要求、受影響客戶通知與查詢專線",
-   "sources": [
-    {
-     "source": "民報",
-     "title": "金融資安連環爆2》金融資安拉警報61件通報金管會 資安成明年金檢重點",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxN2cxSDBrN2xDSlk5aFgxRVlkR1dfTXNTUDQzNTgxa3JhNmhNTFY2T0tRazhvN3E2eTNLcmowaGU4NVB3SktoZFZzd2N0RTZWVkQwQXpWUEhSanlqR3VIRnNTb2Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-09T07:45:00+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo股市",
-     "title": "金管會因應金融業資安連環事件",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ekhhMGUyU0Z5TVhIVzFOcFFqczV1QkU5NmVTbnlYbmE1bzd3V3FzR3ZKVFRzWk9EUmtyU01qR1dxaFU0VEg4RndfYTNkUlY3NU4wWFBja0wzckJ6WVM2dGJ2ZWNkSTJsb00zVThGUTVScGRiZXJVLThBMEVCeVk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T23:21:29+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo新聞",
-     "title": "金管會因應金融業資安連環事件",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBISVpuYVRPUjVqZng4eGFma3hsYmlPdFVPTGZvX3laVUpQUmV0RjA3TTZSR2ROSUhjNldPWDBGVFp4WGFUbVV4U0JkMDRCYkNoRFFIYVJUdzRoUWV3M29NLUNLYW5XdTR4UUZIZjc3R2lqZnJLOXFQdW5KRTJVZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T23:21:29+08:00",
-     "official": false
-    },
-    {
-     "source": "CTWANT",
-     "title": "金融業接連爆資安事件！金管會「近2月獲61件通報」 銀行損失逾4443萬",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jbXpLSURwLU5hSTItSThZTWVIbDF5WE1BTUNfX0JnRnhMYk1kNTdXZ3ZkUzBGNnQtbzNhaWxYRjhKbWF5NGlhTXM4M0JCM03SAVRBVV95cUxNdnRIU0lrOEdVRkV6dUhhS2g0UVlyLW5VUUdnLWVWUVdmeWROWXlPTklSeGd6VE10UXA1QzBMRzhZRmRacENLQjBONDQ4TjJfcl9NVTg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T22:51:44+08:00",
-     "official": false
-    },
-    {
-     "source": "ETtoday財經雲",
-     "title": "快訊／資安連環爆！短短2個月 金融業61件手法全曝光",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzNFVmdHUtczBaLUVxdTliT19YeGNDcmVval9PTEJKb2JTaUJzN0o2WHlHVVRxSzhMWUdXUERpY2V2ejVXYVVNVmY2NjBzQ1R1TVHSAVBBVV95cUxNeDNvZUthZG9kSFhjVUY1MW4zaDJhZE5jeVJ5T205eUJUV3RnR3k1Tm40RTZOTkQ3UjNiMHR5cEdHbHNXcUE0VTA4WlpoQ3p6Sg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T21:06:00+08:00",
-     "official": false
-    },
-    {
-     "source": "NOWnews今日新聞",
-     "title": "金融業資安事件頻傳！金管會接獲61件通報 個資外洩依法可求償",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04NDgxOG4xXzVQWHRZeDVGVW9FaHByODhaZHoyTDh6RmRCWTVfZ0Uzd090ZldiYkdtVGpmSVFpYl9HMEtFZ0NWSzZOZUl5ZHdQSkHSAVJBVV95cUxNODQ4MThuMV81UFh0WXg1RlVvRWhwcjg4WmR6Mkw4ekZkQlk1X2dFM3dPdGZXYmJHbVRqZklRaWJfRzBLRWdDVks2TmVJeWR3UEpB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T20:34:39+08:00",
-     "official": false
-    },
-    {
-     "source": "Rti 中央廣播電臺",
-     "title": "金融資安最新通報 金管會統計3業無一倖免",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zcWdHTlIxRWswMzE0N3V6eDg5WXRVVVRMb3lWZGdUdExaLUtBV2lsVV9HckJyTGVJZktmTEFUN1B6RlJyMFozbXJOV0hqR0J0NWJKMTNUbVA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T19:42:44+08:00",
-     "official": false
-    },
-    {
-     "source": "工商時報",
-     "title": "金融業資安拉緊報！金管會：若外洩個資可向金融機構求償",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oYmNFaVBySmZfSlZFbGtkcFZGcmlxbkN2ZmpDeDVfMUxsVVFNWVF2bENtWGg2YUVXeTZwTTdUczhvVzRYc0lUak5jd2xNMWtiV0tCOUdQRGNrVVY1ME40?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-08T19:05:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 8,
-   "event_time": "2026-12-08T19:05:00+08:00",
-   "latest_time": "2026-12-09T07:45:00+08:00",
-   "importance": 50,
-   "imp_parts": {
-    "credit": 3,
-    "regulation": 20,
-    "market": 2,
-    "risk": 15,
-    "timely": 10
-   },
-   "heat": 18
+   "heat": 8
   }
  ],
  "data_watch": [
