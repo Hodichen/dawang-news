@@ -9,91 +9,100 @@
    "type": "AI"
   }
  ],
- "analyzed_at": "2026-12-09T16:10:15+08:00",
+ "analyzed_at": "2026-12-09T18:25:13+08:00",
  "date": "2026-12-09",
- "based_on_news_updated": "2026-12-09T16:05:48+08:00",
+ "based_on_news_updated": "2026-12-09T18:16:42+08:00",
  "generated_by": "CHATGPT-DAWANG",
- "note": "下午第 2 輪以盤後法人、綠線測試和客戶驗證議題為主；區分公告與研議。",
+ "note": "晚報：區分青安現行資格、農民家計週轉制度、交易時段研議及金融科技展官方時程。",
  "sources_read": [
   {
    "id": "S1",
-   "title": "臺灣證券交易所：2026-12-09 三大法人買賣金額統計",
-   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261209&type=day&response=json",
-   "read": "官方資料檔",
+   "title": "財政部國庫署：青安3.0問答集",
+   "url": "https://www.nta.gov.tw/singlehtml/109",
+   "read": "全文",
    "evidence": [
-    "外資及陸資不含外資自營商，賣超約357.31億元；投信買超約19.92億元；三大法人合計賣超約354.94億元。"
+    "借款人本人年所得總額不超過200萬元；申貸時未滿50歲；申貸年齡加核貸年限不得逾80。"
    ]
   },
   {
    "id": "S2",
-   "title": "桃園捷運工程局：綠線測試及整備進度",
-   "url": "https://dorts.tycg.gov.tw/News_Content.aspx?n=23116&s=1999369",
+   "title": "行政院公報：農民家計週轉貸款要點",
+   "url": "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=169990",
    "read": "全文",
    "evidence": [
-    "綠線北段分階段測試與整備，測試進度不等於營運。"
+    "農業部修正原農民紓困貸款要點名稱為農民家計週轉貸款要點，自115年12月9日生效。"
    ]
   },
   {
    "id": "S3",
-   "title": "桃捷綠線北段「7站」近三年房價「表現成這樣」",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IWk1saGE2OWZxclpRS2xSODg2OG5pSGJLM2hfVFpSbW1QeGtGWllhaTNjMWRobmhlMzZQbnRvSHlxaXZQb0UtYXlHdXkwN0Y0VjdqaThmRUhGWGxkZHZWbjI2aw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題",
+   "title": "台北金融科技展：延期至12月18日至19日",
+   "url": "https://www.fintechtaipei.tw/Announcement/1023",
+   "read": "全文",
    "evidence": [
-    "房仲觀點類新聞聚焦桃捷綠線北段各站近三年房價；未採用個別價格數字。"
+    "主辦方確認12月18至19日在台北世貿一館舉辦。"
    ]
   },
   {
    "id": "S4",
-   "title": "網銀盜轉頻傳 金管會研議「搖手機」驗證、刷卡OTP也檢討",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBENEJYTExtYXRMZXpXeEVXX2FPMFplOWl3dGlXVkJkT3BxN3JsNmFDWW9aM2xqME84RVJqWVo4Vm1Pd19rbVFka0VUdXFWVXZKZnpFRjh4QVVQaVhoRFc3UNIBZkFVX3lxTE5HOXBRUHlIMFJJOUFEVEVIdzh4U3E3Y2lneVFoZXU0TlJza3dxajNNWGhxMVlUMmx3T25NdzV1OVNIMHhOZFpfbW85Ry1LcW0yR1AyU3NFbXZKY191YXViUjBqVWo0UQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題",
+   "title": "台積電投資人關係：近期股利",
+   "url": "https://investor.tsmc.com/chinese/latest-dividend",
+   "read": "全文",
    "evidence": [
-    "報導標題顯示金管會研議驗證方式；不是已生效要求。"
+    "普通股除息日與股利發放日區分，應以公司公告為準。"
    ]
   },
   {
    "id": "S5",
-   "title": "勞保局：116年勞保紓困貸款於115年12月18日開辦",
-   "url": "https://www.bli.gov.tw/0110406.html",
-   "read": "全文",
+   "title": "央行：115年10月五大銀行新承做放款平均利率",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
+   "read": "官方資料檔",
    "evidence": [
-    "官方確認開辦日是12月18日，上限新臺幣10萬元，須依投保資格與公告程序申請。"
+    "本輪市場儀表板引用央行五家銀行的實際承作平均；用途與產品報價不同。"
    ]
   },
   {
    "id": "S6",
-   "title": "證交所：盤中零股交易新制12月7日上路",
-   "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69fc76da001a01eac64f70177.pdf",
+   "title": "金管會：116年度金融檢查重點",
+   "url": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/56692187-0c31-4f07-8729-26c8f7cf0755",
    "read": "全文",
    "evidence": [
-    "12月7日起盤中零股與整股在上午9時同步開盤；暫緩開盤機制各自運作，實際開盤仍可能不同。"
-   ]
-  },
-  {
-   "id": "S7",
-   "title": "沒住院就不賠？舊保戶有望解套 金管會彭金隆曝理賠新標準",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ndGVBYVpNTEsxQlBIbFhEV3BqMjBsSWxrVl9xUlBqSTh4YlJ6VUNvejZ6allNcS1pYWYwYnJfemxRVHgwaklqenlQdHpPTEJs0gFWQVVfeXFMT0VicUpjU3VPcndSTzd4WU1xSUhYcHhvSVJxUzVQQVdCRVFxQUVVbkR3b1RrWUdqUmtmY25SdDQ0dU1jRTlrVjJqTnR5NUZrVEtDYWNaaFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題",
-   "evidence": [
-    "媒體標題提到主管機關對舊保單理賠新標準的態度，未核實定稿或適用範圍。"
-   ]
-  },
-  {
-   "id": "S8",
-   "title": "排富還是排窮？新青安所得50萬元以下申貸人數年減47%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTms5MGtYWkhXWnNoNFpuNGxfWXRGOWtfR3hnTmxMQU9TOE9PRm1XOTRfT25HcHp0RXpyTnM3U3gyMFZSanlhb2JHUTNyTzI2ZExlQ1lB0gFWQVVfeXFMTkFOazkwa1haSFdac2g0Wm40bF9ZdEY5a19HeGdObExBT1M4T09GbVc5NF9PbkdwenRFenJOczdTeDIwVlJqeWFvYkdRM3JPMjZkTGVDWUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題",
-   "evidence": [
-    "媒體標題報導新青安部分所得級距申貸人數下滑。未用該比例推算全體。"
+    "交易高風險存取控管、消費者保護及多項貸款風險等為檢視面向。"
    ]
   },
   {
    "id": "S9",
-   "title": "金管會發布116年度金融檢查重點",
-   "url": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/56692187-0c31-4f07-8729-26c8f7cf0755",
+   "title": "農業金融署新聞稿：116年農民家計週轉貸款開辦",
+   "url": "https://www.cna.com.tw/postwrite/chi/452497",
    "read": "全文",
    "evidence": [
-    "公告涉及交易安全、異常存取及不同面向的金融服務、資安韌性。"
+    "農業金融署新聞稿列出115年12月14日至116年1月12日受理，窗口為農漁會信用部或全國農業金庫。"
+   ]
+  },
+  {
+   "id": "S7",
+   "title": "國泰世華銀行邀評議中心董事長分享實務經驗 從經營治理落實公平待客",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHdDRwclVRWVF1SGU4Nk9MVWlPZFQ2MlJoU3MtYjN2NW5BcTV6RnRNa0o1YUhiR3pIelhJc2xXWVYzdlRrQ2ROMFJxSmxyejdj0gFWQVVfeXFMT1BYeF9lR3RVNzZvb0RIVE5nNWhwM3dLTnZlTFBNMGlVbEV2blR4WDZodTlNUVhWbnZ0WF9fMmVLcl95T3gyNEVMMFVVNWxmWC1RN3U2MFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "媒體標題顯示國泰世華交流公平待客實務，未見新產品或新授信規則。"
+   ]
+  },
+  {
+   "id": "S8",
+   "title": "彭金隆：三方向因應美股延長交易；台股無共識前不跟進",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZlBOR1FaMEhtZk9neEFTclFMcDBpOEdvZm5Tb09kalRXTmxzWUF1aGx2MWlDRHIyZVU0d0Nud2Z2c25vSVBSTlpienMzLVVuN0VIR1JoVm5IX2M4MEdOZGI3cFo4b1NuemE5aUxSeW85TzVtUDZlYzJ1b3Fka25kNTRvemY5VF95dVEtaWxaQzgyQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "新聞標題將美股交易時段改變與台股是否跟進分開，沒有本地生效日期。"
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "網銀盜轉頻傳 金管會研議「搖手機」驗證、刷卡OTP也檢討",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBENEJYTExtYXRMZXpXeEVXX2FPMFplOWl3dGlXVkJkT3BxN3JsNmFDWW9aM2xqME84RVJqWVo4Vm1Pd19rbVFka0VUdXFWVXZKZnpFRjh4QVVQaVhoRFc3UNIBZkFVX3lxTE5HOXBRUHlIMFJJOUFEVEVIdzh4U3E3Y2lneVFoZXU0TlJza3dxajNNWGhxMVlUMmx3T25NdzV1OVNIMHhOZFpfbW85Ry1LcW0yR1AyU3NFbXZKY191YXViUjBqVWo0UQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "晚間仍僅能依報導標題標示驗證方式研議，未見正式生效日期。"
    ]
   }
  ],
@@ -109,44 +118,44 @@
    "items": [
     {
      "label": "事實",
-     "conclusion": "證交所盤後資料顯示，外資及陸資賣超約357.31億元，投信買超約19.92億元。兩邊方向不一，不能用外資單日動向推論借款人的資金需求。",
-     "research": "本輪用證交所公布的買賣金額，不把外資自營商併入原欄。法人別買賣超反映交易流量，不代表資金已轉進購屋市場，分行也不應因此自行調整授信條件。",
+     "conclusion": "國庫署列明青安3.0的所得、年齡及貸款年限條件。所得上限是借款人本人年所得，不能把媒體今天再報導解讀為今晚才新增限制。",
+     "research": "查國庫署問答集可確認年所得總額不超過200萬元、申貸未滿50歲且申貸年齡加核貸年限不逾80；專案資格和銀行個案核貸是兩個不同判斷。",
      "sources": [
       "S1"
      ]
     },
     {
-     "label": "分析",
-     "conclusion": "桃捷綠線北段有測試進度，媒體也關注各站房價差距。但測試、營運與價格表現是三件事，分行不要用題材替代個案鑑價。",
-     "research": "查市府的工程進度與本輪各站房價標題，仍無法用單一題材判定房價漲跌。估價宜找路段、屋齡、樓層及交易日期相近的成交，再看是預售或中古。",
+     "label": "事實",
+     "conclusion": "行政院公報載明原農民紓困貸款要點已改名為農民家計週轉貸款要點。這是農業金融方案，不應和勞保紓困或一般信用貸款混在一起。",
+     "research": "要點更名生效與受理窗口是兩件事。農業金融署新聞稿載明12月14日起至1月12日受理，向農漁會信用部或全國農業金庫申請，個人資格仍需逐案確認。",
      "sources": [
       "S2",
-      "S3"
-     ]
-    },
-    {
-     "label": "待確認",
-     "conclusion": "網銀驗證方式的變動仍屬研議，暫不宣告手機搖動驗證或刷卡認證已換制。接到客戶詢問，先確認他問的是轉帳還是刷卡。",
-     "research": "報導標題同時提到兩個不同情境，本輪未取得可證明實施時間的定案。客服應先依銀行現行指引，不承諾單一共通切換日，也不要求客戶關閉安全措施。",
-     "sources": [
-      "S4",
       "S9"
      ]
     },
     {
-     "label": "事實",
-     "conclusion": "勞保紓困貸款將於12月18日開辦，官方上限為10萬元。分行可以提供正式入口，但實際適用資格仍由方案受理單位確認。",
-     "research": "區分一般信用貸款及政策紓困方案，不把最高額當每個人可貸的固定額。客戶先看勞保局公告所列資格與程序，再決定是否向指定受理單位申請。",
+     "label": "待確認",
+     "conclusion": "美股延長交易的報導不能當成台股交易時間已調整。晚間題目應列觀察，對客先維持現有下單時間，不先改投資管道說明。",
+     "research": "本輪報導標題說明仍待共識，沒有台股正式生效日期。後續要看到證交所或主管機關的明確公告，才能更新各產品的交易時段或跨市場客服話術。",
      "sources": [
-      "S5"
+      "S8"
      ]
     },
     {
      "label": "事實",
-     "conclusion": "盤中零股與整股已自12月7日起同步安排開盤，但兩市場各自有暫緩開盤機制。同步制度不等於價格相同，當日延後也不代表系統異常。",
-     "research": "證交所公告把整股與盤中零股的延後處理分開，實際下單仍須確認行情與揭示資訊。若來電抱怨零股價格不一，先辨認市場，勿把另一市場成交當成承諾價格。",
+     "conclusion": "台北金融科技展主辦方確認延至12月18日至19日舉辦。分行端可優先關注交易安全與客戶驗證應用，不把展示當作已上線服務。",
+     "research": "活動是看案例及比較使用情境的窗口。若評估導入，建議先寫清楚要解決哪種客戶問題，以及需否處理敏感資料，再另走內部授權與風險檢查。",
      "sources": [
+      "S3",
       "S6"
+     ]
+    },
+    {
+     "label": "分析",
+     "conclusion": "除息可能使價格出現機械性調整，閱讀台積電相關盤前報導時，先核對公司資料。不能把除息反映的價格變動直接當成賣壓或資產品質惡化。",
+     "research": "公司股利頁可以區分除息日與付款日。若同時追蹤市場變動，應把還原價格與實際成交流向分開，不以個股股利推算整體客戶擔保品警示。",
+     "sources": [
+      "S4"
      ]
     }
    ]
@@ -157,11 +166,10 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "沿線詢價應建立每站不同的比較組，避免把整條路線的平均價套進單一社區。若房屋位於施工或新站區，交通可及性仍待現地查核。",
-     "research": "依公開工程進度，測試並非通車本身；依媒體標題，各站彼此可比性也待確認。鑑價同仁宜分開比較離站距離、最近成交日期、物件類型與實際步行動線。",
+     "conclusion": "青安詢價應先確認客戶現有住宅、所得及可核年限，另外核對承作銀行的鑑價與總費用，避免把符合政策資格講成保證借足。",
+     "research": "國庫署的條件可用來初步分流。分行會談應先解釋專案資格，接著說明銀行仍需審核收入、負債及標的物，並且把缺件與不符合資格分開記錄。",
      "sources": [
-      "S2",
-      "S3"
+      "S1"
      ]
     }
    ]
@@ -172,10 +180,11 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "信用貸款客服可把短期周轉先分成政策方案諮詢與一般信貸需求。詢問現金流用途時，不宜以可望核准的語氣引導改辦高額貸款。",
-     "research": "勞保局公布的是具資格條件的特定方案。櫃檯宜先釐清需求額、預計使用日、既有債務與償還來源，遇到不符合的個案再依行內既有方式說明其他選項。",
+     "conclusion": "面對短期週轉需求，可先問是否屬農業金融或一般信貸。對無法判定政策資格的申請人，應提供承辦窗口而不是先承諾額度。",
+     "research": "公報與媒體標題分別提供要點和受理消息，不是個案授信核准書。建議由同仁先釐清借款用途和預計還款來源，再對照方案適用範圍。",
      "sources": [
-      "S5"
+      "S2",
+      "S9"
      ]
     }
    ]
@@ -185,11 +194,11 @@
    "title": "同業競爭觀察",
    "items": [
     {
-     "label": "待確認",
-     "conclusion": "舊保單理賠可能調整的消息適合列入同業追蹤，現階段不應把草擬方向寫進銷售比較表或對保戶稱已可用新標準申請。",
-     "research": "本輪媒體標題只支持仍有討論訊號。追蹤重點包括正式認定、涵蓋的舊保單類型、個案適用日期，以及各公司書面通知，未核實前沿用契約約定及現行程序。",
+     "label": "分析",
+     "conclusion": "同業若用起始利率吸引詢價，分行可改以實際總成本、綁約及提前清償條件說明差異，不要拿市場平均替任一家銀行報價。",
+     "research": "央行彙整的是五家銀行已承作的新放款樣本，不同於個別客戶詢價。把比較日期、貸款類型與費用口徑留在同一份紀錄，才能重做比較。",
      "sources": [
-      "S7"
+      "S5"
      ]
     }
    ]
@@ -200,10 +209,11 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "申貸人數下滑的報導可當作檢查分行流失點的線索；按補件不全、收入證明不清、客戶主動撤件分流，不急著判定需求消失。",
-     "research": "本輪來源是特定收入級距的媒體標題，沒有原始明細可以對照核准率或總申請量。分行先回查自己的受理流程，找能靠文件清單與說明改善的斷點。",
+     "conclusion": "把公平待客落到申貸流程，可以先檢查客戶是否拿到同一版補件清單，以及拒絕、補件與等待覆核三種狀態是否講清楚。",
+     "research": "晚間同業消息只有活動與治理主題，不代表已改授信規格。主管可抽看轉介與客訴案例，對照書面說明是否和窗口實際說法一致。",
      "sources": [
-      "S8"
+      "S7",
+      "S6"
      ]
     }
    ]
@@ -213,12 +223,12 @@
    "title": "授信風險提醒",
    "items": [
     {
-     "label": "分析",
-     "conclusion": "疑似網銀盜用來電先依既有流程止付通報，保留交易時間與異常通知，再分辨客戶操作問題、帳戶異常或後續調查事項。",
-     "research": "主管機關關注交易安全，新的驗證提案並非現行事件處理步驟。來電指引可統一使用官方客服與現行身分核驗，不要求客戶從通訊軟體下載驗證工具。",
+     "label": "待確認",
+     "conclusion": "轉帳驗證與刷卡認證分屬不同流程，研議新措施時不要提前要求客戶停用目前既有方式；異常交易仍依本行正式通報窗口處理。",
+     "research": "公開消息只顯示主管機關討論相關做法，不能用作已生效的作業依據。應核對正式通知涵蓋產品、客戶類型及處置時間後才改話術。",
      "sources": [
-      "S4",
-      "S9"
+      "S10",
+      "S6"
      ]
     }
    ]
@@ -229,12 +239,11 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "主管可挑近期同一區段的首購詢價和三類常見的異常來電，先檢查話術是否把研議講成定案，再安排一次跨櫃檯交叉覆核。",
-     "research": "執行上分開維護因交通時程而變動的詢價說明，以及因驗證流程而變動的客戶指引；兩類資料各留來源、更新人與覆核時點，不用同一則新聞一次改兩種作業。",
+     "conclusion": "主管可先把青安常見的年所得、年齡與年期問題整理成分行查詢表，標明原始文件及核對日期，避免各窗口用不同來源解釋。",
+     "research": "實務上把政策資格、授信審查及額外費用分欄提供，不將媒體轉述當政策版本。凡邊界案件保留問題和文件，由合適窗口再次確認。",
      "sources": [
-      "S2",
-      "S4",
-      "S9"
+      "S1",
+      "S5"
      ]
     }
    ]
@@ -245,11 +254,11 @@
    "items": [
     {
      "label": "待確認",
-     "conclusion": "追蹤是否出現針對舊保單或新驗證流程的書面公告。無論哪一項，客服更新前必須拿到適用對象、時間及對外說法。",
-     "research": "新聞訊息可以建立追蹤題目，不能當作上線證據。先設定負責人監看主管機關及本行的正式通知，再將確定日期、適用例外與實際客服方式逐欄核對。",
+     "conclusion": "待追台股是否正式公告交易時段調整，以及金融科技展有哪些可對照交易安全的案例。未公告或尚未測過的作法維持觀察。",
+     "research": "先找主管機關或證交所的有效公告，再比對券商或銀行通路上線時程；展會資料則標成案例參考，不與正式客戶影響或核准專案混列。",
      "sources": [
-      "S7",
-      "S4"
+      "S8",
+      "S3"
      ]
     }
    ]
@@ -257,15 +266,15 @@
  ],
  "freshness": {
   "news_updated": "2026-12-09T18:16:42+08:00",
-  "based_on": "2026-12-09T16:05:48+08:00",
-  "in_sync": false,
-  "lag_hours": 2.18,
-  "state": "待更新"
+  "based_on": "2026-12-09T18:16:42+08:00",
+  "in_sync": true,
+  "lag_hours": 0.0,
+  "state": "同步"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-09T18:18:07+08:00",
-  "checked_by": "fetch_consult.py --validate（Actions）",
+  "checked_at": "2026-12-09T18:25:13+08:00",
+  "checked_by": "fetch_consult.py --validate",
   "errors": [],
   "warnings": []
  }
