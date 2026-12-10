@@ -1,332 +1,329 @@
 {
- "status": "ai",
- "generated_by": "CHATGPT-DAWANG",
- "date": "2026-12-10",
- "based_on_news_updated": "2026-12-10T08:18:32+08:00",
- "schema": 1,
- "mode": "單一 AI 分析",
- "participants": [
-  {
-   "name": "ChatGPT",
-   "family": "ChatGPT",
-   "type": "AI",
-   "platform": "ChatGPT",
-   "role": "分析與來源核對"
+  "schema": 1,
+  "status": "ai",
+  "generated_by": "CHATGPT-DAWANG",
+  "date": "2026-12-10",
+  "based_on_news_updated": "2026-12-10T12:16:30+08:00",
+  "mode": "單一 AI 分析",
+  "participants": [
+    {
+      "name": "ChatGPT",
+      "family": "ChatGPT",
+      "type": "AI",
+      "platform": "ChatGPT",
+      "role": "分析與來源核對"
+    }
+  ],
+  "note": "午報：官方公告、管理分析與未證實事項分列；不構成個案授信承諾。",
+  "sources_read": [
+    {
+      "source": "金管會（行政院消費者保護會轉載）",
+      "title": "金管會公布116年度金融檢查重點",
+      "url": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/56692187-0c31-4f07-8729-26c8f7cf0755",
+      "published": "2026-12-08",
+      "read": "全文",
+      "evidence": [
+        "並增列「公司治理」及「槓桿與信用風險」二大面向議題"
+      ],
+      "id": "S1",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "財政部國庫署",
+      "title": "青安3.0問答集",
+      "url": "https://www.nta.gov.tw/singlehtml/109",
+      "read": "全文",
+      "evidence": [],
+      "id": "S2",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "中央銀行",
+      "title": "115年9月17日理監事聯席會議決議",
+      "url": "https://www.cbc.gov.tw/tw/cp-302-192864-4319f-1.html",
+      "published": "2026-09-17",
+      "read": "全文",
+      "evidence": [],
+      "id": "S3",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "勞工保險局",
+      "title": "116年勞保紓困貸款公告，自115年12月18日至116年1月4日受理",
+      "url": "https://www.bli.gov.tw/0110359.html",
+      "published": "2026-12-07",
+      "read": "全文",
+      "evidence": [],
+      "id": "S4",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "中央銀行",
+      "title": "115年中央銀行理監事聯席會議預定日期",
+      "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
+      "published": "2025-12-18",
+      "read": "全文",
+      "evidence": [
+        "115年12月17日"
+      ],
+      "id": "S5",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "中央銀行",
+      "title": "115年10月五大銀行新承做放款平均利率",
+      "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
+      "published": "2026-11-20",
+      "read": "全文",
+      "evidence": [
+        "115年12月22日"
+      ],
+      "id": "S6",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "國泰世華銀行",
+      "title": "泰幸福信用貸款",
+      "url": "https://www.cathaybk.com.tw/cathaybk/personal/loan/product/personal-loan/",
+      "read": "全文",
+      "evidence": [],
+      "id": "S7",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "中國信託銀行",
+      "title": "分期型貸款",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/loan/leader/loan1.html",
+      "read": "全文",
+      "evidence": [],
+      "id": "S8",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "美國聯準會",
+      "title": "December 09, 2026 FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published": "2026-12-09",
+      "read": "全文",
+      "evidence": [
+        "by 1/4 percentage point to 4 to 4-1/4 percent"
+      ],
+      "id": "S10",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "source": "行政院",
+      "title": "鄭副院長主持國家資通安全會報",
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/cf464322-25e2-4372-89ca-e039008efacd",
+      "published": "2026-12-09",
+      "read": "全文",
+      "evidence": [],
+      "id": "S13",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "id": "S14",
+      "source": "ETtoday財經雲",
+      "title": "安泰銀再傳出嫁！中信金出線呼聲高 2公司股價不同調",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sQ0w4cGU1MXNxTEVBV0VJYmtlaVVNYkRqM3QwdE5IYm4yM1hPTkhsck5ETjJiQjA5bVVCWDgyQS1jRGp1amx6eHZRLVg3RUlKSEHSAVBBVV95cUxQSUpienk3V2tWN0ZPd0tfTFV3ZnRQMGc0OEFiS2E5UTVpYlNFaGxuVEhSS0ZxVXo0LTRyZkRLYXBKUnpQNi1JcWNXbGVTTXZoOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "published": "2026-12-10T10:18:00+08:00",
+      "read": "僅標題",
+      "note": "併購傳聞，不採用金額或進度。",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "id": "S15",
+      "source": "中央銀行",
+      "title": "以全民共享普發現金典範案例，論數位金流公共建設願景",
+      "url": "https://www.cbc.gov.tw/tw/dl-230232-9a4485828fce46b38a73b219b1f88cfe.html#page=19",
+      "read": "官方資料檔",
+      "published": "2026-12-10",
+      "note": "簡報第十九頁，試作範圍為金融聯盟鏈黃金存摺。",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    },
+    {
+      "id": "S16",
+      "source": "農業部",
+      "title": "專案農貸調整，農民紓困貸款更名為農民家計週轉貸款",
+      "url": "https://academy-admin.moa.gov.tw/web/theme.php?id=news_1796798332&theme=news",
+      "read": "全文",
+      "published": "2026-12-09",
+      "fetched_at": "2026-12-10T12:21:27+08:00"
+    }
+  ],
+  "cross_check": {
+    "status": "未發起"
+  },
+  "consensus": [],
+  "dissent": [],
+  "sections": [
+    {
+      "id": "top5",
+      "title": "今日五大重點",
+      "items": [
+        {
+          "label": "事實",
+          "conclusion": "金管會明年度金檢增加同一借款人多項貸款的預警與控管。分行下午可抽查近期多筆借貸的案件，確認徵信、資金用途及督導紀錄一致。",
+          "research": "事實：主管機關列出多項貸款的預警與控管。分析：以案件資料反查何時觸發複核、由誰處理、有無記錄。待確認：公開資料未新增一體適用的核貸倍率。",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "label": "待確認",
+          "conclusion": "午間媒體再報導安泰銀可能出售並點名中信金。現有報導不能證明已簽約、定案或獲准；先列為追蹤，不據此改動通路布局。",
+          "research": "事實：本版只把媒體標題列為傳聞線索。分析：應把接觸、董事會決議、主管機關核准及交割分開追蹤；未見可作為本版事實的正式交易文件。",
+          "sources": [
+            "S14"
+          ]
+        },
+        {
+          "label": "事實",
+          "conclusion": "央行今日公開的簡報說明黃金存摺上鏈試作，客戶介面與銀行間清算是兩個層次。不要把試作解讀成個人信貸或存款代幣已開放。",
+          "research": "事實：央行規劃先試作黃金代幣，客戶仍可用既有銀行介面。分析：先追清算和對帳流程，不必因此改變現行消金產品話術。待確認：正式試作範圍、時程及後續規則。",
+          "sources": [
+            "S15"
+          ]
+        },
+        {
+          "label": "事實",
+          "conclusion": "勞保紓困和農民家計週轉是不同方案。接到年前小額資金詢問時，先辨認申請身分與貸款用途，再引導到正確的承辦通路。",
+          "research": "事實：勞保紓困由土地銀行受理，農業部則已公告農貸方案更名。分析：把資格、窗口和申請方式分開列示，不把政策貸款說成一般商業信貸。待確認：個案資格由承辦機構確認。",
+          "sources": [
+            "S4",
+            "S16"
+          ]
+        },
+        {
+          "label": "分析",
+          "conclusion": "聯準會已升息，台灣房貸利率不會因此自動調整。對客先分別說明美國政策、本地央行決策與銀行契約，等正式文件再更新口徑。",
+          "research": "事實：聯準會正式聲明宣布升息，台灣央行另有自身會議日程。分析：把海外資金價格和本地房貸計息條件拆開。待確認：央行決議與各銀行是否調整牌告。",
+          "sources": [
+            "S10",
+            "S5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mortgage",
+      "title": "房貸市場研判",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "有第二戶購屋或青安需求，宜先核對現有房產及申請資格，再並排算出自備款、鑑價落差與寬限期後本息，不用最高成數代替個案條件。",
+          "research": "事實：央行信用管制和青安申請規定適用範圍不同。分析：交屋時間緊迫者先核對可動用現金與文件，期限較寬者可比較不同還款設定。待確認：實際鑑價和核貸仍由承辦銀行決定。",
+          "sources": [
+            "S2",
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "title": "信貸市場研判",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "央行公布的新承做消費性放款有助於觀察市場方向，但不能直接當成個人信貸的報價。報價時應另算申貸金額、期數及費用。",
+          "research": "事實：五大銀行的放款統計將購屋、週轉與消費性用途分列。分析：銀行間比較先固定同一期間與本金，另記已確認的費用。待確認：個案利率和條件以核定為準。",
+          "sources": [
+            "S6",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peer",
+      "title": "同業競爭觀察",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "中信與國泰的信貸官網列有分段費率及費用。通路比較時先用同額同期間試算全期成本，另列提前清償費用，避免只拿首期優惠互比。",
+          "research": "事實：兩家銀行頁面有各自的利率與費用口徑。分析：比較後段利率、開辦費及實際月付，再評估有無提前還款需求。待確認：活動期間和核准條件未必適用個別客戶。",
+          "sources": [
+            "S7",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "branch",
+      "title": "分行通路商機",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "下午交屋案件可按交割日與缺件風險排序。先聯絡已備妥關鍵文件但仍缺資金證明的客戶，明講補件時間及下一次回覆時點。",
+          "research": "事實：承做青安仍須銀行依程序辦理。分析：分行可用簡單清單區分客戶可立即補正的資料與銀行需處理的審查。待確認：不在資料不全時承諾撥款日。",
+          "sources": [
+            "S2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "title": "授信風險提醒",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "行政院提出資安情資分享和個資最小化。線上申貸表單可逐欄核對必要性，同時確認涉及疑似外洩時誰通報、誰負責通知客戶。",
+          "research": "事實：行政院公布國家資通安全會報重點。分析：按欄位整理使用目的、保存期限與權限，測試時避免帶入真實客戶資料。待確認：實際通報步驟依核准程序。",
+          "sources": [
+            "S13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "主管行動建議",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "下午交接先把政策貸款承辦窗口、房貸現行管制和信貸起息條件做成三張話術卡。各卡註明公告來源、更新日期及應轉主管的例外。",
+          "research": "事實：勞保、央行與各銀行產品各有獨立公告。分析：對客只提供已核對的現行條件，若接到媒體傳聞，不把未確定事項寫進話術。待確認：正式新公告出現再改版。",
+          "sources": [
+            "S4",
+            "S3",
+            "S7",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "title": "未來值得追蹤的事件",
+      "items": [
+        {
+          "label": "待確認",
+          "conclusion": "接下來先追央行理監事會的決議與生效日，再追下一次五大銀行新承做統計。比對時分開購屋、消費性與全體放款，避免混成單一訊號。",
+          "research": "事實：央行已公告會議預定日與下次放款統計發布時間。分析：先留現行規範與上一期資料，更新後再逐欄對照。待確認：決議和後續統計尚未發布。",
+          "sources": [
+            "S5",
+            "S6"
+          ]
+        }
+      ]
+    }
+  ],
+  "analyzed_at": "2026-12-10T12:31:08+08:00",
+  "freshness": {
+    "news_updated": "2026-12-10T12:16:30+08:00",
+    "based_on": "2026-12-10T12:16:30+08:00",
+    "in_sync": true,
+    "lag_hours": 0,
+    "state": "同步"
+  },
+  "quality_gate": {
+    "passed": true,
+    "checked_at": "2026-12-10T12:31:08+08:00",
+    "checked_by": "fetch_consult.py --validate",
+    "errors": [],
+    "warnings": []
   }
- ],
- "analyzed_at": "2026-12-10T08:21:23+08:00",
- "note": "公告、標題、管理研判分列；非個案授信承諾。",
- "sources_read": [
-  {
-   "source": "金管會（行政院消費者保護會轉載）",
-   "title": "金管會公布116年度金融檢查重點",
-   "url": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/56692187-0c31-4f07-8729-26c8f7cf0755",
-   "published": "2026-12-08",
-   "read": "全文",
-   "evidence": [
-    "並增列「公司治理」及「槓桿與信用風險」二大面向議題"
-   ],
-   "id": "S1",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "財政部國庫署",
-   "title": "青安3.0問答集",
-   "url": "https://www.nta.gov.tw/singlehtml/109",
-   "read": "全文",
-   "evidence": [],
-   "id": "S2",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "中央銀行",
-   "title": "115年9月17日理監事聯席會議決議",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-192864-4319f-1.html",
-   "published": "2026-09-17",
-   "read": "全文",
-   "evidence": [],
-   "id": "S3",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "勞工保險局",
-   "title": "116年勞保紓困貸款公告，自115年12月18日至116年1月4日受理",
-   "url": "https://www.bli.gov.tw/0110359.html",
-   "published": "2026-12-07",
-   "read": "全文",
-   "evidence": [],
-   "id": "S4",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "中央銀行",
-   "title": "115年中央銀行理監事聯席會議預定日期",
-   "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
-   "published": "2025-12-18",
-   "read": "全文",
-   "evidence": [
-    "115年12月17日"
-   ],
-   "id": "S5",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "中央銀行",
-   "title": "115年10月五大銀行新承做放款平均利率",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
-   "published": "2026-11-20",
-   "read": "官方資料檔",
-   "evidence": [],
-   "id": "S6",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "國泰世華銀行",
-   "title": "泰幸福信用貸款",
-   "url": "https://www.cathaybk.com.tw/cathaybk/personal/loan/product/personal-loan/",
-   "read": "全文",
-   "evidence": [],
-   "id": "S7",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "中國信託銀行",
-   "title": "分期型貸款",
-   "url": "https://www.ctbcbank.com/content/dam/minisite/long/loan/leader/loan1.html",
-   "read": "全文",
-   "evidence": [],
-   "id": "S8",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "台積電投資人關係",
-   "title": "近期股利分派",
-   "url": "https://investor.tsmc.com/chinese/latest-dividend",
-   "read": "全文",
-   "evidence": [
-    "除息交易日：2026/12/10"
-   ],
-   "id": "S9",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "美國聯準會",
-   "title": "December 09, 2026 FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "published": "2026-12-09",
-   "read": "全文",
-   "evidence": [
-    "by 1/4 percentage point to 4 to 4-1/4 percent"
-   ],
-   "id": "S10",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "行政院主計總處",
-   "title": "115年11月消費者物價指數年增率漲2.53％",
-   "url": "https://www.stat.gov.tw/News_Content.aspx?n=2668&s=236918",
-   "published": "2026-12-08",
-   "read": "全文",
-   "evidence": [],
-   "id": "S11",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "Yahoo新聞",
-   "title": "安泰銀待嫁1》招親中信金 還傳2金控也想買安泰銀",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNblNkN24zTmIxYXNUUmFBUEZWSFlDNFBIUHRWTGdTenMyY3FLSXZ0S21MenBQY2RNS1pleF85aFEwMlpGT0FPc1F4NTFsaUYtS3JzaVBSWUEyNjZLRFlFN3Vmb0NIaVMzVFU1dEpJU2dTNDhOcXZiNVYyMXFlX1gwX3FsM1p3cWNNSkp4b1I3V212RThXTll2bWl6ZmtDYkE2NHJXR29FRl83RmhsMGNPdlI5ZFdyRnVOc0tiTm90YjRfV05yd09wOHpnODlEUkpaWkh5LUZHbUZ3Zmpmd0s2dXJuakgwX3M5VnZIdlpoY2NqS3RiTDJJcWtvNEoxdG9xYlZ3Qi15cFV2UUVHQmhPRXBSZnQ3X3doNDZMQWR3YklRdHNMN3VnckpnYkI5SWpTdWlpblJGaUpuZzJacEhidkN2QXA2ZDZ4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "published": "2026-12-10T07:00:00+08:00",
-   "read": "僅標題",
-   "note": "未據此採用未核實數字。",
-   "id": "S12",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  },
-  {
-   "source": "行政院",
-   "title": "鄭副院長主持國家資通安全會報",
-   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/cf464322-25e2-4372-89ca-e039008efacd",
-   "published": "2026-12-09",
-   "read": "全文",
-   "evidence": [],
-   "id": "S13",
-   "fetched_at": "2026-12-10T08:21:23+08:00"
-  }
- ],
- "cross_check": {
-  "status": "未發起"
- },
- "consensus": [],
- "dissent": [],
- "sections": [
-  {
-   "id": "top5",
-   "title": "今日五大重點",
-   "items": [
-    {
-     "label": "事實",
-     "conclusion": "美國聯準會在台北時間凌晨升息一碼，聯邦資金利率目標區間升至百分之四到百分之四點二五。台灣房貸不會因這項美國決議直接換價，先留意本地基準與央行會議。",
-     "research": "事實：聯準會正式聲明升息一碼，並指出通膨仍高。分析：美國決議影響外幣資金與市場預期，不等於台灣同步升息；主計總處公布的本地物價是另一條觀察線。待確認：台灣後續政策須等官方公告。",
-     "sources": [
-      "S10",
-      "S11",
-      "S5"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "金管會已把槓桿與信用風險納入下一年度金融檢查，銀行端應先確認多重負債與還款來源的查核紀錄能完整回溯；公告本身並非新增一刀切的核貸門檻。",
-     "research": "事實：金融檢查重點新增槓桿與信用風險面向。分析：徵信可先盤點房貸、信貸及其他融資的交互影響。待確認：未從本公告推得通用的額度或倍率門檻。",
-     "sources": [
-      "S1"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "行政院要求研議個資收集最小化並強化資安情資聯防。消金線上表單可先盤點非必要欄位，但不能把研議方向當成銀行今天已變更蒐集規則。",
-     "research": "事實：行政院已公布國家資通安全會報相關指示。分析：檢查蒐集目的、欄位必要性與留存期限，測試資料不得直接沿用客戶資料。待確認：具體實施方式看主管機關後續公告。",
-     "sources": [
-      "S13"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "勞保紓困由土地銀行受理，適用對象與一般銀行信貸不同；接到年前小額資金詢問時，先分清政策貸款與商業授信，再提供正確申辦方向。",
-     "research": "事實：勞保局公告載明收件期間與申請資格，並由土地銀行辦理。分析：避免把政策貸款當成自家促銷案，也不代客承諾一定核准。待確認：資格遇例外時以官方窗口說明為準。",
-     "sources": [
-      "S4"
-     ]
-    },
-    {
-     "label": "分析",
-     "conclusion": "台積電公告今日除息。盤前比較市值或擔保品價值，需把除息的參考價調整和盤中交易走勢分開看，不宜直接把價差認成主動賣壓。",
-     "research": "事實：公司已公布本次除息交易日。分析：盤前只核對公司資訊與除息參考基準，開盤後再觀察交易與實際變動。待確認：未開盤前沒有當日成交結果。",
-     "sources": [
-      "S9"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mortgage",
-   "title": "房貸市場研判",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "自然人第二戶購屋仍須分辨監理成數上限、銀行實際鑑價和個案月付能力；與客戶溝通時先做本息攤還試算，再談可核貸額度。",
-     "research": "事實：央行既有決議載明第二戶成數調整。分析：即使有法規容許空間，還是要核對借款用途、標的物與還款來源。待確認：不推定銀行會給到法規上限，也不把個案推廣成普遍條件。",
-     "sources": [
-      "S3"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "credit",
-   "title": "信貸市場研判",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "觀察消費性資金價格，可以先看央行公布的五大銀行新承做利率，但該統計口徑比個人信貸廣，不宜拿市場平均向單一客戶報價。",
-     "research": "事實：央行公布新承做放款分類與各項加權平均。分析：消費性貸款作為市場參考，不是無擔保信貸定價表；比較時另留意費用與期數。待確認：個案適用利率仍須看銀行核貸。",
-     "sources": [
-      "S6"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "peer",
-   "title": "同業競爭觀察",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "中信與國泰公開頁各有不同的分段利率期間及開辦費，通路比較應用相同本金、期限與提前清償假設換算全期成本，避免拿優惠起息互相比。",
-     "research": "事實：兩家產品官網都有利率分段、費用與提前還款條件。分析：先問客戶使用多久並用總費用年百分率和月付比較；另列違約金。待確認：公告範例未必等於同一客戶的實際報價。",
-     "sources": [
-      "S7",
-      "S8"
-     ]
-    },
-    {
-     "label": "待確認",
-     "conclusion": "今晨有媒體重提安泰銀行可能洽詢買家，目前不能把中信金或其他金控被點名寫成已完成交易，更不宜據此先改分行配置或產品假設。",
-     "research": "事實：本版僅引述新聞標題，並非正式重訊。分析：通路仍以現行條件營運；待有公開重訊再區分接觸、決議、核准及交割階段。待確認：交易對象、條件和進度均未以正式公告確認。",
-     "sources": [
-      "S12"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "branch",
-   "title": "分行通路商機",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "首購與交屋諮詢可先用一張文件清單說清楚購屋用途、收入資料與資金缺口，優先處理時程明確的自住客，避免用口頭保證換取送件。",
-     "research": "事實：國庫署問答要求符合條件者依承辦公股銀行一般程序提出申請。分析：把交屋日、可備妥文件及客戶自備資金列為初篩欄位，減少補件往返。待確認：由承辦分行確認實際文件。",
-     "sources": [
-      "S2"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "risk",
-   "title": "授信風險提醒",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "有多筆撥款或資金用途不清時，把資金流向、還款來源和外部負債證明分開留存；查不清的案件先轉授信覆核，不用單一收入數字覆蓋疑點。",
-     "research": "事實：主管機關確認將槓桿及信用風險納入年度檢查。分析：用徵審可回溯的紀錄處理，而非事後只保存核准的結論；將授信缺件與疑點另開欄位。待確認：以內部經授權的作業規範為準。",
-     "sources": [
-      "S1"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "actions",
-   "title": "主管行動建議",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "晨會先指定一位同仁核對官網政策與對客說明，另一位整理近期補件最常卡住的類型；把已確認口徑和仍待核實的市場說法分欄。",
-     "research": "事實：新年度金融檢查仍涵蓋金融消費者權益保護。分析：早上先更新要點，再用實際詢問回報常見誤解，隔日檢查有無重複補件。待確認：對外文件由有權人員審閱後再使用。",
-     "sources": [
-      "S1"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "watch",
-   "title": "未來值得追蹤的事件",
-   "items": [
-    {
-     "label": "待確認",
-     "conclusion": "央行日程列有12月17日理監事聯席會議；後續只認會後決議、附件及正式生效日，市場對成數、寬限期或利率的猜測先列觀察。",
-     "research": "事實：央行已公布預定會議日期。分析：事先準備現行與新規逐條比對欄位，等會後資料公開才更新對客話術。待確認：會議結果與實際過渡措施仍未知。",
-     "sources": [
-      "S5",
-      "S3"
-     ]
-    }
-   ]
-  }
- ],
- "freshness": {
-  "news_updated": "2026-12-10T12:16:30+08:00",
-  "based_on": "2026-12-10T08:18:32+08:00",
-  "in_sync": false,
-  "lag_hours": 3.97,
-  "state": "待更新"
- },
- "quality_gate": {
-  "passed": true,
-  "checked_at": "2026-12-10T12:17:55+08:00",
-  "checked_by": "fetch_consult.py --validate（Actions）",
-  "errors": [],
-  "warnings": []
- }
 }
