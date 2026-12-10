@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:19:37+08:00",
+ "updated": "2026-12-10T12:17:33+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -51,7 +51,7 @@
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
    "status": "live",
-   "count": 28
+   "count": 29
   },
   "foi": {
    "name": "金融消費評議中心 最新消息 RSS",
@@ -70,6 +70,16 @@
   }
  },
  "items": [
+  {
+   "date": "2026-12-10",
+   "issuer": "聯徵中心",
+   "title": "聯徵中心首次參展！2026 FinTech Taipei台北金融科技展，即將登場！",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22317",
+   "source": "聯徵中心公告",
+   "match": true,
+   "new": true
+  },
   {
    "date": "2026-12-09",
    "issuer": "教育部",
@@ -237,16 +247,6 @@
    "type": "預告",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060004&toolsflag=Y&dtable=NoticeLaw",
    "source": "金管會法規預告",
-   "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-11-04",
-   "issuer": "金管會",
-   "title": "本會銀行局辦理本會成立後函令(95年7月1日至96年6月30日)檢討作業之法規下架公告",
-   "type": "廢止",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611040001&toolsflag=Y&dtable=NewsLaw",
-   "source": "金管會法令函釋",
    "match": true,
    "new": false
   }
