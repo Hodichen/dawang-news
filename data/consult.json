@@ -1,371 +1,367 @@
 {
- "schema": 1,
- "status": "ai",
- "generated_by": "CHATGPT-DAWANG",
- "date": "2026-12-11",
- "mode": "單一 AI 分析",
- "participants": [
-  {
-   "name": "ChatGPT",
-   "family": "ChatGPT",
-   "type": "AI",
-   "platform": "ChatGPT",
-   "role": "分析與來源核對"
+  "schema": 1,
+  "status": "ai",
+  "generated_by": "CHATGPT-DAWANG",
+  "date": "2026-12-11",
+  "mode": "單一 AI 分析",
+  "participants": [
+    {
+      "name": "ChatGPT",
+      "family": "ChatGPT",
+      "type": "AI",
+      "platform": "ChatGPT",
+      "role": "分析與來源核對"
+    }
+  ],
+  "note": "晚報：已讀官方來源與僅見媒體標題分開標示。",
+  "sources_read": [
+    {
+      "id": "FSC",
+      "source": "金融監督管理委員會",
+      "title": "銀行轉介借款人予地政士涉不當利益行政處分",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100004&toolsflag=Y&dtable=News",
+      "read": "全文",
+      "published": "2026-12-10",
+      "evidence": [
+        "部分銀行員工涉地政士回扣；中國信託商業銀行核處200萬元。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "BLI",
+      "source": "勞動部勞工保險局",
+      "title": "勞保紓困貸款公告",
+      "url": "https://events.bli.gov.tw/Activities/202612_01/",
+      "read": "全文",
+      "published": "2026-12-07",
+      "evidence": [],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "CBC",
+      "source": "中央銀行",
+      "title": "115年中央銀行理監事聯席會議預定日期",
+      "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
+      "read": "全文",
+      "published": "2025-12-18",
+      "evidence": [
+        "115年12月17日"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "MOPS",
+      "source": "臺灣證券交易所重大訊息",
+      "title": "中信金與安泰銀各自澄清媒體報導",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "read": "全文",
+      "published": "2026-12-10",
+      "evidence": [
+        "中信金及安泰銀均對媒體所述併購事宜不予評論。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "NTA",
+      "source": "財政部國庫署",
+      "title": "青安貸款問答集",
+      "url": "https://www.nta.gov.tw/singlehtml/109",
+      "read": "全文",
+      "published": "2026-08-01",
+      "evidence": [
+        "已取得特定期別青安或農安貸款者不得重複申貸；公股銀行受理時提供設算還款資料。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "TS",
+      "source": "台新銀行",
+      "title": "台新銀行與新光銀行合併專區",
+      "url": "https://mkp.taishinbank.com.tw/s/2026/merger/index.html?key=confirm",
+      "read": "全文",
+      "published": "",
+      "evidence": [
+        "合併基準日訂於116年1月1日，亦即2027年1月1日。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "SK",
+      "source": "金融監督管理委員會",
+      "title": "新光銀行不動產徵授信及貸後管理缺失之行政處分",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100003&toolsflag=Y&dtable=News",
+      "read": "全文",
+      "published": "2026-12-10",
+      "evidence": [
+        "新臺幣1,000萬元；未落實客戶盡職調查及貸後資金用途管理。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "NPL",
+      "source": "金融監督管理委員會",
+      "title": "115年10月底本國銀行逾期放款情形",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100005&toolsflag=Y&dtable=News",
+      "read": "全文",
+      "published": "2026-12-10",
+      "evidence": [
+        "逾放比率0.15%，與上月底及去年同期相同；逾期放款金額744.05億元，月增7.02億元。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "TWSE",
+      "source": "臺灣證券交易所",
+      "title": "115年12月11日收盤價格指數",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261211&response=html&type=IND",
+      "read": "全文",
+      "published": "2026-12-11",
+      "evidence": [
+        "加權指數收36,814.39點，下跌2,065.73點、5.31%。"
+      ],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "HOU",
+      "source": "聚財網",
+      "title": "潤泰新簡滄圳估明年房市持平 產品呈K型分化",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKNklkTmNIR1dobkt2Q1BzdGRlSlNHdFlublhZZE96N2Q4MXJmbzVrbWVtVXJxZm9zSnd2aVc4MUxnMjRxcHhYQldsNDc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "read": "僅標題",
+      "evidence": [],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "PEER",
+      "source": "富聯網",
+      "title": "《利率4-2》 國泰世華銀基準利率3.569%",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXRKVjR1Z0xFNW5xRDkxb1NjcVdLa0d0OGVoOV9tQzJpemJpUEhwWm0tQkI2SVZ0SnZsR2pZQUxLM29hVnlxdVFDbFphRXY5ZE9nVW5pZHE2QnVPQmkyaHh4WkdHWjZsNGNYYUxCM0FyYi1YR3JyNEhvbHZyajVIOUVHYm1yOXJH?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "read": "僅標題",
+      "evidence": [],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "DBS",
+      "source": "UDN",
+      "title": "台灣星展前三季總收入、稅後盈餘創新高 總經理林子聰元旦接棒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjRDJMZzFOcHFVMjJvZkhmUmJKNU9VM24yWFZSajRoSVZGOGNpS193VFp3MFA3MjRKNlZwN3dMemF6OGpOOW9udHFlanM5UUVr0gFWQVVfeXFMT3d1aW5tLTBmeHpfQlBYRGFnR3dQLUtFZU8xWWlyRkFvd056TnJUY2F0UGU5aFQ0NV9PZE12OGp6R0kwUi1KOEdnY3MxOWZ5b0xoSGdRdnc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "read": "僅標題",
+      "evidence": [],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    },
+    {
+      "id": "AIK",
+      "source": "風傳媒",
+      "title": "AI代客致電量暴增！韓國五大銀行加強身分驗證與金融安全管制，允許客服掛電話",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OYmhPazd4UHNzOXRWMmNyS2VNSHo1c09XNUQzZXlGSk1UOTA4TGtyS3pfcDZkNnFBaklIeFZybi1OenR5RUpyQTRuelhXdw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "read": "僅標題",
+      "evidence": [],
+      "fetched_at": "2026-12-11T18:12:36+08:00"
+    }
+  ],
+  "cross_check": {
+    "status": "未發起"
+  },
+  "consensus": [],
+  "dissent": [],
+  "sections": [
+    {
+      "id": "top5",
+      "name": "今日五大重點",
+      "items": [
+        {
+          "label": "事實",
+          "conclusion": "證交所收盤表顯示，十二月十一日加權指數收三萬六千八百一十四點三九點，較上一交易日下跌兩千零六十五點七三點，跌幅百分之五點三一。",
+          "research": "這是收盤數據，不是盤中行情；指數變動不能直接替代個別擔保品價格，涉及授信檢視時應以實際部位、折價規則和最近估值為準。",
+          "sources": [
+            "TWSE"
+          ]
+        },
+        {
+          "label": "事實",
+          "conclusion": "金管會公布銀行人員轉介房貸借款人予地政士涉及不當利益的處分，本案中中國信託商業銀行受罰新臺幣兩百萬元；這與新光銀行另案處分的事由不同。",
+          "research": "主管機關公告可用來確認處分對象與事由。授信與稽核人員應區分個人利益往來與貸後資金管理兩類缺失，不以同一項改善措施概括。",
+          "sources": [
+            "FSC",
+            "SK"
+          ]
+        },
+        {
+          "label": "待確認",
+          "conclusion": "中信金與安泰銀行各自在重大訊息澄清媒體報導時對併購事宜不予評論。晚間沒有從上述聲明取得成交、價格、換股或交割日期的確認。",
+          "research": "不評論不能解讀為否認或承認；媒體報導可列為追蹤題目，但只有後續正式重訊或監理程序，才可改變銀行通路與客戶移轉情境的假設。",
+          "sources": [
+            "MOPS"
+          ]
+        },
+        {
+          "label": "事實",
+          "conclusion": "勞保紓困貸款由土地銀行代辦，受理期為十二月十八日至明年一月四日。符合資格者最高可貸十萬元；申請資格和利息仍應逐項核對官方公告。",
+          "research": "年息在撥款時為百分之二點三三五，後續可能調整。分行可提供官方入口，提醒客戶不要經來路不明的代辦，不把單一利率當成全期總成本。",
+          "sources": [
+            "BLI"
+          ]
+        },
+        {
+          "label": "事實",
+          "conclusion": "央行年度行事曆列十二月十七日召開理監事聯席會議。會議前市場對利率或不動產信用管制的各種說法，不能作為現行授信規則變更依據。",
+          "research": "會後比對官方新聞稿、正式規定及生效日期；對已送件和新收件應分開核對適用條件。不要先把業界訴求或政策預測對外說成已定案。",
+          "sources": [
+            "CBC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mortgage",
+      "name": "房貸市場研判",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "青安是否符合資格，與家庭能否承受房貸是兩個問題。接受諮詢時應分別試算寬限期內與期滿後的月付，不以網路熱門案例代替個別收支評估。",
+          "research": "先向申請人確認持屋、既有政策貸款與重複申貸限制，再以相同本金及年限比較不同利率情境；留下收入假設、月付估算和對客說明。",
+          "sources": [
+            "NTA"
+          ]
+        },
+        {
+          "label": "待確認",
+          "conclusion": "建商看好部分地段與產品型態，只能當作選案線索。晚報不把一位業者對房市分化的觀察，當作所有都會區交易回暖或個案房價上漲的證明。",
+          "research": "這則報導目前僅以標題索引作市場觀察。實務上應比對同區近月實價登錄、交易件數、產品坪數與總價帶，再確認樣本是否足以支持授信研判。",
+          "sources": [
+            "HOU"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "name": "信貸市場研判",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "有短期流動性需求的客戶，可先比較是否符合政策性貸款資格，再與一般信貸用同一借款金額和期間試算，不以分期首月金額評估長期負擔。",
+          "research": "查清楚利率調整、其他費用、還款節奏及提前清償條件。內部比較也應區分額度可用性與實際核准，避免承諾不確定的撥款時程。",
+          "sources": [
+            "BLI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peer",
+      "name": "同業競爭觀察",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "同業公告的基準利率與客戶最後取得的房貸利率不同。比較時應採相同用途、額度、期間和信用條件，另列加碼、費用以及利率適用日期。",
+          "research": "此則同業報導僅看標題，不能直接拿數字對客或做排名。取得銀行產品公開條款後，再以同口徑總成本試算，或明列資料仍不可比較。",
+          "sources": [
+            "PEER"
+          ]
+        },
+        {
+          "label": "事實",
+          "conclusion": "台新銀行合併專區列二〇二七年一月一日為與新光銀行的合併基準日。涉及繳款和通路服務的問題，應依專區按產品別核對，而非套用單一說明。",
+          "research": "先區分貸款還款、存款轉帳和信用卡等不同情境，對原客戶個案保留當時的官方公告與確認紀錄；不可把另一件併購傳聞跟這項公告混在一起。",
+          "sources": [
+            "TS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "branch",
+      "name": "分行通路商機",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "年末分行可整合首購試算與短期紓困轉介兩套說明，讓客戶知道該走哪一條路。辦理房貸時，也應保留客戶自由選擇地政士的確認紀錄。",
+          "research": "把諮詢重點做成可手動覆核的清單：資格確認、試算假設、官方入口、是否有轉介及客戶選擇。遇身分或授權存疑的來電，改用既有獨立驗證流程。",
+          "sources": [
+            "BLI",
+            "FSC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "name": "授信風險提醒",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "本國銀行十月底逾放比百分之零點一五，和上月持平，但逾放金額月增七點零二億元。風險檢視時應拆開比率、餘額和不同產品的件數。",
+          "research": "產業逾放統計不是單一銀行或分行的績效。建議對內追新發生早期逾期、產品別餘額與集中度變化，避免總比率不變就忽略較小群組的惡化。",
+          "sources": [
+            "NPL"
+          ]
+        },
+        {
+          "label": "分析",
+          "conclusion": "處分案例顯示房貸轉介與貸後資金用途需分別管控。前者重在客戶選擇及利益申報，後者重在可驗證的用途、客戶資料與例外追蹤。",
+          "research": "查核時可分兩條樣本線：一條核對轉介軌跡與第三方往來，另一條核對資金流向、覆核紀錄及異常改善時限；不能只查核貸簽核欄是否齊全。",
+          "sources": [
+            "FSC",
+            "SK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "name": "主管行動建議",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "先做房貸轉介的短期抽核，不必等央行會議才處理。同步備妥利率及成數的兩套情境試算，給已接洽案件保留條件說明，避免自行承諾政策放寬。",
+          "research": "通路主管可指定查核人、抽樣期間、例外分類和複核日期。遇到主張已拿到新方案的客戶，先回到主管機關或承辦銀行的書面公告再說明。",
+          "sources": [
+            "FSC",
+            "CBC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "name": "未來值得追蹤的事件",
+      "items": [
+        {
+          "label": "分析",
+          "conclusion": "依日期追蹤十二月十七日理監事會、十二月十八日紓困貸款開辦及明年一月一日銀行合併。併購傳聞只列正式重訊或監理文件為升級條件。",
+          "research": "三個已知日期的查核重點不同：政策要看適用範圍與生效日、紓困要看資格和受理窗口、合併要看原客戶對應服務。不要使用一份市場速覽代替原文。",
+          "sources": [
+            "CBC",
+            "BLI",
+            "TS",
+            "MOPS"
+          ]
+        },
+        {
+          "label": "分析",
+          "conclusion": "海外媒體報導銀行對人工智慧代客通話加強身分認證，只能當作服務治理案例。台灣分行不宜據此宣布新規，應檢視自身受理及例外處理流程。",
+          "research": "此則新聞僅讀標題，未確認各家實施細節。內部可區分一般查詢與涉及帳戶、授權的指令，對後者維持本人核驗並紀錄例外，不直接套用海外做法。",
+          "sources": [
+            "AIK"
+          ]
+        }
+      ]
+    }
+  ],
+  "based_on_news_updated": "2026-12-11T17:50:53+08:00",
+  "analyzed_at": "2026-12-11T18:12:36+08:00",
+  "freshness": {
+    "news_updated": "2026-12-11T17:50:53+08:00",
+    "based_on": "2026-12-11T17:50:53+08:00",
+    "in_sync": true,
+    "lag_hours": 0,
+    "state": "同步"
+  },
+  "quality_gate": {
+    "passed": true,
+    "checked_at": "2026-12-11T18:12:36+08:00",
+    "checked_by": "fetch_consult.py --validate",
+    "errors": [],
+    "warnings": []
   }
- ],
- "note": "午報：已讀官方來源與僅見媒體標題分開標示。",
- "sources_read": [
-  {
-   "id": "FSC",
-   "source": "金融監督管理委員會",
-   "title": "銀行轉介借款人予地政士涉不當利益行政處分",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100004&toolsflag=Y&dtable=News",
-   "read": "全文",
-   "published": "2026-12-10",
-   "evidence": [
-    "部分銀行員工涉地政士回扣；中國信託商業銀行核處200萬元。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "BLI",
-   "source": "勞動部勞工保險局",
-   "title": "勞保紓困貸款公告",
-   "url": "https://events.bli.gov.tw/Activities/202612_01/",
-   "read": "全文",
-   "published": "2026-12-07",
-   "evidence": [],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "CBC",
-   "source": "中央銀行",
-   "title": "115年中央銀行理監事聯席會議預定日期",
-   "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
-   "read": "全文",
-   "published": "2025-12-18",
-   "evidence": [
-    "115年12月17日"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "MOPS",
-   "source": "臺灣證券交易所重大訊息",
-   "title": "中信金與安泰銀各自澄清媒體報導",
-   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-   "read": "全文",
-   "published": "2026-12-10",
-   "evidence": [
-    "中信金及安泰銀均對媒體所述併購事宜不予評論。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "EARN",
-   "source": "臺灣證券交易所重大訊息",
-   "title": "中信金控暨主要子公司115年度十一月份自結盈餘",
-   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-   "read": "全文",
-   "published": "2026-12-10",
-   "evidence": [
-    "累計一至十一月業主稅後740.65億元，稅後EPS 3.73元；十一月業主稅後55.15億元。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "NTA",
-   "source": "財政部國庫署",
-   "title": "青安貸款問答集",
-   "url": "https://www.nta.gov.tw/singlehtml/109",
-   "read": "全文",
-   "published": "2026-08-01",
-   "evidence": [
-    "已取得特定期別青安或農安貸款者不得重複申貸；公股銀行受理時提供設算還款資料。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "TS",
-   "source": "台新銀行",
-   "title": "台新銀行與新光銀行合併專區",
-   "url": "https://mkp.taishinbank.com.tw/s/2026/merger/index.html?key=confirm",
-   "read": "全文",
-   "published": "",
-   "evidence": [
-    "合併基準日訂於116年1月1日，亦即2027年1月1日。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "FT",
-   "source": "Fitch Ratings",
-   "title": "AI Financing Complexity Raises Contagion Risks",
-   "url": "https://www.fitchratings.com/research/corporate-finance/ai-financing-complexity-raises-contagion-risks-09-12-2026",
-   "read": "全文",
-   "published": "2026-12-09",
-   "evidence": [
-    "融資架構複雜度可能提高風險傳導；現階段股市風險大於整體信用市場風險。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "SK",
-   "source": "金融監督管理委員會",
-   "title": "新光銀行不動產徵授信及貸後管理缺失之行政處分",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100003&toolsflag=Y&dtable=News",
-   "read": "全文",
-   "published": "2026-12-10",
-   "evidence": [
-    "新臺幣1,000萬元；未落實客戶盡職調查及貸後資金用途管理。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "NPL",
-   "source": "金融監督管理委員會",
-   "title": "115年10月底本國銀行逾期放款情形",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100005&toolsflag=Y&dtable=News",
-   "read": "全文",
-   "published": "2026-12-10",
-   "evidence": [
-    "逾放比率0.15%，與上月底及去年同期相同；逾期放款金額744.05億元，月增7.02億元。"
-   ],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "HOU",
-   "source": "鉅亨網",
-   "title": "〈房產〉房市爆冷 房仲全聯會急喊話台灣央行修訂標準並再放寬換屋管制",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3aldxZ1dWV3dfQXVFOV9xUFQ2X0ZYWTFqV3EteXFrRVBPaTh2X0xKYWNOY3BWVVVXQ3BYZ3FrS001dlRTdzJLanRqWUlnaHc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題",
-   "evidence": [],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  },
-  {
-   "id": "EQ",
-   "source": "UDN",
-   "title": "AI 基建傳卡關！台股重挫逾2,000點 32檔千金股僅「這11檔」躲過跌停",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ub25xbUhsRWFPNFREU2tWSUt2QXJoU1B2TWI2ZkFVLS12eV9OMDhQQklYYW9XWDl6SVl4dlRVbWRUY0pJd0pDTlF2d3FVZzAw0gFWQVVfeXFMUGQ3V3pGZDF1YzVwRU9PMkdPZEo5alZackdtVFlFcktoVWF4V3dKSkhHVlpUY05NUE14VHBaWlRNMDRrSHhRRUJYWklqNEt4LTF6RDFOeUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題",
-   "evidence": [],
-   "fetched_at": "2026-12-11T12:53:02+08:00"
-  }
- ],
- "cross_check": {
-  "status": "未發起"
- },
- "consensus": [],
- "dissent": [],
- "sections": [
-  {
-   "id": "top5",
-   "name": "今日五大重點",
-   "items": [
-    {
-     "label": "事實",
-     "conclusion": "金管會已就銀行轉介房貸借款人給地政士的不當利益作成行政處分，這是合作通路的內控問題，不應只當成個別經辦人的行為處理。",
-     "research": "主管機關將銀行員工的不當利益與銀行內部控制缺失一起檢視。這次晨會可先把轉介來源、費用付款方及核准人清冊拉出，依可追溯性排查，不因零客訴就視為合格。",
-     "sources": [
-      "FSC"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "勞工保險局已公告年度勞保紓困貸款，適用資格與申請方式以官方專頁為準；分行可在客戶問到短期資金需求時提供資訊，但不要混同一般信貸。",
-     "research": "勞保紓困為專案，是否具資格要依勞保局公告，不能用一般信貸的預估額度反推。可先確認客戶資金用途、既有債務及還款安排，再提供合適產品的完整費用資訊。",
-     "sources": [
-      "BLI"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "金管會就新光銀行不動產授信審核與貸後管理缺失裁罰1,000萬元。此案與地政士回扣案為不同處分，控制措施與風險檢核應分開。",
-     "research": "公告列出資料一致性、不實租約提高貸款額度與貸後用途查核等缺失。可將收入佐證、例外覆核及撥貸後流向分開驗證，不以表單已簽核當作查證已完成。",
-     "sources": [
-      "SK"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "金管會公布十月底本國銀行整體逾放比0.15%，與上月及去年同期相同，但逾期放款金額較上月底增加。這不是房貸或信貸單一產品的逾放比。",
-     "research": "分母與逾放金額可同時增加，四捨五入後比率持平不代表逾放金額未動。應另取個別產品與客群的逾期轉移率，檢查是否集中在特定通路。",
-     "sources": [
-      "NPL"
-     ]
-    },
-    {
-     "label": "待確認",
-     "conclusion": "午間媒體報導台股盤中重挫，該時點的走勢不等於收盤，報導引用的產業消息也不宜直接當作因果。授信端先看客戶是否依賴股市資金支付自備款。",
-     "research": "午報僅採新聞標題辨識波動情境，不列未經官方確認的即時點數，也不作交易建議。若有股票質押或短期資金來源集中個案，請按既有程序覆核。",
-     "sources": [
-      "EQ"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mortgage",
-   "name": "房貸市場研判",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "房貸作業可把抵押品估價與轉介分開管理：即使進件來自熟悉的外部合作方，授信與作業仍應循自身標準，並留存借款人自主選擇的紀錄。",
-     "research": "轉介流程中，外部地政士不可成為房貸核准或費用不透明的條件。可用抽樣方式核對客戶說明、選擇記錄及外部付款項目，並比對介紹人與徵審人是否分離。",
-     "sources": [
-      "FSC"
-     ]
-    },
-    {
-     "label": "分析",
-     "conclusion": "青安客戶應分開確認是否具政策資格、是否符合承辦行徵授信條件，以及補貼減少後的月付是否仍可負擔，避免把優惠期間的金額視為長期成本。",
-     "research": "財政部問答要求承辦銀行提醒市場波動與財務承擔能力。分行可準備優惠期間和補貼期滿後的並列試算，搭配房產持有及既有政策貸款查核，不對未審案件作承諾。",
-     "sources": [
-      "NTA"
-     ]
-    },
-    {
-     "label": "待確認",
-     "conclusion": "房仲團體透過媒體呼籲調整換屋管制，這是業者主張，不是央行已鬆綁。換屋案件仍應先核對現行成數、出售期限及自備款能否承受延後情境。",
-     "research": "目前只把新聞標題視為市場意見，核貸規則以央行正式文件為準。前線應記錄客戶原屋出售計畫與過渡資金來源，不先把可能鬆綁的條件寫進承諾。",
-     "sources": [
-      "HOU",
-      "CBC"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "credit",
-   "name": "信貸市場研判",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "面對因短期周轉詢問信貸的客戶，優先區別官方紓困與一般商業信貸，再依客戶實際收入及負債比較成本；不要拿首期利率作為唯一判準。",
-     "research": "前線可並列試算期間、各期付款、手續費及提前清償條件。若客戶符合官方專案，先說明申辦入口與限制；如仍需其他產品，再按銀行徵審標準獨立處理。",
-     "sources": [
-      "BLI"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "peer",
-   "name": "同業競爭觀察",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "同業比價應使用可追溯的官網條款，先比適用客群、費用與利率期間，再區分政府專案與一般商品；不能拿官網起始利率當成普遍核貸條件。",
-     "research": "勞保紓困貸款有明確政策條件並由土地銀行承作，與各行一般信用貸款不能直接排在同一利率表。若分行追蹤同業方案，應留存官網查閱日及適用條件，避免用錯比較基準。",
-     "sources": [
-      "BLI"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "台新與新光銀行已公告合併基準日，屆時部分數位服務和帳務入口變更。這與僅見媒體傳聞的其他併購案不同，可依銀行正式合併專區核對各項服務安排。",
-     "research": "分行若收到客戶詢問收款帳號、金融卡或自動扣繳，應請客戶依官方公告辨別服務類型及個別生效時間。不要將單一數位服務的異動時間套用到全部帳務作業。",
-     "sources": [
-      "TS"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "branch",
-   "name": "分行通路商機",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "分行可把勞保紓困申請導引做成簡短問答，先確認官方資格與送件管道，再清楚區隔分行商品；以降低重複問答為目標，不當成強迫轉換的名單。",
-     "research": "建議讓同仁共用一份已核對官方頁面的說明，客戶資訊只在合規授權與必要範圍內處理。諮詢紀錄應能辨認官方專案和銀行自有商品，避免後續誤認費用。",
-     "sources": [
-      "BLI"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "risk",
-   "name": "授信風險提醒",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "地政士轉介案優先查找費用流向與有無私人收款，尤其留意固定集中於單一合作方、客戶不知可自行選擇、以及訊息通路未納入覆核等情形。",
-     "research": "裁罰公告可做為控制設計參考，不代表看到同類情形就能判定個案違規。先保留佐證並交法遵查核，必要時依權責處置，不在事實未清前對外說明責任。",
-     "sources": [
-      "FSC"
-     ]
-    },
-    {
-     "label": "分析",
-     "conclusion": "新光銀行裁罰提醒分行遇到以租金作還款來源的抵押貸款，不能只看契約外觀。應獨立確認資料合理性、進帳可追溯性，以及是否真由借款人掌握。",
-     "research": "先比對租約、入帳型態與標的現況；有矛盾時列為例外補件，必要時要求不同來源支持。撥貸後用款驗證應分別記錄用途與實際流向，不以核貸時的推估取代。",
-     "sources": [
-      "SK"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "actions",
-   "name": "主管行動建議",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "建議本日由房貸營運與法遵各指定窗口，先以近期外部轉介案件確認資料能否回溯，再以同一張清單管理異常、覆核結果及回覆期限。",
-     "research": "抽查須區分是借款人自己選任、經員工介紹或來自合作通路，並核對相關付款；資料不齊先補紀錄，涉及對價或客訴者另行提報，不用抽樣通過來推定全數合規。",
-     "sources": [
-      "FSC"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "watch",
-   "name": "未來值得追蹤的事件",
-   "items": [
-    {
-     "label": "分析",
-     "conclusion": "央行會後追蹤以原始決議與問答為準，先看不動產相關規範是否真的有變，再將適用對象與過渡案列入版本表；沒有新公告就維持現行作法。",
-     "research": "主管版可做舊規與新規對照，但需先確認實際生效時間及適用範圍。留意整體貨幣政策與不動產總量或個別成數不是同一件事，不以利率動向推定信用管制。",
-     "sources": [
-      "CBC"
-     ]
-    },
-    {
-     "label": "分析",
-     "conclusion": "惠譽關注人工智慧基礎建設的複雜融資會擴大風險傳導，但並未據此認定整體信用市場已進入危機；可作為授信集中度的觀察項目。",
-     "research": "如果要納入授信追蹤，宜區分直接設備與專案融資、間接基金曝險，以及市場價格變動，逐一確認對手與回收來源；不把股價修正單獨視為違約先兆。",
-     "sources": [
-      "FT"
-     ]
-    },
-    {
-     "label": "分析",
-     "conclusion": "逾期觀察別只盯比率，建議同時追蹤戶數、餘額與逾期流入，並拆開逾期回正及轉列呆帳。指標變動若集中在某客群，再下鑽授信政策與通路。",
-     "research": "這是一項監控建議，不是金管會要求分行採用的門檻。以原始統計作總體背景，分行內部分群另加日期、母數與觀察窗口，避免不同期間直接比較。",
-     "sources": [
-      "NPL"
-     ]
-    }
-   ]
-  }
- ],
- "based_on_news_updated": "2026-12-11T12:51:04+08:00",
- "analyzed_at": "2026-12-11T12:53:02+08:00",
- "freshness": {
-  "news_updated": "2026-12-11T17:50:53+08:00",
-  "based_on": "2026-12-11T12:51:04+08:00",
-  "in_sync": false,
-  "lag_hours": 5.0,
-  "state": "待更新"
- },
- "quality_gate": {
-  "passed": true,
-  "checked_at": "2026-12-11T17:52:32+08:00",
-  "checked_by": "fetch_consult.py --validate（Actions）",
-  "errors": [],
-  "warnings": []
- }
 }
