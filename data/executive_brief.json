@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T08:20:32+08:00",
+ "updated": "2026-12-11T12:52:35+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-11T08:18:35+08:00",
+ "news_updated": "2026-12-11T12:51:04+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -23,17 +23,17 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EQlM0eFF0eWR6MENXWmFWLXNsMXNGekdwUWZjYWpjTWtXb09WbTl0NkgxaWZGTnlTMU44djIzTmJIWU9jeVRsMjdOVUF6NXFyWXpaeHpyX1g3NVhmWEJyOWNWQkVkUVdldHBidmQ2RQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "蕃新聞標題：金管會重罰15家銀行共3800萬 安泰銀行等行員收地政士房貸回扣",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMUFQSjVVcF9kZkVIWDRfZE1mZHVIaFkzZXpkekZjYUE5OEN4c2hHM1dPZDR4b29PaGhiLVZpTjk5aUZGbU1lR1ZHV1FQM3JER2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "CMoney標題：2812 台中銀- 房貸行員收回扣最長近9年！金管會重罰15家銀行3,800 萬元",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzRmxCNHhNQ0dxMzJlOU80LTJFWWVyQUZyR19MQ0p5eXFLMzgwdTZCbG1ZTjFvbEN5RVN1S1VsUEo2QXFuT1VRY3NnQllOSThNNXh0LWJTZnk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
     "200萬元",
     "15家",
     "3800萬元",
-    "3800萬",
     "9年",
-    "3,800 萬元"
+    "3,800 萬元",
+    "3,800萬元"
    ],
    "key_numbers_note": "數字擷取自標題；官方來源請點連結核對",
    "analysis": {
@@ -67,17 +67,17 @@
      "official": false
     },
     {
-     "source": "蕃新聞",
-     "title": "金管會重罰15家銀行共3800萬 安泰銀行等行員收地政士房貸回扣",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMUFQSjVVcF9kZkVIWDRfZE1mZHVIaFkzZXpkekZjYUE5OEN4c2hHM1dPZDR4b29PaGhiLVZpTjk5aUZGbU1lR1ZHV1FQM3JER2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:57:46+08:00",
-     "official": false
-    },
-    {
      "source": "CMoney",
      "title": "2812 台中銀- 房貸行員收回扣最長近9年！金管會重罰15家銀行3,800 萬元",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzRmxCNHhNQ0dxMzJlOU80LTJFWWVyQUZyR19MQ0p5eXFLMzgwdTZCbG1ZTjFvbEN5RVN1S1VsUEo2QXFuT1VRY3NnQllOSThNNXh0LWJTZnk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-10T20:46:54+08:00",
+     "official": false
+    },
+    {
+     "source": "蕃新聞",
+     "title": "金管會因地政士回扣案罰15家銀行共3,800萬元，房貸費用怎麼查？",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nay1jZE4wekZLYng0UXlpaGNKRjRXQzI4TUd4aEpQY3RiSjJUSjEwQmM1SHBVYi12eVdyVHhzY0pPMjFsUGRvUU92OFN5VXEtWWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T19:11:00+08:00",
      "official": false
     },
     {
@@ -120,7 +120,7 @@
     "risk": 0,
     "timely": 10
    },
-   "heat": 14
+   "heat": 11
   },
   {
    "rank": 2,
@@ -168,82 +168,18 @@
    "n_sources": 1,
    "event_time": "2026-12-10T08:48:14+08:00",
    "latest_time": "2026-12-10T08:48:14+08:00",
-   "importance": 76,
+   "importance": 73,
    "imp_parts": {
     "credit": 30,
     "regulation": 20,
     "market": 20,
     "risk": 0,
-    "timely": 6
+    "timely": 3
    },
-   "heat": 5
+   "heat": 4
   },
   {
    "rank": 3,
-   "cat": "fsc",
-   "cat_name": "金管會",
-   "title": "新光銀行爆內控缺失！前主管涉配合詐團辦貸款 遭金管會重罰千萬",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "LINE TODAY標題：新光銀行爆內控缺失！前主管涉配合詐團辦貸款 遭金管會重罰千萬",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43eXhic1F3MDJ6Ym1mNF8tNXhKX2ZCM2JpNWk0ZWVvZXdKWHVRdjJvaWRodFpYRnVCZUNHWlVENHN0UVhBQVNMeXd6SXdTS3pHVzNLZERR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "東森新聞標題：知名銀行爆內鬼！金管會重罰1千萬",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Mdlg3cEI2WnVOcG1VZS1uWWlXa2tKa2lUbGhyeUxBaU52NXQ0T3N2X1JOVWp6VjAyeFJBTDJiVUdjdjJ4T3pldTB6OUkwdXozOVNNWm5KWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "防詐與異常交易監控的監理要求持續提高",
-    "mortgage": "撥款與轉帳的異常交易控管趨嚴，可能增加撥款前的確認程序",
-    "credit": "信貸撥款後短時間大額轉出屬高風險態樣，需留意",
-    "branch": "臨櫃關懷提問與高齡客戶保護",
-    "risk": "帳戶遭利用為人頭戶、冒名貸款"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "fraud",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "金管會防詐措施、165 公告、法院判例",
-   "sources": [
-    {
-     "source": "LINE TODAY",
-     "title": "新光銀行爆內控缺失！前主管涉配合詐團辦貸款 遭金管會重罰千萬",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43eXhic1F3MDJ6Ym1mNF8tNXhKX2ZCM2JpNWk0ZWVvZXdKWHVRdjJvaWRodFpYRnVCZUNHWlVENHN0UVhBQVNMeXd6SXdTS3pHVzNLZERR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T19:15:45+08:00",
-     "official": false
-    },
-    {
-     "source": "東森新聞",
-     "title": "知名銀行爆內鬼！金管會重罰1千萬",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Mdlg3cEI2WnVOcG1VZS1uWWlXa2tKa2lUbGhyeUxBaU52NXQ0T3N2X1JOVWp6VjAyeFJBTDJiVUdjdjJ4T3pldTB6OUkwdXozOVNNWm5KWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T18:39:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-10T18:39:00+08:00",
-   "latest_time": "2026-12-10T19:15:45+08:00",
-   "importance": 73,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 2,
-    "risk": 15,
-    "timely": 6
-   },
-   "heat": 15
-  },
-  {
-   "rank": 4,
    "cat": "ctbc",
    "cat_name": "中國信託",
    "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行股份有限公司公告受金管會裁罰案",
@@ -259,8 +195,8 @@
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JdUhRTFhYRm8xQTAyQXZ0dGtQdU8tOWYtUy1IVUNiWi1reTc0MEo3UEpid3k4MndzMnpZWWhjY3dEaS1UZlhWOGNyYnZFWjA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "GeneOnline標題：慕康生醫 (5398) 本公司受邀參加中國信託綜合證券股份有限公司舉辦之線上法人說明會。",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZU9aeW5nNDhFSzVtUkF4OW1QLTRDZ3drdkE0UGNQVWtPaFhfRWtkbURJbTFqWjJ6U3dxX3NBNmN1RzFJcElSMUdtaW15cnBTTlB1RG9tMmtzWGlBYldoY0lLT0pfVDQzR2NlZ3ZHRzRMNk9VajVOR1NEQW9CMnM5NGZGazNNTlVkSVFPSVhmTUdKQmU1eWpnYS1QemxvMF9wWk82VDZsNVU0d0VHd0o1UHNqZXMybDRleTF1RnhZanRpeGU1Z3hWRmsyNzlkMVMtaDE5azRYRzBYTW1zNDFtajIyRFRvM0NOaVFaVG0wU056eDZsNkdQckxHc1p6VjBNUU5ncjF2RnFsMnN1WTUwOEJxb0hCdG9VY09veXlqeG8xYnBLQWl0eUVNR2JaZ3ljUE1abWhB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "CMoney標題：【營收快訊】中信金(2891)公告11月營收",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpcGdNb2NJZ1B4cnlwNzlvQmFlT0JBcm1ySThQUFdOR2w4ZFE5WUVpb0xKOXlpQm1MMzRUSmdxenhfWl8xajdIN0RGR2NiQmV6ZWRFZHBZcDk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -296,6 +232,13 @@
      "official": false
     },
     {
+     "source": "CMoney",
+     "title": "【營收快訊】中信金(2891)公告11月營收",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpcGdNb2NJZ1B4cnlwNzlvQmFlT0JBcm1ySThQUFdOR2w4ZFE5WUVpb0xKOXlpQm1MMzRUSmdxenhfWl8xajdIN0RGR2NiQmV6ZWRFZHBZcDk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T17:00:36+08:00",
+     "official": false
+    },
+    {
      "source": "GeneOnline",
      "title": "慕康生醫 (5398) 本公司受邀參加中國信託綜合證券股份有限公司舉辦之線上法人說明會。",
      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZU9aeW5nNDhFSzVtUkF4OW1QLTRDZ3drdkE0UGNQVWtPaFhfRWtkbURJbTFqWjJ6U3dxX3NBNmN1RzFJcElSMUdtaW15cnBTTlB1RG9tMmtzWGlBYldoY0lLT0pfVDQzR2NlZ3ZHRzRMNk9VajVOR1NEQW9CMnM5NGZGazNNTlVkSVFPSVhmTUdKQmU1eWpnYS1QemxvMF9wWk82VDZsNVU0d0VHd0o1UHNqZXMybDRleTF1RnhZanRpeGU1Z3hWRmsyNzlkMVMtaDE5azRYRzBYTW1zNDFtajIyRFRvM0NOaVFaVG0wU056eDZsNkdQckxHc1p6VjBNUU5ncjF2RnFsMnN1WTUwOEJxb0hCdG9VY09veXlqeG8xYnBLQWl0eUVNR2JaZ3ljUE1abWhB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
@@ -303,7 +246,7 @@
      "official": false
     }
    ],
-   "n_sources": 3,
+   "n_sources": 4,
    "event_time": "2026-12-10T12:53:07+08:00",
    "latest_time": "2026-12-10T20:33:59+08:00",
    "importance": 68,
@@ -314,10 +257,10 @@
     "risk": 15,
     "timely": 6
    },
-   "heat": 22
+   "heat": 23
   },
   {
-   "rank": 5,
+   "rank": 4,
    "cat": "fraud",
    "cat_name": "詐騙、洗錢與盜轉",
    "title": "新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
@@ -325,20 +268,21 @@
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "Yahoo新聞標題：新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPR21kdWFKRUZwV1JOaWhHcGNoVzNVQnF0VEROUEtIV2o0MzFYZFpwQ1hOZ25OeTNNaWNVTk13RHFMcVhQZnp5WjlrTEJ6OWN2dEplZHZpRm9qdzBIUV9yQ3hpZjd4UlNsUl9fbEhlbHNTNWc5VU81Z3pqLVAyaHViMER5QWI3R09FbE1taWJuUGQyNWtZWHA4aExWT0t3ejlHQU9MOG9iZmZLOHFrMnpyazRQRllKUEVWcjBWNFJRcUNJckUzNld5cm14ZUMyNVV5Q2RhVlVPVDBRUV9kaGFhd185WWRMS2h2NUROMG8ydTVpS0pxbDJ0Z1h3M2duc2l3Z0RUMkVOZVBLZVhLYnhEODhjb0RqTS12SklvUkpFSEQ4c3lMZFpBWVQ2dk1iVHY3ZkRDYzZvZmJGaUE5azNmZUQyMXRyV1hfdk1mTDhHRE9TTzdXZG1ILU9rTTRnZXlOQVI4dWhiYUpRd2RYZi1ZNUpoZWFJZTkzZVFNdzdXYVNUTmhUdWkxLUNSczlWaFZjTUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "信傳媒標題：新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15LTZiX0RJczN2ckFER0Jzc1RCczNlRkJMV0lPUXZSQ0h5WGh6QkItbDVuWU5WQk56bTY4RXlrblp2WG1WVXEzazVoUGJxUkZRQy0xS3I1M1Zudw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
      "text": "自由財經標題：新光銀行主管涉助詐團核貸 金管會重罰1000萬",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YbXZyZDVOVFFFVmMzbUpXYkFEV21Jby05TmFXTnB4TDJmWUxwbnkzRFZ5ZEpyUmpON0ttY0MwVnVHaXplT3F4ZV81NnZaWG94bXkzVVR1akVud2hWMmhZ0gFkQVVfeXFMUGp4MWV5RVNSNDVvWU1qeWJKbHBkSVhYVlpMclpPeExmU18wQWFUZ21fZ29ta0MxOUNESGlWX0V2Q20yaWdDRXMxci1nQ01meWtvMkp2allLZHZfM3MtcEEtcTBGSw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "LINE TODAY標題：新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15aEpsdlM3RFo4cmdENHRsWk9mM2xRU3UyRWNRLXBhVkctemZ6VE01d0xMa0RvWVlSQkx6NjVQeHBRZlAyYXJpdmM3VVdaWU5SOGRocl93?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "TVBS新聞標題：新光銀前主管配合詐團核貸1200萬 金管會重罰1000萬",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LdUdPUU12QWVMMUgwTDAzZWdKVGVxX1YtcXhfc2s1WENkN1RLWkw1UmplYzUyb1ktYjhXNTBXbUJma3RxbG1WOXhjSlNXdzg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
-    "1000萬"
+    "1000萬",
+    "1200萬"
    ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
@@ -359,9 +303,9 @@
    "track": "金管會防詐措施、165 公告、法院判例",
    "sources": [
     {
-     "source": "Yahoo新聞",
+     "source": "信傳媒",
      "title": "新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPR21kdWFKRUZwV1JOaWhHcGNoVzNVQnF0VEROUEtIV2o0MzFYZFpwQ1hOZ25OeTNNaWNVTk13RHFMcVhQZnp5WjlrTEJ6OWN2dEplZHZpRm9qdzBIUV9yQ3hpZjd4UlNsUl9fbEhlbHNTNWc5VU81Z3pqLVAyaHViMER5QWI3R09FbE1taWJuUGQyNWtZWHA4aExWT0t3ejlHQU9MOG9iZmZLOHFrMnpyazRQRllKUEVWcjBWNFJRcUNJckUzNld5cm14ZUMyNVV5Q2RhVlVPVDBRUV9kaGFhd185WWRMS2h2NUROMG8ydTVpS0pxbDJ0Z1h3M2duc2l3Z0RUMkVOZVBLZVhLYnhEODhjb0RqTS12SklvUkpFSEQ4c3lMZFpBWVQ2dk1iVHY3ZkRDYzZvZmJGaUE5azNmZUQyMXRyV1hfdk1mTDhHRE9TTzdXZG1ILU9rTTRnZXlOQVI4dWhiYUpRd2RYZi1ZNUpoZWFJZTkzZVFNdzdXYVNUTmhUdWkxLUNSczlWaFZjTUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15LTZiX0RJczN2ckFER0Jzc1RCczNlRkJMV0lPUXZSQ0h5WGh6QkItbDVuWU5WQk56bTY4RXlrblp2WG1WVXEzazVoUGJxUkZRQy0xS3I1M1Zudw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-11T07:52:04+08:00",
      "official": false
     },
@@ -373,30 +317,16 @@
      "official": false
     },
     {
-     "source": "LINE TODAY",
-     "title": "新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15aEpsdlM3RFo4cmdENHRsWk9mM2xRU3UyRWNRLXBhVkctemZ6VE01d0xMa0RvWVlSQkx6NjVQeHBRZlAyYXJpdmM3VVdaWU5SOGRocl93?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-11T07:52:23+08:00",
-     "official": false
-    },
-    {
-     "source": "品傳媒",
-     "title": "銀行主管配合詐團送假租約辦貸款 金管會依銀行法重罰新光銀行1千萬元",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15VFItdmRONGdNTTR3SE9QLUZrSmY1NGpGdGQ5dEtmVzJOYnlwYW96OVNlcG50NEQ0TUJmZmQ3cWNMWUd5aGZtVk9sNTJZcEU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T18:46:04+08:00",
-     "official": false
-    },
-    {
-     "source": "財訊",
-     "title": "金管會重罰新光銀1000萬 前消金主管涉助詐團核貸",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iM2VQY0xZSlg3OHZsaWVVRmZvWlZJUENYS3dmY21BNlg2WnhFZ2pIZlpBazRCYzFyeWZDaWF5T1pPQ29RVFFwVkJ0cjNjM3hxQzBrR2l3VjdzbzU5Qno3Yk9xR0pSNWxSNGxsUjFDY3NCMFdTd2JyQkYzaw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T18:25:34+08:00",
+     "source": "TVBS新聞",
+     "title": "新光銀前主管配合詐團核貸1200萬 金管會重罰1000萬",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LdUdPUU12QWVMMUgwTDAzZWdKVGVxX1YtcXhfc2s1WENkN1RLWkw1UmplYzUyb1ktYjhXNTBXbUJma3RxbG1WOXhjSlNXdzg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T16:45:00+08:00",
      "official": false
     }
    ],
-   "n_sources": 5,
-   "event_time": "2026-12-10T16:48:38+08:00",
-   "latest_time": "2026-12-11T07:52:23+08:00",
+   "n_sources": 3,
+   "event_time": "2026-12-10T16:45:00+08:00",
+   "latest_time": "2026-12-11T07:52:04+08:00",
    "importance": 62,
    "imp_parts": {
     "credit": 15,
@@ -405,10 +335,187 @@
     "risk": 15,
     "timely": 10
    },
-   "heat": 10
+   "heat": 11
+  },
+  {
+   "rank": 5,
+   "cat": "housing",
+   "cat_name": "房市",
+   "title": "打房錯殺自住、換屋族，信用管制該退場了",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "蕃新聞標題：打房錯殺自住、換屋族，信用管制該退場了",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wZ3V3RWlQNkY5TkJ3UjBmVEk3TnZqWThSbVNYR1Q5TlVQdFBFdU5NcXhIZGtBRTZGb2s1eXNBZDl6eFZsVFhxSXFmT0JFNEhuQWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "不動產放款集中度受監理關注，額度配置需保守",
+    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
+    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
+    "branch": "可針對首購與自住換屋客群說明現行成數規定",
+    "risk": "以信貸補自備款會推升整體負債比"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "credit_control",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "央行選擇性信用管制公告、銀行法72-2比率",
+   "sources": [
+    {
+     "source": "蕃新聞",
+     "title": "打房錯殺自住、換屋族，信用管制該退場了",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wZ3V3RWlQNkY5TkJ3UjBmVEk3TnZqWThSbVNYR1Q5TlVQdFBFdU5NcXhIZGtBRTZGb2s1eXNBZDl6eFZsVFhxSXFmT0JFNEhuQWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T11:00:00+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-11T11:00:00+08:00",
+   "latest_time": "2026-12-11T11:00:00+08:00",
+   "importance": 62,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 2,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 6
   },
   {
    "rank": 6,
+   "cat": "fsc",
+   "cat_name": "金管會",
+   "title": "115年10月底本國銀行逾期放款情形",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "金融監督管理委員會（官方）標題：115年10月底本國銀行逾期放款情形",
+     "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100005&toolsflag=Y&dtable=News"
+    },
+    {
+     "text": "品傳媒標題：10月底本國銀行逾放比0.15%持平 金管會：備抵呆帳覆蓋率892.73%",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4dkVQYnU0SERXZjhzNGJPT3RrN255WTlzQWNUVWpXOVA4a3J3X0RtWkVfb1VDQ1NOZWdRZUNzVVE1RlU4Y1o0d3c2QS00bmM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "115年",
+    "0.15%",
+    "892.73%"
+   ],
+   "key_numbers_note": "數字擷取自標題；官方來源請點連結核對",
+   "analysis": {
+    "bank": "信用成本與備抵呆帳可能變動",
+    "mortgage": "資產品質指標變化，影響房貸授信審核與提存",
+    "credit": "信貸違約率是定價與核貸門檻的重要依據",
+    "branch": "",
+    "risk": "逾放比上升代表借款人還款壓力增加"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "npl",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）"
+   ],
+   "track": "金管會本國銀行逾放比統計",
+   "sources": [
+    {
+     "source": "金融監督管理委員會",
+     "title": "115年10月底本國銀行逾期放款情形",
+     "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100005&toolsflag=Y&dtable=News",
+     "time": "2026-12-10T00:00:00+08:00",
+     "official": true
+    },
+    {
+     "source": "品傳媒",
+     "title": "10月底本國銀行逾放比0.15%持平 金管會：備抵呆帳覆蓋率892.73%",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4dkVQYnU0SERXZjhzNGJPT3RrN255WTlzQWNUVWpXOVA4a3J3X0RtWkVfb1VDQ1NOZWdRZUNzVVE1RlU4Y1o0d3c2QS00bmM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T09:57:53+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 2,
+   "event_time": "2026-12-10T00:00:00+08:00",
+   "latest_time": "2026-12-11T09:57:53+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 25,
+    "market": 2,
+    "risk": 0,
+    "timely": 3
+   },
+   "heat": 7
+  },
+  {
+   "rank": 7,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "房貸利率喊到3.5%還只做VIP！無薪轉族申貸碰壁掀銀行授信公平性爭議",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "Yahoo股市標題：房貸利率喊到3.5%還只做VIP！無薪轉族申貸碰壁掀銀行授信公平性爭議",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOY01XUTFXc2c3eC11bGVFVkE5Qkl2eFhWX1QtQ3pveFd3MGd3c255d2szbFhCbVFTelgtWkc1enFlYVRmTXpUY0NlQTRmVEZMSHFsVTZuSEdsSnRSRFpObGlkNVNNcHpoelExZkYzalVVNnJScWRZQXgyYzY1NDNlaXJlR0dWYjhReDQyUG1OM2Rkekxub2tyQnRSdWllU2xEbTc5dnRvZmlpVGNKMUlyV2tmcVpBaFpSaVV3dnVuczB2QVlDT3dsS0J6dGxadHpDdndVQWJldVdhSkdWWVNtWXJpbFVRUnVHZTEtUGUzbklPSEV0VmV1eE9GbHlKX0FxSDFoMmtMTUI0cHItWDh2LWdCR3RwVTJBY2had280OFkwNWt5eVFVWEFoSDZPWVpULUtIbzRYa1hwLUlOSS1QeWRteFZXR0k1UUlISXNOc1ZGb25yZG45a1pyTlc3UkZ0Q244QUR5WFRza1llQ1Nrcjd1TTVOa0Y4MkMxSkUycHQtZW85b1AzUFN5a0V2cXM5MjdlRi1ndjhQV3pyYnpvNXBTTVlDMEREcmNXTUltZXVXQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "3.5%"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "",
+    "mortgage": "貸款市場訊息，需確認是否涉及利率、成數或審核條件",
+    "credit": "",
+    "branch": "",
+    "risk": ""
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "default",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "",
+   "sources": [
+    {
+     "source": "Yahoo股市",
+     "title": "房貸利率喊到3.5%還只做VIP！無薪轉族申貸碰壁掀銀行授信公平性爭議",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOY01XUTFXc2c3eC11bGVFVkE5Qkl2eFhWX1QtQ3pveFd3MGd3c255d2szbFhCbVFTelgtWkc1enFlYVRmTXpUY0NlQTRmVEZMSHFsVTZuSEdsSnRSRFpObGlkNVNNcHpoelExZkYzalVVNnJScWRZQXgyYzY1NDNlaXJlR0dWYjhReDQyUG1OM2Rkekxub2tyQnRSdWllU2xEbTc5dnRvZmlpVGNKMUlyV2tmcVpBaFpSaVV3dnVuczB2QVlDT3dsS0J6dGxadHpDdndVQWJldVdhSkdWWVNtWXJpbFVRUnVHZTEtUGUzbklPSEV0VmV1eE9GbHlKX0FxSDFoMmtMTUI0cHItWDh2LWdCR3RwVTJBY2had280OFkwNWt5eVFVWEFoSDZPWVpULUtIbzRYa1hwLUlOSS1QeWRteFZXR0k1UUlISXNOc1ZGb25yZG45a1pyTlc3UkZ0Q244QUR5WFRza1llQ1Nrcjd1TTVOa0Y4MkMxSkUycHQtZW85b1AzUFN5a0V2cXM5MjdlRi1ndjhQV3pyYnpvNXBTTVlDMEREcmNXTUltZXVXQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T07:00:00+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-11T07:00:00+08:00",
+   "latest_time": "2026-12-11T07:00:00+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 6
+  },
+  {
+   "rank": 8,
    "cat": "fsc",
    "cat_name": "金管會",
    "title": "金管會對臺灣新光商業銀行辦理不動產授信業務相關徵授信及貸後管理作業所涉缺失之行政處分",
@@ -459,126 +566,6 @@
     "timely": 3
    },
    "heat": 6
-  },
-  {
-   "rank": 7,
-   "cat": "fraud",
-   "cat_name": "詐騙、洗錢與盜轉",
-   "title": "銀行帳戶遭盜轉、壽險個資外洩 洪孟楷要求金管會協助補救",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "蕃新聞標題：銀行帳戶遭盜轉、壽險個資外洩 洪孟楷要求金管會協助補救",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4teExrM3pEa3NyZDhZZkVJejZzVG10LUZ6bnVER1dnNHZlaE9xcmVnREdSQ1k3WE02c2FkY19XUXFCMVFNRVlUbmVrRmZVVXRHWUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "Yahoo新聞標題：銀行帳戶遭盜轉、壽險個資外洩 洪孟楷要求金管會協助補救",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPMTB6RDJKVGpfQ0ZJcXF3QW5uVjZzLTVWQ2RJa05Pd2I3M3RIVmFBUXJUaXZoOFh2QWFyU1VCNkpoTkNvVEI0bG40TEZWSnhfT1BVczZvR1JMTkRBM3QzS050d3ZOeTNMVnRMajFSOUZKS2FLYlVPU0JvcW51ak5TQmhuN01CQnpjQTBhTGZvZkpRdVhBSUVjOFJNTHhaekpzNWdTSG02YkRIdk9YaUpmUzFzVDY4dk5Ra2VrU1o2ZnIyRUpvdDVFeVFiMEFiQTRpNHEwU3g0b3lQV1Q4SVZxaWlnTnJqM0JXZ0hqbEpUUGJiYlltajhmYXo1OUZkU0NrLXVkbUw2TXFNRjU4TGc3ZjhIV1FKeUhBXzlmd0JoajlKWnpHaDlQMkFtVEM5UllIc1dJb1JBZUEwVDlXUzVIU0RQdF9nVGx5NUtKRHB4NldnSkp5OU9sT2JYNXF0NzFxZl85QWZSYlh4SEl4TkcyVkNwWk5HZVNSZjFmZ25INGl1dw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "主管機關可能要求檢討身分驗證與資安控管",
-    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
-    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
-    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
-    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "security",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "金管會後續要求、受影響客戶通知與查詢專線",
-   "sources": [
-    {
-     "source": "蕃新聞",
-     "title": "銀行帳戶遭盜轉、壽險個資外洩 洪孟楷要求金管會協助補救",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4teExrM3pEa3NyZDhZZkVJejZzVG10LUZ6bnVER1dnNHZlaE9xcmVnREdSQ1k3WE02c2FkY19XUXFCMVFNRVlUbmVrRmZVVXRHWUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T17:40:29+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo新聞",
-     "title": "銀行帳戶遭盜轉、壽險個資外洩 洪孟楷要求金管會協助補救",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPMTB6RDJKVGpfQ0ZJcXF3QW5uVjZzLTVWQ2RJa05Pd2I3M3RIVmFBUXJUaXZoOFh2QWFyU1VCNkpoTkNvVEI0bG40TEZWSnhfT1BVczZvR1JMTkRBM3QzS050d3ZOeTNMVnRMajFSOUZKS2FLYlVPU0JvcW51ak5TQmhuN01CQnpjQTBhTGZvZkpRdVhBSUVjOFJNTHhaekpzNWdTSG02YkRIdk9YaUpmUzFzVDY4dk5Ra2VrU1o2ZnIyRUpvdDVFeVFiMEFiQTRpNHEwU3g0b3lQV1Q4SVZxaWlnTnJqM0JXZ0hqbEpUUGJiYlltajhmYXo1OUZkU0NrLXVkbUw2TXFNRjU4TGc3ZjhIV1FKeUhBXzlmd0JoajlKWnpHaDlQMkFtVEM5UllIc1dJb1JBZUEwVDlXUzVIU0RQdF9nVGx5NUtKRHB4NldnSkp5OU9sT2JYNXF0NzFxZl85QWZSYlh4SEl4TkcyVkNwWk5HZVNSZjFmZ25INGl1dw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:46:56+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-10T16:46:56+08:00",
-   "latest_time": "2026-12-10T17:40:29+08:00",
-   "importance": 58,
-   "imp_parts": {
-    "credit": 15,
-    "regulation": 20,
-    "market": 2,
-    "risk": 15,
-    "timely": 6
-   },
-   "heat": 5
-  },
-  {
-   "rank": 8,
-   "cat": "bank",
-   "cat_name": "銀行",
-   "title": "個股：富邦金(2881)子公司北富銀違反銀行法及內控規定，遭金管會開罰200萬元",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "富聯網標題：個股：富邦金(2881)子公司北富銀違反銀行法及內控規定，遭金管會開罰200萬元",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1ZMQmoycUJ6bkUwRGQxeExwV1VPRkQ1TllmZnVNWmR1dHIwVV9pMTI5Yml3YmhrRUVCOUl5QXVvT0FRVFdXanNCR0JJeUNWV3VIbTZSRFA0SmcydE5xNWZ4RFlJZTAyZ1U5Z3ZrMEtfdG9Rd1VxR0N3VlNfcjFBRVRkU3pJSGFy?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "200萬元"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "合規作業與內規可能需配合修正",
-    "mortgage": "需確認新規是否涉及授信、徵審、契約或消費者保護作業調整",
-    "credit": "需確認新規是否涉及信貸徵審、契約揭露或催收作業",
-    "branch": "",
-    "risk": "未及時配合新規可能有裁罰風險"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "regulation",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "金管會法令函釋、法規預告期限",
-   "sources": [
-    {
-     "source": "富聯網",
-     "title": "個股：富邦金(2881)子公司北富銀違反銀行法及內控規定，遭金管會開罰200萬元",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1ZMQmoycUJ6bkUwRGQxeExwV1VPRkQ1TllmZnVNWmR1dHIwVV9pMTI5Yml3YmhrRUVCOUl5QXVvT0FRVFdXanNCR0JJeUNWV3VIbTZSRFA0SmcydE5xNWZ4RFlJZTAyZ1U5Z3ZrMEtfdG9Rd1VxR0N3VlNfcjFBRVRkU3pJSGFy?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-11T07:17:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-11T07:17:00+08:00",
-   "latest_time": "2026-12-11T07:17:00+08:00",
-   "importance": 57,
-   "imp_parts": {
-    "credit": 15,
-    "regulation": 20,
-    "market": 12,
-    "risk": 0,
-    "timely": 10
-   },
-   "heat": 7
   }
  ],
  "data_watch": [
