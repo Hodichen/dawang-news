@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:19:51+08:00",
+ "updated": "2026-12-12T11:49:35+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -55,8 +55,8 @@
   },
   "foi": {
    "name": "金融消費評議中心 最新消息 RSS",
-   "status": "stale",
-   "error": "URLError(TimeoutError('timed out'))"
+   "status": "live",
+   "count": 49
   },
   "cbc": {
    "name": "中央銀行新聞稿（信用管制等）",
@@ -148,8 +148,7 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202610290002&dtable=News",
    "source": "金融評議中心公告",
    "match": true,
-   "new": false,
-   "stale": true
+   "new": false
   },
   {
    "date": "2026-11-24",
@@ -169,8 +168,7 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202609220003&dtable=News",
    "source": "金融評議中心公告",
    "match": true,
-   "new": false,
-   "stale": true
+   "new": false
   },
   {
    "date": "2026-11-12",
