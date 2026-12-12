@@ -1,73 +1,13 @@
 {
- "updated": "2026-12-11T17:52:32+08:00",
+ "updated": "2026-12-12T08:24:08+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-11T17:50:53+08:00",
+ "news_updated": "2026-12-12T08:18:35+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
  "events": [
   {
    "rank": 1,
-   "cat": "housing",
-   "cat_name": "房市",
-   "title": "預售解約破4,600件！2027最大交屋斷頭潮來襲？裝修小武郎大膽預言：央行「這時間」將放寬貸款回8成《雅筑會客室》EP74｜武哥、張雅筑｜豐雲學堂2026 年 12 月",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "永豐金證券標題：預售解約破4,600件！2027最大交屋斷頭潮來襲？裝修小武郎大膽預言：央行「這時間」將放寬貸款回8成《雅筑會客室》EP74｜武哥、張雅筑｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPanl1VEdXNWcxVThROE5UbG54SmtYdzd1aFU1ekl1YU03aWR3Z1dVaVZYSVBkbnVraGhVWUJRTlRITGp1WnhUMV9OSGZFaGgxNzdUeWc2dEVyQlBnUGFXcW9qWXZqTGdhR3Zxdm5MSzJFaVJacUZuMElkRWFDS0RSV1htX1lBNHdLRFI4REZXbWluRFRHV3VFZ3hmYU9WYkswRk9qWFBUU0h1Y1RnSTZoY0FGdjVNblV0c1JJVEpwcDg5RVJpTmVhZGdzZ3pUcjFWbDhCaGJVUGU1ek9IaFlJQnEwWUpUaUxxSkxaZjMyN2diZmxtaTR3bHZxMWJsYzVESG9HNWt3T09XV3NWOUV4R09YZzJVNVNNMG1YMjVJS0dPc0tQQ3Jia3hSVEFhUlFTRHBiZnNFc3VDTXRkd3dEM3ZOaEZXTUZybmJwb1BhbGFZX3VJaF9NcFd2OUVaVXlMYURKbmtIZTYxZnprUlRNVVN0VUNsMGpqZ1VDUnh5cm5BUVF3cFZvaWtiT3ZPWEVZQk9sX0NZMWZyRDZTM0hHUzJfZlBLWnQ1MG5BRlRCY3Z3ZmR4a1RzUzc2eWZzUGJINUJNdW1kRXBJVE8tSmZwajJyNlRqbkMxR1hpUFlyczUwMnZTT3JPc2ZyS3k5dmllWnFYWjQ3dmdqYlZjbDZaVHN5TjVFbWlvSy1VcEZKcjB2c3lOM244clRTMVBBR3BOTnl1N094Rk5kTWVBTFVKbFQyWG52UHZ5akFZZ0JtNVh4NmpDdl9RX3BKZW1HSU9JQ2tXejBZeXpHR1d6cl9ZRlBnX2YwUEZwT2RfOTYzYVFlbXBBd3FJVzVJMmF1NFUyUDJoTkJ4UEI2emxHSEJ1UkFjYVkwSG1CczI0SmFuZnlrLWZRbGxYMnJvQ1ZtdWlDOE9ncU91UVAyYnBWYXFNdVlFd2F1U1BYR2piZA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "4,600件",
-    "8成",
-    "2026 年"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "撥款量與房貸餘額成長連動",
-    "mortgage": "交屋與過戶量增加，通常代表房貸撥款需求增加",
-    "credit": "交屋前後的裝修、家電需求可能帶動小額信貸",
-    "branch": "建案交屋潮地區可提前接觸建商與代書通路",
-    "risk": "交屋時鑑價低於預期可能產生成數缺口"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "delivery",
-   "forecast": [
-    "預售解約破4,600件！2027最大交屋斷頭潮來襲？裝修小武郎大膽預言：央行「這時間」將放寬貸款回8成《雅筑會客室》EP74｜武哥、張雅筑｜豐雲學堂2026 年 12 月"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "內政部買賣移轉棟數、使用執照核發量",
-   "sources": [
-    {
-     "source": "永豐金證券",
-     "title": "預售解約破4,600件！2027最大交屋斷頭潮來襲？裝修小武郎大膽預言：央行「這時間」將放寬貸款回8成《雅筑會客室》EP74｜武哥、張雅筑｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxPanl1VEdXNWcxVThROE5UbG54SmtYdzd1aFU1ekl1YU03aWR3Z1dVaVZYSVBkbnVraGhVWUJRTlRITGp1WnhUMV9OSGZFaGgxNzdUeWc2dEVyQlBnUGFXcW9qWXZqTGdhR3Zxdm5MSzJFaVJacUZuMElkRWFDS0RSV1htX1lBNHdLRFI4REZXbWluRFRHV3VFZ3hmYU9WYkswRk9qWFBUU0h1Y1RnSTZoY0FGdjVNblV0c1JJVEpwcDg5RVJpTmVhZGdzZ3pUcjFWbDhCaGJVUGU1ek9IaFlJQnEwWUpUaUxxSkxaZjMyN2diZmxtaTR3bHZxMWJsYzVESG9HNWt3T09XV3NWOUV4R09YZzJVNVNNMG1YMjVJS0dPc0tQQ3Jia3hSVEFhUlFTRHBiZnNFc3VDTXRkd3dEM3ZOaEZXTUZybmJwb1BhbGFZX3VJaF9NcFd2OUVaVXlMYURKbmtIZTYxZnprUlRNVVN0VUNsMGpqZ1VDUnh5cm5BUVF3cFZvaWtiT3ZPWEVZQk9sX0NZMWZyRDZTM0hHUzJfZlBLWnQ1MG5BRlRCY3Z3ZmR4a1RzUzc2eWZzUGJINUJNdW1kRXBJVE8tSmZwajJyNlRqbkMxR1hpUFlyczUwMnZTT3JPc2ZyS3k5dmllWnFYWjQ3dmdqYlZjbDZaVHN5TjVFbWlvSy1VcEZKcjB2c3lOM244clRTMVBBR3BOTnl1N094Rk5kTWVBTFVKbFQyWG52UHZ5akFZZ0JtNVh4NmpDdl9RX3BKZW1HSU9JQ2tXejBZeXpHR1d6cl9ZRlBnX2YwUEZwT2RfOTYzYVFlbXBBd3FJVzVJMmF1NFUyUDJoTkJ4UEI2emxHSEJ1UkFjYVkwSG1CczI0SmFuZnlrLWZRbGxYMnJvQ1ZtdWlDOE9ncU91UVAyYnBWYXFNdVlFd2F1U1BYR2piZA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-11T15:58:14+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-11T15:58:14+08:00",
-   "latest_time": "2026-12-11T15:58:14+08:00",
-   "importance": 87,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 12,
-    "risk": 15,
-    "timely": 10
-   },
-   "heat": 7
-  },
-  {
-   "rank": 2,
    "cat": "loan",
    "cat_name": "貸款",
    "title": "咬牙硬上車的房貸族撐得住？央行傳「升息半碼」有譜 千萬房貸年噴近8千、這群人最慘",
@@ -75,8 +15,8 @@
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "自由時報標題：咬牙硬上車的房貸族撐得住？央行傳「升息半碼」有譜 千萬房貸年噴近8千、這群人最慘",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcW1Iczh2MVZ1VjlMV0xPWHpFUXgxZVNHS2d4YmNPNE8wZVBzS3c0dTRkQlppN1hRdmx2SmwzM1JySXc2M0VpQ25PdVBmY0pq?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "尋夢園聊天室標題：咬牙硬上車的房貸族撐得住？央行傳「升息半碼」有譜 千萬房貸年噴近8千、這群人最慘",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RU1xQm14Ti1SR1B3UWNEMmplY0hFcG9mNXZ2R3lGZnhpbU52UWVGTnNPUnpHa0RMUjdIUU5VeFUzT0VicnBzaHdnWEFPSEtxNmtGZ25nY2pLdw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -100,9 +40,9 @@
    "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
    "sources": [
     {
-     "source": "自由時報",
+     "source": "尋夢園聊天室",
      "title": "咬牙硬上車的房貸族撐得住？央行傳「升息半碼」有譜 千萬房貸年噴近8千、這群人最慘",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcW1Iczh2MVZ1VjlMV0xPWHpFUXgxZVNHS2d4YmNPNE8wZVBzS3c0dTRkQlppN1hRdmx2SmwzM1JySXc2M0VpQ25PdVBmY0pq?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RU1xQm14Ti1SR1B3UWNEMmplY0hFcG9mNXZ2R3lGZnhpbU52UWVGTnNPUnpHa0RMUjdIUU5VeFUzT0VicnBzaHdnWEFPSEtxNmtGZ25nY2pLdw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-11T13:34:00+08:00",
      "official": false
     }
@@ -110,15 +50,71 @@
    "n_sources": 1,
    "event_time": "2026-12-11T13:34:00+08:00",
    "latest_time": "2026-12-11T13:34:00+08:00",
-   "importance": 80,
+   "importance": 76,
    "imp_parts": {
     "credit": 30,
     "regulation": 20,
     "market": 20,
     "risk": 0,
-    "timely": 10
+    "timely": 6
    },
-   "heat": 7
+   "heat": 5
+  },
+  {
+   "rank": 2,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "11月通膨升至2.53%！央行12月利率決策受關注房貸與企業融資成本面臨變數",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "PChome Online 新聞標題：11月通膨升至2.53%！央行12月利率決策受關注房貸與企業融資成本面臨變數",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2lOOEcyVjhhRV9KUVQxak1FSGpmSGVJUGZrVC10R2MzV1FEQTBLMThlOXVCYUZ3ZmFlR1RRTlVlenZMMGt4aVllNDkwT1Z0VUJOek9VaTdRbEc3Z0N6aXJNVEZibzVYUFBrMHpuRGtDcGZ3OHllMGxkZVVWWkt5RnRMTnVmcDNJ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "2.53%"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "存放款利差與資金成本可能變動",
+    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
+    "credit": "機動計息信貸的利率與月付金可能連動調整",
+    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
+    "risk": "升息時高負債比借款人的還款壓力上升"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "rate",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
+   "sources": [
+    {
+     "source": "PChome Online 新聞",
+     "title": "11月通膨升至2.53%！央行12月利率決策受關注房貸與企業融資成本面臨變數",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2lOOEcyVjhhRV9KUVQxak1FSGpmSGVJUGZrVC10R2MzV1FEQTBLMThlOXVCYUZ3ZmFlR1RRTlVlenZMMGt4aVllNDkwT1Z0VUJOek9VaTdRbEc3Z0N6aXJNVEZibzVYUFBrMHpuRGtDcGZ3OHllMGxkZVVWWkt5RnRMTnVmcDNJ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T17:48:25+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-10T17:48:25+08:00",
+   "latest_time": "2026-12-10T17:48:25+08:00",
+   "importance": 73,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 20,
+    "risk": 0,
+    "timely": 3
+   },
+   "heat": 4
   },
   {
    "rank": 3,
@@ -133,19 +129,21 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDVZS3VLWGgyaWxKU0xTR0JVQ1pncDNQLWN5QThJbThvZm95SnFwM25QQWpJZ3Y3d1p0YkdNZXBJY3BIWE9pYWhCQjR3N0NmT28xSG5uOURmLU90d29YX0dpejlxLXZVeERYa0JSeThOWDBISlNkMmFkU1RuVTNYSGkxVXA4VVU2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "天天上新聞標題：金管會重罰15家銀行共3800萬 安泰銀行等行員收地政士房貸回扣",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WOGNWdWdsVXU2UjJrUFRydDNmakoxbjREQVNneVFYMzNGZ0dwX05qWmxMdFZ6Y01QNWhiNmVBU2pvNGV0dldOZ0kzWThPUDA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "中時新聞網標題：60名房貸行員勾結地政士收回扣 金管會罰15家銀行3800萬元",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uUmxiMXJpRHVhaVZTLVVILUFqNkNVZmZTV0swbDliOTFNQ3lqTHJycXhpRFFLdHRJNlozZHhHVGo0RVB5eG5fTTNSV3JwY0R5ZldZTVVwLWpIdTN2YU5Z?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "中時新聞網標題：60名房貸行員勾結地政士收回扣 金管會罰15家銀行3800萬元",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vRzZ4MmlYN0g1MExlMFJ4SjBHOU9GMGhVTjFhZDlfZ0tCZFlsWEx3S0lTSnJmcjVIaFpudkFEbGxzZ1pvTkVLUm45Sy1weHdpMVBKVTFhREY2dVJLdDM1d3l1X0QwX3FNSUR0YWpn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "CMoney標題：2812 台中銀- 房貸行員收回扣最長近9年！金管會重罰15家銀行3,800 萬元",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzRmxCNHhNQ0dxMzJlOU80LTJFWWVyQUZyR19MQ0p5eXFLMzgwdTZCbG1ZTjFvbEN5RVN1S1VsUEo2QXFuT1VRY3NnQllOSThNNXh0LWJTZnk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
     "200萬元",
     "15家",
-    "3800萬",
-    "3800萬元"
+    "3800萬元",
+    "9年",
+    "3,800 萬元",
+    "3,800萬元"
    ],
    "key_numbers_note": "數字擷取自標題；官方來源請點連結核對",
    "analysis": {
@@ -172,6 +170,34 @@
      "official": false
     },
     {
+     "source": "中時新聞網",
+     "title": "60名房貸行員勾結地政士收回扣 金管會罰15家銀行3800萬元",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uUmxiMXJpRHVhaVZTLVVILUFqNkNVZmZTV0swbDliOTFNQ3lqTHJycXhpRFFLdHRJNlozZHhHVGo0RVB5eG5fTTNSV3JwY0R5ZldZTVVwLWpIdTN2YU5Z?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T18:21:09+08:00",
+     "official": false
+    },
+    {
+     "source": "CMoney",
+     "title": "2812 台中銀- 房貸行員收回扣最長近9年！金管會重罰15家銀行3,800 萬元",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzRmxCNHhNQ0dxMzJlOU80LTJFWWVyQUZyR19MQ0p5eXFLMzgwdTZCbG1ZTjFvbEN5RVN1S1VsUEo2QXFuT1VRY3NnQllOSThNNXh0LWJTZnk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T20:46:54+08:00",
+     "official": false
+    },
+    {
+     "source": "maygoddejia.com.tw",
+     "title": "金管會因地政士回扣案罰15家銀行共3,800萬元，房貸費用怎麼查？",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zNnc4aC1NaXRJb204bjd0VVV4NjZTQnpkZ1ZuYmdLNndYb1N5XzhjaGRXSVpDWHNxUk16aUZxT2xnYVNUV3E5RjBR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T19:11:00+08:00",
+     "official": false
+    },
+    {
+     "source": "蕃新聞",
+     "title": "金管會因地政士回扣案罰15家銀行共3,800萬元，房貸費用怎麼查？",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nay1jZE4wekZLYng0UXlpaGNKRjRXQzI4TUd4aEpQY3RiSjJUSjEwQmM1SHBVYi12eVdyVHhzY0pPMjFsUGRvUU92OFN5VXEtWWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T19:11:00+08:00",
+     "official": false
+    },
+    {
      "source": "天天上新聞",
      "title": "金管會重罰15家銀行共3800萬 安泰銀行等行員收地政士房貸回扣",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WOGNWdWdsVXU2UjJrUFRydDNmakoxbjREQVNneVFYMzNGZ0dwX05qWmxMdFZ6Y01QNWhiNmVBU2pvNGV0dldOZ0kzWThPUDA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
@@ -179,38 +205,10 @@
      "official": false
     },
     {
-     "source": "中時新聞網",
-     "title": "60名房貸行員勾結地政士收回扣 金管會罰15家銀行3800萬元",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vRzZ4MmlYN0g1MExlMFJ4SjBHOU9GMGhVTjFhZDlfZ0tCZFlsWEx3S0lTSnJmcjVIaFpudkFEbGxzZ1pvTkVLUm45Sy1weHdpMVBKVTFhREY2dVJLdDM1d3l1X0QwX3FNSUR0YWpn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:40:00+08:00",
-     "official": false
-    },
-    {
-     "source": "ETtoday財經雲",
-     "title": "快訊／15家銀行共挨罰3800萬 65名行員勾結地政士案情曝光",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OOXk2ZGh1V21fdUZ0VEgwcC1MNzNfRXgwcEVNNFJGLTNodUx5MWE4TEVtb3R4c25PNEh0d3hzNWJCTDEyRDNfSDhKY1Q0OVZ0U1HSAVBBVV95cUxOSkZCZFlOLUs4ZXhrX09BYnpUU0NOWTZPM09lbm1LcnBxSjl1YW90a3ptYTU3aXd3alk2SU13Y09rYnhlM2pEckdlcm1TaVFTag?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:37:00+08:00",
-     "official": false
-    },
-    {
-     "source": "CMoney",
-     "title": "2812 台中銀- 大規模開鍘！房貸行員收回扣金管會重罰15家銀行共3,800萬元",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1OHViRGFtdkpWcktNYy1VNEZfZ1lXSk1STERlQkpidW04ZVpPR2pJX3AwLUxDaVJ6TlFyOUpwUEFKLVlsZ2t6QnlVbjZ6czl3OTd1Y3NqOEY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:36:16+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo股市",
-     "title": "辦房貸竟收代書回扣！15家銀行合計遭重罰3800萬",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNZm1JYzFLRWtaSzJrb2ozbkNwWWhKY2dvcmVWRU9NUFFUSGlKYlZDNk1QQWc2a3luYWdUVU14SVgzNkxrMWNsVklpLUtXWDBnQzdlRlgzM256d21LS3l5QU5qTjRaS3hrWlVIbTNrRVpreGphZXlzNGZyakFfYWs4U2dlTFpjbDcwRjNTRDR6QnM4R1MzSm96Z21XeXBUaWRxQnZzd0RBbm5nbE45czZSa2FjM3JfY3k5LXB2WFpWS09aVzljOXRMbWFZUFNrUWJWU2hteDdSd3pkSDhLTzkteFFUM0FXN25rd3BHdERYZXNiTW9Sb3hSbTdqb1pxV1lMUmdBV2lUWUNqYldKazFvMmo5eGxvNnhXYnVYdTZKck56RlpQcFhSckh4Q1VEcDU2MjRuUF9FZWNTSFZFVkw4cUxLR2JJNGM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:30:18+08:00",
-     "official": false
-    },
-    {
-     "source": "UDN",
-     "title": "房貸行員收回扣最長近9年！金管會重罰15家銀行3,800 萬元",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WbG9zQUI1dWNsVGhaeGFJSnFzd0ZUZ19qMTQ3Y21HNzU3bWJET1BaMi16dFdwaEZ4bHBvTVdvaF84RTVZRk9BdWVHdGlBeV9E0gFWQVVfeXFMTnE3VmFDT195Q0h1TjN3ZUJuRUVUZE42Ti00VG9XNWdQU1VPTTJtTUJqZEVzMUlycG5VakhfTmdWQW00dmFUVUFUMnNYeWhrbGxoWW1uTnc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:27:41+08:00",
+     "source": "自由財經",
+     "title": "史上最大裁罰！15家銀行涉入收受地政士回扣 金管會開罰3800萬",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBORFlLRVByeVhTamx6VkRqRGdlQS10ZzFMNWNPeVlGZHNtT3YxbmI1dDV4RV9MQmtaNVlFV1VGYkpxeUpkYnpQQWlPV28yR3BMdHdGZ2tFb0ZzNmVKRDhn0gFkQVVfeXFMT3V1cW92RzJ1YzB6Nk0zZjJvcnZ0ZUEzNkN0bjV4Sko2MDVZYUxTX0RucUh3QmxJRnZ4VlExOEdnMWtqTkF0bWE0T0lNb0R5akhjSlFfSHpsRXRmRkpkNFR3MEgzXw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-10T17:40:33+08:00",
      "official": false
     },
     {
@@ -223,63 +221,7 @@
    ],
    "n_sources": 11,
    "event_time": "2026-12-10T00:00:00+08:00",
-   "latest_time": "2026-12-11T14:34:00+08:00",
-   "importance": 76,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 6
-   },
-   "heat": 8
-  },
-  {
-   "rank": 4,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "加拿大央行宣布升息1碼 浮動利率房貸戶負擔再加重",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "蕃新聞標題：加拿大央行宣布升息1碼 浮動利率房貸戶負擔再加重",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EX1pSMzZrZjl1Und3OVo2REE2V0swMkhQaUIwZ0dQZVk0b3VNR1otUHd4aWdCZjl2dEd5czJYcWduSXUyNWNwc2VQMDRqR2ZBWFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "1碼"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "存放款利差與資金成本可能變動",
-    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
-    "credit": "機動計息信貸的利率與月付金可能連動調整",
-    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
-    "risk": "升息時高負債比借款人的還款壓力上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
-   "sources": [
-    {
-     "source": "蕃新聞",
-     "title": "加拿大央行宣布升息1碼 浮動利率房貸戶負擔再加重",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EX1pSMzZrZjl1Und3OVo2REE2V0swMkhQaUIwZ0dQZVk0b3VNR1otUHd4aWdCZjl2dEd5czJYcWduSXUyNWNwc2VQMDRqR2ZBWFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T08:48:14+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-10T08:48:14+08:00",
-   "latest_time": "2026-12-10T08:48:14+08:00",
+   "latest_time": "2026-12-11T18:21:09+08:00",
    "importance": 73,
    "imp_parts": {
     "credit": 30,
@@ -291,70 +233,7 @@
    "heat": 4
   },
   {
-   "rank": 5,
-   "cat": "ctbc",
-   "cat_name": "中國信託",
-   "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行股份有限公司公告受金管會裁罰案",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "臺灣證券交易所 重大訊息（官方）標題：【官方重訊】中信金（2891）：代子公司中國信託商業銀行股份有限公司公告受金管會裁罰案",
-     "url": "https://mops.twse.com.tw/mops/#/web/t05st02"
-    },
-    {
-     "text": "鉅亨網標題：上海商銀:公告本公司受金管會裁罰案之說明",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTGJWd3Y4UmRmMkZkOENTS0RiVWUxdEVKREZnSVJ1NTN2R243Ty1xWmJhenUxZXd2UjB2OFNMR3VzZFA2YVlHZ2dpcU9RX1U?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自標題；官方來源請點連結核對",
-   "analysis": {
-    "bank": "合規作業與內規可能需配合修正",
-    "mortgage": "需確認新規是否涉及授信、徵審、契約或消費者保護作業調整",
-    "credit": "需確認新規是否涉及信貸徵審、契約揭露或催收作業",
-    "branch": "",
-    "risk": "未及時配合新規可能有裁罰風險"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "regulation",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）"
-   ],
-   "track": "金管會法令函釋、法規預告期限",
-   "sources": [
-    {
-     "source": "臺灣證券交易所 重大訊息",
-     "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行股份有限公司公告受金管會裁罰案",
-     "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
-     "time": "2026-12-10T20:33:59+08:00",
-     "official": true
-    },
-    {
-     "source": "鉅亨網",
-     "title": "上海商銀:公告本公司受金管會裁罰案之說明",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTGJWd3Y4UmRmMkZkOENTS0RiVWUxdEVKREZnSVJ1NTN2R243Ty1xWmJhenUxZXd2UjB2OFNMR3VzZFA2YVlHZ2dpcU9RX1U?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T21:04:48+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-10T20:33:59+08:00",
-   "latest_time": "2026-12-10T21:04:48+08:00",
-   "importance": 68,
-   "imp_parts": {
-    "credit": 15,
-    "regulation": 20,
-    "market": 12,
-    "risk": 15,
-    "timely": 6
-   },
-   "heat": 17
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "cat": "fsc",
    "cat_name": "金管會",
    "title": "115年10月底本國銀行逾期放款情形",
@@ -410,18 +289,18 @@
    "n_sources": 2,
    "event_time": "2026-12-10T00:00:00+08:00",
    "latest_time": "2026-12-11T09:57:53+08:00",
-   "importance": 60,
+   "importance": 58,
    "imp_parts": {
     "credit": 30,
     "regulation": 25,
     "market": 2,
     "risk": 0,
-    "timely": 3
+    "timely": 1
    },
    "heat": 7
   },
   {
-   "rank": 7,
+   "rank": 5,
    "cat": "fsc",
    "cat_name": "金管會",
    "title": "金管會對臺灣新光商業銀行辦理不動產授信業務相關徵授信及貸後管理作業所涉缺失之行政處分",
@@ -463,128 +342,189 @@
    "n_sources": 1,
    "event_time": "2026-12-10T00:00:00+08:00",
    "latest_time": "2026-12-10T00:00:00+08:00",
-   "importance": 60,
+   "importance": 58,
    "imp_parts": {
     "credit": 30,
     "regulation": 25,
     "market": 2,
     "risk": 0,
-    "timely": 3
+    "timely": 1
    },
    "heat": 6
   },
   {
-   "rank": 8,
-   "cat": "fraud",
-   "cat_name": "詐騙、洗錢與盜轉",
-   "title": "新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
+   "rank": 6,
+   "cat": "housing",
+   "cat_name": "房市",
+   "title": "選前沒行情、選後沒利多台灣房市仍看央行臉色",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "信傳媒標題：新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15LTZiX0RJczN2ckFER0Jzc1RCczNlRkJMV0lPUXZSQ0h5WGh6QkItbDVuWU5WQk56bTY4RXlrblp2WG1WVXEzazVoUGJxUkZRQy0xS3I1M1Zudw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "中時新聞網標題：選前沒行情、選後沒利多台灣房市仍看央行臉色",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95YXNyZGd1RmZaUW5JVG51VUptcDBCendpQVN3WjR1TEdoeUJiZmltRzVvRHBRT3k0OVJKbUxUMjU4RFM1aEZpblF4UEFUUmVzTnRmTE95OGx1Z19Db3YwOGE0U0tyR0daWDBqWDRn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "自由財經標題：新光銀行主管涉助詐團核貸 金管會重罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YbXZyZDVOVFFFVmMzbUpXYkFEV21Jby05TmFXTnB4TDJmWUxwbnkzRFZ5ZEpyUmpON0ttY0MwVnVHaXplT3F4ZV81NnZaWG94bXkzVVR1akVud2hWMmhZ0gFkQVVfeXFMUGp4MWV5RVNSNDVvWU1qeWJKbHBkSVhYVlpMclpPeExmU18wQWFUZ21fZ29ta0MxOUNESGlWX0V2Q20yaWdDRXMxci1nQ01meWtvMkp2allLZHZfM3MtcEEtcTBGSw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "TVBS新聞標題：新光銀前主管配合詐團核貸1200萬 金管會重罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LdUdPUU12QWVMMUgwTDAzZWdKVGVxX1YtcXhfc2s1WENkN1RLWkw1UmplYzUyb1ktYjhXNTBXbUJma3RxbG1WOXhjSlNXdzg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "maygoddejia.com.tw標題：台灣房市",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15cmxQdndIVEtIclU2R3Iwd3JSMWcwWTNiTS1hekpVV2FJNDNkR2xOY0pPc0JtTzNhSHM3TEJQMlNfbFZ1bDFtZHZTd21qOFNJVEpMOG91dFVWa2FxUFpDR2VTV0xEWWxWeDZfN3NUeDNBMURUaFV3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [
-    "1000萬",
-    "1200萬"
-   ],
+   "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "防詐與異常交易監控的監理要求持續提高",
-    "mortgage": "撥款與轉帳的異常交易控管趨嚴，可能增加撥款前的確認程序",
-    "credit": "信貸撥款後短時間大額轉出屬高風險態樣，需留意",
-    "branch": "臨櫃關懷提問與高齡客戶保護",
-    "risk": "帳戶遭利用為人頭戶、冒名貸款"
+    "bank": "",
+    "mortgage": "房市量價變化影響未來房貸撥款與擔保品評估",
+    "credit": "",
+    "branch": "",
+    "risk": ""
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "fraud",
+   "rule": "default",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
     "尚未見官方公告或重訊佐證"
    ],
-   "track": "金管會防詐措施、165 公告、法院判例",
+   "track": "",
    "sources": [
     {
-     "source": "信傳媒",
-     "title": "新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15LTZiX0RJczN2ckFER0Jzc1RCczNlRkJMV0lPUXZSQ0h5WGh6QkItbDVuWU5WQk56bTY4RXlrblp2WG1WVXEzazVoUGJxUkZRQy0xS3I1M1Zudw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-11T07:52:04+08:00",
+     "source": "中時新聞網",
+     "title": "選前沒行情、選後沒利多台灣房市仍看央行臉色",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95YXNyZGd1RmZaUW5JVG51VUptcDBCendpQVN3WjR1TEdoeUJiZmltRzVvRHBRT3k0OVJKbUxUMjU4RFM1aEZpblF4UEFUUmVzTnRmTE95OGx1Z19Db3YwOGE0U0tyR0daWDBqWDRn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-12T07:00:30+08:00",
      "official": false
     },
     {
-     "source": "自由財經",
-     "title": "新光銀行主管涉助詐團核貸 金管會重罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YbXZyZDVOVFFFVmMzbUpXYkFEV21Jby05TmFXTnB4TDJmWUxwbnkzRFZ5ZEpyUmpON0ttY0MwVnVHaXplT3F4ZV81NnZaWG94bXkzVVR1akVud2hWMmhZ0gFkQVVfeXFMUGp4MWV5RVNSNDVvWU1qeWJKbHBkSVhYVlpMclpPeExmU18wQWFUZ21fZ29ta0MxOUNESGlWX0V2Q20yaWdDRXMxci1nQ01meWtvMkp2allLZHZfM3MtcEEtcTBGSw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:48:38+08:00",
-     "official": false
-    },
-    {
-     "source": "TVBS新聞",
-     "title": "新光銀前主管配合詐團核貸1200萬 金管會重罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LdUdPUU12QWVMMUgwTDAzZWdKVGVxX1YtcXhfc2s1WENkN1RLWkw1UmplYzUyb1ktYjhXNTBXbUJma3RxbG1WOXhjSlNXdzg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T16:45:00+08:00",
-     "official": false
-    },
-    {
-     "source": "蕃新聞",
-     "title": "新光銀前主管當詐團內應 假租約灌財力辦貸款 自己轉介自己覆核 金管會罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44WjAxaUpIbjViaDJCLWdEdjZabndvSllqdmQtdmx2SV93U1VmTEFFUE9IWC1EeW80azZnVXFRT3NLSFBEak1ZcjVnMU1KTHVqUGc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-11T09:21:29+08:00",
-     "official": false
-    },
-    {
-     "source": "LINE TODAY",
-     "title": "新光銀行西門分行消金主管配合詐騙集團詐貸 金管會開罰1000萬",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GdVZyNHVfdXUwUGNEZmtQdElmOU5PTXFYMzd2eXJqZGdzaWRnSHNQbkk1U2ZCdk1iNGVmYUdVZmpMU1h2VjNZQ01lbUNUbE9oVHZaaWg1ZVFZZWItczlMWVdFRDhfR0lpaGpXV1kxU2NsT2ktbzlJ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-11T08:10:22+08:00",
-     "official": false
-    },
-    {
-     "source": "品傳媒",
-     "title": "銀行主管配合詐團送假租約辦貸款 金管會依銀行法重罰新光銀行1千萬元",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15VFItdmRONGdNTTR3SE9QLUZrSmY1NGpGdGQ5dEtmVzJOYnlwYW96OVNlcG50NEQ0TUJmZmQ3cWNMWUd5aGZtVk9sNTJZcEU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T18:46:04+08:00",
-     "official": false
-    },
-    {
-     "source": "財訊",
-     "title": "金管會重罰新光銀1000萬 前消金主管涉助詐團核貸",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iM2VQY0xZSlg3OHZsaWVVRmZvWlZJUENYS3dmY21BNlg2WnhFZ2pIZlpBazRCYzFyeWZDaWF5T1pPQ29RVFFwVkJ0cjNjM3hxQzBrR2l3VjdzbzU5Qno3Yk9xR0pSNWxSNGxsUjFDY3NCMFdTd2JyQkYzaw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T18:25:34+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo新聞",
-     "title": "行員勾結詐團拿假房租約騙貸款 新光銀遭金管會罰千萬元",
-     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNUHJta0RMVy0tc3NBdE94a2piT1dkcGZWcW0tdklCb2VtbDNnb2hDVDQyOHpoTVhLRjF4ek9rRk9qTFJ1RDlGN0NpeF9ZZ3F1TDdsZEc1YVAwTktGd2lxZWxqRnBMSWxKNEYxUEREd2Z5ZGJpWmpaQW0yLW9wX1VkZks2dURkNUhmS0E4THZQM3VhQlNsMktYbVBCN0tJZ0hvZGI3dHpRXy03VlZNMEhpYUt4Y0JHRWFBeXlCQWhtRktLaDR6SFdyUDdzMEFRSUdiQTQxRzFKTDdyRzRxTEVaeURHNVJNLUFMam5WYzQ0WmEwd3FocXNXVlN6N1loMkVFOXdHLVRiTjBOZW56d3UyakVuUzJlNGdQSDMyekZIa1lsbzNNQnRqVVN0NzhkUEp3VmotYllPNGVGaDdlY1FUMnRlTnF2b1hHNDZBMlpjaHZaNUp5S1lyckVrMlJlWjBEU25NcS1ZN0FUcHpxbHBUSllKS2FETVVqdzlLTFMyUnI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-10T18:22:52+08:00",
+     "source": "maygoddejia.com.tw",
+     "title": "台灣房市",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15cmxQdndIVEtIclU2R3Iwd3JSMWcwWTNiTS1hekpVV2FJNDNkR2xOY0pPc0JtTzNhSHM3TEJQMlNfbFZ1bDFtZHZTd21qOFNJVEpMOG91dFVWa2FxUFpDR2VTV0xEWWxWeDZfN3NUeDNBMURUaFV3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T18:30:00+08:00",
      "official": false
     }
    ],
-   "n_sources": 8,
-   "event_time": "2026-12-10T16:45:00+08:00",
-   "latest_time": "2026-12-11T09:21:29+08:00",
-   "importance": 58,
+   "n_sources": 2,
+   "event_time": "2026-12-11T18:30:00+08:00",
+   "latest_time": "2026-12-12T07:00:30+08:00",
+   "importance": 57,
    "imp_parts": {
     "credit": 15,
     "regulation": 20,
-    "market": 2,
-    "risk": 15,
-    "timely": 6
+    "market": 12,
+    "risk": 0,
+    "timely": 10
    },
    "heat": 10
+  },
+  {
+   "rank": 7,
+   "cat": "cbc",
+   "cat_name": "央行",
+   "title": "央行楊金龍宣布鬆綁信用管制！第二戶可貸款六成 莊思敏：換屋族有福了",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "三立新聞標題：央行楊金龍宣布鬆綁信用管制！第二戶可貸款六成 莊思敏：換屋族有福了",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82UEptUkZ5aDZEajMtQklUTk1WUFRHbHFZX2lVd1BYaElPajBmV1RzS3RmYTdLaTVmdlFDR0tldVJRY0dDMnptbNIBTEFVX3lxTE1WdWk5cEczcFFYUm5BeHRnTG9TR2pZSzQ5N0lSM1ZzbGdyekNkSG0wOEI0dWdiOWExVjFDb2RxMlFFc3ZlVExtWXFWZHM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "不動產放款集中度受監理關注，額度配置需保守",
+    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
+    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
+    "branch": "可針對首購與自住換屋客群說明現行成數規定",
+    "risk": "以信貸補自備款會推升整體負債比"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "credit_control",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "央行選擇性信用管制公告、銀行法72-2比率",
+   "sources": [
+    {
+     "source": "三立新聞",
+     "title": "央行楊金龍宣布鬆綁信用管制！第二戶可貸款六成 莊思敏：換屋族有福了",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82UEptUkZ5aDZEajMtQklUTk1WUFRHbHFZX2lVd1BYaElPajBmV1RzS3RmYTdLaTVmdlFDR0tldVJRY0dDMnptbNIBTEFVX3lxTE1WdWk5cEczcFFYUm5BeHRnTG9TR2pZSzQ5N0lSM1ZzbGdyekNkSG0wOEI0dWdiOWExVjFDb2RxMlFFc3ZlVExtWXFWZHM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T00:29:25+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-11T00:29:25+08:00",
+   "latest_time": "2026-12-11T00:29:25+08:00",
+   "importance": 55,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 2,
+    "risk": 0,
+    "timely": 3
+   },
+   "heat": 5
+  },
+  {
+   "rank": 8,
+   "cat": "housing",
+   "cat_name": "房市",
+   "title": "房市冷影響建商蓋房子 展期開工再攀升 央行鬆綁前一年達5.5萬戶",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "理財周刊標題：房市冷影響建商蓋房子 展期開工再攀升 央行鬆綁前一年達5.5萬戶",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11NElpTGVxSEU1LUtXSkgtQTMxeVYxX214czVBcThha0tZSVhCSllIVTRERU5FTmhERllMX2MyM3VmUlpsNkcxNlRVQkxUT2JVeUVUcUJxc2lRTGkwRzdBUmppVnd6bVZmYkNYTXZ1NA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "5.5萬戶"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "建築貸款與餘屋貸款的回收風險需留意",
+    "mortgage": "預售屋簽約量與解約情形，影響未來 1–3 年交屋撥款量",
+    "credit": "",
+    "branch": "可留意交屋期接近的建案作為整批房貸來源",
+    "risk": "解約增加可能代表買方資金或貸款條件吃緊"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "presale",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "實價登錄預售屋解約註記、建案交屋時程",
+   "sources": [
+    {
+     "source": "理財周刊",
+     "title": "房市冷影響建商蓋房子 展期開工再攀升 央行鬆綁前一年達5.5萬戶",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11NElpTGVxSEU1LUtXSkgtQTMxeVYxX214czVBcThha0tZSVhCSllIVTRERU5FTmhERllMX2MyM3VmUlpsNkcxNlRVQkxUT2JVeUVUcUJxc2lRTGkwRzdBUmppVnd6bVZmYkNYTXZ1NA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-11T18:24:17+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-11T18:24:17+08:00",
+   "latest_time": "2026-12-11T18:24:17+08:00",
+   "importance": 53,
+   "imp_parts": {
+    "credit": 15,
+    "regulation": 20,
+    "market": 12,
+    "risk": 0,
+    "timely": 6
+   },
+   "heat": 5
   }
  ],
  "data_watch": [
