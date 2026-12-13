@@ -1,381 +1,192 @@
 {
-  "schema": 1,
-  "status": "ai",
-  "generated_by": "CHATGPT-DAWANG",
-  "date": "2026-12-13",
-  "mode": "單一 AI 分析",
-  "participants": [
-    {
-      "name": "ChatGPT",
-      "family": "ChatGPT",
-      "type": "AI",
-      "platform": "ChatGPT",
-      "role": "分析與來源核對"
-    }
-  ],
-  "note": "午報：已讀官方來源與僅見媒體標題分開標示。",
-  "sources_read": [
-    {
-      "id": "FSC",
-      "source": "金融監督管理委員會",
-      "title": "銀行轉介借款人予地政士涉不當利益行政處分",
-      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100004&toolsflag=Y&dtable=News",
-      "read": "全文",
-      "published": "2026-12-10",
-      "evidence": [
-        "部分銀行員工涉地政士回扣；中國信託商業銀行核處200萬元。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "BLI",
-      "source": "勞動部勞工保險局",
-      "title": "勞保紓困貸款公告",
-      "url": "https://events.bli.gov.tw/Activities/202612_01/",
-      "read": "全文",
-      "published": "2026-12-07",
-      "evidence": [],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "CBC",
-      "source": "中央銀行",
-      "title": "115年中央銀行理監事聯席會議預定日期",
-      "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
-      "read": "全文",
-      "published": "2025-12-18",
-      "evidence": [
-        "115年12月17日"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "MOPS",
-      "source": "臺灣證券交易所重大訊息",
-      "title": "十二月十日查核留存：中信金與安泰銀各自澄清媒體報導",
-      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "read": "全文",
-      "published": "2026-12-10",
-      "evidence": [
-        "十二月十日公開重訊已由前期全讀留存；即時 Feed 只回報最新期，不將本次不存在當成沒有新公告。"
-      ],
-      "fetched_at": "2026-12-11T18:12:36+08:00"
-    },
-    {
-      "id": "NTA",
-      "source": "財政部國庫署",
-      "title": "青安貸款問答集",
-      "url": "https://www.nta.gov.tw/singlehtml/109",
-      "read": "全文",
-      "published": "2026-08-01",
-      "evidence": [
-        "已取得特定期別青安或農安貸款者不得重複申貸；公股銀行受理時提供設算還款資料。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "TS",
-      "source": "台新銀行",
-      "title": "台新銀行與新光銀行合併專區",
-      "url": "https://mkp.taishinbank.com.tw/s/2026/merger/index.html?key=confirm",
-      "read": "全文",
-      "published": "",
-      "evidence": [
-        "合併基準日訂於116年1月1日，亦即2027年1月1日。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "NPL",
-      "source": "金融監督管理委員會",
-      "title": "115年10月底本國銀行逾期放款情形",
-      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100005&toolsflag=Y&dtable=News",
-      "read": "全文",
-      "published": "2026-12-10",
-      "evidence": [
-        "逾放比率0.15%，與上月底及去年同期相同；逾期放款金額744.05億元，月增7.02億元。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "CBR",
-      "source": "中央銀行",
-      "title": "九月理監事會決議與不動產信用管制修正",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-192864-4319f-1.html",
-      "read": "全文",
-      "published": "2026-09-17",
-      "evidence": [
-        "九月十八日生效，自然人第二戶購屋貸款成數上限由六成調為七成，仍無寬限期。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "N30",
-      "source": "財政部國庫署",
-      "title": "賡續辦理青年安心成家購屋優惠貸款",
-      "url": "https://www.nta.gov.tw/singlehtml/251?cntId=nta_9979_251",
-      "read": "全文",
-      "published": "2026-07-16",
-      "evidence": [
-        "青安三點零自二〇二六年八月一日起實施，申辦期至二〇二九年七月三十一日。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "WEEK",
-      "source": "臺灣證券交易所",
-      "title": "115年12月11日集中市場週統計",
-      "url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6a2594e8801a2648d6b6e003c.pdf",
-      "read": "全文",
-      "published": "2026-12-11",
-      "evidence": [
-        "加權指數收36,814.39點，較12月4日下降4,149.07點、10.13%。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "LAND",
-      "source": "內政部地政司",
-      "title": "不動產交易實價查詢服務網問答",
-      "url": "https://lvr.land.moi.gov.tw/R11/jsp/qa.jsp",
-      "read": "全文",
-      "published": "",
-      "evidence": [
-        "預售解約註記於原申報，可用進階條件查詢。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "MOI",
-      "source": "內政部警政署",
-      "title": "十二月十一日防詐宣導及十一月打詐統計",
-      "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343869",
-      "read": "全文",
-      "published": "2026-12-11",
-      "evidence": [
-        "十一月電信網路詐欺受理10,955件，財損約54.93億元；去年同期11,881件、約51.41億元。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "QWAIT",
-      "source": "PChome Online 新聞",
-      "title": "新青安等到崩潰！銀行撥款驚傳「排到明年4月」 購屋族哀號：看得到吃不到",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFN5SDlMaHhPa1FyOGZETGxfTzdndXJvLWRDSjFfYVNnVWVFQVJxNWJmWnNtM01GQTA3LUEyVVR6dk95SE84U0xYcEw4WUFoUXZCTzhxWUs4SkNNOWdKVE5BOURwVG1mVGdYRng2Ml9UN1Zla3A4dm1WLU0yZkdiUFBUbVhXaVRO?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "evidence": [],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "TAX",
-      "source": "財政部",
-      "title": "調職或非自願離職房地交易稅率適用說明",
-      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f71533d65a0844a591e88dae1e8c6eb4",
-      "read": "全文",
-      "published": "2026-12-07",
-      "evidence": [
-        "未設籍及居住不適用該項百分之二十稅率。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    },
-    {
-      "id": "USAI",
-      "source": "美國聯邦公報",
-      "title": "金融機構尖端人工智慧監理徵詢",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/xhtml/FR-2026-12-01.html",
-      "read": "全文",
-      "published": "2026-12-01",
-      "evidence": [
-        "徵詢包含自主代理技術相關資安、詐欺和風險；不是臺灣已生效規範。"
-      ],
-      "fetched_at": "2026-12-13T12:19:48+08:00"
-    }
-  ],
-  "cross_check": {
-    "status": "未發起"
+ "schema": 1,
+ "status": "fallback",
+ "mode": "規則式備援（非 AI）",
+ "participants": [],
+ "analyzed_at": "2026-12-13T17:51:15+08:00",
+ "date": "2026-12-13",
+ "based_on_news_updated": "2026-12-13T17:50:05+08:00",
+ "generated_by": "fetch_consult.py（規則式，非 AI）",
+ "fallback_reason": "AI 會診已過時（依據新聞 2026-12-13T11:48:31+08:00，最新 2026-12-13T17:50:05+08:00）",
+ "note": "規則式備援不產生研判、風險判讀與行動建議；今日五大重點請見下方「主管晨報」事件清單。",
+ "sources_read": [
+  {
+   "id": "S1",
+   "title": "中央銀行 新聞稿附表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
+   "read": "官方資料檔",
+   "source": "中央銀行 新聞稿附表"
   },
-  "consensus": [],
-  "dissent": [],
-  "sections": [
-    {
-      "id": "top5",
-      "name": "今日五大重點",
-      "items": [
-        {
-          "label": "事實",
-          "conclusion": "財政部說明，調職或符合條件的非自願離職而出售房地，若原房地未設籍及居住，不適用該項百分之二十稅率。不能只憑離職原因認定。",
-          "research": "若客戶將售屋淨收入作為還款來源，試算時先確認實際稅務認定；設籍居住、持有期間及使用限制等仍由權責機關依個案認定。",
-          "sources": [
-            "TAX"
-          ]
-        },
-        {
-          "label": "待確認",
-          "conclusion": "午間青安撥款排隊說法仍屬媒體資訊。青安三點零已上路，但方案受理不等於每案已核貸，也不代表各銀行有相同的實際撥款時點。",
-          "research": "建議對已簽約急件補記最後付款日、補件項目和承貸窗口，再依個案進度調整；不要把媒體所述月份當一律能撥款或必須等到的日期。",
-          "sources": [
-            "QWAIT",
-            "N30"
-          ]
-        },
-        {
-          "label": "事實",
-          "conclusion": "央行預定十二月十七日召開理監事聯席會議。現有適用的自然人第二戶購屋貸款仍以七成為規範上限、無寬限期，不先套用市場猜測。",
-          "research": "上限不是保證核貸。會後按決議、正式規定及生效日逐步查核，並把已核准、已送件以及新進案件分別確認是否適用。",
-          "sources": [
-            "CBC",
-            "CBR"
-          ]
-        },
-        {
-          "label": "事實",
-          "conclusion": "勞保紓困即將開辦，十二月十八日至明年一月四日受理，最高十萬元。用官方資格和完整還款條件比較，不把不同類型補助混在同一數字內。",
-          "research": "客戶若由新聞接觸多種方案，請先核對承辦機構、額度、資格及第七個月後的攤還；不走不明代辦或先付費的入口。",
-          "sources": [
-            "BLI"
-          ]
-        },
-        {
-          "label": "事實",
-          "conclusion": "依警政署公布資料，十一月電信網路詐欺受理一萬零九百五十五件，財損約五十四點九三億元。與去年同期比，件數下降而財損上升。",
-          "research": "分行要同時觀察件數、金額和少數大額異常，針對臨櫃急領及新收款人加強問明用途；資料比較不能忽略跨期與口徑差異。",
-          "sources": [
-            "MOI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mortgage",
-      "name": "房貸市場研判",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "案件有交屋期限時，先確認客戶可動用資金與實際撥款，不宜將鑑價上限視為保證貸款，也不能只憑媒體解約案例改全面條件。",
-          "research": "按個案記錄是否已收件、已核定和已確認撥款。若使用預售解約統計，先統一期間與區域，並查原預售申報的解約註記。",
-          "sources": [
-            "QWAIT",
-            "CBR",
-            "LAND"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "credit",
-      "name": "信貸市場研判",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "短期周轉要區分資格限制、先付息期間及完整總成本，並評估還款來源是否仰賴尚未確認的售屋所得、年終收入或其他未到帳款項。",
-          "research": "把同額同期限的一般信貸與紓困方案做成雙欄試算，列出費用、利率可能調整和前後月付，避免用最低首期金額判斷能否長期負擔。",
-          "sources": [
-            "BLI",
-            "TAX"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "peer",
-      "name": "同業競爭觀察",
-      "items": [
-        {
-          "label": "待確認",
-          "conclusion": "中信金與安泰銀十二月十日已核對的重訊只表示不予評論。媒體估價、股東安排與分行重疊分析，都不能當成已核准交易的正式條件。",
-          "research": "另列已公告確定時程的台新與新光銀行合併，逐項核對產品服務安排；對仍待證實的傳聞則只追正式公告，不向客戶推估結果。",
-          "sources": [
-            "MOPS",
-            "TS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "branch",
-      "name": "分行通路商機",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "週一分行可先回覆有交屋期限的待撥案件，再用警政署防詐素材帶入付款情境，提醒客戶自行撥打已知電話確認，而不是直接回撥陌生來電。",
-          "research": "急件記承貸窗口與最後付款日，疑似詐騙的案件則留下異常聯繫方式、交易目的及處理經過。依既有程序交主管覆核，不臨時自訂門檻。",
-          "sources": [
-            "QWAIT",
-            "MOI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "risk",
-      "name": "授信風險提醒",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "地政士轉介涉及不當利益的處分，不宜只留下客戶已簽名的形式紀錄。要能核對實際選擇權、轉介來源、費用說明和承辦人利益衝突。",
-          "research": "抽樣可先挑費用差異或集中於同一轉介對象的案件，保留原始紀錄並交由權責單位比對，沒有足夠證據前不就個案做定性。",
-          "sources": [
-            "FSC"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "actions",
-      "name": "主管行動建議",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "主管優先做三件事：鎖定即將交屋的待撥案、抽查地政士轉介、更新紓困貸款對客入口。銀行同業市場消息先留在觀察清單。",
-          "research": "每個項目指定負責人、回覆時間及覆核證據。涉及財稅認定請客戶向稅捐機關核對，央行政策變動則等正式決議再改話術。",
-          "sources": [
-            "QWAIT",
-            "FSC",
-            "BLI",
-            "TAX"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "watch",
-      "name": "未來值得追蹤的事件",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "美國公開徵詢已把自主代理技術相關資安、詐欺與監理挑戰列為問題，這不是台灣新規。分行可先核對工具是否跨入客戶資料或交易決策。",
-          "research": "國內業務先採最小必要權限與人工覆核，並留存使用目的。公開海外文件僅作治理參考，不以它取代本地法令或公司核准流程。",
-          "sources": [
-            "USAI"
-          ]
-        },
-        {
-          "label": "分析",
-          "conclusion": "下週先看央行十二月十七日會議結論及十二月十八日紓困申請，跨年則追台新新光在合併日前後對各產品的服務公告。",
-          "research": "追蹤時用日期、對象和證明文件三欄記錄；若資訊沒有生效日或沒有主管機關公告，仍標待查，不寫成已確定的通路政策。",
-          "sources": [
-            "CBC",
-            "BLI",
-            "TS"
-          ]
-        }
-      ]
-    }
-  ],
-  "based_on_news_updated": "2026-12-13T11:48:31+08:00",
-  "analyzed_at": "2026-12-13T12:19:48+08:00",
-  "freshness": {
-    "news_updated": "2026-12-13T11:48:31+08:00",
-    "based_on": "2026-12-13T11:48:31+08:00",
-    "in_sync": true,
-    "lag_hours": 0,
-    "state": "同步"
+  {
+   "id": "S2",
+   "title": "中央銀行 消費者貸款及建築貸款餘額統計表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
+   "read": "官方資料檔",
+   "source": "中央銀行 消費者貸款及建築貸款餘額統計表"
   },
-  "quality_gate": {
-    "passed": true,
-    "checked_at": "2026-12-13T12:19:48+08:00",
-    "checked_by": "fetch_consult.py --validate",
-    "errors": [],
-    "warnings": []
+  {
+   "id": "S3",
+   "title": "內政部統計處「建物所有權登記─按區域別登記項目別分」",
+   "url": "https://data.gov.tw/dataset/13898",
+   "read": "官方資料檔",
+   "source": "內政部統計處「建物所有權登記─按區域別登記項目別分」"
+  },
+  {
+   "id": "S4",
+   "title": "中央銀行",
+   "url": "https://www.cbc.gov.tw/tw/cp-357-189514-82841-1.html",
+   "read": "官方資料檔",
+   "source": "中央銀行"
+  },
+  {
+   "id": "S5",
+   "title": "勞動部勞工保險局",
+   "url": "https://www.bli.gov.tw/0110406.html",
+   "read": "官方資料檔",
+   "source": "勞動部勞工保險局"
+  },
+  {
+   "id": "S6",
+   "title": "勞動部勞工保險局",
+   "url": "https://events.bli.gov.tw/Activities/202612_01/",
+   "read": "官方資料檔",
+   "source": "勞動部勞工保險局"
   }
+ ],
+ "cross_check": {
+  "status": "未發起"
+ },
+ "consensus": [],
+ "dissent": [],
+ "sections": [
+  {
+   "id": "top5",
+   "title": "今日五大重點",
+   "items": []
+  },
+  {
+   "id": "mortgage",
+   "title": "房貸市場研判",
+   "items": [
+    {
+     "conclusion": "五大銀行（非全體、非中信）2026-10 新承做購屋貸款利率 2.312%，月變動 -0.003 個百分點。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "conclusion": "五大銀行 2026-10 新承做購屋貸款 727.89 億元，月增 +4.31%、年增 +32.02%（流量）。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "title": "信貸市場研判",
+   "items": [
+    {
+     "conclusion": "五大銀行 2026-10 新承做消費性貸款利率 2.598%（口徑廣於信貸），月變動 -0.03 個百分點。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "conclusion": "全體銀行其他個人消費性貸款餘額 2026-10 為 1.57 兆元，月增 +0.82%（存量，最接近信貸但非純信貸）。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peer",
+   "title": "同業競爭觀察",
+   "items": []
+  },
+  {
+   "id": "branch",
+   "title": "分行通路商機",
+   "items": [
+    {
+     "conclusion": "全國建物買賣移轉 2026-10 為 21919 棟，月增 -1.94%、年增 +3.37%（以登記月計）。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "title": "授信風險提醒",
+   "items": []
+  },
+  {
+   "id": "actions",
+   "title": "主管行動建議",
+   "items": []
+  },
+  {
+   "id": "watch",
+   "title": "未來值得追蹤的事件",
+   "items": [
+    {
+     "conclusion": "2026-12-17：中央銀行理監事聯席會議（會後記者會）",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S4"
+     ]
+    },
+    {
+     "conclusion": "2026-12-18：116年勞保紓困貸款開始受理（土地銀行；至 2027/1/4）",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S5"
+     ]
+    },
+    {
+     "conclusion": "2027-01-04：116年勞保紓困貸款受理截止",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S6"
+     ]
+    }
+   ]
+  }
+ ],
+ "previous_ai": {
+  "analyzed_at": "2026-12-13T12:19:48+08:00",
+  "based_on_news_updated": "2026-12-13T11:48:31+08:00",
+  "mode": "單一 AI 分析"
+ },
+ "freshness": {
+  "news_updated": "2026-12-13T17:50:05+08:00",
+  "based_on": "2026-12-13T17:50:05+08:00",
+  "in_sync": true,
+  "lag_hours": 0.0,
+  "state": "同步"
+ },
+ "quality_gate": {
+  "passed": false,
+  "checked_at": "2026-12-13T17:51:15+08:00",
+  "checked_by": "fetch_consult.py（Actions）",
+  "errors": [
+   "跨區塊重複：房貸市場研判#1 ／ 信貸市場研判#1"
+  ],
+  "warnings": []
+ }
 }
