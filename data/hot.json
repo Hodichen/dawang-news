@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T11:50:51+08:00",
+ "updated": "2026-12-14T17:50:39+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "disclaimer": "社群討論與搜尋建議，非查證事實",
  "google": {
   "status": "live",
-  "asof": "2026-12-14T11:50:51+08:00",
+  "asof": "2026-12-14T17:50:39+08:00",
   "searching": [
    {
     "seed": "房貸",
@@ -20,14 +20,14 @@
       "url": "https://www.google.com/search?q=%E6%88%BF%E8%B2%B8%E5%88%A9%E7%8E%87"
      },
      {
-      "term": "房貸試算器",
+      "term": "房貸利率試算",
       "rank": 3,
-      "url": "https://www.google.com/search?q=%E6%88%BF%E8%B2%B8%E8%A9%A6%E7%AE%97%E5%99%A8"
+      "url": "https://www.google.com/search?q=%E6%88%BF%E8%B2%B8%E5%88%A9%E7%8E%87%E8%A9%A6%E7%AE%97"
      },
      {
-      "term": "房貸利率試算",
+      "term": "房貸試算器",
       "rank": 4,
-      "url": "https://www.google.com/search?q=%E6%88%BF%E8%B2%B8%E5%88%A9%E7%8E%87%E8%A9%A6%E7%AE%97"
+      "url": "https://www.google.com/search?q=%E6%88%BF%E8%B2%B8%E8%A9%A6%E7%AE%97%E5%99%A8"
      },
      {
       "term": "房貸利息補貼",
@@ -100,28 +100,33 @@
     "seed": "中信",
     "terms": [
      {
-      "term": "中信金股價",
-      "rank": 1,
-      "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E9%87%91%E8%82%A1%E5%83%B9"
-     },
-     {
       "term": "中信金",
-      "rank": 2,
+      "rank": 1,
       "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E9%87%91"
      },
      {
-      "term": "中信特攻",
-      "rank": 3,
-      "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E7%89%B9%E6%94%BB"
+      "term": "中信金股價",
+      "rank": 2,
+      "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E9%87%91%E8%82%A1%E5%83%B9"
      },
      {
       "term": "中信信用卡",
-      "rank": 4,
+      "rank": 3,
       "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E4%BF%A1%E7%94%A8%E5%8D%A1"
      },
      {
-      "term": "中信line pay卡",
+      "term": "中信金股票",
+      "rank": 4,
+      "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E9%87%91%E8%82%A1%E7%A5%A8"
+     },
+     {
+      "term": "中信網銀",
       "rank": 5,
+      "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E7%B6%B2%E9%8A%80"
+     },
+     {
+      "term": "中信line pay卡",
+      "rank": 6,
       "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1line%20pay%E5%8D%A1"
      }
     ]
@@ -140,14 +145,14 @@
       "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E8%AD%B0"
      },
      {
-      "term": "央行總裁",
+      "term": "央行利率",
       "rank": 3,
-      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81"
+      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87"
      },
      {
-      "term": "央行利率",
+      "term": "央行總裁",
       "rank": 4,
-      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87"
+      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81"
      },
      {
       "term": "央行匯率",
@@ -155,19 +160,19 @@
       "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%8C%AF%E7%8E%87"
      },
      {
-      "term": "央行有升息嗎",
+      "term": "央行會升息嗎",
       "rank": 6,
-      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E6%9C%89%E5%8D%87%E6%81%AF%E5%97%8E"
+      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E6%9C%83%E5%8D%87%E6%81%AF%E5%97%8E"
      },
      {
-      "term": "央行會議",
+      "term": "央行升息機率",
       "rank": 7,
-      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E6%9C%83%E8%AD%B0"
+      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF%E6%A9%9F%E7%8E%87"
      },
      {
-      "term": "央行房市",
+      "term": "央行理監事會",
       "rank": 8,
-      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E6%88%BF%E5%B8%82"
+      "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83"
      }
     ]
    },
@@ -205,14 +210,14 @@
       "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%203.0%20%E6%A2%9D%E4%BB%B6"
      },
      {
-      "term": "新青安房貸試算",
+      "term": "新青安貸款",
       "rank": 7,
-      "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%E6%88%BF%E8%B2%B8%E8%A9%A6%E7%AE%97"
+      "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%E8%B2%B8%E6%AC%BE"
      },
      {
-      "term": "新青安試算",
+      "term": "新青安房貸試算",
       "rank": 8,
-      "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%E8%A9%A6%E7%AE%97"
+      "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%E6%88%BF%E8%B2%B8%E8%A9%A6%E7%AE%97"
      }
     ]
    },
@@ -220,19 +225,19 @@
     "seed": "利率",
     "terms": [
      {
-      "term": "利率計算器",
-      "rank": 1,
-      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E8%A8%88%E7%AE%97%E5%99%A8"
-     },
-     {
       "term": "利率試算",
-      "rank": 2,
+      "rank": 1,
       "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E8%A9%A6%E7%AE%97"
      },
      {
       "term": "利率計算公式",
-      "rank": 3,
+      "rank": 2,
       "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E8%A8%88%E7%AE%97%E5%85%AC%E5%BC%8F"
+     },
+     {
+      "term": "利率點陣圖",
+      "rank": 3,
+      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E9%BB%9E%E9%99%A3%E5%9C%96"
      },
      {
       "term": "利率一碼是多少",
@@ -240,19 +245,19 @@
       "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E4%B8%80%E7%A2%BC%E6%98%AF%E5%A4%9A%E5%B0%91"
      },
      {
-      "term": "利率點陣圖",
+      "term": "利率一碼",
       "rank": 5,
-      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E9%BB%9E%E9%99%A3%E5%9C%96"
+      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E4%B8%80%E7%A2%BC"
+     },
+     {
+      "term": "利率連 10 凍",
+      "rank": 6,
+      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E9%80%A3%2010%20%E5%87%8D"
      },
      {
       "term": "利率計算",
-      "rank": 6,
-      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E8%A8%88%E7%AE%97"
-     },
-     {
-      "term": "利率一碼",
       "rank": 7,
-      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E4%B8%80%E7%A2%BC"
+      "url": "https://www.google.com/search?q=%E5%88%A9%E7%8E%87%E8%A8%88%E7%AE%97"
      },
      {
       "term": "利率決策會議",
@@ -265,24 +270,24 @@
     "seed": "金管會",
     "terms": [
      {
-      "term": "金管會申訴",
-      "rank": 1,
-      "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E7%94%B3%E8%A8%B4"
-     },
-     {
       "term": "金管會主委",
-      "rank": 2,
+      "rank": 1,
       "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E4%B8%BB%E5%A7%94"
      },
      {
       "term": "金管會申訴電話",
-      "rank": 3,
+      "rank": 2,
       "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E7%94%B3%E8%A8%B4%E9%9B%BB%E8%A9%B1"
      },
      {
       "term": "金管會銀行局",
-      "rank": 4,
+      "rank": 3,
       "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E9%8A%80%E8%A1%8C%E5%B1%80"
+     },
+     {
+      "term": "金管會 otp",
+      "rank": 4,
+      "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%20otp"
      },
      {
       "term": "金管會詐騙",
@@ -309,96 +314,102 @@
   ],
   "news": [
    {
+    "title": "全台平均房貸年限創新高！貸款1000萬、拉長10年恐多付150萬利息",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPLWV1RGVacG10UEhEUmFCdFVVVm9ZS3c4azBmTlJIaDBoNDVSMThISy1NSmVQLTBSUllsbDRFN0JsQ3V1b3RYeXZnc2l5TGh5MjVJVi1NNXIwRWVvT2gyZHJjaXNjT3dzYWFObEtPMnluLUxKQTR4dzFrenZXOExnUHc0NnRhRWFNZUdacnZRYWNEczFZMUdtaDdtTlQxNFF4TDF2bVh0UGE0cDZRNUtXQmx4MVg3alQtN0QxZTlVTFhwMWlQT3BPQldjSFMtWTc4VTY3eFV4YktJdXRLZTFEZnM5OGZDR0dGenVBQktmRjZrdTAyNEltYnlqRTF4RnFETG4zd2ZyRjc4UnQ0YjhDVUp0YmcyTERnc3VzSWRCaVhCZnE0UzJvMGNKSVpGTG1KNF9DQ1djQldxN0owNFNvLWFTTXRGN2Y1bWZydktPeW1kZWxpYTczUHVYbTNvMF95c2FQRHlVWndXUHFKRktZcU9KMjJ2Q3drWDFHWElJWU9GS1hVS0ktZXczNUdOZWpGbmRZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T17:20:42+08:00"
+   },
+   {
+    "title": "史上最長！Q2全國新增平均房貸達27年",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GbDIxOTRsdFp3MlplUTR4akFBTjJpQWVaREdGelFYQXJXZVNKSnV2SzRFbi1qcUx3VEVIWlB3Vlo1QjNINjYtNTUydDZGRU1icDJCa0J4UjFKNUR0VFYw0gFkQVVfeXFMT0l3WWx5bkJCTEdtM0FLZ1FZbExFTm9uVGhnTWQ0cDFLZVVUYUNFdnlOeUx3eEdxR0NCRU4wblNjX2R2S2FTZ2xOTGpOQWJ2YXllSldpX3hPU0Q4MVFDRVZFWUdySA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T13:31:52+08:00"
+   },
+   {
+    "title": "全台Q3房貸件數重返4萬大關！天龍國平均房貸首破2千萬",
+    "source": "理財周刊",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QVEkzaUVNZlp4aS1Qckx2OGRZUjM0S3lPMW84S1p5WU5CZzNhaTdfRUZ3OVRUelF3Mm1Ddl93MVZ1bGFhaEI1WE1UckJxZVpfMVc3aDlQaTMyMFVjTHc4cUJkZ1BQdm9Xa293Uy1NWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T16:30:39+08:00"
+   },
+   {
     "title": "中信金(2891) 個股概覽",
     "source": "CMoney",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1UzFzc2F3anNHUEpmN0JCV2h2V1dWbmIzMzNkQXdlbzFvel9nVXFwWWU0cjBLek5iYkFtX2xCWmFvOEowbngtQXEwRG4wbklMMVRz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T10:37:27+08:00"
+    "time": "2026-12-14T15:28:03+08:00"
+   },
+   {
+    "title": "30年房貸躍主流 第2季國人平均房貸達27年、再創新高 這都除外",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wbF9OV3h2MW5talZOV0Q1cFZ2YjJ5Y2lUSXlWMFo5eEpRQjhNNXVKUlBWVzVfQmY0S0lUUWdQczJteFhYYlI2UmhIOXVaRE5P0gFWQVVfeXFMT2g5ZWVjTmd3bU11ZW9fYWZlNHI2TzdYZDUtaFdBeEk2MVFHV1NMRU1ReXdMbVEwQWhWVS1lNHQ1X0MtQjNLUldBRnJJSVQ3d29mSUFCVkE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T16:46:07+08:00"
+   },
+   {
+    "title": "《傳產》拿青春換房！房貸平均27年創高",
+    "source": "富聯網",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0lyRHZfVmZ3SEZybkxubXNCNlhoRUV5Q2NZejU5ZGhDTk02NUlyeGJDM3JxbkVnNlRYMHlJVlJOS0w2MkM3bWl3VmYxVjBBakJZQVNsbEVINFdhSkp0Vl9VMUVPWlhQcDExb0I3cHRub014NXRCSW50bXdQUDJXSktfZVJRN2NI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T16:57:00+08:00"
+   },
+   {
+    "title": "全台購屋壓力破表！新增房貸重返4萬件 平均每人扛債1119萬創高",
+    "source": "富房網",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zZ0xWYVpmZmZlZDZMWnU1UXZNX0d0Q08yTG4tam5BbFgxWDRLR2JuQmVtZmZpZ3NwdHZCRFl1RkhaR0RkVzR5WEF1Ti10Z9IBX0FVX3lxTE04cFNOS3JIR0FLbHB0bTF5QWthRy1xSVpjSmY3S0ViT0JyYWdUX3RBZy1yRm42UHhZNzVQY3hVeXdSQjQyQUtyRl9GVWJSdEF0VVMtangtSm1tNGtQWkhR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T11:54:32+08:00"
    },
    {
     "title": "〈房產〉全台Q3房貸件數重返4萬大關 北市平均房貸金額突破2000萬元",
     "source": "鉅亨網",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YXzd6ZkZWQ2Fmb3FtbzNKU1NDd0M0Mnc1aHNFVm5mSDB3LTlka3VqZjRtN2NsUXp2TndZOVlmaUUyRXpjQWlvRHh6WWdyT3M?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yNTc0OGJpQTVqSzVseUozRC1lZUU4U0NrWWNsY2VKUmE3b0JzXzNuOWZWNEpsOUdHaERFNEt6Wm9HLU1NR0NXMGptbw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
     "time": "2026-12-14T11:22:42+08:00"
    },
    {
-    "title": "棒球》2027中國信託台日國際交流賽3月開打 中信卡友優先購票",
-    "source": "自由體育",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0aUVrSlVTNkx2NWFpVThiaEU1a3A4UFJJX3B3N092dTItbE9hd2ZUOWFJWFVvZ29BRHplQVRBbjM5RkZ0S0ZWaVhKcFhXXzlJTTRxR3lxSi1ILUlnQ21rUdIBZkFVX3lxTE1SdHVOaW9XRjEtNDdXX0kwaWVJSXh5VjVJV3VyRnBER3Q3NXBtMkJQbTRWWEh3SVZJenloNVQzOWl3NHZicWRwOHR3amhSazdCU05vOGQxVHUzSjBYSUl6dDV2R2JtQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-13T20:13:00+08:00"
+    "title": "房貸族剉咧等？62％國人看升息「創10季新高」 買房最怕這2大魔王",
+    "source": "好房網News",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWW5fVDdkMk1LTXFyT05uMFRpU3kwLXc4dFllMEdVOFkwMkhiemtYOGJSUVk4N1ROY0JGRGRobHZWWk5oVGZvcUNrS1FjUlNoWFJiR0pRX25CcUFtSHp4eDBLTnlhWEhHZTBhWFdqRFjSAXBBVV95cUxNQlluX1Q3ZDJNS01xck9ObjBUaVN5MC13OHRZZTBHVThZMDJIYnprWDhiUlFZODdUTmNCRkRkaGx2VlpOaFRmb3FDa0tRY1JTaFhSYkdKUV9uQnFBbUh6eHgwS055YVhIR2UwYVhXakRY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T15:22:00+08:00"
    },
    {
-    "title": "中信建投：國模迭代持續，國芯與網安響應需求擴容",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zNkU2cWRaSTZaY3dMYXYtb1pZbGltWEhsVENVaF84VjFHSHYyU25EWWUzZGZtbVplbm5vMDZud0E1V0ZpMTN5NFZ2SEh1YjBoNHA5UWNZaGsxdkF6eWIyVVNRS2JRN2hBYUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T07:32:54+08:00"
-   },
-   {
-    "title": "澳洲ASIC擬收緊監管，2,000億澳幣私募信貸市場面臨新規",
-    "source": "BigGo 財經",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qQW15c0RJMkh4cU92ZlZCMlpGMDZWRXM0N0hCb254bmVDSjFBNWIzcFNwcWJUUnQ3WXFic2kyOGo1M0tiQnNHSEU1WGd5OXJjckhCYi1PUFQ4ZHFWT2xsS3c5TUMxSW9wVjhhY2dLSklMMk9haklTYkRn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T10:36:00+08:00"
+    "title": "房貸多背10年「代價150萬」 全台平均還款年限創新高",
+    "source": "ETtoday房產雲",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12dC1uU1NsaDlYM1hqNzVKdTRUd0pucXRPNTI0QjY1b2RUM0h0bVpCOUdHWXBqdFBNdVhNUmphODVEd19SSHBlSjJSQ2gtQnPSAU5BVV95cUxOMV94cWpoRVBwRUR5MGNTQ1BvZF9rUldrdFVJSUg3OWViNU5QYzFxdTViZkR6a01sVXhVX004OTdOMWxuZ2ItVkNiLU56c3c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T15:40:00+08:00"
    },
    {
     "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
     "source": "PChome Online 新聞",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T09:20:15+08:00"
+    "time": "2026-12-14T16:48:45+08:00"
    },
    {
-    "title": "中信台日棒球交流賽 明年3月大巨蛋過招",
-    "source": "UDN",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DRzFTM19POHJYaF9oUllHR1hkbDFMb1VubkM3eTlVS0hYZi1odEVNX2NFbWNtWGxkMzljZ3FMRnR2RnJnbElITUVjNVd6Nm5y0gFWQVVfeXFMUC1zanQ3b0dXUlFqdTN3M3RRX2RaUW5uUjdiLUZrSTZ6cFJlSFNKcG1od0ZCdEptZVJkekRnN1Y3YjdIOGEyUlR1ZU84UVNBSGhrMGFsdFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T00:05:19+08:00"
-   },
-   {
-    "title": "加強監管私募信貸 澳洲監管機構擬推新規遏止亂象",
-    "source": "民視財經網",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZbXZqTlprTFNLMmx6ZVl0Wk1IYkUyRnNoWDBJeGY0UjZqcGl0Q1k1dUJ3dHRIUEh4cXRMWlBUdlU0aHFReEs5ZFdiQW1ZVUd5RDFKSGJSbmZKVnRWcGo5bzMwd0J2Zw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T10:01:40+08:00"
-   },
-   {
-    "title": "幕後》安泰銀賣中信金價差逾4元 林鴻南漂亮轉身、隆力守住本金",
-    "source": "新新聞",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Pa0VSQV9COU1kd0hqQjZpckpWZjlxRnR4Y0pfZlVQdWRPelVVX2FIVFZXSld0YjZXNUxtVFpjdjNWNFJaaFNwb2pOQ0RZUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-13T13:25:07+08:00"
-   },
-   {
-    "title": "購房壓力再攀高！Q3新增房貸創近2年新高 北市首破2000萬",
-    "source": "太報 TaiSounds",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54dURVUFBGNGF3RlQ5TVBKVThSRGxQQW1yVklvQmRnZEhsN2NHcXVuRmJvR0NFdmJzMTJCVDJlZGlBeVFFTnNoMEZwa19Icl9lellzRFp5ZFY4Wlg2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T11:47:16+08:00"
-   },
-   {
-    "title": "睽違14年日本武士隊再度訪台 「2027中國信託台日棒球國際交流賽」3月臺北大巨蛋開打",
-    "source": "SPN新聞網",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91dW5WY3lVaUtKUEdzYmhub0dEXzVwM3A5bVlWcXZKb042elN1R1NSY1J4dzl4bjA1MGQ3Nm5QSkQyZjZ1OTZhYVdKWFJxRmh0LXIwT29QeDVsZUU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T06:00:00+08:00"
-   },
-   {
-    "title": "中國信託證券 升級美股投資服務",
-    "source": "中時新聞網",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xdkwtNE45OVQ3MEFRN0tSemNTVll4VzBTVmlvMm43c1BZTzIzMkRKYUlRRWN2OTh2RUFwaFlxUjA5N2gxYUlhWjNTQ0dHeVpSZmdjNUcyT0dFbnVIdW9CTjU5UEtCSmJlaWxN?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "time": "2026-12-14T04:10:00+08:00"
+    "title": "全台平均房貸年限創新高！貸款1000萬、拉長10年恐多付150萬利息",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00VkplaDZwazV6X0NpRXVoeHFvT29QUW0zQmF6UTJfYmtiUXhtVWg4ODk1c2h1ZTZ2TlZ5ZHNBdmYxT2plV0FvUGFqRmJRWS12MjVkemtR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "time": "2026-12-14T17:15:29+08:00"
    }
   ]
  },
  "ptt": {
   "status": "live",
-  "asof": "2026-12-14T11:51:05+08:00",
+  "asof": "2026-12-14T17:50:51+08:00",
   "boards": [
    {
     "board": "home-sale",
     "label": "房屋買賣",
     "items": [
      {
-      "title": "[新聞] 咬牙硬上車的房貸族撐得住?央行傳「升息",
-      "push": 70,
-      "date": "12/11",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797000097.A.05E.html"
+      "title": "[新聞] 明年4月驚現首批申辦永居移工！「這門檻",
+      "push": 73,
+      "date": "12/14",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797218266.A.763.html"
+     },
+     {
+      "title": "[新聞] 卓榮泰:資深外籍移工可獲永居",
+      "push": 71,
+      "date": "12/14",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797216945.A.960.html"
      },
      {
       "title": "[請益]台灣的交通基建能力是不是太差了?",
-      "push": 69,
+      "push": 70,
       "date": "12/13",
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797092206.A.43D.html"
      },
@@ -409,34 +420,34 @@
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797142352.A.0B5.html"
      },
      {
+      "title": "[閒聊] 外國人大買房時代來了",
+      "push": 60,
+      "date": "12/14",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797213845.A.400.html"
+     },
+     {
       "title": "[新聞] 買房卻等不到錢！多家銀行爆房貸「暫停撥",
       "push": 44,
       "date": "12/12",
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797081478.A.D1E.html"
-     },
-     {
-      "title": "[閒聊] 買房2年就賠40%",
-      "push": 43,
-      "date": "12/12",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797075844.A.F14.html"
-     },
-     {
-      "title": "[新聞] 愛莉莎莎自爆「杜拜買房賠好幾千萬」！",
-      "push": 40,
-      "date": "12/11",
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797004219.A.856.html"
      }
     ],
     "all": [
      {
-      "title": "[新聞] 咬牙硬上車的房貸族撐得住?央行傳「升息",
-      "push": 70,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797000097.A.05E.html",
-      "date": "12/11"
+      "title": "[新聞] 明年4月驚現首批申辦永居移工！「這門檻",
+      "push": 73,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797218266.A.763.html",
+      "date": "12/14"
+     },
+     {
+      "title": "[新聞] 卓榮泰:資深外籍移工可獲永居",
+      "push": 71,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797216945.A.960.html",
+      "date": "12/14"
      },
      {
       "title": "[請益]台灣的交通基建能力是不是太差了?",
-      "push": 69,
+      "push": 70,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797092206.A.43D.html",
       "date": "12/13"
      },
@@ -445,6 +456,12 @@
       "push": 62,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797142352.A.0B5.html",
       "date": "12/13"
+     },
+     {
+      "title": "[閒聊] 外國人大買房時代來了",
+      "push": 60,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797213845.A.400.html",
+      "date": "12/14"
      },
      {
       "title": "[新聞] 買房卻等不到錢！多家銀行爆房貸「暫停撥",
@@ -459,52 +476,40 @@
       "date": "12/12"
      },
      {
-      "title": "[新聞] 愛莉莎莎自爆「杜拜買房賠好幾千萬」！",
-      "push": 40,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797004219.A.856.html",
-      "date": "12/11"
-     },
-     {
       "title": "[請益]  高雄300萬左右中古屋及地段請益",
-      "push": 40,
+      "push": 41,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797173289.A.E63.html",
       "date": "12/13"
      },
      {
-      "title": "[閒聊] 外國人大買房時代來了",
-      "push": 38,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797213845.A.400.html",
-      "date": "12/14"
-     },
-     {
       "title": "[閒聊] 興富發光違約金就營收破八億?!",
-      "push": 33,
+      "push": 36,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797156070.A.9AA.html",
       "date": "12/13"
      },
      {
-      "title": "[閒聊] 這波預售屋解約是因為股票虧錢？",
-      "push": 31,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797062375.A.1A2.html",
-      "date": "12/12"
+      "title": "[閒聊] 永和的東區化：人口老化、都市更新停滯與",
+      "push": 29,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797159119.A.1B5.html",
+      "date": "12/13"
      },
      {
-      "title": "[閒聊] 2024將成為房市史上的最高點？",
-      "push": 28,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797059084.A.1CE.html",
-      "date": "12/12"
-     },
-     {
-      "title": "[新聞] 卓榮泰:資深外籍移工可獲永居",
-      "push": 25,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797216945.A.960.html",
+      "title": "[閒聊] 讓一堆外勞永居 台灣還是閩南人的台灣嗎",
+      "push": 27,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797232990.A.A1D.html",
       "date": "12/14"
      },
      {
-      "title": "[閒聊] 這一波是不是被楊金龍完美收割了？",
+      "title": "[新聞] 新青安把人推上車、禁轉售把門鎖死！預售",
+      "push": 25,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797234784.A.0F5.html",
+      "date": "12/14"
+     },
+     {
+      "title": "[新聞] 新型詐騙 建商「買賣附買回」？中和爆都",
       "push": 23,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1796989510.A.798.html",
-      "date": "12/11"
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797204542.A.1C7.html",
+      "date": "12/14"
      },
      {
       "title": "[新聞] 新青安引爆預售屋解約潮　哪區最多？哪個",
@@ -513,40 +518,22 @@
       "date": "12/13"
      },
      {
-      "title": "[新聞] 新型詐騙 建商「買賣附買回」？中和爆都",
-      "push": 20,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797204542.A.1C7.html",
-      "date": "12/14"
-     },
-     {
-      "title": "[閒聊] 永和的東區化：人口老化、都市更新停滯與",
-      "push": 19,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797159119.A.1B5.html",
-      "date": "12/13"
-     },
-     {
-      "title": "[新聞] 熬兩年半仍得認賠下車！台中預售屋解約",
-      "push": 18,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1796995513.A.F4F.html",
-      "date": "12/11"
-     },
-     {
       "title": "[請益] 雙北蛋白區40年公寓四樓可以買嗎？",
       "push": 18,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797170302.A.482.html",
       "date": "12/13"
      },
      {
-      "title": "[新聞] 明年4月驚現首批申辦永居移工！「這門檻",
-      "push": 15,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797218266.A.763.html",
-      "date": "12/14"
+      "title": "[閒聊] 2024將成為房市史上的最高點？",
+      "push": 13,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797081769.A.99F.html",
+      "date": "12/12"
      },
      {
-      "title": "[閒聊] 魯多要小心死亡螺旋",
-      "push": 10,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1796994762.A.933.html",
-      "date": "12/11"
+      "title": "[請益]為何要讓房價降給不婚不生的人買?",
+      "push": 11,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797221659.A.0C6.html",
+      "date": "12/14"
      },
      {
       "title": "[閒聊] 現在房價指數還能相信嗎？",
@@ -561,6 +548,12 @@
       "date": "12/13"
      },
      {
+      "title": "[新聞] 房價降太少？結婚對數今年恐首度跌破10萬",
+      "push": 8,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797220195.A.193.html",
+      "date": "12/14"
+     },
+     {
       "title": "[新聞] 台灣人看傻！全球81城市房租PK 新竹第4",
       "push": 7,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797171601.A.58E.html",
@@ -573,22 +566,16 @@
       "date": "12/12"
      },
      {
-      "title": "[閒聊] 為什麼有的房子蓋特別高？",
-      "push": 6,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797044982.A.307.html",
-      "date": "12/12"
-     },
-     {
       "title": "[新聞] 貸不滿、賣不掉、養不起…台中解約潮 六",
       "push": 6,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797179215.A.573.html",
       "date": "12/14"
      },
      {
-      "title": "[新聞] 告別便宜新台幣時代？銀行掀LCR防衛戰",
+      "title": "[賣/高雄市/岡山區]低於實價三房平車五年屋",
       "push": 4,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797041594.A.66E.html",
-      "date": "12/12"
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797223872.A.0ED.html",
+      "date": "12/14"
      },
      {
       "title": "[閒聊] 當魯多搞切割 是不是崩盤的徵兆？",
@@ -603,10 +590,10 @@
       "date": "12/13"
      },
      {
-      "title": "[賣/台中/北屯] 單元12精銳臻未來三房平車",
-      "push": 2,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1796998481.A.7E6.html",
-      "date": "12/11"
+      "title": "[閒聊] 連雲玥恒開工了?",
+      "push": 3,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797229955.A.CA5.html",
+      "date": "12/14"
      },
      {
       "title": "[閒聊] 股市大崩盤，有影響房市嗎？",
@@ -615,10 +602,10 @@
       "date": "12/12"
      },
      {
-      "title": "[賣/台北/信義] 獨立車位",
+      "title": "[閒聊] 讓一堆外勞永居 台灣還是閩南人的台",
       "push": 1,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797061926.A.9AB.html",
-      "date": "12/12"
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797233993.A.320.html",
+      "date": "12/14"
      },
      {
       "title": "[賣/新竹/竹北]坤山一景高鐵三房平車",
@@ -636,24 +623,6 @@
       "title": "[賣/台中/潭子] 悅森林輕屋齡精裝大三房平車",
       "push": 0,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797084001.A.281.html",
-      "date": "12/12"
-     },
-     {
-      "title": "[賣/新竹/北區]竹科/金雅昕天地兩房/湳雅大潤發",
-      "push": 0,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797041901.A.1B6.html",
-      "date": "12/12"
-     },
-     {
-      "title": "[賣/台南/北區]鄭仔寮｜北府苑景觀平車宅",
-      "push": 0,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797048371.A.D57.html",
-      "date": "12/12"
-     },
-     {
-      "title": "[閒聊] 現在新大樓40年後繳不起管理費怎麼辦",
-      "push": 0,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797054748.A.19C.html",
       "date": "12/12"
      },
      {
@@ -687,6 +656,12 @@
       "date": "12/13"
      },
      {
+      "title": "[賣/新竹/竹北]凡賽斯花園華興區三房平車",
+      "push": 0,
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797236846.A.66C.html",
+      "date": "12/14"
+     },
+     {
       "title": "[賣/新竹/竹北]台元/夢享家4+1房雙車/竹北車站",
       "push": 0,
       "url": "https://www.ptt.cc/bbs/home-sale/M.1797215167.A.0C3.html",
@@ -699,9 +674,9 @@
       "date": "12/14"
      },
      {
-      "title": "[新聞] 房價降太少？結婚對數今年恐首度跌破10萬",
+      "title": "[賣/台北/大安] 信義安和電梯頂加",
       "push": 0,
-      "url": "https://www.ptt.cc/bbs/home-sale/M.1797220195.A.193.html",
+      "url": "https://www.ptt.cc/bbs/home-sale/M.1797220593.A.9AB.html",
       "date": "12/14"
      }
     ],
@@ -940,6 +915,24 @@
       "push": 0,
       "url": "https://www.ptt.cc/bbs/Loan/M.1797210731.A.449.html",
       "date": "12/14"
+     },
+     {
+      "title": "[請益] 個人信貸",
+      "push": 0,
+      "url": "https://www.ptt.cc/bbs/Loan/M.1797228553.A.7C0.html",
+      "date": "12/14"
+     },
+     {
+      "title": "[請益] 個人信貸（負責人）",
+      "push": 0,
+      "url": "https://www.ptt.cc/bbs/Loan/M.1797229804.A.411.html",
+      "date": "12/14"
+     },
+     {
+      "title": "[討論] 醫師房貸(公務員)",
+      "push": 0,
+      "url": "https://www.ptt.cc/bbs/Loan/M.1797241800.A.D2D.html",
+      "date": "12/14"
      }
     ],
     "url": "https://www.ptt.cc/bbs/Loan/index.html"
@@ -950,20 +943,44 @@
   {
    "term": "房貸",
    "cat": "房貸",
-   "weight": 32.23,
-   "count": 31,
+   "weight": 41.63,
+   "count": 43,
    "n": {
-    "news": 4,
+    "news": 8,
     "ptt": 16,
-    "google": 11
+    "google": 19
    },
    "items": [
     {
      "type": "news",
-     "title": "首購想貸40年只問到30年！800萬房貸試算 月繳少5252元、總利息多122萬",
-     "source": "鉅聞天下",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EMUZOYjVYd3IzTTRlQllWQS1qaFpzaUs5SHhUMVUtbFZyS1V4N0htMXp2RTF2UzVpelFJV2EzZi1xdjByNU1zUFpHRURXQnFHTWVSbjdhaVFiM2NVYmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:19:49+08:00",
+     "title": "青安3.0、央行鬆綁助攻！2026 Q3新增房貸創近2年新高平均貸款破千萬",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXdQQkNpOTIwbHVOdFVrcWFXb2RXWEh0SlN4OHNuYzBNQzY1aEQ4TENLbTktOUl5b0k5a2dfZXhvXzZ6SkJWcVdXQ2RJUXphdGJLRlQtRENwc3BpQ0gtYlFnNUZRcTcwdklubWNaT3VXcmtsOHNzQkJNSkRmVGhmRzhCMEhSem1fczRoaTVR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:51:43+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "全台平均房貸年限創新高！貸款1000萬、拉長10年恐多付150萬利息",
+     "source": "住展雜誌",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oelRMSTRLWnEzUzFmakdja05oTGN6c2JmbFZseUhXZmJQbnJyLW1FME1WaC16Y1hZMTFYaTA5cEotOG5sR2paR2VaU3dyZ3l5ekhfTQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:17:51+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "買氣回溫？第三季房貸件數重返4萬大關房貸壓力再創新高",
+     "source": "工商時報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiSEoyMjMyMFFFclkwY2Yyc0RkcXMtMnVJRHdBVFhibkZlUHNHX0lYRlZPTXA1UDVnVi14WW5aRjh5YlIwb1J5TzhJYnV3S2c0NHd1N3JMbWhkS3JMUWg4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:49:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "《傳產》拿青春換房！房貸平均27年創高",
+     "source": "富聯網",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0lyRHZfVmZ3SEZybkxubXNCNlhoRUV5Q2NZejU5ZGhDTk02NUlyeGJDM3JxbkVnNlRYMHlJVlJOS0w2MkM3bWl3VmYxVjBBakJZQVNsbEVINFdhSkp0Vl9VMUVPWlhQcDExb0I3cHRub014NXRCSW50bXdQUDJXSktfZVJRN2NI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:57:00+08:00",
      "official": false
     },
     {
@@ -971,15 +988,23 @@
      "title": "第二戶7成不是保證！換屋族仍卡兩筆房貸 專家揭信用管制「鬆綁不鬆綁」兩難",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnpJLVM2TmxWdzJoRHJUQ2lzUThDWEs4OUNJSVV5ZHZ4dWNEV180bmt0QW05U1JXSmRaSS1oa3BkMUdSbjcxNldQWVZXT19FUkNaMm9iMWx2VndKZi10YWdwYmgxUDJwLXFzY2tfaDYxQThQMVc0Qk5sRmlfU0xjbGJxbkY3Q0F5?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:16:00+08:00",
+     "time": "2026-12-14T16:48:45+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "房市瞭望》央行升息機率高 房貸族每月得少喝10杯美式過錢關",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOd21oazJjQ0trQWhfYzlidVhrd1ZCdWN6bDZXYjJjSXhYTmVmMnJMT2FRX2JURDdWQWVEaW01RmN0MXc1QXVsSDc1eHNzbUMzYkIzendqT0lDQldsTmxKNS1Pc0dXUTdHaFBxOXBRZFJBVWdYU08tdGVUaldQYVZEQ2JIblgzMGpqTG9zTnNPNjZjcndSckpONUVKNC1OZ1ZBbWN2OGVUa1VIRnVJaTEwQi1rcUdPWEQ3NWFLWXFtNTlWQkhoMmlDbHo5ZGMxcUVjUkZzcmF6bmNMU1c1ZW9RbUlpcEpLTmQ3U05fMlNRUjZOYVFRRXo4WHpRbUNZZHBRQ3B4cUFYbzhueXh1a0NmdlpzQ3dUN19DNUNYY0RqQU4yMEtHbGVLN0hkS2lkZGtFT0F5SzlLRlBLaDB5OHAzcEJoSTNWODNlQ29zYTBUUzBsSHhzUC1fcWxBanVEVzBVdTh5THNxLXozOW8wbmQtS0ViUk9IYkRCUkpBNEUzWlBBUVVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T15:24:37+08:00",
+     "title": "台股重挫2,065點！借錢投資房貸族小心 富哥：股票跌28%，自備款可能剩3成",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd1BKT0dHNmVKNUdhdFZXcTR0cU5PUlBDVVRxY1VodnYtNGRnUDJ1T2VGMXZyOWYtSlBFci1kYlJzeU5lanhqUnk5Ny1GbFZRc0FJYVB5TXpqQl80V2Z1eEl3c3RHUFZRNHNFbElJNDcyTFlWUHhSdTBHYkRmOFhHMmI1VzNqb1lM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:26:15+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "內湖買1.3億豪宅碰上限貸令！房貸從7成砍剩5成無力交屋：認賠900萬解約",
+     "source": "udn房地產",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GdDR2QUlRZ1IxeThzaUF3WTE2dS0teGcwanlmZHlhQXJ0Q1FBTXA3U2owR3RnanJZODg4aUt2SWY4MDdwTHlWUEhmaHQyTnZwSDNNek1tMExRTjRiS0NVZGRn0gFiQVVfeXFMTkZ0NHZBSVFnUjF5OHNpQXdZMTZ1LS14ZzBqeWZkeWFBcnRDUUFNcDdTajBHdGdqclk4ODhpS3ZJZjgwN3BMeVZQSGZodDJOdnBIM016TW0wTFFONGJLQ1VkZGc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T12:05:36+08:00",
      "official": false
     },
     {
@@ -987,65 +1012,33 @@
      "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:20:15+08:00",
+     "time": "2026-12-14T16:48:45+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "〈房產〉全台Q3房貸件數重返4萬大關 北市平均房貸金額突破2000萬元",
-     "source": "鉅亨網（Google新聞）",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YXzd6ZkZWQ2Fmb3FtbzNKU1NDd0M0Mnc1aHNFVm5mSDB3LTlka3VqZjRtN2NsUXp2TndZOVlmaUUyRXpjQWlvRHh6WWdyT3M?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:22:42+08:00"
+     "title": "史上最長！Q2全國新增平均房貸達27年",
+     "source": "自由財經（Google新聞）",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GbDIxOTRsdFp3MlplUTR4akFBTjJpQWVaREdGelFYQXJXZVNKSnV2SzRFbi1qcUx3VEVIWlB3Vlo1QjNINjYtNTUydDZGRU1icDJCa0J4UjFKNUR0VFYw0gFkQVVfeXFMT0l3WWx5bkJCTEdtM0FLZ1FZbExFTm9uVGhnTWQ0cDFLZVVUYUNFdnlOeUx3eEdxR0NCRU4wblNjX2R2S2FTZ2xOTGpOQWJ2YXllSldpX3hPU0Q4MVFDRVZFWUdySA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:31:52+08:00"
     },
     {
      "type": "news",
-     "title": "購房壓力再攀高！Q3新增房貸創近2年新高 北市首破2000萬",
-     "source": "太報 TaiSounds（Google新聞）",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54dURVUFBGNGF3RlQ5TVBKVThSRGxQQW1yVklvQmRnZEhsN2NHcXVuRmJvR0NFdmJzMTJCVDJlZGlBeVFFTnNoMEZwa19Icl9lellzRFp5ZFY4Wlg2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:47:16+08:00"
-    },
-    {
-     "type": "ptt",
-     "title": "[新聞] 咬牙硬上車的房貸族撐得住?央行傳「升息",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797000097.A.05E.html",
-     "push": 70,
-     "date": "12/11"
-    },
-    {
-     "type": "ptt",
-     "title": "[新聞] 買房卻等不到錢！多家銀行爆房貸「暫停撥",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797081478.A.D1E.html",
-     "push": 44,
-     "date": "12/12"
-    },
-    {
-     "type": "ptt",
-     "title": "[問題] 台北診所醫師信貸＆房貸轉增貸",
-     "source": "PTT Loan",
-     "url": "https://www.ptt.cc/bbs/Loan/M.1797170753.A.88C.html",
-     "push": 2,
-     "date": "12/13"
-    },
-    {
-     "type": "ptt",
-     "title": "[問題] 新北市林口房貸",
-     "source": "PTT Loan",
-     "url": "https://www.ptt.cc/bbs/Loan/M.1796878116.A.049.html",
-     "push": 1,
-     "date": "12/10"
+     "title": "全台Q3房貸件數重返4萬大關！天龍國平均房貸首破2千萬",
+     "source": "理財周刊（Google新聞）",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QVEkzaUVNZlp4aS1Qckx2OGRZUjM0S3lPMW84S1p5WU5CZzNhaTdfRUZ3OVRUelF3Mm1Ddl93MVZ1bGFhaEI1WE1UckJxZVpfMVc3aDlQaTMyMFVjTHc4cUJkZ1BQdm9Xa293Uy1NWQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:30:39+08:00"
     }
    ]
   },
   {
    "term": "銀行",
    "cat": "銀行",
-   "weight": 19.8,
-   "count": 18,
+   "weight": 24.53,
+   "count": 23,
    "n": {
-    "news": 13,
-    "ptt": 3,
+    "news": 19,
+    "ptt": 2,
     "google": 2
    },
    "items": [
@@ -1062,7 +1055,23 @@
      "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:20:15+08:00",
+     "time": "2026-12-14T16:48:45+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "持續新增｜2027活存選哪家銀行？數位帳戶利率一次看，最高12%、免解任務也有2%",
+     "source": "造咖",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WNlMtbkpaQlgtSEhkOVNyNzB5aTVGZ0p3eVZ5dDJUUmpXa3V5eWZEUExuX2Nqc0JQbXpZVElRVjViajhxTTVCRW5wRmFOQ01p?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:16:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "金管會前11月開出1.9億元罰單、達成率近87% 銀行業吞最大紅單",
+     "source": "知新聞",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfb1gydjNoTDUtSExfTGlQS1NKS0hvUkR5Q3FqQ3IydUlxSHNXejM3dUZRRjhXQ2VTd2NPd3dvTUpoX0psdjN0YzdJbTB4M2I0aUw1S0JybU5CTlVYc2FxNURVQXp4R3hwYzQzUDR5SQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:39:48+08:00",
      "official": false
     },
     {
@@ -1075,14 +1084,6 @@
     },
     {
      "type": "news",
-     "title": "金管會前11月開出1.9億元罰單、達成率近87% 銀行業吞最大紅單",
-     "source": "知新聞",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfb1gydjNoTDUtSExfTGlQS1NKS0hvUkR5Q3FqQ3IydUlxSHNXejM3dUZRRjhXQ2VTd2NPd3dvTUpoX0psdjN0YzdJbTB4M2I0aUw1S0JybU5CTlVYc2FxNURVQXp4R3hwYzQzUDR5SQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T14:15:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
      "title": "115年10月底本國銀行逾期放款情形",
      "source": "金融監督管理委員會",
      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100005&toolsflag=Y&dtable=News",
@@ -1091,161 +1092,56 @@
     },
     {
      "type": "news",
-     "title": "假冒銀行行員要求提領現金 成功警即時查證阻詐47萬元",
-     "source": "台東最速報",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeWxuTU9iTmpkRDJxNTdiSUpWLUlPUEtkblduaVlEeVhzYTF0bW9WejZDdVJwQ3M3UlB6MzRKaGRBNDluS2N5M0ZnbGhEdm5OaEFHS0o5UEdNYVpLa0lqZ1d2NUdTd2N2dE9CR1BJSlRTRjJrZU5iMU4tbUxkT0ZudlZLZDA1bXNwS1UyZG96cE9abzUtU3p6VXNrQ2NuRGR2WWhSaHN6SGRaM19Iako0TUxHQmg0TWl5LUxFNkdGMU9UMWF0cjRQSGhQaEJnb2tsSmZrOE1rd29kZ0ZOWFVYeFdhWHZSYjZqVlFFLQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T13:49:05+08:00",
+     "title": "網銀盜轉聲量逼近1.5萬筆！沒收到驗證碼錢也被轉走？13家銀行通報、賠償責任成焦點",
+     "source": "網路溫度計 DailyView",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WRkItRDJLRGhLZ3E0eUJDSFg0T0NVWlRZOHZrQmNZZUtPRjRWQ0dPNVpOSUFFRHFnaTlKNlU1bDRya1o2VDFNTzFRY3FzZElpWHo0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:00:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "假冒銀行行員騙提領47萬 成功警郵聯防即時阻詐",
+     "source": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9POW5yYXJKY0NYWlNYdWVUOVJaNldIRlZiZGZGeVlRVnhfekVLQm1Pb1VqTXN0WHhxYUlSMU1SdFlDbE11WHFWVlJWUHA3UHBGdGc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:03:50+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "跨年恐領不到錢！「2銀行」ATM最長暫停近79小時",
+     "source": "TVBS新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pWm51MF9HT2pZS0ozaEsyTG1yM3NHTGFFOWstRFB0aVJBTEp6bHVhMVBPQkVmblEwcDZMVXVXX2UwR3Q5VW9QWER2X2p1dw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:40:00+08:00",
      "official": false
     },
     {
      "type": "news",
      "title": "將來銀行攜手中華電信與兆豐保險推家人「同保同行」",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOdjMxVE5fY2JDbW1QZnNtOVlxT3h2YlREX0doeFc2U2RwU1JvSG5CbVhQWlpielEwTFZfMTNQUXpoN0JTb2VYSTR5bnRVNjZpN3ZTNmpKck1Xc2pFQklKRzFMbkx5VEpQZEpWQlBENE8zcGU5QXRRTkFBR09KTjZXdXRIRWRQc0loYW5penkwVDNiRFd6VldQOW1feFk3YXlSWTFWaEdaRUh5V2NxMXh4YU8tcjdLaG9hR1o0aVhaZDNSMVZ2aEZUNE1xMEtScFpDZEV2OXNNNFZnaWwtWTdzNlJ1bjdwOTNqRzdyU21qWVBFMndEZnc4bkw1al9sUUdnejRIUC1fZnRmdDJNMldxQVpQS1lJZEgxNGZkODVFV1JJeHNQaGdvRF8tMllsSW8zYkx2NXVwYm9RaDA5QUNnNjBkOUIwdEpJVmhnNnlmVkRseGdrZE9GR2JIQVM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:44:03+08:00",
+     "source": "中華新聞雲／中華日報",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DczFGS09PR3B5a1gxdTdLWTllZmd4TjBPWVdBekVodzUyT3RpUGtrXzNhclZBbDlSc1dwYWpYSHhBYzBLLXdBVlVSU2hoOUdFWHc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T12:18:27+08:00",
      "official": false
-    },
-    {
-     "type": "news",
-     "title": "《金融》三大銀行：升息未歇 股市續震盪",
-     "source": "富聯網",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM25TNGFPQVh5X3RIay1lZVM2MXVHOWpFc3JoQXlpLWFUbUs2dHlpRkhYN3NodXJJUlFUTUNPdFVfekswa3U5dXRoV1dGWG1ndVhQUWhhTDhDUHNLQU54TWlMZlNJeFZBOUpLTmF2dHJJeHJLV0FnT0lnanlmd29RRmE5NHZDb2VS?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T07:46:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "上週五(11日)官股銀行券商主要進出個股(二)",
-     "source": "富聯網",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHhUYjczUXZQUDRoWTlmbzY4UTBxX0oxQlJuYTNhRDNxQ2tmVDlOUjBpSXNaeDU1RzBsMXZRUkNsU0lQS0xWOWxaLW5CS1hpYzRYMjVMY2hFdUdlZ1E5b3VmZ3F2TURMX0hTb0ZDUHFyclFJc1pmVy16Y0Z0WWt6Uy1Hd0d5bFZx?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T07:16:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "中信證券：政策基調積極 銀行絕對收益延續 2027年息差降幅約4bps 作者 智通財經",
-     "source": "Investing.com 香港 - 股市報價& 財經新聞",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4MVYtdmVZNHpqRHJSTXc1anc4OHFheV9pb0RyZ0pqd3dLczJ5Z2doaExsNGI2dW5tbTRRaWgxMy1xQTJrb2JGLWlMUnVKRFFCUGhlUVNfeHExajFia1R1UnBoSndkbERwQzdEZFBUNGQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T07:15:32+08:00",
-     "official": false
-    }
-   ]
-  },
-  {
-   "term": "中國信託",
-   "cat": "銀行",
-   "weight": 19.5,
-   "count": 22,
-   "n": {
-    "news": 8,
-    "ptt": 2,
-    "google": 12
-   },
-   "items": [
-    {
-     "type": "news",
-     "title": "【官方重訊】中信金（2891）：代台灣人壽公告核准投資 Proofpoint Co-Invest Fund, L.P.",
-     "source": "臺灣證券交易所 重大訊息",
-     "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
-     "time": "2026-12-11T15:32:38+08:00",
-     "official": true
-    },
-    {
-     "type": "news",
-     "title": "《台北股市》三大法人11日賣超股：群創、中信金、南亞",
-     "source": "富聯網",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFN0YVQ5N1QyNk1VS1RVWl93M1g3d1lzSzlZbmlUenBDRzRxWi1BekhXVE81em9sbUFNYk9VUk9kWExCS3BGZTBBUXpHUXpxUXc0TmJIUEVvLWtsck5ETHJZRDFRYl9MeVVUWXkyV1lRaWpTTUxCbmZ5YTB3dG1kQk1Dc0JFZUx3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T07:39:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "出國族哭了！信用卡機場福利又縮水 國泰世華門檻翻倍 中信銀停車少6次",
-     "source": "Yahoo股市",
-     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQNndJRnZWVVBSUURhdVpBVFYycGhpSm9sa29fdG9iRmVhRW43VE9tUkRpZWVCRF9DT3B6Q3l2anZ6bkNadDlOM0Z3WV9qSWhvTFliWUNhLTJNeDdLRlFSQXZuX1pibnVUczFiRWp4a0pJYVZoUDB1OFd1aW92SExqRkt2Z0lxczhldm13T2FXTE5ha3hmUXZuekJ0blJHWDMzMnIxa1JObnQ3bUNrNURyUW43SWVENUJmRWZnRE43dXc1Mk05ZEhnM2lQVkN5cDllQmpLWjF4aUZzZVd4dXVmZnFQLU0xbUJlam5hRm9FMzE2UTdMOTFXYW9CcmxNSEltVzN4dEpWZi1BZGFsa0liNkg3MGlaem5RcEl0YURkNW9uenYwRVhCNm1UdFRCU0ZDeVd5cjB3UzN5NEFTWWV4SWNXNGpPTHIyRDdMdGY5Q29Hb3pKSi1vX0lBS29ESW9oSmU0STFTQWVPcGRaYlFreVhOMGh6RktJNUFFanY2dDIwTWhibmMzOTkwMDRwUmYwOHVkOHFXbWZvVEp5anozRm54b0xOQmpXN2o5V0ZmbXUyOVA5VkFEbW5qMk9oVThFWkxISkJaU1lQQm42TDFIT29VOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:37:49+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "2891 中信金- 這些天的股價大跌，讓許多團員陷入恐慌。再次強調，任何唱衰股市...",
-     "source": "CMoney",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9haDdwYkZJOGxHYklfRGFGMFhGQVNyWXdOTk82ZWFjNzd4YXh2UXBxUDRiTkVwWVJBYUdZbEt2dTRBNUhacmQ3RG5lemtjamJzeWtUeUhnNHY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T08:22:10+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "快訊／中信金上半年賺395億創新高！EPS 1.96元",
-     "source": "三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90clo4Z1dxWEhIUUVyOGhYRnYxLXBXM01wdXRrWEc3UC16bktNTFlTU0tjd3o4cWdtdkJCanVtU1QzQTJBX0V5X9IBTEFVX3lxTE1RU1ozdWg5VVFkLVEyM0dzaTdLaThWaV9pV3pKb3c1R1g1cF81aW9jQ2kwT2F6NkZEaEFodVpRODRjXzZlRjVpOWFad0c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T17:08:19+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "中信金併安泰銀 買方不加價、賣方讓利 金融併購新思維？",
-     "source": "經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02cVJzSnpkdWVGTmIzVHdQWVgtMi1Lakh1QnQ4QUVOaDUyRUxMcTdSZXprVDBSMGtfd2tBZllHVWNUZENZUGlodFhxd2NoOHpJSEdBOU54cUlLd9IBX0FVX3lxTFBmMG5IazRDYXdfTDdVS2pMZVh1QngwNmlQYTNRQXNJNFd4elhmeHN3N2o1eVZoWjNkUVI5Y3VoRDllRk1yV1poSEdGYUlsWEN1dDhZYVpPZDhtT1hnV2xR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T16:00:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "幕後》安泰銀賣中信金價差逾4元 林鴻南漂亮轉身、隆力守住本金",
-     "source": "新新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Pa0VSQV9COU1kd0hqQjZpckpWZjlxRnR4Y0pfZlVQdWRPelVVX2FIVFZXSld0YjZXNUxtVFpjdjNWNFJaaFNwb2pOQ0RZUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T13:25:07+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "中信證券：政策基調積極 銀行絕對收益延續 2027年息差降幅約4bps 作者 智通財經",
-     "source": "Investing.com 香港 - 股市報價& 財經新聞",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4MVYtdmVZNHpqRHJSTXc1anc4OHFheV9pb0RyZ0pqd3dLczJ5Z2doaExsNGI2dW5tbTRRaWgxMy1xQTJrb2JGLWlMUnVKRFFCUGhlUVNfeHExajFia1R1UnBoSndkbERwQzdEZFBUNGQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T07:15:32+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "中信金(2891) 個股概覽",
-     "source": "CMoney（Google新聞）",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1UzFzc2F3anNHUEpmN0JCV2h2V1dWbmIzMzNkQXdlbzFvel9nVXFwWWU0cjBLek5iYkFtX2xCWmFvOEowbngtQXEwRG4wbklMMVRz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:37:27+08:00"
-    },
-    {
-     "type": "news",
-     "title": "棒球》2027中國信託台日國際交流賽3月開打 中信卡友優先購票",
-     "source": "自由體育（Google新聞）",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0aUVrSlVTNkx2NWFpVThiaEU1a3A4UFJJX3B3N092dTItbE9hd2ZUOWFJWFVvZ29BRHplQVRBbjM5RkZ0S0ZWaVhKcFhXXzlJTTRxR3lxSi1ILUlnQ21rUdIBZkFVX3lxTE1SdHVOaW9XRjEtNDdXX0kwaWVJSXh5VjVJV3VyRnBER3Q3NXBtMkJQbTRWWEh3SVZJenloNVQzOWl3NHZicWRwOHR3amhSazdCU05vOGQxVHUzSjBYSUl6dDV2R2JtQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T20:13:00+08:00"
     }
    ]
   },
   {
    "term": "信貸",
    "cat": "信貸",
-   "weight": 18.53,
-   "count": 20,
+   "weight": 20.33,
+   "count": 21,
    "n": {
-    "news": 0,
-    "ptt": 10,
-    "google": 10
+    "news": 1,
+    "ptt": 12,
+    "google": 8
    },
    "items": [
     {
      "type": "news",
-     "title": "澳洲ASIC擬收緊監管，2,000億澳幣私募信貸市場面臨新規",
-     "source": "BigGo 財經（Google新聞）",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qQW15c0RJMkh4cU92ZlZCMlpGMDZWRXM0N0hCb254bmVDSjFBNWIzcFNwcWJUUnQ3WXFic2kyOGo1M0tiQnNHSEU1WGd5OXJjckhCYi1PUFQ4ZHFWT2xsS3c5TUMxSW9wVjhhY2dLSklMMk9haklTYkRn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:36:00+08:00"
-    },
-    {
-     "type": "news",
-     "title": "加強監管私募信貸 澳洲監管機構擬推新規遏止亂象",
-     "source": "民視財經網（Google新聞）",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZbXZqTlprTFNLMmx6ZVl0Wk1IYkUyRnNoWDBJeGY0UjZqcGl0Q1k1dUJ3dHRIUEh4cXRMWlBUdlU0aHFReEs5ZFdiQW1ZVUd5RDFKSGJSbmZKVnRWcGo5bzMwd0J2Zw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:01:40+08:00"
+     "title": "Grantit邁入品牌發展第9年以數據科技拓展高端信貸市場旗艦「G-Plus+」貸款實際年利率低至1%",
+     "source": "經濟一週",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUFGazBNdjNkV3FEcEkwdWRxUXNheGc0SE9KYkZXcDMtN0Z4czRId0pXY1IxVGVRNlJpa0ZheUlKMkhVX0dUSnl0ejB2TDZBdU01dlJISkpaMjQzVDZIem5wemJfWlBTQ1Z0N1dYRW9KbEJqcDRjNkRRVmNwMF9tNTBjMHE0R0dfZnhhTVdlM251YkVNaVJEeXBnaDdHUzd5aUNn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:30:35+08:00",
+     "official": false
     },
     {
      "type": "ptt",
@@ -1308,109 +1204,22 @@
      "title": "大家正在搜：信貸試算",
      "source": "Google 搜尋建議",
      "url": "https://www.google.com/search?q=%E4%BF%A1%E8%B2%B8%E8%A9%A6%E7%AE%97"
-    }
-   ]
-  },
-  {
-   "term": "央行",
-   "cat": "政策",
-   "weight": 16.8,
-   "count": 19,
-   "n": {
-    "news": 9,
-    "ptt": 1,
-    "google": 9
-   },
-   "items": [
-    {
-     "type": "news",
-     "title": "華固提3建言 籲央行鬆綁",
-     "source": "台灣房屋",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KUXV0ZFVZeWU4VV82eF9BTVNOWGxVQ0NzLWJsUl9UZkg1MDZTbENzTVJiOHVkVHpsWldnVmtuZkU3Uk9RUUtUazluN3dySlpwWXZUU2JlMFVnREZwbTFhQkU4Qzg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:36:53+08:00",
-     "official": false
     },
     {
-     "type": "news",
-     "title": "房市瞭望》央行升息機率高 房貸族每月得少喝10杯美式過錢關",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOd21oazJjQ0trQWhfYzlidVhrd1ZCdWN6bDZXYjJjSXhYTmVmMnJMT2FRX2JURDdWQWVEaW01RmN0MXc1QXVsSDc1eHNzbUMzYkIzendqT0lDQldsTmxKNS1Pc0dXUTdHaFBxOXBRZFJBVWdYU08tdGVUaldQYVZEQ2JIblgzMGpqTG9zTnNPNjZjcndSckpONUVKNC1OZ1ZBbWN2OGVUa1VIRnVJaTEwQi1rcUdPWEQ3NWFLWXFtNTlWQkhoMmlDbHo5ZGMxcUVjUkZzcmF6bmNMU1c1ZW9RbUlpcEpLTmQ3U05fMlNRUjZOYVFRRXo4WHpRbUNZZHBRQ3B4cUFYbzhueXh1a0NmdlpzQ3dUN19DNUNYY0RqQU4yMEtHbGVLN0hkS2lkZGtFT0F5SzlLRlBLaDB5OHAzcEJoSTNWODNlQ29zYTBUUzBsSHhzUC1fcWxBanVEVzBVdTh5THNxLXozOW8wbmQtS0ViUk9IYkRCUkpBNEUzWlBBUVVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T15:24:37+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
-     "source": "PChome Online 新聞",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:20:15+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "台幣貶破33元、通膨連7月超標！台灣央行12/17理監事會恐升息半碼？",
-     "source": "鏈新聞 ABMedia",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GZWRDeHZ6cXhEeVlKMWlnQXAzLVlFbnFxUDdWSkFUN3NQQXl2dmVRSmtiS2czWlVzb1VHakkyRFk0X0NPZGRYV0h3bXpWVzQ0dmVtZ1ZCZmtWT3RSMEI2TDk4cw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T08:46:19+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "本報調查》央行Q4利率 3理由金融業7成押升息新台幣走勢看法略見分歧",
-     "source": "工商時報",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ic01mbE44UXBvQ0lzTmFKcG5GSFFJaXNCSEZUbnlpbFVvNDgxU2ZieE45aDZTWjRvWVgzQ01XOERrUTVVUnBCSmpUZElMaUZqWlNMOUpHQ2JlR0xQekdr?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T03:00:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "台股週報》央行利率成焦點 觀察外資能否回心",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNd2NGN2lBUktjU2p4cmR5T29YTUxKSkdjVnFxSERqd052U2FiaGlKeVJoWjB0bWNWSTBzU3JqUFZkMmpaRGZaS2k0UVdqQ1A0c3FFTFhlS054eUx6VERlelJaRWFpV1pvNktXUEY4S0FsaFZOc1lOOGZrbU1neFNmYzlsODJrQ0d6eUQ0SFN6U2tjbk82UEFMeUFYQ3dmZTB5ajgyRVN0M3JJNzJJVDBMWFRTTGw3Q1hZSEJnRmM2TVF1OFJqaWRMeWdDNUJqSmgwVm4zUGFGTXNnT3BfbW5WbWcyNWVVZjVqdlpxb2VianBFbGJrTTR3LWtRaEp5MmxWOFdQUFd3Q0g5VWVyWHZDZDBFeXF6MEJZdlZ3VnQ5bERYYmV0RFNnaUp3OF9LRTBybklsVGJJYmJodw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T02:27:54+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "〈台股風向球〉多國央行利率決策將至 等待曙光打持久戰",
-     "source": "永豐金證券",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NYWhIX1JvWXVfa2VrekQ5UVZjRFZrSjlVeXJZUW9hRmVyZ003NHFaZHpLRnhyR1JkcHdaSk14WXJLRmlvNGFIUjV6c2pnNlgyRXozcmhSVWo1SGZ0NllBTnNLejZ3MDU2RksxOEFKSHk4RlUyN0E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T00:23:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "獨家／央行理監事會將開！一甩借嘸錢困境？學者：資金早被2事吃光",
-     "source": "三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aMndBQTkzN3U3N1hqYWZJV1R3eDZZMUJrQUtmYWxpUjZHaE9Xclk1T2VDWHlVSjYtQkFlQjlvYnBIOHV5U3VoedIBTEFVX3lxTE9ZbFl5RDVwZDJfdGNUakI5dXh3bENRaEo1ZVlJQ1ZQYzdESklQYk5yNGNheG43Y24ycEhJRFJuWmwwVmJiYUxJUEdpMng?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-12T13:32:53+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "央行升息是否會影響台灣房市及企業融資？",
-     "source": "UDN",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGkyaGNHUTRDUEpZX3YtaEF5dGd6OGY4dUpWd0R6ZVlZZThiMnZIR1Bva2JVZGRqQjVESTVWbnZOUzU3TWlUdGhfck5LWFh4Zm5kbnc0Tm9hc0x3dW9TanlBZ3UtalpfYmUzYmhmVTlXb21pM0FLWXpqdmdid2xwZHNqZEJONE1KRmVUbk9lNmd3c2dzY1owZlJR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-12T14:24:07+08:00",
-     "official": false
-    },
-    {
-     "type": "ptt",
-     "title": "[新聞] 咬牙硬上車的房貸族撐得住?央行傳「升息",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797000097.A.05E.html",
-     "push": 70,
-     "date": "12/11"
+     "type": "google",
+     "title": "大家正在搜：信貸利率",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E4%BF%A1%E8%B2%B8%E5%88%A9%E7%8E%87"
     }
    ]
   },
   {
    "term": "利率",
    "cat": "政策",
-   "weight": 13.4,
-   "count": 19,
+   "weight": 14.4,
+   "count": 20,
    "n": {
-    "news": 5,
+    "news": 6,
     "ptt": 0,
     "google": 14
    },
@@ -1420,7 +1229,23 @@
      "title": "股市震盪後，錢會流進房市嗎？他拆解三個層面：利率易升難降，房價分化更明顯",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX1BWVXMwYnBNUFpLOXJIR1hjMHg1bWhMTEJoNUJMQjM1MHdXckR2VjdYVk5ZN1FaYnZreVg5andab3l0U0JnekpBSXNzaGVYZE05em9pODd3TEhWbUt6T0s5NnpTWWthZFNWOERGSlVKOTBvQ0VKeFBNZ0Vvc0kySjlZX1c5Nktt?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:17:08+08:00",
+     "time": "2026-12-14T16:37:30+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "Grantit邁入品牌發展第9年以數據科技拓展高端信貸市場旗艦「G-Plus+」貸款實際年利率低至1%",
+     "source": "經濟一週",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUFGazBNdjNkV3FEcEkwdWRxUXNheGc0SE9KYkZXcDMtN0Z4czRId0pXY1IxVGVRNlJpa0ZheUlKMkhVX0dUSnl0ejB2TDZBdU01dlJISkpaMjQzVDZIem5wemJfWlBTQ1Z0N1dYRW9KbEJqcDRjNkRRVmNwMF9tNTBjMHE0R0dfZnhhTVdlM251YkVNaVJEeXBnaDdHUzd5aUNn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:30:35+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "持續新增｜2027活存選哪家銀行？數位帳戶利率一次看，最高12%、免解任務也有2%",
+     "source": "造咖",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WNlMtbkpaQlgtSEhkOVNyNzB5aTVGZ0p3eVZ5dDJUUmpXa3V5eWZEUExuX2Nqc0JQbXpZVElRVjViajhxTTVCRW5wRmFOQ01p?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:16:00+08:00",
      "official": false
     },
     {
@@ -1433,10 +1258,10 @@
     },
     {
      "type": "news",
-     "title": "本報調查》央行Q4利率 3理由金融業7成押升息新台幣走勢看法略見分歧",
-     "source": "工商時報",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ic01mbE44UXBvQ0lzTmFKcG5GSFFJaXNCSEZUbnlpbFVvNDgxU2ZieE45aDZTWjRvWVgzQ01XOERrUTVVUnBCSmpUZElMaUZqWlNMOUpHQ2JlR0xQekdr?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T03:00:00+08:00",
+     "title": "新台幣強升1.25角 央行：美下週CPI是利率決策關鍵",
+     "source": "聚財網",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wUm9kaEtLZUc0WDlkMktlb0VBaTMwY3BRcmY0Qnd5UTNvbU9VaUY4N3ROT3dWTFNndWlLdXZwZVVkMmhoZnBFQlMzR2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T01:27:43+08:00",
      "official": false
     },
     {
@@ -1445,14 +1270,6 @@
      "source": "Yahoo新聞",
      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNd2NGN2lBUktjU2p4cmR5T29YTUxKSkdjVnFxSERqd052U2FiaGlKeVJoWjB0bWNWSTBzU3JqUFZkMmpaRGZaS2k0UVdqQ1A0c3FFTFhlS054eUx6VERlelJaRWFpV1pvNktXUEY4S0FsaFZOc1lOOGZrbU1neFNmYzlsODJrQ0d6eUQ0SFN6U2tjbk82UEFMeUFYQ3dmZTB5ajgyRVN0M3JJNzJJVDBMWFRTTGw3Q1hZSEJnRmM2TVF1OFJqaWRMeWdDNUJqSmgwVm4zUGFGTXNnT3BfbW5WbWcyNWVVZjVqdlpxb2VianBFbGJrTTR3LWtRaEp5MmxWOFdQUFd3Q0g5VWVyWHZDZDBFeXF6MEJZdlZ3VnQ5bERYYmV0RFNnaUp3OF9LRTBybklsVGJJYmJodw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-14T02:27:54+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "〈台股風向球〉多國央行利率決策將至 等待曙光打持久戰",
-     "source": "永豐金證券",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NYWhIX1JvWXVfa2VrekQ5UVZjRFZrSjlVeXJZUW9hRmVyZ003NHFaZHpLRnhyR1JkcHdaSk14WXJLRmlvNGFIUjV6c2pnNlgyRXozcmhSVWo1SGZ0NllBTnNLejZ3MDU2RksxOEFKSHk4RlUyN0E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T00:23:00+08:00",
      "official": false
     },
     {
@@ -1478,297 +1295,132 @@
      "title": "大家正在搜：信貸利率最低",
      "source": "Google 搜尋建議",
      "url": "https://www.google.com/search?q=%E4%BF%A1%E8%B2%B8%E5%88%A9%E7%8E%87%E6%9C%80%E4%BD%8E"
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：央行利率",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87"
     }
    ]
   },
   {
-   "term": "金管會",
-   "cat": "政策",
-   "weight": 13.3,
+   "term": "中國信託",
+   "cat": "銀行",
+   "weight": 14.3,
    "count": 16,
    "n": {
-    "news": 8,
-    "ptt": 0,
-    "google": 8
+    "news": 7,
+    "ptt": 2,
+    "google": 7
    },
    "items": [
     {
      "type": "news",
-     "title": "富邦產險攜悠遊付推綜合保險金管會核准試辦",
-     "source": "CMoney",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2SVl5a19wNl9vWXIwZlp3WDRvMmU5U1pVZTJvVndENE5jb1VrOHNlX0ltT2tzcXdXOTEwY3Z4Mk5uNUZhMGYwZzVqczJIZklTUHlRUDZzS1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:56:16+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "深化普惠金融與責任投資 玉山人壽獲金管會雙項肯定",
-     "source": "中時新聞網",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPQTJBbnhlVVdRRHo3NjRBc3ZIN3RXalhjV01Ydm12cGt3Q29nVDl2R1hkYjFDeWZzZUFFZTdBSG1nMGpLWHI0eDQ4b0UtOURPZHNsS2QwRzd0SkZOQm9NVzFQaVNhWk1XTF9z?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T04:10:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "金管會對15家銀行行員因涉嫌收受地政士回扣所涉缺失之行政處分",
-     "source": "金融監督管理委員會",
-     "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100004&toolsflag=Y&dtable=News",
-     "time": "2026-12-10T00:00:00+08:00",
+     "title": "【官方重訊】中信金（2891）：代台灣人壽公告核准投資 Proofpoint Co-Invest Fund, L.P.",
+     "source": "臺灣證券交易所 重大訊息",
+     "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
+     "time": "2026-12-11T15:32:38+08:00",
      "official": true
     },
     {
      "type": "news",
-     "title": "金管會出手盯上四貸同堂！2027金檢首增槓桿與信用風險 遭酸跌爛了才查",
-     "source": "udn房地產",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LTUtVbWJQbGhUclY2MXFCNHJ4Y1NJX0ZNQUhfQ3A2TzVuTVhVQVdmSEM3bnZHeWs0cVhTbldXdmlzc3VRcDlVYkQ1dkJ0cU4wVjZRNmgwQm1Ic3d30gFiQVVfeXFMTjBEblczdVFsQm91Vm1leUFtd0VBdllBMU54czU5MFlvZnlLcFMwc2NlOXBueXF1Wm9tOGVlZ0k1MXlmV3ZHZk81eVNMZFRHUTdnLTdqSXNiSHJ4OW5UWFYyZHc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T23:06:46+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "2887 台新新光金- 金管會強調「TIS 過渡非寬限」與「CSM 一致標準」",
-     "source": "CMoney",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hSkR0WmJ3LUVuOENzb2hqWlZ4aEhZWjBRYjFuNENPdXJJekgwYlZQc252WHJqVU1qV01ySzlvcHNqVV91TUlScnJOSlJvSU9HLWpSSk4zUkM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T16:26:52+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "金管會前11月開出1.9億元罰單、達成率近87% 銀行業吞最大紅單",
-     "source": "知新聞",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfb1gydjNoTDUtSExfTGlQS1NKS0hvUkR5Q3FqQ3IydUlxSHNXejM3dUZRRjhXQ2VTd2NPd3dvTUpoX0psdjN0YzdJbTB4M2I0aUw1S0JybU5CTlVYc2FxNURVQXp4R3hwYzQzUDR5SQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T14:15:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "限空令奏效？金管會曝借券賣出金額大減86% 股民反酸：連買盤都收斂了",
-     "source": "UDN",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByTjB5U3NtTkU1UWlWVEw1MUpWeTkyUzVOS2N1c3NIQk00T2lyRnZKcXdHRnNWM2ViNHhJa2IwQmlhOE5fdUhrYTZHXy0wV0pqRHJXV2o1VkROeEdEOUhDX2IyRGk3MzU3Y215dVdZZEJQSEotc2RmdXpQa3c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T13:22:06+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "外國人買台股有多難？日韓港股民曝「3大痛點」 金管會回應了",
-     "source": "三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pV3hLX3lTVG9VMzlQLUlfWFJnRHdjUUpqVTZTcFcyV0t6anVfRjRFbGFBeTVDUng1amJRT2NIaTFqY05BS0hsaFVGQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T11:53:43+08:00",
-     "official": false
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：金管會申訴",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E7%94%B3%E8%A8%B4"
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：金管會主委",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E4%B8%BB%E5%A7%94"
-    }
-   ]
-  },
-  {
-   "term": "房市",
-   "cat": "房市",
-   "weight": 12.48,
-   "count": 12,
-   "n": {
-    "news": 9,
-    "ptt": 2,
-    "google": 1
-   },
-   "items": [
-    {
-     "type": "news",
-     "title": "房市瞭望》建商推案仍保守 新青安3.0低所得族買房縮手",
+     "title": "刑事警察局與中國信託產險簽署反詐騙合作意向書 攜手打擊投資詐騙犯罪",
      "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNb040Q3gtLThSenhsTWZOZVVDWVVmU0x2YzFUcko3WGtndVZscTFtN3hfS2J2REJYcE9WQzl2VE9qRC1vdDJaYkNPWmJWemN3QmtXdHVXWWV4NDRvTEpVa2hoWUJScDF3NXBIZmg0NFZMYk14N2hobUNKUkdKYXk4UXdiUGctZnpWLXlSeUFvS25RcDRDTkZGdFRpNzEwWlVrMlVzZE1Vc3ZWSldxRHEzUENvTEJDUEZHaDNWUGdpOFRaS2ZKZ1RVMFcxbmxUajZHWDVuZG1saG5OUzFkQVh1X1ZwLVY1WG82cTJpaDR4VWNGOWNFckxYWktubGJGYi11QUFEVzh6eHFjOWxoaE1zTGN1SDI3UFFMZ056RHBYX2ZYYlBWazZxZHV3R0E4MlYxS2dfUUhJVk55ZTN6YVBlWkhFR0FjNFJZNnBuMUJYY0pRN3NCc3JROVpyeDRYMWRPeEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T16:00:00+08:00",
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQX3I3dlpiT1dqSU9sWnRvRG5vdlJYWVRjT2VCTGMzWTN3cmx1ODVrdVp0RzNyeHFacXlsNE1MbWV1NWhyN19zRkxvRHB3blhMUFl6dlJiRzRLU2xQbHBmZW1hZnJjaElwcE9WeDdOb3ZBbjNNT2xmamprWFdEeGFGNVcyMjlwd3hPTENXcGhuX19BX1NuYld1U0NFM0dVbGFzaHhicXNvWXpYS2pXRHFWaHVBWHlrNllPZTkzOWtMcXJQRWFxdzB0dmdFdFFoQXVrdjJEYXlaRlh1Y0tXSnVUb3FFY2luQm5DNWJrVXkxVW9zd21uRTVGcDZxREJSMnZ3UzdFaW5ackNsN1NHd0cwbVFCWVFOdEsxZVdfUksxU0VuY1lsMExicVc2SFRrSGV3SG1yMHpRZTd1cnBtVC1DZzB6cmpxTkx6a2hvb3VKSzA2NkZRNFprdUVteHJVQTVUV3BwaXZaY3Y4cEU0aG1BOF9nN09nWm5OUzBucXo3UGgyRGZQTjZXUEJ3alFDbmNyLXRKeDg3Z1hIVktqNUJEWWFsQVByX3VOS2xwVjBSOGh0YUhqdENFZmNjRW5kVHNRSjZZRmlta25KbFkzSC03bGtqeEg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:12:26+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "高雄房市結構洗牌！11區小宅交易佔比下滑 唯獨台積電熱區「楠梓」逆勢衝破7成",
-     "source": "富比士地產王",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDVuc1I2cXVrQUt0eFpqQm9CYThPdUMxRE9oa29ISVplTnFJYnRFTFAwcGFZOTZxNWVENjUxb3ZOYnFWdmdlV0N3V18zLXMtbEVjcGRwUHJnQXhGYi1WV1BmZjQzVFhjZ184dDV5dXFDZ1o4MERzeWg0RDZ1VEM4bmdOUllCUF94MGJDODZmTjRsSGs?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:09:59+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "選後房市回溫？六都移轉量月減、房價還在跌？ 專家：別看單月數據",
+     "title": "推銷高報酬保單成詐團新手法刑事局聯手中信產險防堵犯罪",
      "source": "PChome Online 新聞",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3NZUnZiMXo3ejFFVHJFSzdHaHkwRVRodVBIMUVrcFlxZG10U00waERMTVY1M0dmVkNUcVdnZER3d3N3YmpRUnlJZVFDMU9UYjdkUUtKWlpJRl9GaG5wVVRjWlhkX2VnVjZwLWJydjdTWGpmbEY1Z0Q0eXZyV19aS1pOT1BqTXJk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:44:52+08:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1REV2xxbFN5R2JOcHFOSlYyT3dZRmZYcGRYaktJd3JfV0J0UDVGRXh6QzlIb3FENG9tNml1UDZpckQ5Q25sV3laOFhCeFJMMXNHRzloUHdyU3NPVkNWQVM0YUptRThKSm5ScmZxajYyV2xwVXExSHBvLUV6eldnX1NCbXBqUUN2d2R3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:03:11+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "房市寒冬來真的？北台灣推案恐失守兆元大關！ 唯獨「這縣市」逆勢狂推案",
-     "source": "鉅聞天下",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zaVdQZkZaeWJ3YkFKc1Z3WXdTUFVSV2lSS2kxWGI5LTY2bVBJTzVRUW9PME9OZUdoN0FBd0xXazRBM2NWOXhmZXdFWmxPN0dpWk5Uak9TS3I2RzhlMHc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:19:44+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "波蘭房市不再抗通膨，2027年實質虧損恐達5%",
-     "source": "BigGo 財經",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUUnYydjNqZC1uQ25ZT0hhVzRSeDBNXzVLNmR0WkZlM1Y1eDB4NG40X0hzcDZWUVdiclUyalFqUVdKQ0NIbE52bjR3WGxJVHhxSGpVdkxTWTFpOTBkMkdyR0xnN0ZqVUliYnNrbDUwUzlCMjcxU1V3b2hB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T05:35:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "房市今年疲弱收尾 李同榮估2027有8趨勢",
-     "source": "鏡週刊Mirror Media",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MUm5lM2Zhdll1a1JDMzFZYVZxcEtqeEhFUmtqS29oTUdlV2FobXFkaHJuZEdxX0l1ajJ6dkozZmNYcTVpSnlZcnBrU1N4ZTFhekhnR2QxY205RmJt?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:17:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "股市震盪後，錢會流進房市嗎？他拆解三個層面：利率易升難降，房價分化更明顯",
-     "source": "PChome Online 新聞",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX1BWVXMwYnBNUFpLOXJIR1hjMHg1bWhMTEJoNUJMQjM1MHdXckR2VjdYVk5ZN1FaYnZreVg5andab3l0U0JnekpBSXNzaGVYZE05em9pODd3TEhWbUt6T0s5NnpTWWthZFNWOERGSlVKOTBvQ0VKeFBNZ0Vvc0kySjlZX1c5Nktt?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:17:08+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "房市瞭望》央行升息機率高 房貸族每月得少喝10杯美式過錢關",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOd21oazJjQ0trQWhfYzlidVhrd1ZCdWN6bDZXYjJjSXhYTmVmMnJMT2FRX2JURDdWQWVEaW01RmN0MXc1QXVsSDc1eHNzbUMzYkIzendqT0lDQldsTmxKNS1Pc0dXUTdHaFBxOXBRZFJBVWdYU08tdGVUaldQYVZEQ2JIblgzMGpqTG9zTnNPNjZjcndSckpONUVKNC1OZ1ZBbWN2OGVUa1VIRnVJaTEwQi1rcUdPWEQ3NWFLWXFtNTlWQkhoMmlDbHo5ZGMxcUVjUkZzcmF6bmNMU1c1ZW9RbUlpcEpLTmQ3U05fMlNRUjZOYVFRRXo4WHpRbUNZZHBRQ3B4cUFYbzhueXh1a0NmdlpzQ3dUN19DNUNYY0RqQU4yMEtHbGVLN0hkS2lkZGtFT0F5SzlLRlBLaDB5OHAzcEJoSTNWODNlQ29zYTBUUzBsSHhzUC1fcWxBanVEVzBVdTh5THNxLXozOW8wbmQtS0ViUk9IYkRCUkpBNEUzWlBBUVVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T15:24:37+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "央行升息是否會影響台灣房市及企業融資？",
-     "source": "UDN",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGkyaGNHUTRDUEpZX3YtaEF5dGd6OGY4dUpWd0R6ZVlZZThiMnZIR1Bva2JVZGRqQjVESTVWbnZOUzU3TWlUdGhfck5LWFh4Zm5kbnc0Tm9hc0x3dW9TanlBZ3UtalpfYmUzYmhmVTlXb21pM0FLWXpqdmdid2xwZHNqZEJONE1KRmVUbk9lNmd3c2dzY1owZlJR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-12T14:24:07+08:00",
-     "official": false
-    },
-    {
-     "type": "ptt",
-     "title": "[閒聊] 2024將成為房市史上的最高點？",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797059084.A.1CE.html",
-     "push": 28,
-     "date": "12/12"
-    }
-   ]
-  },
-  {
-   "term": "升息",
-   "cat": "政策",
-   "weight": 11.53,
-   "count": 11,
-   "n": {
-    "news": 6,
-    "ptt": 2,
-    "google": 3
-   },
-   "items": [
-    {
-     "type": "news",
-     "title": "房市瞭望》央行升息機率高 房貸族每月得少喝10杯美式過錢關",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOd21oazJjQ0trQWhfYzlidVhrd1ZCdWN6bDZXYjJjSXhYTmVmMnJMT2FRX2JURDdWQWVEaW01RmN0MXc1QXVsSDc1eHNzbUMzYkIzendqT0lDQldsTmxKNS1Pc0dXUTdHaFBxOXBRZFJBVWdYU08tdGVUaldQYVZEQ2JIblgzMGpqTG9zTnNPNjZjcndSckpONUVKNC1OZ1ZBbWN2OGVUa1VIRnVJaTEwQi1rcUdPWEQ3NWFLWXFtNTlWQkhoMmlDbHo5ZGMxcUVjUkZzcmF6bmNMU1c1ZW9RbUlpcEpLTmQ3U05fMlNRUjZOYVFRRXo4WHpRbUNZZHBRQ3B4cUFYbzhueXh1a0NmdlpzQ3dUN19DNUNYY0RqQU4yMEtHbGVLN0hkS2lkZGtFT0F5SzlLRlBLaDB5OHAzcEJoSTNWODNlQ29zYTBUUzBsSHhzUC1fcWxBanVEVzBVdTh5THNxLXozOW8wbmQtS0ViUk9IYkRCUkpBNEUzWlBBUVVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T15:24:37+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
-     "source": "PChome Online 新聞",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:20:15+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "台幣貶破33元、通膨連7月超標！台灣央行12/17理監事會恐升息半碼？",
-     "source": "鏈新聞 ABMedia",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GZWRDeHZ6cXhEeVlKMWlnQXAzLVlFbnFxUDdWSkFUN3NQQXl2dmVRSmtiS2czWlVzb1VHakkyRFk0X0NPZGRYV0h3bXpWVzQ0dmVtZ1ZCZmtWT3RSMEI2TDk4cw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T08:46:19+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "本報調查》央行Q4利率 3理由金融業7成押升息新台幣走勢看法略見分歧",
-     "source": "工商時報",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ic01mbE44UXBvQ0lzTmFKcG5GSFFJaXNCSEZUbnlpbFVvNDgxU2ZieE45aDZTWjRvWVgzQ01XOERrUTVVUnBCSmpUZElMaUZqWlNMOUpHQ2JlR0xQekdr?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T03:00:00+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "央行升息是否會影響台灣房市及企業融資？",
-     "source": "UDN",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGkyaGNHUTRDUEpZX3YtaEF5dGd6OGY4dUpWd0R6ZVlZZThiMnZIR1Bva2JVZGRqQjVESTVWbnZOUzU3TWlUdGhfck5LWFh4Zm5kbnc0Tm9hc0x3dW9TanlBZ3UtalpfYmUzYmhmVTlXb21pM0FLWXpqdmdid2xwZHNqZEJONE1KRmVUbk9lNmd3c2dzY1owZlJR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-12T14:24:07+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "《金融》三大銀行：升息未歇 股市續震盪",
+     "title": "《自營商買超52-47》中信金(590)、藥華藥(29)、達發(18)",
      "source": "富聯網",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM25TNGFPQVh5X3RIay1lZVM2MXVHOWpFc3JoQXlpLWFUbUs2dHlpRkhYN3NodXJJUlFUTUNPdFVfekswa3U5dXRoV1dGWG1ndVhQUWhhTDhDUHNLQU54TWlMZlNJeFZBOUpLTmF2dHJJeHJLV0FnT0lnanlmd29RRmE5NHZDb2VS?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T07:46:00+08:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOWx3YlFpUEplOUhtNFhqZG1QcFFDbUlpSTZWUXJrcWVuTllDQ2MzWWNITU1Bb0RfLUFmMTVnYUV2UThVYjlkbm1WRVdWLU05eDhXb2F2VEpIUFVHRUJPM01rX0VmdGpEYzNjcV9hOE1WMmsyRk5qWXpHUWxWZG9UaGdibUlieFg5?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:31:00+08:00",
      "official": false
     },
     {
-     "type": "ptt",
-     "title": "[新聞] 咬牙硬上車的房貸族撐得住?央行傳「升息",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797000097.A.05E.html",
-     "push": 70,
-     "date": "12/11"
+     "type": "news",
+     "title": "感覺大盤不太好 今天原本買進40幾張中信金 當沖快30多張😻",
+     "source": "CMoney",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoQk45YUJsQ0xvN09iODdGazJRWTk2N0FpS0ZNbGEteHBtZVhOVzJQSEFnYTZfU1FqckVYVFpNbnBRXzZWM20tbVA1ZWV0TTBvQWU2cFBBcHo?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:49:10+08:00",
+     "official": false
     },
     {
-     "type": "ptt",
-     "title": "[新聞] 大摩估台灣明年 6 月前升息兩次",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797147279.A.CE8.html",
-     "push": 8,
-     "date": "12/13"
+     "type": "news",
+     "title": "出國族哭了！信用卡機場福利又縮水 國泰世華門檻翻倍 中信銀停車少6次",
+     "source": "Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQNndJRnZWVVBSUURhdVpBVFYycGhpSm9sa29fdG9iRmVhRW43VE9tUkRpZWVCRF9DT3B6Q3l2anZ6bkNadDlOM0Z3WV9qSWhvTFliWUNhLTJNeDdLRlFSQXZuX1pibnVUczFiRWp4a0pJYVZoUDB1OFd1aW92SExqRkt2Z0lxczhldm13T2FXTE5ha3hmUXZuekJ0blJHWDMzMnIxa1JObnQ3bUNrNURyUW43SWVENUJmRWZnRE43dXc1Mk05ZEhnM2lQVkN5cDllQmpLWjF4aUZzZVd4dXVmZnFQLU0xbUJlam5hRm9FMzE2UTdMOTFXYW9CcmxNSEltVzN4dEpWZi1BZGFsa0liNkg3MGlaem5RcEl0YURkNW9uenYwRVhCNm1UdFRCU0ZDeVd5cjB3UzN5NEFTWWV4SWNXNGpPTHIyRDdMdGY5Q29Hb3pKSi1vX0lBS29ESW9oSmU0STFTQWVPcGRaYlFreVhOMGh6RktJNUFFanY2dDIwTWhibmMzOTkwMDRwUmYwOHVkOHFXbWZvVEp5anozRm54b0xOQmpXN2o5V0ZmbXUyOVA5VkFEbW5qMk9oVThFWkxISkJaU1lQQm42TDFIT29VOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T10:37:49+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "2891 中信金- 這些天的股價大跌，讓許多團員陷入恐慌。再次強調，任何唱衰股市...",
+     "source": "CMoney",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9haDdwYkZJOGxHYklfRGFGMFhGQVNyWXdOTk82ZWFjNzd4YXh2UXBxUDRiTkVwWVJBYUdZbEt2dTRBNUhacmQ3RG5lemtjamJzeWtUeUhnNHY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T08:22:10+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "中信金(2891) 個股概覽",
+     "source": "CMoney（Google新聞）",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1UzFzc2F3anNHUEpmN0JCV2h2V1dWbmIzMzNkQXdlbzFvel9nVXFwWWU0cjBLek5iYkFtX2xCWmFvOEowbngtQXEwRG4wbklMMVRz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:28:03+08:00"
     },
     {
      "type": "google",
-     "title": "大家正在搜：央行升息",
+     "title": "大家正在搜：中信金",
      "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF"
+     "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E9%87%91"
     },
     {
      "type": "google",
-     "title": "大家正在搜：央行有升息嗎",
+     "title": "大家正在搜：中信金股價",
      "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E6%9C%89%E5%8D%87%E6%81%AF%E5%97%8E"
+     "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E9%87%91%E8%82%A1%E5%83%B9"
     }
    ]
   },
   {
    "term": "新青安",
    "cat": "房貸",
-   "weight": 9.53,
-   "count": 12,
+   "weight": 14.15,
+   "count": 16,
    "n": {
-    "news": 2,
-    "ptt": 2,
+    "news": 5,
+    "ptt": 3,
     "google": 8
    },
    "items": [
+    {
+     "type": "news",
+     "title": "預售屋解約潮大爆發！新青安推上車、禁轉售鎖死 興富發靠違約金賺8億",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPNmpVZktZS1lHU1VUZFJHWExlc3RoWmdPd1AxbmlZemVfV2gyUVM4Z3IyOVphYUVpQlZQUW1KQ2NUNUt2NEEyTnpCUXhVSVFBT0FIeDN1WlpYVEVVcDhpb1ZWUFdKWnRDTXBZUkQ2LTBxNEZDdkZlMzZDMWxqZUpTVzdlVHhiZ2tlRkRWTFV4djIxNGdkVGNZQmQ0MHBJTnFQV1FqeXA2N2thdHBob2hhNDlIYW9ocHhtQm1qaUZHNXFFdFpIcTN6LU5HdVV1OWJoUF9vMnljNzlqdU9iZWNDeGlxcC1tV0xyaEcyRnk5ZzZtS2JNU2Zvak5qaDNybUJKQ0ZoME5rdVVqZmFTSG1fVE05NlZLRDZmaFZjTFhCalc2Z2dLb0dxby1EUUxNWFUyUC1mdlk5dFl4VkZpM1U4RXdrUENiNWRycW5renVMRElQMzdqelJiaXVYUmtzcUJ5QUExOC1GOVltS3B3ZGZ0dnJ0NjB4Qmw4dHlsTkRfN0FqOTZNZlphblRUbS1ZSzhic28weTlxOUlWVHU2RUVvTnFLcWZOZXpHZHBRS2FIa05xTE9F?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:20:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "青安3.0、央行鬆綁助攻！2026 Q3新增房貸創近2年新高平均貸款破千萬",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXdQQkNpOTIwbHVOdFVrcWFXb2RXWEh0SlN4OHNuYzBNQzY1aEQ4TENLbTktOUl5b0k5a2dfZXhvXzZ6SkJWcVdXQ2RJUXphdGJLRlQtRENwc3BpQ0gtYlFnNUZRcTcwdklubWNaT3VXcmtsOHNzQkJNSkRmVGhmRzhCMEhSem1fczRoaTVR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:51:43+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "新青安5年寬限期被酸打假球？網揭政策定位 只是讓剛剛好買得起的人先上車",
+     "source": "udn房地產",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWMnR6MXlscGd6MUdwTkt5UERLVks3YWw2T09heS03VkhvNWpwY3ctN21KT3ZhOUM0WGV4VWd0MkpsZk1Tc1h4RGtxQ25jcEhJbFo1SF9ybXFseFNtR0hkSEN30gFiQVVfeXFMUFYydHoxeWxwZ3oxR3BOS3lQREtWSzdhbDZPT2F5LTdWSG81anBjdy03bUpPdmE5QzRYZXhVZ3QySmxmTVNzWHhEa3FDbmNwSElsWjVIX3JtcWx4U21HSGRIQ3c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T12:12:10+08:00",
+     "official": false
+    },
     {
      "type": "news",
      "title": "房市瞭望》建商推案仍保守 新青安3.0低所得族買房縮手",
@@ -1784,6 +1436,14 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFN5SDlMaHhPa1FyOGZETGxfTzdndXJvLWRDSjFfYVNnVWVFQVJxNWJmWnNtM01GQTA3LUEyVVR6dk95SE84U0xYcEw4WUFoUXZCTzhxWUs4SkNNOWdKVE5BOURwVG1mVGdYRng2Ml9UN1Zla3A4dm1WLU0yZkdiUFBUbVhXaVRO?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-12T18:26:20+08:00",
      "official": false
+    },
+    {
+     "type": "ptt",
+     "title": "[新聞] 新青安把人推上車、禁轉售把門鎖死！預售",
+     "source": "PTT home-sale",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1797234784.A.0F5.html",
+     "push": 25,
+     "date": "12/14"
     },
     {
      "type": "ptt",
@@ -1810,58 +1470,58 @@
      "title": "大家正在搜：新青安 2.0",
      "source": "Google 搜尋建議",
      "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%202.0"
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：新青安房貸",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%E6%88%BF%E8%B2%B8"
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：新青安3",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%893"
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：新青安 3.0 條件",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%203.0%20%E6%A2%9D%E4%BB%B6"
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：新青安房貸試算",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E6%96%B0%E9%9D%92%E5%AE%89%E6%88%BF%E8%B2%B8%E8%A9%A6%E7%AE%97"
     }
    ]
   },
   {
-   "term": "房價",
+   "term": "房市",
    "cat": "房市",
-   "weight": 8.77,
-   "count": 8,
+   "weight": 13.63,
+   "count": 13,
    "n": {
-    "news": 5,
-    "ptt": 3,
+    "news": 11,
+    "ptt": 2,
     "google": 0
    },
    "items": [
     {
      "type": "news",
-     "title": "台中運動中心周邊房價誰最強？北屯63.29萬唯一站上6字頭",
-     "source": "富比士地產王",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0hCNFF0cXBVcTlQeWw1a1J3LTVIVE5ER25TQ1pPNklaNTUzV3hkQWtDQXpVWlB1dV9FbTdQSlgxNnd6MzdVbEotNjUwcGk4bE9VUldvSUVQaXpEUXRYX1htUmthZlZEZVByZnBsc1lfOU94NWk3TnAtaFMtd1JqaTdGbFB2V0NURUEzX0VWeFpWUlE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:32:33+08:00",
+     "title": "房市瞭望》建商推案仍保守 新青安3.0低所得族買房縮手",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNb040Q3gtLThSenhsTWZOZVVDWVVmU0x2YzFUcko3WGtndVZscTFtN3hfS2J2REJYcE9WQzl2VE9qRC1vdDJaYkNPWmJWemN3QmtXdHVXWWV4NDRvTEpVa2hoWUJScDF3NXBIZmg0NFZMYk14N2hobUNKUkdKYXk4UXdiUGctZnpWLXlSeUFvS25RcDRDTkZGdFRpNzEwWlVrMlVzZE1Vc3ZWSldxRHEzUENvTEJDUEZHaDNWUGdpOFRaS2ZKZ1RVMFcxbmxUajZHWDVuZG1saG5OUzFkQVh1X1ZwLVY1WG82cTJpaDR4VWNGOWNFckxYWktubGJGYi11QUFEVzh6eHFjOWxoaE1zTGN1SDI3UFFMZ056RHBYX2ZYYlBWazZxZHV3R0E4MlYxS2dfUUhJVk55ZTN6YVBlWkhFR0FjNFJZNnBuMUJYY0pRN3NCc3JROVpyeDRYMWRPeEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-13T16:00:00+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "只差一座橋房價翻倍？竹北單價破百萬、10個工程師為何8個買這不選新竹市區：死守主因曝光",
+     "title": "2027年房市大洗牌？李同榮估選擇性復甦 「這3種」區域恐跌價",
      "source": "Yahoo股市",
-     "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNUm9tR19WWWlIVnl4Qzc5aGxEQUppaWpKeFJWZjk4UHBsbE9Ub2pYWWQxY1p0LXFTa0UtbmtTajZOZkxvU2VGLTZDY2xCVDhic3dkZW83S3JEam9IWU1LOG1nQU50QWhhWWlmQW01b3pKVzRheE9jTlNibk81LXVfRU1fWFFveElIZjlYeVd1eV9QYzdkb245bnNTcnZSVEx4V2t0U242TURVeW9XaGJIY1MzUDhwREkzT1VfMXh1ajFtTHk0R2FrYWJxcUxsdlhVTVB4SnRjZkQ5SFdjdHluYWljNnlDd2t6aXMzTmN6bW5CUjhXM25scWtWeEdLYWFsbm0weHhkQXRQOFkyUmVfR2U0dFdVd3RRRTdPTG9BY2c5SmhYaW9YT2UxLXBqTFlxak5ZSDhacmotYlpxYUF3YzMyeWdrUUxCc0lGQ1h2S3pxbV9lVzlMS213eWtOR242ZUFvUnBGMzFDSXh0b2V4dHR3Qm1lTHFRYkxkZDlTcDJDQURkaUZ3MHpkYkFnbGk5Z216OG1zanc4X0ZnRU95blVKaUhySXBxaG1nSmQtTHRROGV4WGtQYkNJdE90N3lid25aX0Q1ekVnV05mYUZvMEU4X0NMZDRvalJpR25JUGF1Y2hMQU9HcC02Q2J3UFNWX3I3MTF2cmpyOFUxY3hvWTY5dlQtZ1ZsUGRNNDZjNEVHMERFcHNjVGk0SVFHc1NsZDdsQjgteTVtVzExZ1FIR2t6RFQxV2RBcVFCSVJvSQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:18:42+08:00",
+     "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNZ2I1MjBBWlZIdjZ0VDhuMnJsSERLblN3WllTNW12R0U5Wng2ai1SOXdzd0g4R2MzMzdPcDUyWmFESmdNSVl3NVUwZlRHczgyYXU5VkNndFlCN1pGbE5xdWRoM0VRQWJiNXR0eFMyMmlZVHVjZ2hCX0hwaHhGSmhPZ1FFSm9sQ0hqRUVSNUdONnRQUnlhQ200anpSTFU3QnlEQTRManI5MmZzSGswVnRheHJ0UmJWUkt0MXQ5eFdUMHNrc1NhSnVZOV9kc0QtTnYwaHhTVGtSNlUxQjhndTEwTUYwUnRIUG9NckRFUmdzc09hMFVxQ0paV0t1YmhxTWFuM3ZSczFRUllZcDU1aE9HaXluOW5BV2JIei1obzBTYU1OVV9reFNxWERUVXB2WWhSd0d2Y251V3lRWUcwWVFDaTZURFVjdEpSenpkUVZvY0hTWmRlNzZQVDU1emgxc1ptNUZWM3lVMEFhQVYzWHp2Z0RPM3FUajJpSkgxSVVVUXhYUWdNMEs5VHFscTdGOHM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:43:07+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "2026房市「商用夯、住宅疲」？李同榮揭2027房市八大關鍵",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNblJmN0JkZ3prdU5IS3VPbVVMbHpSSmR4bVQwWFpzVUpQNEFpeGJ1MERkY3Iwd1g3T056enZJblh0MVJjY21femM2a2hNS2dUUGwxSUhJQlB0YjU1MGZxTkVGRHVPTmxjUU9kTHRvLXowa1MzUFdaZ3ZmNUtoR0NpTUNnVHo5cWxMTTZIdHBOU0ttb0NwM1JXU2I4N3RZMGJCX1M0dEFjdXRVekR4QjVaeGpPYzZ3UEZUZ0dPTWRManJHQVhxQUJ6MFZyeUJiam1Sc0JUZzVRS0R4eEx6MC1DbGxtWVh3RjNSUl8zQ1JIZmlhSEV4UWZqcUJyVUpTTUxnd05hcWNSQzctc24zcy1iOFB0eU1zdkxhYkxOZ1FfRHpSUGZXbmRUS2tTQ2U2bnl0cElHRnNYT2dyZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T14:27:54+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "拍賣清盤率再跌破五成 澳房市2026年疲弱收官",
+     "source": "大紀元",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bnA1ME5nSzAwYWNDZl9kUjk1U1pjMkdpcjdwazF6WXkyM2c0aWV5azJmeFBnTWFnSlRsX2NFVTFPWnRRVlJjalRIQ012ZmIyVndVWUFGQUdJZjM5ZUtxa2Rn0gFnQVVfeXFMT3k4SFJBR1hPVFZBZW0yTndhY3lTelJVWWswUnZDX2ViRVhZZktybHRMYnpUNFk0Y0piQzdrZHVxMlhOMDlLVWRyNGpWU1VSeG82OU9uQ0RVc3Q4eEs3QUdoYWtESVo4bw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:23:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "房市寒冬來真的？北台灣推案恐失守兆元大關！ 唯獨「這縣市」逆勢狂推案",
+     "source": "台灣好新聞",
+     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPcU5KNENPOF9UMjNfMWE5dDdJdTI3VDEzaXN2OFZqMWRMcFd5SjdqbWJtZ2FoeDZjMHNSVVJmXzhyUjc1OWlZb3pydDB1dVFWN2VHZ1V0NHZxT1ZhTkxfTExXM29CeXhEUWhySU1qbG4tMEFHWTktdi1zeW5oM0xkdklGUjNlVWVKcWpmSkRqM2NYZDEtYmhQRHpuc0tYWlNuYjdyejIyUTY2UGRiMlpES090eWFZOGdZQXhfcTBiLXpoS3dxdXRXYi1UdjFMOUJRMm44OU0tV3BnRk1IQnNWdXZ2ZGk5aS1BZVdXM2tPZDA4UWpRNUp3UHJhNzBMY2RPQllCYUtRR0RZa0dGaEszMGNpZ2gtQldiMkhRT19IbTFDZU5aM2NiSkVKTHVRNWNYM3pfTUtMX0RfM0s4ZV9QWWJmUGhNMW9hRy1qaWwxMHVCSmFKTE9OUGxxOE1UOWFnMDZ6YzdwSk13TDhJejN0LWNFMDluc3o1VzBNMVJEYVFwMVhiLVpDcmlWZXMtZFA3bHBYbjA2aXRETVJmUUN1bGt5cmVrc2syWFdCUUVOQVdxdkJqY0RKZ2t2Smg2MjJqUy1YZnpaVUxJVHdUcDN1cEhLOEoydS04S1JOMkZB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:22:47+08:00",
      "official": false
     },
     {
@@ -1869,7 +1529,7 @@
      "title": "選後房市回溫？六都移轉量月減、房價還在跌？ 專家：別看單月數據",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3NZUnZiMXo3ejFFVHJFSzdHaHkwRVRodVBIMUVrcFlxZG10U00waERMTVY1M0dmVkNUcVdnZER3d3N3YmpRUnlJZVFDMU9UYjdkUUtKWlpJRl9GaG5wVVRjWlhkX2VnVjZwLWJydjdTWGpmbEY1Z0Q0eXZyV19aS1pOT1BqTXJk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:44:52+08:00",
+     "time": "2026-12-14T17:11:15+08:00",
      "official": false
     },
     {
@@ -1877,16 +1537,263 @@
      "title": "股市震盪後，錢會流進房市嗎？他拆解三個層面：利率易升難降，房價分化更明顯",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX1BWVXMwYnBNUFpLOXJIR1hjMHg1bWhMTEJoNUJMQjM1MHdXckR2VjdYVk5ZN1FaYnZreVg5andab3l0U0JnekpBSXNzaGVYZE05em9pODd3TEhWbUt6T0s5NnpTWWthZFNWOERGSlVKOTBvQ0VKeFBNZ0Vvc0kySjlZX1c5Nktt?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:17:08+08:00",
+     "time": "2026-12-14T16:37:30+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "房價降太少？結婚對數今年恐首度跌破10萬創低 專家吐：還是買不起",
-     "source": "富房網",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ycThNTE1LWTh0VDhWQTZ6M3RYdGN4dFhPRngySmcwTGxyRDBWd1VJamtqSUdidDdwWnR5NzJKRWtVUW1KRFp2RndWdmtKQdIBX0FVX3lxTFBlNDBxdU43NXpGR1NCdmtJMF9HckVmdUdzV3RCU01RTjN6SnVaSk9pRkd1ZGJOV2F5WXhyRGIxWUJ1aU1EWlZlTk4wWFFaVlBZeGJyR3VldUFnc1k2NlJv?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T18:11:22+08:00",
+     "title": "房市恐連跌5年！專家示警「預售解約347億才剛開始」：自住等這時撿便宜",
+     "source": "udn房地產",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Pald2c3NFMi15QklLb2h5eWRUejdyOTc5X3NLOHhwSjA2UHI0N2NzdExLSUprbVZxdXBVaThtY2kwVDFBYy1jMjRTWThVT3VkU2ZTVWdzUU1XV0xESmwzckdR0gFiQVVfeXFMT09qV3Zzc0UyLXlCSUtvaHl5ZFR6N3I5Nzlfc0s4eHBKMDZQcjQ3Y3N0TEtJSmttVnF1cFVpOG1jaTBUMUFjLWMyNFNZOFVPdWRTZlNVZ3NRTVdXTERKbDNyR1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:27:02+08:00",
      "official": false
+    },
+    {
+     "type": "news",
+     "title": "四季地產機構深耕高雄房市《四季SHOW》瞄準楠梓自住客群",
+     "source": "工商時報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oM2dEZGpLMk5Ia1JkNkpIRE8yaUZtZEJqUGVJZjNRbXc2NXRUSV9UVmZvaGtYV09NeWNndjVWaVc3Y2ZDSk0tOHBUaDRZTWRJZW1ZZGpLRTVRZ1U0OXVR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T14:47:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "台股重挫房市也會跟著跌？歷年10次股災有5次隔年買氣反增",
+     "source": "草根影響力新視野",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5YU182alNsem8teTliRzFKV1hmekhzdGhfZlQ2YVJaM1lGamdFWmxPNS1sZ2otYWdMRjhWUVhuYzA4bVRvS2YtajVB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T14:40:23+08:00",
+     "official": false
+    }
+   ]
+  },
+  {
+   "term": "央行",
+   "cat": "政策",
+   "weight": 12.6,
+   "count": 16,
+   "n": {
+    "news": 7,
+    "ptt": 0,
+    "google": 9
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "青安3.0、央行鬆綁助攻！2026 Q3新增房貸創近2年新高平均貸款破千萬",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXdQQkNpOTIwbHVOdFVrcWFXb2RXWEh0SlN4OHNuYzBNQzY1aEQ4TENLbTktOUl5b0k5a2dfZXhvXzZ6SkJWcVdXQ2RJUXphdGJLRlQtRENwc3BpQ0gtYlFnNUZRcTcwdklubWNaT3VXcmtsOHNzQkJNSkRmVGhmRzhCMEhSem1fczRoaTVR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:51:43+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "通膨壓力大 逾6成受訪者預期明年上半年央行至少升息半碼",
+     "source": "自由財經",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ld2hrSjF3blppYU1yMWNObzZuRnl2aFlKY2JjajI2ZzRzMmNrdU4tdHFyRnpsd1d4OXBuekgxRC1KeG5qUzJvWWRHcXFlTTdYQlFKVmhSTWJBMjNuaXpIOGtiS0PSAWRBVV95cUxOZXdoa0oxd25aaWFNcjFjTm82bkZ5dmhZSmNiY2oyNmc0czJja3VOLXRxckZ6bHdXeDlwbnpIMUQtSnhualMyb1lkR3FxZU03WEJRSlZoUk1iQTIzbml6SDhrYktD?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:48:29+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:48:45+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "滙豐：台灣通膨溫和可控 央行貨幣政策具靈活性",
+     "source": "Rti 中央廣播電臺",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CRmJZelRpOGJRQVdIZDlJV1Q3QUFvUWl4X1luVGl2WjVmczE1eEVQQ3JhYkhOTVRka1c4V0V0b3JPbHJXSXkwcWNyVHNrLUZJZTdDOWVvMVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T14:06:58+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "新台幣強升1.25角 央行：美下週CPI是利率決策關鍵",
+     "source": "聚財網",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wUm9kaEtLZUc0WDlkMktlb0VBaTMwY3BRcmY0Qnd5UTNvbU9VaUY4N3ROT3dWTFNndWlLdXZwZVVkMmhoZnBFQlMzR2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T01:27:43+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "談房市管制！建商叫叫叫 楊金龍：央行不能硬邦邦",
+     "source": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iQ1dyZVFxSzlUVTVKS1VWX1YwWTE2c0hjTzdQY1pFMU5GdGNhbmxqdkJoWlBzUEZrd0JCeDlkNlRtS0dIVkRIbNIBTEFVX3lxTE9KbUJPLTFZOUNpcFNlb1ZZdi1XQkt1ODM0dXc5YWJjWVhmX3FDN0ZlUkF2dmo0Zm9ITDZ0M0E1VEFDa2ZyUl9TLXQ1QW4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T03:27:20+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "台股週報》央行利率成焦點 觀察外資能否回心",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNd2NGN2lBUktjU2p4cmR5T29YTUxKSkdjVnFxSERqd052U2FiaGlKeVJoWjB0bWNWSTBzU3JqUFZkMmpaRGZaS2k0UVdqQ1A0c3FFTFhlS054eUx6VERlelJaRWFpV1pvNktXUEY4S0FsaFZOc1lOOGZrbU1neFNmYzlsODJrQ0d6eUQ0SFN6U2tjbk82UEFMeUFYQ3dmZTB5ajgyRVN0M3JJNzJJVDBMWFRTTGw3Q1hZSEJnRmM2TVF1OFJqaWRMeWdDNUJqSmgwVm4zUGFGTXNnT3BfbW5WbWcyNWVVZjVqdlpxb2VianBFbGJrTTR3LWtRaEp5MmxWOFdQUFd3Q0g5VWVyWHZDZDBFeXF6MEJZdlZ3VnQ5bERYYmV0RFNnaUp3OF9LRTBybklsVGJJYmJodw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T02:27:54+08:00",
+     "official": false
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行升息",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行理監事會議",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E8%AD%B0"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行利率",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87"
+    }
+   ]
+  },
+  {
+   "term": "金管會",
+   "cat": "政策",
+   "weight": 10.3,
+   "count": 13,
+   "n": {
+    "news": 5,
+    "ptt": 0,
+    "google": 8
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "金管會前11月開出1.9億元罰單、達成率近87% 銀行業吞最大紅單",
+     "source": "知新聞",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfb1gydjNoTDUtSExfTGlQS1NKS0hvUkR5Q3FqQ3IydUlxSHNXejM3dUZRRjhXQ2VTd2NPd3dvTUpoX0psdjN0YzdJbTB4M2I0aUw1S0JybU5CTlVYc2FxNURVQXp4R3hwYzQzUDR5SQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:39:48+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "富邦產險攜悠遊付推綜合保險金管會核准試辦",
+     "source": "CMoney",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2SVl5a19wNl9vWXIwZlp3WDRvMmU5U1pVZTJvVndENE5jb1VrOHNlX0ltT2tzcXdXOTEwY3Z4Mk5uNUZhMGYwZzVqczJIZklTUHlRUDZzS1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T10:56:16+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "駁斥「四貸同堂」限貸令！金管會澄清：僅風險控管、非截斷金流",
+     "source": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUl9LWlZTdWJ2UmRsZHBNS29HZnUtcnQwZi1YMVJDZHI1OFNRbVk2MzdsQklvZDh2VWdEZ0VLYmtKNFJkX1h1SQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T03:53:24+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "金管會對15家銀行行員因涉嫌收受地政士回扣所涉缺失之行政處分",
+     "source": "金融監督管理委員會",
+     "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100004&toolsflag=Y&dtable=News",
+     "time": "2026-12-10T00:00:00+08:00",
+     "official": true
+    },
+    {
+     "type": "news",
+     "title": "深化普惠金融與責任投資 玉山人壽獲金管會雙項肯定",
+     "source": "中時新聞網",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPQTJBbnhlVVdRRHo3NjRBc3ZIN3RXalhjV01Ydm12cGt3Q29nVDl2R1hkYjFDeWZzZUFFZTdBSG1nMGpLWHI0eDQ4b0UtOURPZHNsS2QwRzd0SkZOQm9NVzFQaVNhWk1XTF9z?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T04:10:00+08:00",
+     "official": false
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：金管會主委",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E4%B8%BB%E5%A7%94"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：金管會申訴電話",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E7%94%B3%E8%A8%B4%E9%9B%BB%E8%A9%B1"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：金管會銀行局",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E9%8A%80%E8%A1%8C%E5%B1%80"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：金管會 otp",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%20otp"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：金管會詐騙",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E8%A9%90%E9%A8%99"
+    }
+   ]
+  },
+  {
+   "term": "房價",
+   "cat": "房市",
+   "weight": 10.28,
+   "count": 9,
+   "n": {
+    "news": 5,
+    "ptt": 4,
+    "google": 0
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "國旅補助「房價變相漲價」 觀光署長：未來直接補給旅客",
+     "source": "FTNN 新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jaXlUYWp0VS14eE1EYm5obDRzZFZsSFlLY0lacWVFUUE5U2xLRTFDa18tQXlYWEZtMU1NZzY1aHlVcGlTUEJrYkFSVQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:41:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "北屯國民暨兒童運動中心帶動房價 5年漲28.69%",
+     "source": "ETtoday房產雲",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOc1VETmhzYUl3TjVET3pZcDBaaXd1VEE2OFdSc1YyZ19JNnFwR2laNjdfa2E1VTdnMFd1TE5iWGNkaUpGd3ZkY3NBbFpMcDDSAU5BVV95cUxQbDl6cDJtZWYzV3VoR2FfTUN3UnRHd0NmYjhqZW5NQ2dodUVpa1hMQ0gxdjhYSkJQNWQ5UWJSa1RPRzB1ajBWdTlNbU56WUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T14:00:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "選後房市回溫？六都移轉量月減、房價還在跌？ 專家：別看單月數據",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3NZUnZiMXo3ejFFVHJFSzdHaHkwRVRodVBIMUVrcFlxZG10U00waERMTVY1M0dmVkNUcVdnZER3d3N3YmpRUnlJZVFDMU9UYjdkUUtKWlpJRl9GaG5wVVRjWlhkX2VnVjZwLWJydjdTWGpmbEY1Z0Q0eXZyV19aS1pOT1BqTXJk?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:11:15+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "股市震盪後，錢會流進房市嗎？他拆解三個層面：利率易升難降，房價分化更明顯",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX1BWVXMwYnBNUFpLOXJIR1hjMHg1bWhMTEJoNUJMQjM1MHdXckR2VjdYVk5ZN1FaYnZreVg5andab3l0U0JnekpBSXNzaGVYZE05em9pODd3TEhWbUt6T0s5NnpTWWthZFNWOERGSlVKOTBvQ0VKeFBNZ0Vvc0kySjlZX1c5Nktt?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:37:30+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "台東縣公布75家列管非法民宿 全縣旅宿暫未發現哄抬房價",
+     "source": "公視新聞",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GbkFlS09PNmNXdmpHUDNWUWNKbWNTXy1rN2JBLW42dUhwcW45NDlJY0U3dkxVeWY2VDFlNTVWY0NLOEFLc181WmJ0YXFMc0k?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:56:17+08:00",
+     "official": false
+    },
+    {
+     "type": "ptt",
+     "title": "[請益]為何要讓房價降給不婚不生的人買?",
+     "source": "PTT home-sale",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1797221659.A.0C6.html",
+     "push": 11,
+     "date": "12/14"
     },
     {
      "type": "ptt",
@@ -1898,19 +1805,19 @@
     },
     {
      "type": "ptt",
+     "title": "[新聞] 房價降太少？結婚對數今年恐首度跌破10萬",
+     "source": "PTT home-sale",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1797220195.A.193.html",
+     "push": 8,
+     "date": "12/14"
+    },
+    {
+     "type": "ptt",
      "title": "[新聞] 房價不跌就沒賠錢？通膨恐讓千萬房產3年",
      "source": "PTT home-sale",
      "url": "https://www.ptt.cc/bbs/home-sale/M.1797165223.A.D71.html",
      "push": 0,
      "date": "12/13"
-    },
-    {
-     "type": "ptt",
-     "title": "[新聞] 房價降太少？結婚對數今年恐首度跌破10萬",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797220195.A.193.html",
-     "push": 0,
-     "date": "12/14"
     }
    ]
   },
@@ -1984,77 +1891,188 @@
    ]
   },
   {
-   "term": "預售屋",
-   "cat": "房市",
-   "weight": 6.75,
-   "count": 5,
+   "term": "升息",
+   "cat": "政策",
+   "weight": 7.73,
+   "count": 9,
    "n": {
-    "news": 2,
-    "ptt": 3,
-    "google": 0
+    "news": 3,
+    "ptt": 1,
+    "google": 5
    },
    "items": [
     {
      "type": "news",
-     "title": "〔開箱〕4房改3房放大採光！預售屋客變6合1共享客廳，三代同堂超好住",
-     "source": "100室內設計",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YRzdQYmdPblpIMGU5dE9kNHMzTTBpQS1PdmFJRXV1bkJYbldHWXJFUzVFY0JfcGJ2c2Jwc3FWMDRfUXh2cmJ5RkhxRmo?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T08:00:00+08:00",
+     "title": "通膨降臨風滿樓！民眾6成3擔心明年升息 逾半購屋意願降低",
+     "source": "富房網",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKSkxtT3ZZUU5wNGNFR0lqem40Vl9BM0tkbVRZeHZaay03bE92SEFEMmpBQ2U3V19DTG9MbEh3d25MamlQdjlHZlVrSmVRQdIBX0FVX3lxTE0wd0NGc29YbExwXzFZUjloNXE1YTAzamhnOUZtc3FjMTZGVGU2STAwWTkzVnd3dTJ6RS05Z0dod1FCQW9qMmZDSkppbUVQblhVM1JwX2NZeE03cXJIemhR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:32:29+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "苦撐2年半仍得退場！台中預售屋解約潮再升溫 單季409件創新高",
-     "source": "富房網",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8teV96RFp3NXlBMkdmbi1hOFhwblB3MkJZZG1oVW45dTF1WUgzM0VRMWNfa2oyWnpHeFpTeURIaDBiNDFkb01lREVVUWNEUdIBX0FVX3lxTFBuVURWV2dGdmxwejB2NFNWTDVYZXdVQlNFVkFTbDVoRDYyWHZ3OHI2d2ljbXFLUmJzYUVVMW1La2NSRmpaYVk2U09kY2t2Zl9XYkRmLXRnVUlrVmVpd3lZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T21:05:52+08:00",
+     "title": "通膨壓力大 逾6成受訪者預期明年上半年央行至少升息半碼",
+     "source": "自由財經",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ld2hrSjF3blppYU1yMWNObzZuRnl2aFlKY2JjajI2ZzRzMmNrdU4tdHFyRnpsd1d4OXBuekgxRC1KeG5qUzJvWWRHcXFlTTdYQlFKVmhSTWJBMjNuaXpIOGtiS0PSAWRBVV95cUxOZXdoa0oxd25aaWFNcjFjTm82bkZ5dmhZSmNiY2oyNmc0czJja3VOLXRxckZ6bHdXeDlwbnpIMUQtSnhualMyb1lkR3FxZU03WEJRSlZoUk1iQTIzbml6SDhrYktD?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:48:29+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "央行升不升息，房貸族都躲不掉！專家：真正該擔心的是「銀行沒錢可撥」",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm16RVo4Q2hpdEdGNHQ1QkRzcERmaDJUQkhIUTE4aE5pUnZzNXlaeUlzOElaMjFiSWNJcWxKUkpqUnlvcTJYeF9Jb0JIdVVsWmxqWjl5TVI0ZV9hWkZYcU9abW5nOWJIcUZqdWduSWNzNXc1TU9PcXVwWk5xclBSYXpPZk9wMU9Q?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:48:45+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "房貸族剉咧等？62％國人看升息「創10季新高」 買房最怕這2大魔王",
+     "source": "好房網News（Google新聞）",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWW5fVDdkMk1LTXFyT05uMFRpU3kwLXc4dFllMEdVOFkwMkhiemtYOGJSUVk4N1ROY0JGRGRobHZWWk5oVGZvcUNrS1FjUlNoWFJiR0pRX25CcUFtSHp4eDBLTnlhWEhHZTBhWFdqRFjSAXBBVV95cUxNQlluX1Q3ZDJNS01xck9ObjBUaVN5MC13OHRZZTBHVThZMDJIYnprWDhiUlFZODdUTmNCRkRkaGx2VlpOaFRmb3FDa0tRY1JTaFhSYkdKUV9uQnFBbUh6eHgwS055YVhIR2UwYVhXakRY?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:22:00+08:00"
+    },
+    {
+     "type": "ptt",
+     "title": "[新聞] 大摩估台灣明年 6 月前升息兩次",
+     "source": "PTT home-sale",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1797147279.A.CE8.html",
+     "push": 8,
+     "date": "12/13"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行升息",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行會升息嗎",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E6%9C%83%E5%8D%87%E6%81%AF%E5%97%8E"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行升息機率",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF%E6%A9%9F%E7%8E%87"
+    }
+   ]
+  },
+  {
+   "term": "詐騙",
+   "cat": "詐騙",
+   "weight": 5.18,
+   "count": 5,
+   "n": {
+    "news": 3,
+    "ptt": 1,
+    "google": 1
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "刑事警察局與中國信託產險簽署反詐騙合作意向書 攜手打擊投資詐騙犯罪",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQX3I3dlpiT1dqSU9sWnRvRG5vdlJYWVRjT2VCTGMzWTN3cmx1ODVrdVp0RzNyeHFacXlsNE1MbWV1NWhyN19zRkxvRHB3blhMUFl6dlJiRzRLU2xQbHBmZW1hZnJjaElwcE9WeDdOb3ZBbjNNT2xmamprWFdEeGFGNVcyMjlwd3hPTENXcGhuX19BX1NuYld1U0NFM0dVbGFzaHhicXNvWXpYS2pXRHFWaHVBWHlrNllPZTkzOWtMcXJQRWFxdzB0dmdFdFFoQXVrdjJEYXlaRlh1Y0tXSnVUb3FFY2luQm5DNWJrVXkxVW9zd21uRTVGcDZxREJSMnZ3UzdFaW5ackNsN1NHd0cwbVFCWVFOdEsxZVdfUksxU0VuY1lsMExicVc2SFRrSGV3SG1yMHpRZTd1cnBtVC1DZzB6cmpxTkx6a2hvb3VKSzA2NkZRNFprdUVteHJVQTVUV3BwaXZaY3Y4cEU0aG1BOF9nN09nWm5OUzBucXo3UGgyRGZQTjZXUEJ3alFDbmNyLXRKeDg3Z1hIVktqNUJEWWFsQVByX3VOS2xwVjBSOGh0YUhqdENFZmNjRW5kVHNRSjZZRmlta25KbFkzSC03bGtqeEg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:12:26+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "WhatsApp推AI詐騙警示，LINE收到補運費通知怎麼查？",
+     "source": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44WjNJS0tUSGxObzZseUpkdE9NY2RPbDd5czBHUmo2UmZ4MUVva01kZ0ZQVmg1dGt5eUFmR0prSmNXZDg3ajh2N05oYUF0QmhKOVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T12:42:00+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "警銀聯防發揮成效 即時識破投資詐騙保住民眾積蓄",
+     "source": "墨新聞-MORE News",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5GSU1zZXM1bWFJX2dLRzFCOEpzSWdYQjFtY3VWSjlETTlLbFdYQXhkbTlxanNFeHRqOGphbnVkZExMZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-13T19:47:31+08:00",
      "official": false
     },
     {
      "type": "ptt",
-     "title": "[閒聊] 這波預售屋解約是因為股票虧錢？",
+     "title": "[新聞] 新型詐騙 建商「買賣附買回」？中和爆都",
      "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797062375.A.1A2.html",
-     "push": 31,
-     "date": "12/12"
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1797204542.A.1C7.html",
+     "push": 23,
+     "date": "12/14"
     },
     {
-     "type": "ptt",
-     "title": "[新聞] 新青安引爆預售屋解約潮　哪區最多？哪個",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797166827.A.75E.html",
-     "push": 20,
-     "date": "12/13"
+     "type": "google",
+     "title": "大家正在搜：金管會詐騙",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E8%A9%90%E9%A8%99"
+    }
+   ]
+  },
+  {
+   "term": "信用卡",
+   "cat": "銀行",
+   "weight": 5.1,
+   "count": 5,
+   "n": {
+    "news": 4,
+    "ptt": 0,
+    "google": 1
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "出國族哭了！信用卡機場福利又縮水 國泰世華門檻翻倍 中信銀停車少6次",
+     "source": "Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQNndJRnZWVVBSUURhdVpBVFYycGhpSm9sa29fdG9iRmVhRW43VE9tUkRpZWVCRF9DT3B6Q3l2anZ6bkNadDlOM0Z3WV9qSWhvTFliWUNhLTJNeDdLRlFSQXZuX1pibnVUczFiRWp4a0pJYVZoUDB1OFd1aW92SExqRkt2Z0lxczhldm13T2FXTE5ha3hmUXZuekJ0blJHWDMzMnIxa1JObnQ3bUNrNURyUW43SWVENUJmRWZnRE43dXc1Mk05ZEhnM2lQVkN5cDllQmpLWjF4aUZzZVd4dXVmZnFQLU0xbUJlam5hRm9FMzE2UTdMOTFXYW9CcmxNSEltVzN4dEpWZi1BZGFsa0liNkg3MGlaem5RcEl0YURkNW9uenYwRVhCNm1UdFRCU0ZDeVd5cjB3UzN5NEFTWWV4SWNXNGpPTHIyRDdMdGY5Q29Hb3pKSi1vX0lBS29ESW9oSmU0STFTQWVPcGRaYlFreVhOMGh6RktJNUFFanY2dDIwTWhibmMzOTkwMDRwUmYwOHVkOHFXbWZvVEp5anozRm54b0xOQmpXN2o5V0ZmbXUyOVA5VkFEbW5qMk9oVThFWkxISkJaU1lQQm42TDFIT29VOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T10:37:49+08:00",
+     "official": false
     },
     {
-     "type": "ptt",
-     "title": "[新聞] 熬兩年半仍得認賠下車！台中預售屋解約",
-     "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796995513.A.F4F.html",
-     "push": 18,
-     "date": "12/11"
+     "type": "news",
+     "title": "115年10月份信用卡、現金卡及電子支付機構業務資訊",
+     "source": "金融監督管理委員會",
+     "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100006&toolsflag=Y&dtable=News",
+     "time": "2026-12-10T00:00:00+08:00",
+     "official": true
+    },
+    {
+     "type": "news",
+     "title": "中國大陸刷卡》實體消費、綁定支付寶、微信掃碼推薦這10張信用卡！",
+     "source": "卡優新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0bEw3ZElIWUdtc2xmX252S3VNY3RrQnhET3ZreTNZNEQ5ZTdNaTNjOWFEN25rSlZuVTVmbUl3Q3BpMWNKUXBILVRfZy1xVjI2VmxFcmpqcVhELXZ0blE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:27:39+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "2027信用卡辦哪張？6張高回饋刷卡推薦＋適用族群，指定通路最高12.5%",
+     "source": "造咖",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNZm9nWUtabkFYOG8xMjRTa1NNLUI3TEZ3UHRJNDI3UEIyVWN0cldNX3pfVmhaUmJqb2xXY1FGcmF3Q2dzb0FWRWRFNi1CdWNm?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T13:03:00+08:00",
+     "official": false
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：中信信用卡",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E4%BF%A1%E7%94%A8%E5%8D%A1"
     }
    ]
   },
   {
    "term": "首購",
    "cat": "房貸",
-   "weight": 5.82,
-   "count": 5,
+   "weight": 4.82,
+   "count": 4,
    "n": {
-    "news": 1,
+    "news": 0,
     "ptt": 4,
     "google": 0
    },
    "items": [
-    {
-     "type": "news",
-     "title": "首購想貸40年只問到30年！800萬房貸試算 月繳少5252元、總利息多122萬",
-     "source": "鉅聞天下",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EMUZOYjVYd3IzTTRlQllWQS1qaFpzaUs5SHhUMVUtbFZyS1V4N0htMXp2RTF2UzVpelFJV2EzZi1xdjByNU1zUFpHRURXQnFHTWVSbjdhaVFiM2NVYmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:19:49+08:00",
-     "official": false
-    },
     {
      "type": "ptt",
      "title": "[問題] 台中太平 首購族房貸",
@@ -2090,63 +2108,147 @@
    ]
   },
   {
-   "term": "詐騙",
-   "cat": "詐騙",
-   "weight": 5.13,
-   "count": 5,
+   "term": "預售屋",
+   "cat": "房市",
+   "weight": 4.53,
+   "count": 4,
    "n": {
     "news": 3,
     "ptt": 1,
-    "google": 1
+    "google": 0
    },
    "items": [
     {
      "type": "news",
-     "title": "白沙警邀您線上收看《2026防詐騙影展》微電影",
-     "source": "蕃新聞",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZEVYeGNkM2QtT2FlUHBiajc5VGtGT28yakNFUW1mX3hTeFNrbmE3eWt0b3RMTDdEY0lTUEpwOWEwNFJvbnJWdDNUZWcwOXp1Smc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:36:43+08:00",
+     "title": "預售屋解約潮大爆發！新青安推上車、禁轉售鎖死 興富發靠違約金賺8億",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPNmpVZktZS1lHU1VUZFJHWExlc3RoWmdPd1AxbmlZemVfV2gyUVM4Z3IyOVphYUVpQlZQUW1KQ2NUNUt2NEEyTnpCUXhVSVFBT0FIeDN1WlpYVEVVcDhpb1ZWUFdKWnRDTXBZUkQ2LTBxNEZDdkZlMzZDMWxqZUpTVzdlVHhiZ2tlRkRWTFV4djIxNGdkVGNZQmQ0MHBJTnFQV1FqeXA2N2thdHBob2hhNDlIYW9ocHhtQm1qaUZHNXFFdFpIcTN6LU5HdVV1OWJoUF9vMnljNzlqdU9iZWNDeGlxcC1tV0xyaEcyRnk5ZzZtS2JNU2Zvak5qaDNybUJKQ0ZoME5rdVVqZmFTSG1fVE05NlZLRDZmaFZjTFhCalc2Z2dLb0dxby1EUUxNWFUyUC1mdlk5dFl4VkZpM1U4RXdrUENiNWRycW5renVMRElQMzdqelJiaXVYUmtzcUJ5QUExOC1GOVltS3B3ZGZ0dnJ0NjB4Qmw4dHlsTkRfN0FqOTZNZlphblRUbS1ZSzhic28weTlxOUlWVHU2RUVvTnFLcWZOZXpHZHBRS2FIa05xTE9F?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:20:00+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "警銀聯防發揮成效 即時識破投資詐騙保住民眾積蓄",
-     "source": "墨新聞-MORE News",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5GSU1zZXM1bWFJX2dLRzFCOEpzSWdYQjFtY3VWSjlETTlLbFdYQXhkbTlxanNFeHRqOGphbnVkZExMZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T19:47:31+08:00",
+     "title": "等不到預售屋入厝…愛家爸卸貨遭夾殺亡！家屬崩潰要打肇事者：跪屍",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPOFlRNS1ES2ZDR0RqdWFqbGlCb1lTb05LX25xeTRtZ0pnajV6LUJXdkhyS2VsaF9JRlduTnJjQ3RwRDd6TEdGZnRPRVlBUkFWYkkxV1MxYXNCZzdUbGgwWWhfX2R5WndpWTZTMWQ2VUxqT3J5aFRIQ2tUNGpJeGFZVmtnTW1IYk41VVVoQ1U3S2k3b2VHZ3hsVWZtUnNKbnZSa2RqY3ZDVFVKREllcmpNUTM3SGhfTnQ5RkVMdm5GUnYtSFVlRjIzaFBNZ1h2VFJWemdScmw4OFF6TnhFMmdWUXk4X2xQN05BSEZyaHQzX21LRGhmNmtYSHExQV9JOEVLbmpXTjBmVU85bWlUXzZRQVhoTnB0Z0pqOE85M0pDRTQ1VXRLWExfLTdERXBKVmhydThUWkhFZHZiU09HcHFwQ0E2ODFIMjRhYjQzdm5keDhvanZqb25IbGVlV2ZwLUNVYTJTWkZVQU1oYXZfM1JFSHYzX0dVZWJXNnJMLXFTMmlTcGhncEQ1b2ZTX2tUR2t1Z18wZ01OdTZGa25zMkJFQUNybzlLdTA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:33:00+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "裝不明App看片誤開權限 男子遭詐騙慘賠120萬",
-     "source": "享新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSZzZUUnY5ZWJ5cUtZZGRmTUpjYi1GN1dBSDFwbjlOS1lUZHRwRTZIalZMNElNQkc2U3E1aEZjVG95ZTVGZXVFZ0ljRnFLQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T14:31:27+08:00",
+     "title": "拚買預售屋明年交屋！貨車司機遭撞臟器外露亡 妻悲赴殯儀館認屍",
+     "source": "ETtoday新聞雲",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Zc202cXpiSXlCZXpKbmpiNzhGako1S01kZFdUYlpVLVF2TGNtNTVMTHp6SHpHekxuOHlNV0xmOEdMbmVHa1htOWIxeXpxNi1yYUNGNGp5Nnp4dENqUUHSAUtBVV95cUxOeWY4QTdzWl9xdE9XSnpDa3NUaGtVc3o0WjdXZXBwRVoyQ0xGQzlXYUNPLW5pc2tvTFBEd2wxYmJfaUtDb3dhT2ZqMGM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:35:00+08:00",
      "official": false
     },
     {
      "type": "ptt",
-     "title": "[新聞] 新型詐騙 建商「買賣附買回」？中和爆都",
+     "title": "[新聞] 新青安引爆預售屋解約潮　哪區最多？哪個",
      "source": "PTT home-sale",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1797204542.A.1C7.html",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1797166827.A.75E.html",
      "push": 20,
-     "date": "12/14"
+     "date": "12/13"
+    }
+   ]
+  },
+  {
+   "term": "金控",
+   "cat": "銀行",
+   "weight": 4.0,
+   "count": 4,
+   "n": {
+    "news": 4,
+    "ptt": 0,
+    "google": 0
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "兆豐證單月虧11.2億！金控獲利也遭大盤凍傷投顧保守評「中立」、分析師卻喊甜甜價：唯獨「這檔」先等等",
+     "source": "旺得富理財網",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMUVVUYkg3SDRvY3g5MHMtU3dLdWRRNmpneWZFMXJSSk9ac0ZFdjZidWVLMFQ5Mkdpa3U5QWF1aHNuX2dSWDE1LVdmSWR6RC1XRVRVU3VxdnhaSnIwVmNXRFMyMUVqTmNyX1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T11:08:32+08:00",
+     "official": false
     },
     {
-     "type": "google",
-     "title": "大家正在搜：金管會詐騙",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E9%87%91%E7%AE%A1%E6%9C%83%E8%A9%90%E9%A8%99"
+     "type": "news",
+     "title": "玉山金控董事長黃男州獲頒「國家卓越成就獎」",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPTlR2cmsyemlrQ1FUbFVJTHMyTVp6S0hNRkJYRVY1d3BhYmFHcXhRN3l1ZlNxLWNHWkdsSGZKOUxjSnJleEVHYTJqNlFOSzNJeUs4NHF1YWhjX0s1dzRTaU9ibS1pd2xCS2lFQ0JWNGp1cG9LVHNqc3g3Nnpmdk1WdDcyYmdmRDZzTGNTbkVacXNqWFRGS25Wc2Z6RHVQN045MFUya3A5aW1oNU1mYk1SeExWTU5pbldtbW9DY2htcWRCQ0d0eDZ5R1lDMjhoUEVoa2NSN2VsdzN0TmVTN213V0E0UUEtY25BZXFwRV9wTjVTN3BrYlh6dHZCdGhXZm5kQmNKMGs4eW9ObWlZWTE1cGxJNkowRVpHdDBEcmRLZ0xjbGZDNTZWel9MMThVV08tYXJtWkY1aUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:13:19+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "富邦金控獲第十屆資誠永續影響力獎肯定 攜手子公司落實金融共融",
+     "source": "經濟日報",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBR2xlZGdPbTJmX0FOM1Q5TUwwRTNEenlFYlBBMnp0d01EcS15anoySzd5SFdmdi1OTVBOdkhUQW5IR0hoTndQZklJMnlEcDJXRlNEc19kbnlrZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T10:02:12+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "親上加親！台新金控二少吳昕豪 情定胡定吾獨生女",
+     "source": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hWFRHSnZlMEJJckhmX2s4YUZ5cW4taU9KTU1jZURoZmFVc0g2eWZ6MFpMUDJXWl9yMEVWTURLc01pWXlMYUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T03:49:18+08:00",
+     "official": false
+    }
+   ]
+  },
+  {
+   "term": "防詐",
+   "cat": "詐騙",
+   "weight": 4.0,
+   "count": 4,
+   "n": {
+    "news": 4,
+    "ptt": 0,
+    "google": 0
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "獲總統府最高肯定 臺銀「神鬼交鋒」防詐提案榮獲2026總統盃黑客松卓越團隊獎",
+     "source": "台灣民眾電子報",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OVWxMX3NxbE1uVWswTlZsZFBzcFZ4NVhDNGtMSFFtcWlNMGZ5QUFudDlfSWdJVlhqMGtsZjIyNGZZQ2M3MUlPMw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:15:04+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "斗六警深入校園宣導反詐結合雲林國小校慶運動會扎根防詐觀念",
+     "source": "PChome Online 新聞",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVBvYmtwU1VzQmtPUS1Fek43Q1VnV3JpUjM4dzNQdWNfelNOZzBlVlhyc2J0VTAyN3BSYXNINlNraFRBenlnWm54RFhtbmhFTWpXTHNVMUxPdEplNGVuYjd2djRBejNVdU9YczQyQnpiV2hFSXdSQUVhNm1jWHZiS3NGM3FYU25wM2ZoZFlsWGJLdm8?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T04:37:41+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "Vitalik 喊話「身家縮水90% 也不賣」！力挺以太坊度過AI 資安危機，直指傳統金融防詐保障被高估",
+     "source": "區塊客",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE5naGQ4a1pwalRFWjVnM0ZqZU85SDJ0dmlGLVBGQ3c0Z3pvUkZ0RmhfbkNJbFk4NDdsRWRmMmdKRW80VXdvNDM0dGpRUElhbGpfWWJuTVFNUUJDTkZINVh5MlFjenUtMjdaS0lKdGgxUjhTZ3hlSzJaUnhoYVdLMVpSbzE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:15:09+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "北市力推虛擬遊戲AI防詐預警",
+     "source": "中時新聞網",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0UHNWRVY1M3N5LVJDTHBrLVc2MUpIeW1sc2NQYkJfaS1oWkFFaEQzZ3U0N2pKRG9PdlYtRFk1N0k2X3RxQ3JPdXhRZnViOXVfRVkyUWlMQVNUN29kSkNmMXkwWVZiU0RPUUdZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T04:10:00+08:00",
+     "official": false
     }
    ]
   },
   {
    "term": "建商",
    "cat": "房市",
-   "weight": 4.53,
-   "count": 4,
+   "weight": 3.58,
+   "count": 3,
    "n": {
-    "news": 3,
+    "news": 2,
     "ptt": 1,
     "google": 0
    },
@@ -2161,18 +2263,10 @@
     },
     {
      "type": "news",
-     "title": "興富發前3季收逾8億違約金！預售禁轉售成建商提款機 網戰翻：開放平轉？",
-     "source": "udn房地產",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9POEFYY2hfUGRITEx1aEUwNWNsaVZEdTJHUkxlZGdBOEQwSmdyWXN6MzFROE1zaXZfZk9kOURiUnF4QW53TERfM0s5Z19iSFFFMEFibmNKVkNmbmE30gFiQVVfeXFMTlFTcEZrSGItQjA3Y2tpUldZQVVPMXhDeUhMdFdxcWZsM0k1Sl9qNmNYak81VE44WVgwYUxJUEhPOFRRRF9zNkZTV1lyRUlCRGJRSHd6QzRsYV90OVBmaVd3TXc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T08:58:21+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "六建商迎2,000億交屋潮",
-     "source": "經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5enJjNjg1ZDlzdnBlWkM0dVpkMHk4RVNCVVoyc016YmlCOGlSa0J6Wm9tVVhvTWlZRmtFYk45TDRYSjU1VkdxOXFEUmFPdEVGZjNyWGd3bEFqYURRMndj0gFfQVVfeXFMUHl6cmM2ODVkOXN2cGVaQzR1WmQweThFU0JVWjJzTXpiaUI4aVJrQnpab21VWG9NaVlGa0ViTjlMNFhKNTVWR3E5cURSYU90RUZmM3JYZ3dsQWphRFEyd2M?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T02:01:50+08:00",
+     "title": "談房市管制！建商叫叫叫 楊金龍：央行不能硬邦邦",
+     "source": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iQ1dyZVFxSzlUVTVKS1VWX1YwWTE2c0hjTzdQY1pFMU5GdGNhbmxqdkJoWlBzUEZrd0JCeDlkNlRtS0dIVkRIbNIBTEFVX3lxTE9KbUJPLTFZOUNpcFNlb1ZZdi1XQkt1ODM0dXc5YWJjWVhmX3FDN0ZlUkF2dmo0Zm9ITDZ0M0E1VEFDa2ZyUl9TLXQ1QW4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T03:27:20+08:00",
      "official": false
     },
     {
@@ -2180,49 +2274,14 @@
      "title": "[新聞] 新型詐騙 建商「買賣附買回」？中和爆都",
      "source": "PTT home-sale",
      "url": "https://www.ptt.cc/bbs/home-sale/M.1797204542.A.1C7.html",
-     "push": 20,
+     "push": 23,
      "date": "12/14"
     }
    ]
   },
   {
-   "term": "信用卡",
+   "term": "玉山",
    "cat": "銀行",
-   "weight": 3.1,
-   "count": 3,
-   "n": {
-    "news": 2,
-    "ptt": 0,
-    "google": 1
-   },
-   "items": [
-    {
-     "type": "news",
-     "title": "出國族哭了！信用卡機場福利又縮水 國泰世華門檻翻倍 中信銀停車少6次",
-     "source": "Yahoo股市",
-     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQNndJRnZWVVBSUURhdVpBVFYycGhpSm9sa29fdG9iRmVhRW43VE9tUkRpZWVCRF9DT3B6Q3l2anZ6bkNadDlOM0Z3WV9qSWhvTFliWUNhLTJNeDdLRlFSQXZuX1pibnVUczFiRWp4a0pJYVZoUDB1OFd1aW92SExqRkt2Z0lxczhldm13T2FXTE5ha3hmUXZuekJ0blJHWDMzMnIxa1JObnQ3bUNrNURyUW43SWVENUJmRWZnRE43dXc1Mk05ZEhnM2lQVkN5cDllQmpLWjF4aUZzZVd4dXVmZnFQLU0xbUJlam5hRm9FMzE2UTdMOTFXYW9CcmxNSEltVzN4dEpWZi1BZGFsa0liNkg3MGlaem5RcEl0YURkNW9uenYwRVhCNm1UdFRCU0ZDeVd5cjB3UzN5NEFTWWV4SWNXNGpPTHIyRDdMdGY5Q29Hb3pKSi1vX0lBS29ESW9oSmU0STFTQWVPcGRaYlFreVhOMGh6RktJNUFFanY2dDIwTWhibmMzOTkwMDRwUmYwOHVkOHFXbWZvVEp5anozRm54b0xOQmpXN2o5V0ZmbXUyOVA5VkFEbW5qMk9oVThFWkxISkJaU1lQQm42TDFIT29VOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:37:49+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "115年10月份信用卡、現金卡及電子支付機構業務資訊",
-     "source": "金融監督管理委員會",
-     "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202612100006&toolsflag=Y&dtable=News",
-     "time": "2026-12-10T00:00:00+08:00",
-     "official": true
-    },
-    {
-     "type": "google",
-     "title": "大家正在搜：中信信用卡",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E4%B8%AD%E4%BF%A1%E4%BF%A1%E7%94%A8%E5%8D%A1"
-    }
-   ]
-  },
-  {
-   "term": "防詐",
-   "cat": "詐騙",
    "weight": 3.0,
    "count": 3,
    "n": {
@@ -2233,62 +2292,64 @@
    "items": [
     {
      "type": "news",
-     "title": "斗六警深入校園宣導反詐結合雲林國小校慶運動會扎根防詐觀念",
-     "source": "PChome Online 新聞",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVBvYmtwU1VzQmtPUS1Fek43Q1VnV3JpUjM4dzNQdWNfelNOZzBlVlhyc2J0VTAyN3BSYXNINlNraFRBenlnWm54RFhtbmhFTWpXTHNVMUxPdEplNGVuYjd2djRBejNVdU9YczQyQnpiV2hFSXdSQUVhNm1jWHZiS3NGM3FYU25wM2ZoZFlsWGJLdm8?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T04:37:41+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "北市力推虛擬遊戲AI防詐預警",
+     "title": "深化普惠金融與責任投資 玉山人壽獲金管會雙項肯定",
      "source": "中時新聞網",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0UHNWRVY1M3N5LVJDTHBrLVc2MUpIeW1sc2NQYkJfaS1oWkFFaEQzZ3U0N2pKRG9PdlYtRFk1N0k2X3RxQ3JPdXhRZnViOXVfRVkyUWlMQVNUN29kSkNmMXkwWVZiU0RPUUdZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPQTJBbnhlVVdRRHo3NjRBc3ZIN3RXalhjV01Ydm12cGt3Q29nVDl2R1hkYjFDeWZzZUFFZTdBSG1nMGpLWHI0eDQ4b0UtOURPZHNsS2QwRzd0SkZOQm9NVzFQaVNhWk1XTF9z?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-14T04:10:00+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "2026總統盃黑客松頒獎典禮 AI防詐、無人機送AED等7組團隊獲殊榮",
-     "source": "台灣新聞雲",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OZm4tTTVuR25KTXRQSWdHNjV5YkUyUWNtSzJyc210TmNCa01JaGpSWWtBYVFCYzVLT0FDcC1oaVdpLXhEYVRB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T21:44:35+08:00",
+     "title": "玉山文教基金會「站在玉山 擁抱藝術」藝文講座 探討文物修復與《共生之華》之美",
+     "source": "中央社 CNA",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VaWpDMXdWVmdlU1N6a0pHMld2UWViMGpLNW9FOUJlR21JOGtMSVZ2ZHkwcFdCRXZlYkx3MVV0bmhIUkVCZ0FGWkljaDFoblRTUUlCeXBxLW5VZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:29:01+08:00",
+     "official": false
+    },
+    {
+     "type": "news",
+     "title": "玉山金控董事長黃男州獲頒「國家卓越成就獎」",
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPTlR2cmsyemlrQ1FUbFVJTHMyTVp6S0hNRkJYRVY1d3BhYmFHcXhRN3l1ZlNxLWNHWkdsSGZKOUxjSnJleEVHYTJqNlFOSzNJeUs4NHF1YWhjX0s1dzRTaU9ibS1pd2xCS2lFQ0JWNGp1cG9LVHNqc3g3Nnpmdk1WdDcyYmdmRDZzTGNTbkVacXNqWFRGS25Wc2Z6RHVQN045MFUya3A5aW1oNU1mYk1SeExWTU5pbldtbW9DY2htcWRCQ0d0eDZ5R1lDMjhoUEVoa2NSN2VsdzN0TmVTN213V0E0UUEtY25BZXFwRV9wTjVTN3BrYlh6dHZCdGhXZm5kQmNKMGs4eW9ObWlZWTE1cGxJNkowRVpHdDBEcmRLZ0xjbGZDNTZWel9MMThVV08tYXJtWkY1aUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T15:13:19+08:00",
      "official": false
     }
    ]
   },
   {
-   "term": "理監事會",
-   "cat": "政策",
-   "weight": 2.6,
+   "term": "台新",
+   "cat": "銀行",
+   "weight": 3.0,
    "count": 3,
    "n": {
-    "news": 2,
+    "news": 3,
     "ptt": 0,
-    "google": 1
+    "google": 0
    },
    "items": [
     {
      "type": "news",
-     "title": "台幣貶破33元、通膨連7月超標！台灣央行12/17理監事會恐升息半碼？",
-     "source": "鏈新聞 ABMedia",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GZWRDeHZ6cXhEeVlKMWlnQXAzLVlFbnFxUDdWSkFUN3NQQXl2dmVRSmtiS2czWlVzb1VHakkyRFk0X0NPZGRYV0h3bXpWVzQ0dmVtZ1ZCZmtWT3RSMEI2TDk4cw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T08:46:19+08:00",
+     "title": "頑童MJ116台北大巨蛋演唱會 台新卡友享優先購票",
+     "source": "卡優新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xV2FiZWhoYTlZTkh3SVBmSDk2amFfcmtZcXBnSUJQcVJCNmZWX3Q1LUEzdE9JMGRyZmlCMHRYNmhNYWtyZFlTMExoWmFENE55WXBwMW1ZV2FySk1FNFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:43:08+08:00",
      "official": false
     },
     {
      "type": "news",
-     "title": "獨家／央行理監事會將開！一甩借嘸錢困境？學者：資金早被2事吃光",
+     "title": "親上加親！台新金控二少吳昕豪 情定胡定吾獨生女",
      "source": "三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aMndBQTkzN3U3N1hqYWZJV1R3eDZZMUJrQUtmYWxpUjZHaE9Xclk1T2VDWHlVSjYtQkFlQjlvYnBIOHV5U3VoedIBTEFVX3lxTE9ZbFl5RDVwZDJfdGNUakI5dXh3bENRaEo1ZVlJQ1ZQYzdESklQYk5yNGNheG43Y24ycEhJRFJuWmwwVmJiYUxJUEdpMng?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-12T13:32:53+08:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hWFRHSnZlMEJJckhmX2s4YUZ5cW4taU9KTU1jZURoZmFVc0g2eWZ6MFpMUDJXWl9yMEVWTURLc01pWXlMYUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T03:49:18+08:00",
      "official": false
     },
     {
-     "type": "google",
-     "title": "大家正在搜：央行理監事會議",
-     "source": "Google 搜尋建議",
-     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E8%AD%B0"
+     "type": "news",
+     "title": "2026台灣AI影響力獎「AI服務創新獎」｜台新國際商業銀行股份有限公司：台新銀行RICHI",
+     "source": "天下雜誌",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwTVA3S000ME5uQ3EtckM2MU9jMkhIdmpsZnBjSGFUX1BLd29UazNWQzN6eTlJNTl2djJfVEVNUmg3Snp4RjQ4LWU0SWIxQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T17:36:34+08:00",
+     "official": false
     }
    ]
   },
@@ -2308,7 +2369,7 @@
      "title": "第二戶7成不是保證！換屋族仍卡兩筆房貸 專家揭信用管制「鬆綁不鬆綁」兩難",
      "source": "PChome Online 新聞",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnpJLVM2TmxWdzJoRHJUQ2lzUThDWEs4OUNJSVV5ZHZ4dWNEV180bmt0QW05U1JXSmRaSS1oa3BkMUdSbjcxNldQWVZXT19FUkNaMm9iMWx2VndKZi10YWdwYmgxUDJwLXFzY2tfaDYxQThQMVc0Qk5sRmlfU0xjbGJxbkY3Q0F5?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T09:16:00+08:00",
+     "time": "2026-12-14T16:48:45+08:00",
      "official": false
     },
     {
@@ -2318,6 +2379,35 @@
      "url": "https://www.ptt.cc/bbs/Loan/M.1797165181.A.157.html",
      "push": 0,
      "date": "12/13"
+    }
+   ]
+  },
+  {
+   "term": "房屋增貸",
+   "cat": "房貸",
+   "weight": 2.2,
+   "count": 2,
+   "n": {
+    "news": 1,
+    "ptt": 1,
+    "google": 0
+   },
+   "items": [
+    {
+     "type": "news",
+     "title": "房屋增貸重壓炒股慘套牢！他示警「股房雙殺」死亡螺旋 多空派戰翻",
+     "source": "udn房地產",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16R0JYeGF5QmhjNjNFT1BBODB2MnlWaXNiSnZ1WlhrLVljYXQyYkxZU3hrQnNJazAzLWdmWXlMMWw2TlAwbHE0QlhxdWxpMGdMLTNWSTYyRjQ2UTdn0gFiQVVfeXFMT2RnYmlnZnRJeUlnS2RWeGVmU3pQM3puWmpCYWJDRjJSYXNXQzhwVHZWX2EwMkZZTkhScldjMUZkY0tVNHZTS0pYSTlKWWlJcXJJSWhwZE45T25RSzNGall2RFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T09:52:30+08:00",
+     "official": false
+    },
+    {
+     "type": "ptt",
+     "title": "[請益] 房屋增貸 徵詢中國信託商業銀行業務",
+     "source": "PTT Loan",
+     "url": "https://www.ptt.cc/bbs/Loan/M.1796838588.A.AA5.html",
+     "push": 0,
+     "date": "12/10"
     }
    ]
   },
@@ -2334,7 +2424,7 @@
    "items": [
     {
      "type": "news",
-     "title": "兆豐證大虧11.2億！金控獲利也遭大盤凍傷 投顧保守評「中立」、分析師卻喊甜甜價：唯獨「這檔」先等等",
+     "title": "兆豐證單月虧11.2億！金控獲利也遭大盤凍傷投顧保守評「中立」、分析師卻喊甜甜價：唯獨「這檔」先等等",
      "source": "旺得富理財網",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMUVVUYkg3SDRvY3g5MHMtU3dLdWRRNmpneWZFMXJSSk9ac0ZFdjZidWVLMFQ5Mkdpa3U5QWF1aHNuX2dSWDE1LVdmSWR6RC1XRVRVU3VxdnhaSnIwVmNXRFMyMUVqTmNyX1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-14T11:08:32+08:00",
@@ -2343,38 +2433,9 @@
     {
      "type": "news",
      "title": "將來銀行攜手中華電信與兆豐保險推家人「同保同行」",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOdjMxVE5fY2JDbW1QZnNtOVlxT3h2YlREX0doeFc2U2RwU1JvSG5CbVhQWlpielEwTFZfMTNQUXpoN0JTb2VYSTR5bnRVNjZpN3ZTNmpKck1Xc2pFQklKRzFMbkx5VEpQZEpWQlBENE8zcGU5QXRRTkFBR09KTjZXdXRIRWRQc0loYW5penkwVDNiRFd6VldQOW1feFk3YXlSWTFWaEdaRUh5V2NxMXh4YU8tcjdLaG9hR1o0aVhaZDNSMVZ2aEZUNE1xMEtScFpDZEV2OXNNNFZnaWwtWTdzNlJ1bjdwOTNqRzdyU21qWVBFMndEZnc4bkw1al9sUUdnejRIUC1fZnRmdDJNMldxQVpQS1lJZEgxNGZkODVFV1JJeHNQaGdvRF8tMllsSW8zYkx2NXVwYm9RaDA5QUNnNjBkOUIwdEpJVmhnNnlmVkRseGdrZE9GR2JIQVM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:44:03+08:00",
-     "official": false
-    }
-   ]
-  },
-  {
-   "term": "金控",
-   "cat": "銀行",
-   "weight": 2.0,
-   "count": 2,
-   "n": {
-    "news": 2,
-    "ptt": 0,
-    "google": 0
-   },
-   "items": [
-    {
-     "type": "news",
-     "title": "兆豐證大虧11.2億！金控獲利也遭大盤凍傷 投顧保守評「中立」、分析師卻喊甜甜價：唯獨「這檔」先等等",
-     "source": "旺得富理財網",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMUVVUYkg3SDRvY3g5MHMtU3dLdWRRNmpneWZFMXJSSk9ac0ZFdjZidWVLMFQ5Mkdpa3U5QWF1aHNuX2dSWDE1LVdmSWR6RC1XRVRVU3VxdnhaSnIwVmNXRFMyMUVqTmNyX1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T11:08:32+08:00",
-     "official": false
-    },
-    {
-     "type": "news",
-     "title": "富邦金控獲第十屆資誠永續影響力獎肯定 攜手子公司落實金融共融",
-     "source": "經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBR2xlZGdPbTJmX0FOM1Q5TUwwRTNEenlFYlBBMnp0d01EcS15anoySzd5SFdmdi1OTVBOdkhUQW5IR0hoTndQZklJMnlEcDJXRlNEc19kbnlrZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-14T10:02:12+08:00",
+     "source": "中華新聞雲／中華日報",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DczFGS09PR3B5a1gxdTdLWTllZmd4TjBPWVdBekVodzUyT3RpUGtrXzNhclZBbDlSc1dwYWpYSHhBYzBLLXdBVlVSU2hoOUdFWHc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T12:18:27+08:00",
      "official": false
     }
    ]
@@ -2429,10 +2490,10 @@
     },
     {
      "type": "news",
-     "title": "剛登台！Muse遭控亂報他人銀行餘額、讀取加密訊息 Meta AI代理爆嚴重資安漏洞",
-     "source": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQYWprWVdHRVdwVnh6WUJKZmU0LWYyMk9EZnhlT2Y0NWpoNFIwY25MaFlBd015eDd1UzNIaUZlcG9zNkQzUWNWaDdDNXJYUE1xUGZ3cDg0RkRMOFdlMFMzdEs3OVFoRVNsSHJ6VUtmQnFPbkdqUUZtdXZNQ0YyYXJ0MkFGQkgyNTFBN3ljUEZla29FRHVJd3pLaEtiME1jZlBPcjFnV014ekRRSEcxR2IyODQzMmsxZWl3emw0R2hhV0Y3d0JZNGFHR1h4Ukl6UlIxYzg2VU5HUkNYWDZIOHJHd1hRa1JIRER1Rl9CMEl3NkdnZ256UHhaVmNtVy1YTWJtd3NDemRKOFZkUzBrZVdMVVBnTVR2V0VvMkZwdjZMYV9XemQta0V4dFEyV0F3SE9ZRUhxOEhOYnlsZ1hkTzFQQnJ4dWc5eEJqVnBUTUptRGZSNTJXLW1MSEVDOGpNS0E3QXhVYkhTcUJKNXpKRTZpWEhDS1dwYkJjc3lZbk5RSnJUelo1ZFoyZjhzTDltN2VHY09fQ052TWpxQTFXYUZFVWU1dmpyWFBIamFEWUNGZjY2WnRxOXc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-13T12:34:20+08:00",
+     "title": "Vitalik 喊話「身家縮水90% 也不賣」！力挺以太坊度過AI 資安危機，直指傳統金融防詐保障被高估",
+     "source": "區塊客",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE5naGQ4a1pwalRFWjVnM0ZqZU85SDJ0dmlGLVBGQ3c0Z3pvUkZ0RmhfbkNJbFk4NDdsRWRmMmdKRW80VXdvNDM0dGpRUElhbGpfWWJuTVFNUUJDTkZINVh5MlFjenUtMjdaS0lKdGgxUjhTZ3hlSzJaUnhoYVdLMVpSbzE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-14T16:15:09+08:00",
      "official": false
     }
    ]
@@ -2440,7 +2501,7 @@
   {
    "term": "中古屋",
    "cat": "房市",
-   "weight": 1.87,
+   "weight": 1.88,
    "count": 1,
    "n": {
     "news": 0,
@@ -2453,7 +2514,7 @@
      "title": "[請益]  高雄300萬左右中古屋及地段請益",
      "source": "PTT home-sale",
      "url": "https://www.ptt.cc/bbs/home-sale/M.1797173289.A.E63.html",
-     "push": 40,
+     "push": 41,
      "date": "12/13"
     }
    ]
@@ -2507,6 +2568,31 @@
      "title": "大家正在搜：房貸利率試算",
      "source": "Google 搜尋建議",
      "url": "https://www.google.com/search?q=%E6%88%BF%E8%B2%B8%E5%88%A9%E7%8E%87%E8%A9%A6%E7%AE%97"
+    }
+   ]
+  },
+  {
+   "term": "理監事會",
+   "cat": "政策",
+   "weight": 1.2,
+   "count": 2,
+   "n": {
+    "news": 0,
+    "ptt": 0,
+    "google": 2
+   },
+   "items": [
+    {
+     "type": "google",
+     "title": "大家正在搜：央行理監事會議",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E8%AD%B0"
+    },
+    {
+     "type": "google",
+     "title": "大家正在搜：央行理監事會",
+     "source": "Google 搜尋建議",
+     "url": "https://www.google.com/search?q=%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83"
     }
    ]
   }
