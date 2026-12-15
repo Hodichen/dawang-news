@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:50:05+08:00",
+ "updated": "2026-12-15T17:51:43+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -70,6 +70,16 @@
   }
  },
  "items": [
+  {
+   "date": "2026-12-15",
+   "issuer": "聯徵中心",
+   "title": "當事人綜合信用報告之授信餘額月報資料已提供至115年11月底",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22372",
+   "source": "聯徵中心公告",
+   "match": true,
+   "new": true
+  },
   {
    "date": "2026-12-10",
    "issuer": "金管會（銀行局）",
@@ -167,16 +177,6 @@
    "type": "公告",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202609220003&dtable=News",
    "source": "金融評議中心公告",
-   "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-11-12",
-   "issuer": "聯徵中心",
-   "title": "當事人綜合信用報告之授信餘額月報資料已提供至115年10月底",
-   "type": "公告",
-   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22333",
-   "source": "聯徵中心公告",
    "match": true,
    "new": false
   },
