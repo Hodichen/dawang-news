@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:51:44+08:00",
+ "updated": "2026-12-17T17:55:44+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -51,7 +51,7 @@
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
    "status": "live",
-   "count": 30
+   "count": 29
   },
   "foi": {
    "name": "金融消費評議中心 最新消息 RSS",
@@ -77,6 +77,16 @@
    "type": "修正",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612170001&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
+   "match": true,
+   "new": true
+  },
+  {
+   "date": "2026-12-17",
+   "issuer": "財政部",
+   "title": "修正「金融機構執行共同申報及盡職審查作業辦法」部分條文",
+   "type": "修正",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170183&log=detailLog",
+   "source": "全國法規資料庫",
    "match": true,
    "new": true
   },
@@ -236,16 +246,6 @@
    "title": "預告訂定「穩定幣發行許可及管理辦法」。",
    "type": "預告",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060004&toolsflag=Y&dtable=NoticeLaw",
-   "source": "金管會法規預告",
-   "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-11-04",
-   "issuer": "金管會（法律事務處）",
-   "title": "預告「勁榮企業股份有限公司（62078208）從事以自然人為對象之應收帳款收買、分期付款買賣或具類似融資性質業務者，為金融消費者保護法第三條第一項之金融服務業，自本公告生效日起從事該等業務及其所生金融消費爭議，適用該法規定」(金管法字第11501475212號)--預告期間：2026.11.4~2026.11.18",
-   "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611050001&toolsflag=Y&dtable=NoticeLaw",
    "source": "金管會法規預告",
    "match": true,
    "new": false
