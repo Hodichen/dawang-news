@@ -11,11 +11,11 @@
    "role": "主分析"
   }
  ],
- "analyzed_at": "2026-12-18T12:32:13+08:00",
+ "analyzed_at": "2026-12-18T18:14:56+08:00",
  "date": "2026-12-18",
- "based_on_news_updated": "2026-12-18T11:52:22+08:00",
+ "based_on_news_updated": "2026-12-18T17:50:56+08:00",
  "generated_by": "CHATGPT-DAWANG",
- "note": "午報重查央行及已撥款問答；新增分行交屋回訪與同業報價查核。",
+ "note": "晚報：以證交所收盤資料和官方政策核對，展場訊息與未證實說法分列。",
  "sources_read": [
   {
    "id": "S10",
@@ -40,20 +40,6 @@
     "兩家公司股東臨時會召開日期：116/03/12（2027年3月12日）",
     "股份轉換須履行股東會與主管機關程序"
    ]
-  },
-  {
-   "id": "S13",
-   "source": "好房網News",
-   "title": "多家銀行爆房貸延後撥款！最晚排到明年6月 購屋族恐背60萬違約金",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UMTBIOExlY1JLSXJhM1ZzNmh4RHhYZm1acWZrWm9MRW53TXBqbDItMkhXSDdKUnFvRmJkdnUtR2tuaVN5cUJiWVFhOFdiMEtTU25UY0hiSzdsUGYtcDBzTG1uRUgwUTdOd0Q00gFwQVVfeXFMUC1aV2pZMWJ5bWVYZHRPRlZSRWNsSHJIV0RDY0tEWDBGbklLZ0lLc1lDQThMWWNITjk4bm9EUWxVQzVuMTdYWGQzSTJrTUpVR1B6U0dtVFJpOGQtaDRrOFhwdDVqZVJmblJzaFBrQmljMQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題"
-  },
-  {
-   "id": "S14",
-   "source": "報新聞 Mega News",
-   "title": "中小微喊借不到錢 土銀：核准率95%以上、利率約3%",
-   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQM3N6UHg5MW1xVy1tT2t6anVnd1dJYWpaRG1oVkZ2dHZtdHBHeEJhS2tDdTRFcF9kZzdRSGk3Z1lLWXFIOTdaR29aa2NIUVVpakpUa1JMazNQUnhmWmxMS1RITTEwRnd6RnBhaG1JRmh4dWQ5TDRrczh0X053YkhMVkZ5TzJkRXV1Q2hLODNpakNJcy13VXNxUHRUSHlSVzlFM2k1QTBINXJPekM4elRGUDVhbnFUYjBCUWJvUVFuUkxCR2xSajJvMVFEeERzSU9vT29kTVpyMmFKZ3pleWoyWGxqV3gwbDlTbDlPcUwwTFJ5WUpvVG1SMnBuM05wWXlvWE5zT3VFLUgzYnNnMmpVVm9pT0ZmMVVYb2FkUTVROHpXNFZRRnNBZUJqUzBaTGdlTEc3YzQ3Y0FHcmctN2RIbjNHdE50d0VySlY2U1JaMWxrOEpJRVo5RGdtMHdyVFU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-   "read": "僅標題"
   },
   {
    "id": "S15",
@@ -98,18 +84,6 @@
    ]
   },
   {
-   "id": "S7",
-   "source": "永豐銀行",
-   "title": "MMA 非約定轉帳新增跨裝置驗證",
-   "url": "https://bank.sinopac.com/sinopacBT/about/news-center/news/content/20261216.html",
-   "published": "2026-12-16",
-   "read": "全文",
-   "evidence": [
-    "電腦網頁版非約定轉帳",
-    "行動裝置綁定及 FIDO 生物辨識"
-   ]
-  },
-  {
    "id": "S8",
    "source": "中國信託",
    "title": "房屋貸款注意事項",
@@ -133,10 +107,56 @@
    ]
   },
   {
-   "id": "S18",
+   "id": "T",
+   "source": "臺灣證券交易所",
+   "title": "十二月十八日每日市場成交資訊",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261218&response=json",
+   "read": "官方資料檔",
+   "evidence": [
+    "加權指數38,437.38，漲170.15點",
+    "成交金額1,059,704,025,774元"
+   ]
+  },
+  {
+   "id": "N",
+   "source": "聯合信用卡處理中心",
+   "title": "AI智能代理展現支付創新成果",
+   "url": "https://www.nccc.com.tw/wps/wcm/connect/zh/home/AboutNCCC/News/",
+   "read": "僅標題"
+  },
+  {
+   "id": "CT",
+   "source": "風傳媒",
+   "title": "2026台北金融科技展中國信託推9大創新金融應用「AI分行嚮導」初登場阻詐聯防團隊榮獲金融科技獎",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14S1NibndWaF8wN3NuUG9fVUhfWXBXMGg3b2xVbklUWnBVWkJhS0trYU1SYzh1XzlZdU5jTEpQRFZOdk56aFlsaGlkYlpQQQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題"
+  },
+  {
+   "id": "TX",
+   "source": "Yahoo新聞",
+   "title": "台新新光金控展現AI金融新實力！攜三大子公司亮相2026台北金融科技展，打造智慧金融生活新藍圖",
+   "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPeE11SHZMYlNub2FYbjA3WEg2Z2tDYTJBWlJ2Z3F5em41OWoyTGcwQ3YySDJJNmxGbjF0dnlONmlPaVNRMTFWd1dCQk1PZWUyNV9JcU9zSmxrSk5VT25pSG5aSnVmZEwtamhYWGdSN3NBazJqdEJSVDZDeU9xLXdBSHlaY1NseGFYMVRCU2RmdEdvTkJrUHVzeFNhNURnZ1dnTEE0WFVDbEtIY0p6X3d5Z09ZUGEtOW5sRFo2LWJxenFTWjctcUo5cHBtY2N0cGZBZGxxR0t2LV81ZS1YUlJPMVhpem8yY2h3VTRIbW5SSVNWYlR2ZHgyNW04am1xOHJEMEZxQTVNX19XUTQtZXpGQlJjSkxoNG05bUhUVVc0a3BLTkFGMERqS0d4dFlfSkctYnFCcm5SQlJuOENhZ2xteFFzZVdGUEdIa2xoNUxjUmNVVGJYOHpqaU90bndNYmZrWFItTW9nYW83VHp4UVBLOWphdkphbFFYb25OVmIzSTBsOXZ4ZGVqUl9KODZwODI4ZG5TV2VBSzFkNFJQU3dzN1lWUTBqTHR1YVgwTFQ0YUhRVm1rd2t5c1JaUksyRjd5VWZzNGh3QlNXNjMwSVd0WGRKcjRtc2UyaE4xSWx1cG1zTmtQN3JpeDE5blMzWl82a3FCU2UwemQ4Yk5Tc1g4RVVZejN1aHlGRWJORTlzNmNjV05CQTRRcERTN3E1TFVKYTh3b1l3dWUybDFMY2lGYkdn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題"
+  },
+  {
+   "id": "O",
+   "source": "UDN",
+   "title": "勞保紓困貸款首日開放申請大當機 土地銀行回應了",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RcHFHamdhZWcxcVl6R2lwU2Rxc0RYT1dzRDNBc2hYUVYxbnEzcUpCWE5pVkFGRWpkU3lyMDVhQmRnZ19raTA4aDU4dGtOSF9m0gFWQVVfeXFMTzJycFd5UVNrcDRUSGlNQmtJQnZ0bVc0S2Vsdnl4eDkzNGRWTmhvZGxCWFo3VFZERkhmd0tqT0tveW1ueGdhQXRsRk9NMm41a1daMmtSc1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題"
+  },
+  {
+   "id": "P",
    "source": "富聯網",
    "title": "《利率4-1》 臺灣銀行基準利率3.244%",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHN1UVB5NnpKUGFQWHZwaUhPZGpxbS13NzNlcDl3UFNiQjJKcGhZMzNGb2tIT0tRSW9aSzJRNmVjNDFSSUF6Y29lTGtYckNYWGo1djdUVE9FR25LLTYwVFR2UjFEZWFrc0JvMENicXpGQmJuMjhDdnBvU1RmTG9iMGpiOE5zYjAw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題"
+  },
+  {
+   "id": "Q",
+   "source": "工商時報",
+   "title": "央行升息誰最有感？存款利率未必跟好跟滿 青安房貸利率估升至1.9％",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWngzdFhFT21jU1JmTTVCTmFKcEVuY0FENzBSSWV5emNHYy11d3NNcEhHUVpsQUdWbU10aFU0TmczUFFiY1h1eWNWUzZWVDNkY2NCMVlhUGhoX2RuMjJZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "read": "僅標題"
   }
  ],
@@ -144,7 +164,7 @@
   "status": "未發起"
  },
  "consensus": [
-  "央行調整、銀行契約與個案風險是三個不同的核對層次。"
+  "以正式收盤及實際契約核對客戶資金，政策放寬不代表自動核貸。"
  ],
  "dissent": [],
  "sections": [
@@ -154,40 +174,42 @@
    "items": [
     {
      "label": "事實",
-     "conclusion": "央行升息半碼今日生效，重貼現率為2.125%。政策利率並非客戶貸款利率，銀行仍須核對契約的指標及調息日。",
-     "research": "官網公布三項政策利率自今日起調整；分行先區別政策利率、定儲指數與個別貸款重定價，不宜當場推算正式報價。",
+     "conclusion": "收盤後核對證交所數字：加權指數收38,437.38點，上漲170.15點。分行做資產與擔保品檢視應使用正式收盤值，不能以早盤波動代替。",
+     "research": "證交所同日資料亦列成交額；盤中劇烈波動與收盤漲幅不同。房貸自備款涉及股票變現時，應確認現金是否已到位，不以收盤上漲直接推定可付款。",
+     "sources": [
+      "T"
+     ]
+    },
+    {
+     "label": "事實",
+     "conclusion": "央行升息與房貸管制放寬同日起生效；重貼現率2.125%，自然人第2戶取消七成上限，但仍無寬限期。政策利率與個別貸款利率不能混用。",
+     "research": "官方決議及修正表分開處理資金價格與授信限制。分行先辨別普通第二戶與高價住宅等分類，再按契約的利率指標、調整日期及徵審條件說明。",
      "sources": [
       "S15"
      ]
     },
     {
      "label": "事實",
-     "conclusion": "自然人第2戶購屋貸款今日取消原七成上限，仍無寬限期；銀行可以依財務和擔保品條件做個案審查。房貸仍按個案評估。",
-     "research": "央行修正對照表把成數與寬限期分列。刪除法規上限只改變制度約束，並未要求銀行提高客戶核貸成數。須同步分辨個人所得、還款來源與房屋估值。",
+     "conclusion": "勞保紓困貸款已開放，但限符合資格的勞保被保險人，由指定通路受理。分行可轉介有短期周轉需要的客戶，不應把它當一般信貸優惠。",
+     "research": "勞保局公布網路、臨櫃及郵遞申請方式。對晚間新聞所提土銀系統異常，不用標題推定服務已復原；遇到申請問題先查官方通路及最新通知。",
      "sources": [
-      "S15"
+      "S4",
+      "O"
+     ]
+    },
+    {
+     "label": "待確認",
+     "conclusion": "晚間新聞出現金融科技展的分行導引與支付代理題材，聯卡中心官網亦列展示公告。實際部署時間及對客戶開放範圍仍須個別核對。",
+     "research": "分行嚮導的媒體標題不足以證明授信流程或產品定價已變更。支付代理是展示訊號，可追蹤授權、身分核驗與爭議處理，不把展場功能當常態服務。",
+     "sources": [
+      "CT",
+      "N"
      ]
     },
     {
      "label": "事實",
-     "conclusion": "高價住宅、自然人第3戶以上、法人購置住宅與餘屋的成數上限改為四成，高價住宅的認定另依所在地。適用範圍不可擴張。",
-     "research": "高價住宅三區門檻更新，須先正確判斷案件所在縣市與購置用途，再依各自對照欄位辨識限額與寬限期。高價住宅身分認定不能和普通第二戶混在一起。",
-     "sources": [
-      "S15"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "勞保被保險人紓困貸款今日開放申請，是政策性措施；申辦資格、額度及還款規則應直接查勞保局活動頁。正式條件以申請公告為準。",
-     "research": "對有周轉需求的客群，先區別是否符合政策管道及時間，再談一般消費信貸，不能把政策條件說成本行牌告。對已辦一般信用貸款者也不能自動套用。",
-     "sources": [
-      "S4"
-     ]
-    },
-    {
-     "label": "事實",
-     "conclusion": "中信金與安泰銀擬議交易仍待法定程序；股東會通知與成交結果不同，現階段不據此變更對客戶的承作承諾。本日先追公開審議時程。",
-     "research": "先讀證交所重大訊息及雙方公告；涉及股東會、交易條件及主管機關審查的資訊，與本行現行授信流程分開。不把外部估算當成本行已正式完成交易。",
+     "conclusion": "中信金擬議取得安泰銀股權仍有股東會及主管機關程序。對客端維持現行權利義務，無須因新聞自行改變授信窗口或申辦流程。",
+     "research": "股東會通知是程序節點，不是交易已完成的證明。日後若有主管機關決定或整合安排，應以正式揭露為準，不把報導中的方案推估當作已生效。",
      "sources": [
       "S11"
      ]
@@ -200,10 +222,11 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "已撥款案件不宜一概承諾可增貸。先看原案落在哪個類別、是否符合央行問答條件，再查借款用途、契約及銀行核定流程。",
-     "research": "央行問答對修正前已撥款案件另列條件，部分須核對資金用途切結。即使有適用空間，也應評估擔保品、還款來源與行內徵授規則，不將政策放寬理解為重新設定原合約。",
+     "conclusion": "對已撥款客戶，把貸款分類、原核准條件及資金用途逐案帶入央行問答。符合可比照修正條件也不等於可直接增加額度或變更契約。",
+     "research": "先把普通第二戶與高價住宅、法人或多戶案件區分，再核用途及切結；有資金缺口者先索取可證明的交屋計畫及還款來源，避免先承諾後補審。",
      "sources": [
       "S16",
+      "S15",
       "S8"
      ]
     }
@@ -215,8 +238,8 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "信貸端先區分短期紓困與一般消費融資；對有周轉需求的客戶，提供資格確認及還款規劃，不把低利政策款當成標準定價。先區分貸款用途。",
-     "research": "用勞保局資訊轉介符合條件者；不符合者仍應先檢視還款來源與整體債務負擔，再說明既有商業信貸程序。審視額度時，也要讓客戶理解每期還款負擔。",
+     "conclusion": "對月底周轉需求先區分政策紓困與商業信貸；若客戶需要速撥，應先看現金流、既有負債及必要用途，再說明不同申請管道。",
+     "research": "政策貸款的資格及期間由勞保局另訂。一般信貸仍以還款能力與實際核定條件為準，客戶若同時詢問多項資金來源，應先防止重複借款與還款負擔疊加。",
      "sources": [
       "S4"
      ]
@@ -229,11 +252,11 @@
    "items": [
     {
      "label": "待確認",
-     "conclusion": "臺銀基準利率見於午報媒體標題，正式比價前應補齊官網調整日、適用產品與加碼方式；土銀中小微融資也不能當成個人信貸樣本。",
-     "research": "同業資料先分為基準利率、實際起貸利率與總費用年百分率，逐項以官方產品資料核對。媒體標題只能提示追查對象，不能直接列入對客價目。",
+     "conclusion": "晚報同業資訊包含臺銀基準利率與台新新光的展場應用，前者不等於產品最終利率，後者也不是新授信功能已全面推出。兩者不能直接拿來對客比價。",
+     "research": "同業比較表只收有生效日、適用客群及費用的正式條件；媒體所列牌告與展場消息先列觀察。若做分行流程對照，應先確認服務範圍及客戶同意機制。",
      "sources": [
-      "S18",
-      "S14"
+      "P",
+      "TX"
      ]
     }
    ]
@@ -244,11 +267,12 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "分行優先回訪快交屋、已核貸未撥款與正在比較方案的客戶，先確認契約利率、資金缺口和補件日期，再談優惠與可安排的進度。",
-     "research": "以能核對的欄位拆解需求；對青安客戶另查政策方案與銀行公告，對迫近交屋個案先驗證撥款前置時間、備款及文件狀況，把無法承諾項目註記清楚。",
+     "conclusion": "先回訪已核未撥與近期交屋案件，依自備款確定程度和撥款日期排序。可提供有依據的月付試算，對未核條件明確標示待確認。",
+     "research": "分行說明時先拿到合約、交屋期限與客戶資金來源，另區分新青安補貼的官方規定及行內可辦時間。用客戶實際需要的日期倒推補件，不以地產估算代替承作。",
      "sources": [
+      "S8",
       "S3",
-      "S8"
+      "Q"
      ]
     }
    ]
@@ -259,11 +283,11 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "政策變動日容易出現假冒降息、代辦紓困或要求遠端操作的話術；涉及付款與裝置權限應加強查證。疑似受騙時優先止損。",
-     "research": "官方指出勿安裝來路不明程式或開高風險權限。先終止陌生操作，再由客戶自行聯絡官方管道確認申辦真偽。外部訊息不得直接當成轉帳或變更條件指令。",
+     "conclusion": "若客戶以股市資產作自備款或擔保品，先核可變現金額與到帳日；有假客服或不明應用程式介入時，改用官方管道重新驗證。",
+     "research": "高波動日最容易把帳面價值當成已到位款項。遇陌生訊息聲稱要配合調息或補貸安裝軟體，不跟著操作，改由客戶依銀行官方資料聯絡確認。",
      "sources": [
-      "S10",
-      "S4"
+      "T",
+      "S10"
      ]
     }
    ]
@@ -274,10 +298,11 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "主管先更新晨會口徑：分開列政策變化、被保留的限制及本行個案審查；明確指定窗口處理既有借戶調息詢問。不得提前報定個案價格。",
-     "research": "今天以官網修正表當核對來源，統一對客說法，並記下需要等各行牌告或合約生效通知才可確認的問題。優先盤點已出具報價但尚未完成簽約的案件。",
+     "conclusion": "今晚先把分行話術分成政策已生效、合約尚待核對、個案需重審三欄，再建立明早優先回訪名單。對未正式公告的優惠不預先報價。",
+     "research": "主管可抽查已出具報價且尚未簽約的案件，落實雙人複核調息指標及生效日；把迫近交屋的案件交由專責窗口處理，明確回報補件及授信狀態。",
      "sources": [
-      "S15"
+      "S15",
+      "S8"
      ]
     }
    ]
@@ -287,9 +312,9 @@
    "title": "未來值得追蹤的事件",
    "items": [
     {
-     "label": "分析",
-     "conclusion": "接著看各行正式利率與新青安公告，以及擬議併購後續審議；市場流傳的新利率或整合時程只列待查。提醒客服勿用試算值承諾。",
-     "research": "只記錄正式公告生效日期與適用客群。交易程序進展與房貸、信貸承作條件分開更新，不將新聞預估寫成事實。確切調整只用正式公告及當事人契約做核對。",
+     "label": "待確認",
+     "conclusion": "下一輪聚焦各行正式調息通知、新青安補貼公告及安泰銀交易程序；社群傳言和展場說法先留待查，不寫成單一市場報價。",
+     "research": "追蹤時應同時記來源、適用對象和起算日期，並把交易審議與授信產品更新分開。涉及新青安補貼一律回查財政部原文，不用媒體利率預測代替。",
      "sources": [
       "S3",
       "S11"
@@ -299,21 +324,21 @@
   }
  ],
  "previous_ai": {
-  "analyzed_at": "2026-12-18T08:28:42+08:00",
-  "based_on_news_updated": "2026-12-18T08:21:20+08:00",
+  "analyzed_at": "2026-12-18T12:32:13+08:00",
+  "based_on_news_updated": "2026-12-18T11:52:22+08:00",
   "mode": "單一 AI 分析"
  },
  "freshness": {
   "news_updated": "2026-12-18T17:50:56+08:00",
-  "based_on": "2026-12-18T11:52:22+08:00",
-  "in_sync": false,
-  "lag_hours": 5.98,
-  "state": "待更新"
+  "based_on": "2026-12-18T17:50:56+08:00",
+  "in_sync": true,
+  "lag_hours": 0,
+  "state": "同步"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-18T17:52:20+08:00",
-  "checked_by": "fetch_consult.py --validate（Actions）",
+  "checked_at": "2026-12-18T18:15:00+08:00",
+  "checked_by": "fetch_consult.py --validate",
   "errors": [],
   "warnings": []
  }
