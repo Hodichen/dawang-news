@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:22:35+08:00",
+ "updated": "2026-12-18T11:53:14+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -51,7 +51,7 @@
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
    "status": "live",
-   "count": 30
+   "count": 31
   },
   "foi": {
    "name": "金融消費評議中心 最新消息 RSS",
@@ -70,6 +70,16 @@
   }
  },
  "items": [
+  {
+   "date": "2026-12-18",
+   "issuer": "聯徵中心",
+   "title": "聯徵中心首次參加台北金融科技展 －－以「信用有序 未來有據」為題，打造互動式信用教育體驗",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22318",
+   "source": "聯徵中心公告",
+   "match": true,
+   "new": true
+  },
   {
    "date": "2026-12-17",
    "issuer": "金管會（銀行局）",
@@ -236,16 +246,6 @@
    "title": "預告修正「金融機構防制洗錢辦法」及修正「銀行業及其他經金融監督管理委員會指定之金融機構防制洗錢及打擊資恐內部控制與稽核制度實施辦法」部分條文。",
    "type": "預告",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060003&toolsflag=Y&dtable=NoticeLaw",
-   "source": "金管會法規預告",
-   "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-11-06",
-   "issuer": "金管會（銀行局）",
-   "title": "預告訂定「穩定幣發行許可及管理辦法」。",
-   "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060004&toolsflag=Y&dtable=NoticeLaw",
    "source": "金管會法規預告",
    "match": true,
    "new": false

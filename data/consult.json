@@ -285,16 +285,16 @@
   "mode": "單一 AI 分析"
  },
  "freshness": {
-  "news_updated": "2026-12-18T08:21:20+08:00",
+  "news_updated": "2026-12-18T11:52:22+08:00",
   "based_on": "2026-12-18T08:21:20+08:00",
-  "in_sync": true,
-  "lag_hours": 0,
-  "state": "同步"
+  "in_sync": false,
+  "lag_hours": 3.52,
+  "state": "待更新"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-18T08:28:42+08:00",
-  "checked_by": "fetch_consult.py --validate",
+  "checked_at": "2026-12-18T11:53:34+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
   "errors": [],
   "warnings": []
  }
