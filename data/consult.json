@@ -11,11 +11,11 @@
    "role": "主分析"
   }
  ],
- "analyzed_at": "2026-12-18T08:28:42+08:00",
+ "analyzed_at": "2026-12-18T12:32:13+08:00",
  "date": "2026-12-18",
- "based_on_news_updated": "2026-12-18T08:21:20+08:00",
+ "based_on_news_updated": "2026-12-18T11:52:22+08:00",
  "generated_by": "CHATGPT-DAWANG",
- "note": "晨報按當槽新聞核對；房貸政策、信貸用途與同業個案分開。",
+ "note": "午報重查央行及已撥款問答；新增分行交屋回訪與同業報價查核。",
  "sources_read": [
   {
    "id": "S10",
@@ -120,6 +120,24 @@
     "實際貸款條件依銀行核准內容",
     "年利率與總費用年百分率另揭露"
    ]
+  },
+  {
+   "id": "S16",
+   "source": "中央銀行",
+   "title": "已撥款案件如何適用12月18日修正規定",
+   "url": "https://www.cbc.gov.tw/tw/cp-4227-190946-e3605-1.html",
+   "read": "全文",
+   "evidence": [
+    "部分已撥款案件得依條件比照修正規定",
+    "增貸用途須符合切結及規範，非一律適用"
+   ]
+  },
+  {
+   "id": "S18",
+   "source": "富聯網",
+   "title": "《利率4-1》 臺灣銀行基準利率3.244%",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHN1UVB5NnpKUGFQWHZwaUhPZGpxbS13NzNlcDl3UFNiQjJKcGhZMzNGb2tIT0tRSW9aSzJRNmVjNDFSSUF6Y29lTGtYckNYWGo1djdUVE9FR25LLTYwVFR2UjFEZWFrc0JvMENicXpGQmJuMjhDdnBvU1RmTG9iMGpiOE5zYjAw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題"
   }
  ],
  "cross_check": {
@@ -182,10 +200,10 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "調整客戶詢問腳本：既有浮動利率戶先查契約，新申請戶先分辨首購、自然人第2戶、其他受限用途。遇不確定個案由徵審確認。",
-     "research": "取消成數上限不一定增加可貸額度。向客戶說明核貸需依收入、還款能力、擔保品估值及銀行內部條件個案決定。客戶需要的是可交付的時間表與書面條件。",
+     "conclusion": "已撥款案件不宜一概承諾可增貸。先看原案落在哪個類別、是否符合央行問答條件，再查借款用途、契約及銀行核定流程。",
+     "research": "央行問答對修正前已撥款案件另列條件，部分須核對資金用途切結。即使有適用空間，也應評估擔保品、還款來源與行內徵授規則，不將政策放寬理解為重新設定原合約。",
      "sources": [
-      "S15",
+      "S16",
       "S8"
      ]
     }
@@ -211,10 +229,11 @@
    "items": [
     {
      "label": "待確認",
-     "conclusion": "同業撥貸排隊報導可列服務觀察，但無法證明全市場、特定銀行或所有案件的等待時間與水位。以公開資訊和實際回饋核對。",
-     "research": "以本分行實際承作紀錄與同業公開承諾交叉比較，優先核對已核准但尚未撥款的交屋日期與可行備案。不要把任何同業個案擴為整體銀行承作能力。",
+     "conclusion": "臺銀基準利率見於午報媒體標題，正式比價前應補齊官網調整日、適用產品與加碼方式；土銀中小微融資也不能當成個人信貸樣本。",
+     "research": "同業資料先分為基準利率、實際起貸利率與總費用年百分率，逐項以官方產品資料核對。媒體標題只能提示追查對象，不能直接列入對客價目。",
      "sources": [
-      "S13"
+      "S18",
+      "S14"
      ]
     }
    ]
@@ -225,10 +244,10 @@
    "items": [
     {
      "label": "分析",
-     "conclusion": "聚焦已排定交屋日期的房貸案，先核對估價與撥款條件，並分組安排第二戶諮詢，交代無寬限期的影響。重點是避免交屋付款落差。",
-     "research": "提供備妥證明、估價與資金安排的清單，將高風險案件提早交給徵審，避免以口頭成數預期替代核貸結果。應與客戶確認預定交屋與保留作業時間。",
+     "conclusion": "分行優先回訪快交屋、已核貸未撥款與正在比較方案的客戶，先確認契約利率、資金缺口和補件日期，再談優惠與可安排的進度。",
+     "research": "以能核對的欄位拆解需求；對青安客戶另查政策方案與銀行公告，對迫近交屋個案先驗證撥款前置時間、備款及文件狀況，把無法承諾項目註記清楚。",
      "sources": [
-      "S15",
+      "S3",
       "S8"
      ]
     }
@@ -280,21 +299,21 @@
   }
  ],
  "previous_ai": {
-  "analyzed_at": "2026-12-17T18:15:00+08:00",
-  "based_on_news_updated": "2026-12-17T17:54:41+08:00",
+  "analyzed_at": "2026-12-18T08:28:42+08:00",
+  "based_on_news_updated": "2026-12-18T08:21:20+08:00",
   "mode": "單一 AI 分析"
  },
  "freshness": {
   "news_updated": "2026-12-18T11:52:22+08:00",
-  "based_on": "2026-12-18T08:21:20+08:00",
-  "in_sync": false,
-  "lag_hours": 3.52,
-  "state": "待更新"
+  "based_on": "2026-12-18T11:52:22+08:00",
+  "in_sync": true,
+  "lag_hours": 0,
+  "state": "同步"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-18T11:53:34+08:00",
-  "checked_by": "fetch_consult.py --validate（Actions）",
+  "checked_at": "2026-12-18T12:32:13+08:00",
+  "checked_by": "fetch_consult.py --validate",
   "errors": [],
   "warnings": []
  }
