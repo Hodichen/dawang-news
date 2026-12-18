@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:53:14+08:00",
+ "updated": "2026-12-18T17:52:00+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -45,8 +45,8 @@
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
-   "status": "live",
-   "count": 10
+   "status": "stale",
+   "error": "ParseError('mismatched tag: line 12, column 11')"
   },
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
@@ -96,6 +96,16 @@
    "title": "修正「金融機構執行共同申報及盡職審查作業辦法」部分條文",
    "type": "修正",
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170183&log=detailLog",
+   "source": "全國法規資料庫",
+   "match": true,
+   "new": true
+  },
+  {
+   "date": "2026-12-17",
+   "issuer": "中央銀行",
+   "title": "修正「中央銀行對金融機構辦理不動產抵押貸款業務規定」，自115年12月18日生效",
+   "type": "修正",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170207&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
    "new": true
@@ -236,16 +246,6 @@
    "title": "預告「指定穩定幣發行人為洗錢防制法第五條第一項所稱之金融機構」草案。",
    "type": "預告",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=NoticeLaw",
-   "source": "金管會法規預告",
-   "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-11-06",
-   "issuer": "金管會（銀行局）",
-   "title": "預告修正「金融機構防制洗錢辦法」及修正「銀行業及其他經金融監督管理委員會指定之金融機構防制洗錢及打擊資恐內部控制與稽核制度實施辦法」部分條文。",
-   "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060003&toolsflag=Y&dtable=NoticeLaw",
    "source": "金管會法規預告",
    "match": true,
    "new": false
