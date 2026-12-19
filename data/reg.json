@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:20:36+08:00",
+ "updated": "2026-12-19T11:51:30+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -40,8 +40,8 @@
   },
   "moj": {
    "name": "全國法規資料庫 最新訊息",
-   "status": "stale",
-   "error": "URLError(OSError(101, 'Network is unreachable'))"
+   "status": "live",
+   "count": 20
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
@@ -82,33 +82,21 @@
   },
   {
    "date": "2026-12-17",
-   "issuer": "金管會（銀行局）",
-   "title": "檢送本會修正之「存款帳戶及其疑似不法或顯屬異常交易管理辦法」（下稱管理辦法）疑義問答集（下稱問答集）1份，並自即日起停止適用說明二所列6則函釋，請查照並轉知所屬會員。",
-   "type": "修正",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612170001&toolsflag=Y&dtable=NewsLaw",
-   "source": "金管會法令函釋",
-   "match": true,
-   "new": true,
-   "stale": true
-  },
-  {
-   "date": "2026-12-17",
    "issuer": "財政部",
    "title": "修正「金融機構執行共同申報及盡職審查作業辦法」部分條文",
    "type": "修正",
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170183&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
-   "new": true,
-   "stale": true
+   "new": true
   },
   {
    "date": "2026-12-17",
-   "issuer": "中央銀行",
-   "title": "修正「中央銀行對金融機構辦理不動產抵押貸款業務規定」，自115年12月18日生效",
+   "issuer": "金管會（銀行局）",
+   "title": "檢送本會修正之「存款帳戶及其疑似不法或顯屬異常交易管理辦法」（下稱管理辦法）疑義問答集（下稱問答集）1份，並自即日起停止適用說明二所列6則函釋，請查照並轉知所屬會員。",
    "type": "修正",
-   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170207&log=detailLog",
-   "source": "全國法規資料庫",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612170001&toolsflag=Y&dtable=NewsLaw",
+   "source": "金管會法令函釋",
    "match": true,
    "new": true,
    "stale": true
