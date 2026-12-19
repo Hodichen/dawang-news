@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:52:00+08:00",
+ "updated": "2026-12-19T08:20:36+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -30,23 +30,23 @@
  "sources": {
   "fsc_newlaw": {
    "name": "金管會 最新法令函釋 RSS",
-   "status": "live",
-   "count": 20
+   "status": "stale",
+   "error": "<HTTPError 403: 'Forbidden'>"
   },
   "fsc_notice": {
    "name": "金管會 法規草案預告 RSS",
-   "status": "live",
-   "count": 20
+   "status": "stale",
+   "error": "<HTTPError 403: 'Forbidden'>"
   },
   "moj": {
    "name": "全國法規資料庫 最新訊息",
-   "status": "live",
-   "count": 20
+   "status": "stale",
+   "error": "URLError(OSError(101, 'Network is unreachable'))"
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
    "status": "stale",
-   "error": "ParseError('mismatched tag: line 12, column 11')"
+   "error": "<HTTPError 403: 'Forbidden'>"
   },
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
@@ -88,7 +88,8 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612170001&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
    "match": true,
-   "new": true
+   "new": true,
+   "stale": true
   },
   {
    "date": "2026-12-17",
@@ -98,7 +99,8 @@
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170183&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
-   "new": true
+   "new": true,
+   "stale": true
   },
   {
    "date": "2026-12-17",
@@ -108,7 +110,8 @@
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170207&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
-   "new": true
+   "new": true,
+   "stale": true
   },
   {
    "date": "2026-12-15",
@@ -117,16 +120,6 @@
    "type": "公告",
    "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22372",
    "source": "聯徵中心公告",
-   "match": true,
-   "new": true
-  },
-  {
-   "date": "2026-12-10",
-   "issuer": "金管會（銀行局）",
-   "title": "預告修正「與境外機構合作或協助境外機構於我國境內從事電子支付機構業務相關行為管理辦法」。",
-   "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612100001&toolsflag=Y&dtable=NoticeLaw",
-   "source": "金管會法規預告",
    "match": true,
    "new": false
   },
@@ -141,34 +134,15 @@
    "new": false
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-10",
    "issuer": "金管會（銀行局）",
-   "title": "司法等機關向銀行查詢客戶存放款等相關資料之規定",
-   "type": "函令",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NewsLaw",
-   "source": "金管會法令函釋",
-   "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-12-04",
-   "issuer": "金管會（法律事務處）",
-   "title": "預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第11501975362號)--預告期間：2026.12.3~2027.1.4",
+   "title": "預告修正「與境外機構合作或協助境外機構於我國境內從事電子支付機構業務相關行為管理辦法」。",
    "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NoticeLaw",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612100001&toolsflag=Y&dtable=NoticeLaw",
    "source": "金管會法規預告",
    "match": true,
-   "new": false
-  },
-  {
-   "date": "2026-12-04",
-   "issuer": "金管會（法律事務處）",
-   "title": "預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品或服務前說明契約重要內容及揭露風險辦法」第六條、第十三條及「金融消費者保護法第二十九條第二項之一定額度」草案(金管法字第11501975363號)---預告期間：2026.12.3~2027.1.4",
-   "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
-   "source": "金管會法規預告",
-   "match": true,
-   "new": false
+   "new": false,
+   "stale": true
   },
   {
    "date": "2026-12-04",
@@ -181,6 +155,39 @@
    "new": false
   },
   {
+   "date": "2026-12-04",
+   "issuer": "金管會（銀行局）",
+   "title": "司法等機關向銀行查詢客戶存放款等相關資料之規定",
+   "type": "函令",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NewsLaw",
+   "source": "金管會法令函釋",
+   "match": true,
+   "new": false,
+   "stale": true
+  },
+  {
+   "date": "2026-12-04",
+   "issuer": "金管會（法律事務處）",
+   "title": "預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第11501975362號)--預告期間：2026.12.3~2027.1.4",
+   "type": "預告",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NoticeLaw",
+   "source": "金管會法規預告",
+   "match": true,
+   "new": false,
+   "stale": true
+  },
+  {
+   "date": "2026-12-04",
+   "issuer": "金管會（法律事務處）",
+   "title": "預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品或服務前說明契約重要內容及揭露風險辦法」第六條、第十三條及「金融消費者保護法第二十九條第二項之一定額度」草案(金管法字第11501975363號)---預告期間：2026.12.3~2027.1.4",
+   "type": "預告",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
+   "source": "金管會法規預告",
+   "match": true,
+   "new": false,
+   "stale": true
+  },
+  {
    "date": "2026-12-01",
    "issuer": "金管會（法律事務處）",
    "title": "公告勁榮企業股份有限公司為金融消費者保護法第三條第一項之金融服務業",
@@ -188,7 +195,8 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202612020001&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
    "match": true,
-   "new": false
+   "new": false,
+   "stale": true
   },
   {
    "date": "2026-11-30",
@@ -228,7 +236,8 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611110003&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
    "match": true,
-   "new": false
+   "new": false,
+   "stale": true
   },
   {
    "date": "2026-11-09",
@@ -238,7 +247,8 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611090005&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
    "match": true,
-   "new": false
+   "new": false,
+   "stale": true
   },
   {
    "date": "2026-11-06",
@@ -248,7 +258,8 @@
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=NoticeLaw",
    "source": "金管會法規預告",
    "match": true,
-   "new": false
+   "new": false,
+   "stale": true
   }
  ]
 }

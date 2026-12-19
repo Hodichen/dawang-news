@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:52:20+08:00",
+ "updated": "2026-12-19T08:22:18+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "levels": {
   "法律": "立法院通過之法律（如銀行法）",
@@ -46,17 +46,6 @@
  ],
  "calendar": [
   {
-   "date": "2026-12-18",
-   "title": "116年勞保紓困貸款開始受理（土地銀行；至 2027/1/4）",
-   "level": "政府政策方案",
-   "issuer": "勞動部勞工保險局",
-   "url": "https://www.bli.gov.tw/0110406.html",
-   "verified_at": "2026-12-07T17:00:00+08:00",
-   "why": "每人最高 10 萬元、年息 2.335%（官方公告）；屬政策性紓困貸款，非新青安、非一般信貸",
-   "days": 0,
-   "origin": "人工查核"
-  },
-  {
    "date": "2027-01-04",
    "title": "116年勞保紓困貸款受理截止",
    "level": "政府政策方案",
@@ -64,12 +53,12 @@
    "url": "https://events.bli.gov.tw/Activities/202612_01/",
    "verified_at": "2026-12-07T17:00:00+08:00",
    "why": "網路申請至當日 24 時",
-   "days": 17,
+   "days": 16,
    "origin": "人工查核"
   },
   {
    "date": "2027-01-04",
-   "days": 17,
+   "days": 16,
    "title": "法規預告期截止（可提意見）：預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第",
    "level": "主管機關規定（草案）",
    "issuer": "金管會（法律事務處）",
@@ -78,7 +67,7 @@
   },
   {
    "date": "2027-01-04",
-   "days": 17,
+   "days": 16,
    "title": "法規預告期截止（可提意見）：預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品",
    "level": "主管機關規定（草案）",
    "issuer": "金管會（法律事務處）",
@@ -134,6 +123,15 @@
   },
   {
    "date": "2026-12-10",
+   "title": "聯徵中心首次參展！2026 FinTech Taipei台北金融科技展，即將登場！",
+   "issuer": "聯徵中心",
+   "type": "公告",
+   "level": "待確認",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22317",
+   "basis": "僅依標題整理"
+  },
+  {
+   "date": "2026-12-10",
    "title": "預告修正「與境外機構合作或協助境外機構於我國境內從事電子支付機構業務相關行為管理辦法」。",
    "issuer": "金管會（銀行局）",
    "type": "預告",
@@ -142,12 +140,12 @@
    "basis": "僅依標題整理"
   },
   {
-   "date": "2026-12-10",
-   "title": "聯徵中心首次參展！2026 FinTech Taipei台北金融科技展，即將登場！",
+   "date": "2026-12-04",
+   "title": "防詐警訊宣導：防範個人資料外洩衍生詐騙，請提高警覺、切勿聽信不明指示操作",
    "issuer": "聯徵中心",
    "type": "公告",
    "level": "待確認",
-   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22317",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22354",
    "basis": "僅依標題整理"
   },
   {
@@ -175,15 +173,6 @@
    "type": "預告",
    "level": "主管機關規定",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
-   "basis": "僅依標題整理"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "防詐警訊宣導：防範個人資料外洩衍生詐騙，請提高警覺、切勿聽信不明指示操作",
-   "issuer": "聯徵中心",
-   "type": "公告",
-   "level": "待確認",
-   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22354",
    "basis": "僅依標題整理"
   },
   {
