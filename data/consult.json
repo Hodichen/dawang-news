@@ -250,16 +250,16 @@
   }
  ],
  "freshness": {
-  "news_updated": "2026-12-20T11:49:54+08:00",
+  "news_updated": "2026-12-20T17:48:37+08:00",
   "based_on": "2026-12-20T11:49:54+08:00",
-  "in_sync": true,
-  "lag_hours": 0,
-  "state": "同步"
+  "in_sync": false,
+  "lag_hours": 5.98,
+  "state": "待更新"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-20T12:12:24+08:00",
-  "checked_by": "fetch_consult.py --validate（小Cha）",
+  "checked_at": "2026-12-20T17:51:17+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
   "errors": [],
   "warnings": []
  }
