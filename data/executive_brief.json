@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-20T17:51:17+08:00",
+ "updated": "2026-12-21T08:23:28+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-20T17:48:37+08:00",
+ "news_updated": "2026-12-21T08:20:10+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
  "events": [
   {
    "rank": 1,
-   "cat": "peer",
-   "cat_name": "同業房貸信貸動態",
-   "title": "央行升息半碼！八大行庫21日全面調息定存族、房貸族兩樣情",
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "獨家／央行升息卻鬆綁限貸令！ 專家示警：借得到 不代表就扛得起",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "PChome Online 新聞標題：央行升息半碼！八大行庫21日全面調息定存族、房貸族兩樣情",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTFRYndMZDQ3LVpzZXJtQUZOVXdwbjZKRjNoN1pyd015UFBRWk9IT1ZvUFJiSVZRMzh6N1FNWWd3R0k5alBpUkY5VUdDRVhEZTdoU3p3MUtSUEN2cnFWZDN4amF3VWwwY2N3S1RNekxncDVRWjd3U1Q3SG00SVFaZ0hkbGNiSmpl?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "富房網標題：獨家／央行升息卻鬆綁限貸令！ 專家示警：借得到 不代表就扛得起",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NeHNNcndvXzhQbjNUMWQ0N2pMRlZialpCM2c4RG9kVmhBYUllRlBMRzVndkFRUVNZREN6Q01Qdnk2ZDc2eWFQUG0xeWwtd9IBX0FVX3lxTFAyY2tOZ3c3bzdNVFlhbDdRS0Mzamg3eG5vUTJFUDRQQjU3ZTV6WUltLU5QMThmOVJyWHRla2RLQjh2ZllTUEVNZzZtd1VlR2xGdUM2VUFnZEJZdUdjWFBV?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -30,8 +30,10 @@
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
    "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
+   "forecast": [
+    "獨家／央行升息卻鬆綁限貸令！ 專家示警：借得到 不代表就扛得起"
+   ],
+   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
     "尚未見官方公告或重訊佐證",
@@ -40,25 +42,25 @@
    "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
    "sources": [
     {
-     "source": "PChome Online 新聞",
-     "title": "央行升息半碼！八大行庫21日全面調息定存族、房貸族兩樣情",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTFRYndMZDQ3LVpzZXJtQUZOVXdwbjZKRjNoN1pyd015UFBRWk9IT1ZvUFJiSVZRMzh6N1FNWWd3R0k5alBpUkY5VUdDRVhEZTdoU3p3MUtSUEN2cnFWZDN4amF3VWwwY2N3S1RNekxncDVRWjd3U1Q3SG00SVFaZ0hkbGNiSmpl?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T18:00:33+08:00",
+     "source": "富房網",
+     "title": "獨家／央行升息卻鬆綁限貸令！ 專家示警：借得到 不代表就扛得起",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NeHNNcndvXzhQbjNUMWQ0N2pMRlZialpCM2c4RG9kVmhBYUllRlBMRzVndkFRUVNZREN6Q01Qdnk2ZDc2eWFQUG0xeWwtd9IBX0FVX3lxTFAyY2tOZ3c3bzdNVFlhbDdRS0Mzamg3eG5vUTJFUDRQQjU3ZTV6WUltLU5QMThmOVJyWHRla2RLQjh2ZllTUEVNZzZtd1VlR2xGdUM2VUFnZEJZdUdjWFBV?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T18:24:29+08:00",
      "official": false
     }
    ],
    "n_sources": 1,
-   "event_time": "2026-12-19T18:00:33+08:00",
-   "latest_time": "2026-12-19T18:00:33+08:00",
-   "importance": 76,
+   "event_time": "2026-12-20T18:24:29+08:00",
+   "latest_time": "2026-12-20T18:24:29+08:00",
+   "importance": 84,
    "imp_parts": {
     "credit": 30,
     "regulation": 20,
     "market": 20,
-    "risk": 0,
+    "risk": 8,
     "timely": 6
    },
-   "heat": 15
+   "heat": 5
   },
   {
    "rank": 2,
@@ -112,33 +114,22 @@
     "risk": 0,
     "timely": 6
    },
-   "heat": 6
+   "heat": 5
   },
   {
    "rank": 3,
-   "cat": "xinqing",
-   "cat_name": "新青安與政策房貸",
-   "title": "央行升息半碼！非首購房貸估3％起跳青安3.0、公教房貸利率一次看",
+   "cat": "peer",
+   "cat_name": "同業房貸信貸動態",
+   "title": "央行升息半碼！八大行庫21日全面調息 定存族、房貸族兩樣情",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "工商時報標題：央行升息半碼！非首購房貸估3％起跳青安3.0、公教房貸利率一次看",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvODdnSDVsdlg3VjBYVWZhM28zWVN6dGhIYVpXUS0ybnpSOTk2YzFDMzd4NGpjMUYzY0gtc0hueENieE1wWDl4aFNsM2VnMWpXd1pEbVFvSG5PcTZnbkNz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "好房網News標題：買房成本恐再增！首購房貸利率2.73％、第二戶逼近3％ 部分銀行釀續漲",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQkVKTWZtb2tIWGZGTl9sWmtTajhJNDNLWE5sUnlpMFpVMkZoMEZFVERjWkZYVlpQVmxoa0QzTnVjbW5lNnZNd1lJeFpLaDFDYU9FM3Y5ay12djA3MUNwMlRoLW82TlpweHJR0gFwQVVfeXFMT0VmT3gyOXVjcVVtUUFUUy1JUGh6WVB6YlhrZHVPa01TdDRIYUZpdDFtSWNVeVhtOF9TbUNWU09iSXpjUEhnNWMzTzJfSjhnV1dlZUg4NkZHcUR3UHVoVWxzNlpLTURBV29uX3hUOHI0TQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "住展雜誌標題：專題／央行升息半碼！房貸族每月多繳多少？4大鬆綁一次看",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMno2TnR4X3R6b1hzSUhCWjZXYnpLWFU3U3BENWkxVmk3NGhoV3ljdzFEb2FFQTRDVVVISFI5VHBYbzh4M0dBalpNa19HcVh0ZzN2VkNEQkNrTzh0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "樂屋網標題：央行升息半碼！八大行庫21日全面調息 定存族、房貸族兩樣情",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZDFjeXg4QV9lMnVWaHd6aHRyZUItcEJpeGpiVUN0Q0lNSFhsaHUtS3lXTlVoZTVlWGVOOWstZ2N2bF9lem5BdnhIbmJ2STR4Wl8taFhuSVRtaXcxbnc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [
-    "3％",
-    "2.73％"
-   ],
+   "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
     "bank": "存放款利差與資金成本可能變動",
@@ -149,42 +140,26 @@
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
    "rule": "rate",
-   "forecast": [
-    "央行升息半碼！非首購房貸估3％起跳青安3.0、公教房貸利率一次看",
-    "買房成本恐再增！首購房貸利率2.73％、第二戶逼近3％ 部分銀行釀續漲"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
+   "forecast": [],
+   "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
    ],
    "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
    "sources": [
     {
-     "source": "工商時報",
-     "title": "央行升息半碼！非首購房貸估3％起跳青安3.0、公教房貸利率一次看",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvODdnSDVsdlg3VjBYVWZhM28zWVN6dGhIYVpXUS0ybnpSOTk2YzFDMzd4NGpjMUYzY0gtc0hueENieE1wWDl4aFNsM2VnMWpXd1pEbVFvSG5PcTZnbkNz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T03:00:00+08:00",
-     "official": false
-    },
-    {
-     "source": "好房網News",
-     "title": "買房成本恐再增！首購房貸利率2.73％、第二戶逼近3％ 部分銀行釀續漲",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQkVKTWZtb2tIWGZGTl9sWmtTajhJNDNLWE5sUnlpMFpVMkZoMEZFVERjWkZYVlpQVmxoa0QzTnVjbW5lNnZNd1lJeFpLaDFDYU9FM3Y5ay12djA3MUNwMlRoLW82TlpweHJR0gFwQVVfeXFMT0VmT3gyOXVjcVVtUUFUUy1JUGh6WVB6YlhrZHVPa01TdDRIYUZpdDFtSWNVeVhtOF9TbUNWU09iSXpjUEhnNWMzTzJfSjhnV1dlZUg4NkZHcUR3UHVoVWxzNlpLTURBV29uX3hUOHI0TQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T16:39:33+08:00",
-     "official": false
-    },
-    {
-     "source": "住展雜誌",
-     "title": "專題／央行升息半碼！房貸族每月多繳多少？4大鬆綁一次看",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMno2TnR4X3R6b1hzSUhCWjZXYnpLWFU3U3BENWkxVmk3NGhoV3ljdzFEb2FFQTRDVVVISFI5VHBYbzh4M0dBalpNa19HcVh0ZzN2VkNEQkNrTzh0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T05:53:32+08:00",
+     "source": "樂屋網",
+     "title": "央行升息半碼！八大行庫21日全面調息 定存族、房貸族兩樣情",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZDFjeXg4QV9lMnVWaHd6aHRyZUItcEJpeGpiVUN0Q0lNSFhsaHUtS3lXTlVoZTVlWGVOOWstZ2N2bF9lem5BdnhIbmJ2STR4Wl8taFhuSVRtaXcxbnc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T05:02:59+08:00",
      "official": false
     }
    ],
-   "n_sources": 3,
-   "event_time": "2026-12-19T03:00:00+08:00",
-   "latest_time": "2026-12-19T16:39:33+08:00",
+   "n_sources": 1,
+   "event_time": "2026-12-20T05:02:59+08:00",
+   "latest_time": "2026-12-20T05:02:59+08:00",
    "importance": 73,
    "imp_parts": {
     "credit": 30,
@@ -197,139 +172,6 @@
   },
   {
    "rank": 4,
-   "cat": "xinqing",
-   "cat_name": "新青安與政策房貸",
-   "title": "央行升息引發青安貸款利率上調至1.9%！房貸族承受更大壓力",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "591新聞標題：央行升息引發青安貸款利率上調至1.9%！房貸族承受更大壓力",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLU2VHek9kZmwtcWlNWjRmSTBUUWt3WTJ3dFk1d3A0Ni1LWHhKOWdXWFBmYndENnlncUJPUlJVMldCWjk4MDRnYmx30gFPQVVfeXFMTlBOQzZ0NVM4T3U3bV81T1ozYnFCeHZWZTl1NFZ3ZFNTcGt3ZXNCMW9POFlJdjdsc1k1QXBGdTN5WHJEMER5YUU1dXJ0OHJqUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "經濟日報標題：央行升息 國銀存款利率12/21起調整",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rMTZ0bnhmRTlhTl9lY0otczlxZ1JHbTd1NXVmb3dKMmJBenEyNmN0QXpraVpZRUVlZXE3RUVmc05sVGxfSVVTQW9HdFFkMHBDRDZfMkRncmxUQdIBX0FVX3lxTE43SERfM3UybEZucXRDWlpyYlJGd0ZJRHVSTnh5dFc5clByN2d1NE1RUlFhd2Rxa2VHa1pva0FvWGdLSHo1cXV5MDdTMjFSekhxNGlqQzZ1cjlhR1UzbFZN?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "1.9%",
-    "12/21"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "存放款利差與資金成本可能變動",
-    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
-    "credit": "機動計息信貸的利率與月付金可能連動調整",
-    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
-    "risk": "升息時高負債比借款人的還款壓力上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
-   "sources": [
-    {
-     "source": "591新聞",
-     "title": "央行升息引發青安貸款利率上調至1.9%！房貸族承受更大壓力",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLU2VHek9kZmwtcWlNWjRmSTBUUWt3WTJ3dFk1d3A0Ni1LWHhKOWdXWFBmYndENnlncUJPUlJVMldCWjk4MDRnYmx30gFPQVVfeXFMTlBOQzZ0NVM4T3U3bV81T1ozYnFCeHZWZTl1NFZ3ZFNTcGt3ZXNCMW9POFlJdjdsc1k1QXBGdTN5WHJEMER5YUU1dXJ0OHJqUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T21:40:37+08:00",
-     "official": false
-    },
-    {
-     "source": "經濟日報",
-     "title": "央行升息 國銀存款利率12/21起調整",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rMTZ0bnhmRTlhTl9lY0otczlxZ1JHbTd1NXVmb3dKMmJBenEyNmN0QXpraVpZRUVlZXE3RUVmc05sVGxfSVVTQW9HdFFkMHBDRDZfMkRncmxUQdIBX0FVX3lxTE43SERfM3UybEZucXRDWlpyYlJGd0ZJRHVSTnh5dFc5clByN2d1NE1RUlFhd2Rxa2VHa1pva0FvWGdLSHo1cXV5MDdTMjFSekhxNGlqQzZ1cjlhR1UzbFZN?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T19:30:31+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-18T19:30:31+08:00",
-   "latest_time": "2026-12-18T21:40:37+08:00",
-   "importance": 73,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 3
-   },
-   "heat": 6
-  },
-  {
-   "rank": 5,
-   "cat": "cbc",
-   "cat_name": "央行",
-   "title": "最新／央行決議利率調升半碼！房市信用管制大鬆綁 豪宅門檻調升 取消第2戶成數上限",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "台灣好新聞標題：最新／央行決議利率調升半碼！房市信用管制大鬆綁 豪宅門檻調升 取消第2戶成數上限",
-     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNM3ZCNmNnQnlxY3RocVMxakhORFhtS2ZTWlJ2RWpLdktQNTRyZXpMdnlQZnZNRmJlQUNPRjNrLUlnaUJieExYMDBmS2hhTTAxaFFwbkx1X0Z1c3RKT0JLenZkUFUxSkRxUDVoejh1TnNJVnNiclRlbXdyb1FvVzI1UGhIbVp6QWZJWFgweXJnZDk1RWN2cnc3N0ZVaE5JclBoNUgxeGZQM0g5bTdGNlRmYTBMRFhnSWtMVU5vQWRIRm96bmxLeHRoTWxOM19iQ211VlgteEN1c3hab0d4N0tLdHF2MERySkVocW9JX21oWGEwcUo5M2diZlBIckJuVzFGbVFYeHpWWUtjbW5RajVmUkRFQy1CUGVBM2kxUFFFWUZjSGtIZHlBLWtDODdsaUxOMmdmZDZET2VhTFU5a0VRemk2dnZnQWd0VVc4UTQxWEFDS1VmcUZkY3RyN3U5N3BKN1V1RVh3dVhLZ0R2dzQ0Ry1KUXJZTHVDSkY4Y0M5ZjM3REx4a1V1em1FdFc2LU5ZZ2NMWUtFSkY3WHNHaFNVdkhtWGgtRGFCWnFmNmZUNmdCTFlDWVZXRF8xdHVlQlNOcWNwSVZ0NUdQOUVpVHJFRGRzYlc0dGJXVEEwTm5qZ2ROTjVGZjNjdXNhMExoR2U4RG4tamlBWTltUEQ4WWpxd3JFRzRqdUEzMUFUWmwxcXM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "威傳媒標題：央行大幅放寬房市信用管制！4大鬆綁一次看 總裁楊金龍曝考量",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yWGh4OHpDUWstdWIzYWRHZDNMVTdGTGxON3VtN2lvWWtVcGt1S0NzWDQ4ek9VckNLaFIyVS1oSnNfenhzaUgxQ2tn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "2戶"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "存放款利差與資金成本可能變動",
-    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
-    "credit": "機動計息信貸的利率與月付金可能連動調整",
-    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
-    "risk": "升息時高負債比借款人的還款壓力上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
-   "sources": [
-    {
-     "source": "台灣好新聞",
-     "title": "最新／央行決議利率調升半碼！房市信用管制大鬆綁 豪宅門檻調升 取消第2戶成數上限",
-     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNM3ZCNmNnQnlxY3RocVMxakhORFhtS2ZTWlJ2RWpLdktQNTRyZXpMdnlQZnZNRmJlQUNPRjNrLUlnaUJieExYMDBmS2hhTTAxaFFwbkx1X0Z1c3RKT0JLenZkUFUxSkRxUDVoejh1TnNJVnNiclRlbXdyb1FvVzI1UGhIbVp6QWZJWFgweXJnZDk1RWN2cnc3N0ZVaE5JclBoNUgxeGZQM0g5bTdGNlRmYTBMRFhnSWtMVU5vQWRIRm96bmxLeHRoTWxOM19iQ211VlgteEN1c3hab0d4N0tLdHF2MERySkVocW9JX21oWGEwcUo5M2diZlBIckJuVzFGbVFYeHpWWUtjbW5RajVmUkRFQy1CUGVBM2kxUFFFWUZjSGtIZHlBLWtDODdsaUxOMmdmZDZET2VhTFU5a0VRemk2dnZnQWd0VVc4UTQxWEFDS1VmcUZkY3RyN3U5N3BKN1V1RVh3dVhLZ0R2dzQ0Ry1KUXJZTHVDSkY4Y0M5ZjM3REx4a1V1em1FdFc2LU5ZZ2NMWUtFSkY3WHNHaFNVdkhtWGgtRGFCWnFmNmZUNmdCTFlDWVZXRF8xdHVlQlNOcWNwSVZ0NUdQOUVpVHJFRGRzYlc0dGJXVEEwTm5qZ2ROTjVGZjNjdXNhMExoR2U4RG4tamlBWTltUEQ4WWpxd3JFRzRqdUEzMUFUWmwxcXM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T22:17:02+08:00",
-     "official": false
-    },
-    {
-     "source": "威傳媒",
-     "title": "央行大幅放寬房市信用管制！4大鬆綁一次看 總裁楊金龍曝考量",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yWGh4OHpDUWstdWIzYWRHZDNMVTdGTGxON3VtN2lvWWtVcGt1S0NzWDQ4ek9VckNLaFIyVS1oSnNfenhzaUgxQ2tn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T20:02:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-18T20:02:00+08:00",
-   "latest_time": "2026-12-18T22:17:02+08:00",
-   "importance": 73,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 3
-   },
-   "heat": 6
-  },
-  {
-   "rank": 6,
    "cat": "ctbc",
    "cat_name": "中國信託",
    "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行公告授信資產之轉讓",
@@ -341,8 +183,8 @@
      "url": "https://mops.twse.com.tw/mops/#/web/t05st02"
     },
     {
-     "text": "鉅亨網標題：中信金:代子公司中國信託商業銀行公告授信資產之轉讓",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMW1iUWJHVVd2ZjM0blptNFQ5b0xHZEFaUVZIczFWQWdmUWlqdVotM19odlVibWRmWVhYMEt1ZURJbVBRVnh5YzlSYk5NakU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "經濟日報標題：中國信託 金融界奧斯卡大滿貫",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80RnVaeDVncmhTV2VWLUttUG1tX05vUll3Ym9DOXlXZFdhMWo0MTN0cUxCeEQ3ZnFjQTRMVEVXSUpKODZkLUFYYWpBVzNSbk5XUTl4eXJpRnBFeUpr?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -371,41 +213,181 @@
      "official": true
     },
     {
-     "source": "鉅亨網",
-     "title": "中信金:代子公司中國信託商業銀行公告授信資產之轉讓",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMW1iUWJHVVd2ZjM0blptNFQ5b0xHZEFaUVZIczFWQWdmUWlqdVotM19odlVibWRmWVhYMEt1ZURJbVBRVnh5YzlSYk5NakU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T18:13:52+08:00",
+     "source": "經濟日報",
+     "title": "中國信託 金融界奧斯卡大滿貫",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80RnVaeDVncmhTV2VWLUttUG1tX05vUll3Ym9DOXlXZFdhMWo0MTN0cUxCeEQ3ZnFjQTRMVEVXSUpKODZkLUFYYWpBVzNSbk5XUTl4eXJpRnBFeUpr?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-21T03:36:29+08:00",
      "official": false
     }
    ],
    "n_sources": 2,
-   "event_time": "2026-12-18T18:13:52+08:00",
-   "latest_time": "2026-12-18T18:15:09+08:00",
-   "importance": 68,
+   "event_time": "2026-12-18T18:15:09+08:00",
+   "latest_time": "2026-12-21T03:36:29+08:00",
+   "importance": 66,
    "imp_parts": {
     "credit": 30,
     "regulation": 15,
     "market": 20,
     "risk": 0,
-    "timely": 3
+    "timely": 1
    },
    "heat": 18
   },
   {
-   "rank": 7,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "止血帶拆一半，血還在流！信用管制放寬後 房市真能回溫？",
+   "rank": 5,
+   "cat": "xinqing",
+   "cat_name": "新青安與政策房貸",
+   "title": "升息效應+補貼逐年退場青安3.0申貸戶兩壓力夾擊",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "PChome Online 新聞標題：止血帶拆一半，血還在流！信用管制放寬後 房市真能回溫？",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEw2SFdidlRlelRNcjVJd0R3X0g5QV9LSUJrejR3UkNQNmt4VFhQUnRRaUttZkdvTmVPaW9oT0s1NDFLVVpFWjlsWlhwbTVYSm1RTFVLNldmeEhIT0I5QkhGUWEzazBrQjZPOEZpN1EzRGRrcVZxci1DTlByVmlKUExLSGVyaVF1?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "UDN標題：升息效應+補貼逐年退場青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85WFFaY2RxMEhBLTNZMWJxU0c4YW9lRVN6R1NVWFFfaGpZN2RKcjZkbS1ybzVVNzFkOHg2ODBzYzZKNW9DU2ZMaWVVWDdOSG55?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "樂屋網標題：止血帶拆一半，血還在流！信用管制放寬後 房市真能回溫？",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95VU9pa3FpUUxBY2l0N0ZHS2NHV1NLYk5SYnhDYV9UUTQxenZlRW9pQ0dFRVRlZkp5bWN2UE9DR3lCVkVLcDVnUHZ3TzJPbkJ0b0FfNElFeE5pN2ZNMFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "udn房地產標題：升息效應+補貼逐年退場青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjdfdlFuaW96aWJhMHBVYWEwWERiM29Ma2tyNC1VOWxZaGhCMmJDREhyNFJVOUlsU3MwX2xxSE15TGs0QUU5bzFPa2pmbk16dndweGNUbkg2T0x2RlBzRWotdHJGWUlkdDE3LUl6M3c5VFdwOHZuQjB3X1AwZW9mWFMybw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "經濟日報標題：升息效應+補貼逐年退場 青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3bGpnb0JmSk5WXy1QUFlLSHZYbkROMUhtdzhkUC1zdFQ4MTBtUzNLXzh5UzJWNGdraGR3UVo3Z1BnNW5qOTRwTGloNGRmYlVObXhXQ25uUTlNTHJSbXRQVEpfVWNRV1RiWUJyVF93aFM3a2hBNnhEYtIBX0FVX3lxTE1sVndsTXQxb25KQ2dMd2dDNnJzS01mTHpTMDVWSGxfdDc0bEdTQ0hkTllWQmtjMEQxSXZPWm1ESUxlV085UnFaS3NtTlNuVjRqei1lR3kxVkVnZUZFSjdz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "存放款利差與資金成本可能變動",
+    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
+    "credit": "機動計息信貸的利率與月付金可能連動調整",
+    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
+    "risk": "升息時高負債比借款人的還款壓力上升"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "rate",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證"
+   ],
+   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
+   "sources": [
+    {
+     "source": "UDN",
+     "title": "升息效應+補貼逐年退場青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85WFFaY2RxMEhBLTNZMWJxU0c4YW9lRVN6R1NVWFFfaGpZN2RKcjZkbS1ybzVVNzFkOHg2ODBzYzZKNW9DU2ZMaWVVWDdOSG55?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-21T02:24:50+08:00",
+     "official": false
+    },
+    {
+     "source": "udn房地產",
+     "title": "升息效應+補貼逐年退場青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjdfdlFuaW96aWJhMHBVYWEwWERiM29Ma2tyNC1VOWxZaGhCMmJDREhyNFJVOUlsU3MwX2xxSE15TGs0QUU5bzFPa2pmbk16dndweGNUbkg2T0x2RlBzRWotdHJGWUlkdDE3LUl6M3c5VFdwOHZuQjB3X1AwZW9mWFMybw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-21T02:24:50+08:00",
+     "official": false
+    },
+    {
+     "source": "經濟日報",
+     "title": "升息效應+補貼逐年退場 青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3bGpnb0JmSk5WXy1QUFlLSHZYbkROMUhtdzhkUC1zdFQ4MTBtUzNLXzh5UzJWNGdraGR3UVo3Z1BnNW5qOTRwTGloNGRmYlVObXhXQ25uUTlNTHJSbXRQVEpfVWNRV1RiWUJyVF93aFM3a2hBNnhEYtIBX0FVX3lxTE1sVndsTXQxb25KQ2dMd2dDNnJzS01mTHpTMDVWSGxfdDc0bEdTQ0hkTllWQmtjMEQxSXZPWm1ESUxlV085UnFaS3NtTlNuVjRqei1lR3kxVkVnZUZFSjdz?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-21T02:24:50+08:00",
+     "official": false
+    },
+    {
+     "source": "CMoney",
+     "title": "升息效應+補貼逐年退場青安3.0申貸戶兩壓力夾擊",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EQVhQazRJY3dyZzc0LXRMQ3VUTFRYVWt3WUJVU2Nqa2ZMSG1PSHJFME9yQ3ZjTkNGUXFIZEhSbk9ISExFa2NuN3pzZFRoSHN3VFNuLUNFdUE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T11:07:26+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 4,
+   "event_time": "2026-12-20T11:07:26+08:00",
+   "latest_time": "2026-12-21T02:24:50+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 13
+  },
+  {
+   "rank": 6,
+   "cat": "housing",
+   "cat_name": "房市",
+   "title": "汐止、蘆洲出現9字頭！央行限貸令難撼雙北房價？這6區預售屋單價全創高",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "富房網標題：汐止、蘆洲出現9字頭！央行限貸令難撼雙北房價？這6區預售屋單價全創高",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HSkVkUkpKamdTMEg4LWdSVERlUVVIRFVTSXlrSlRIY0hYVjRmTGpzb1lOaGViYVl1TFJYSEhjaURFNmx3N2xaQUlWLS0xUdIBX0FVX3lxTFBtY3B1UDY1RkFNS0ZUVDJ2S0pSd1B3MmVHN0w3Wmg0NkxOX1FSSVdiLVkwMGttRTVTaGxhbDVlT3JYRFdDU1MyZ3NKaG1fcUVrQy1aSjNlOTQ0ZUJxeDdn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "不動產放款集中度受監理關注，額度配置需保守",
+    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
+    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
+    "branch": "可針對首購與自住換屋客群說明現行成數規定",
+    "risk": "以信貸補自備款會推升整體負債比"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "credit_control",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "央行選擇性信用管制公告、銀行法72-2比率",
+   "sources": [
+    {
+     "source": "富房網",
+     "title": "汐止、蘆洲出現9字頭！央行限貸令難撼雙北房價？這6區預售屋單價全創高",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HSkVkUkpKamdTMEg4LWdSVERlUVVIRFVTSXlrSlRIY0hYVjRmTGpzb1lOaGViYVl1TFJYSEhjaURFNmx3N2xaQUlWLS0xUdIBX0FVX3lxTFBtY3B1UDY1RkFNS0ZUVDJ2S0pSd1B3MmVHN0w3Wmg0NkxOX1FSSVdiLVkwMGttRTVTaGxhbDVlT3JYRFdDU1MyZ3NKaG1fcUVrQy1aSjNlOTQ0ZUJxeDdn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T17:26:21+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-20T17:26:21+08:00",
+   "latest_time": "2026-12-20T17:26:21+08:00",
+   "importance": 58,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 2,
+    "risk": 0,
+    "timely": 6
+   },
+   "heat": 5
+  },
+  {
+   "rank": 7,
+   "cat": "peer",
+   "cat_name": "同業房貸信貸動態",
+   "title": "央行鬆綁限貸令！大讚心聲被聽見 台北房仲公會喊話銀行：別再卡房貸",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "三立新聞標題：央行鬆綁限貸令！大讚心聲被聽見 台北房仲公會喊話銀行：別再卡房貸",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9reGo1MG1oUGhndElXWGNnU0xPTHBNNE9ZQWdkcjRCS1dPZ1F1MVZPRWotNFh0Ty1aYjVBMVRpR2taNUxtU01QV9IBTEFVX3lxTE5IRnBPQjZRZGVLRTVIcDJjUkRhb2FUZkNlMDRDT1k0VXYxWkFUb3J3UGpRY1RMQXVkMV9nbHhxQUpmVmt5TEtiTVYyaFo?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "富房網標題：央行鬆綁限貸令！大讚心聲被聽見 台北房仲公會喊話銀行：別再卡房貸",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CTGJsbFVwNm5wTkc0WVJDdndYSE1PaDhBaGpBcEREUHFlajE2N3NmX214U0VfWWhBVlRMNFJ1dTg5ZGZiY083NWxjelpJUdIBX0FVX3lxTFBaOXlHNGYzYmNpdnRYcWZ4OV85VVRCZnNyY0pKYmY1elVCR29xbFpLQlhtSmFPSXJKQ1FiOHpTQWU0TEk4YThUT3MtekphQ29hWW1mWGkzd2FUZWlVYzFV?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "鏡週刊Mirror Media標題：限貸令鬆綁 房仲公會喊話銀行別再卡房貸",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYVo2X2Rpa2F2eXpadHBuVklJR3lDb0czVGVfMWlpelpoWkRoMkFoUGlUNF82MFVaUlBBMHc3NFFGNlh4SmV0bXdCWmxvaVZUcTBmZGM4TjVDREd2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -428,59 +410,54 @@
    "track": "央行選擇性信用管制公告、銀行法72-2比率",
    "sources": [
     {
-     "source": "PChome Online 新聞",
-     "title": "止血帶拆一半，血還在流！信用管制放寬後 房市真能回溫？",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEw2SFdidlRlelRNcjVJd0R3X0g5QV9LSUJrejR3UkNQNmt4VFhQUnRRaUttZkdvTmVPaW9oT0s1NDFLVVpFWjlsWlhwbTVYSm1RTFVLNldmeEhIT0I5QkhGUWEzazBrQjZPOEZpN1EzRGRrcVZxci1DTlByVmlKUExLSGVyaVF1?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T18:08:35+08:00",
+     "source": "三立新聞",
+     "title": "央行鬆綁限貸令！大讚心聲被聽見 台北房仲公會喊話銀行：別再卡房貸",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9reGo1MG1oUGhndElXWGNnU0xPTHBNNE9ZQWdkcjRCS1dPZ1F1MVZPRWotNFh0Ty1aYjVBMVRpR2taNUxtU01QV9IBTEFVX3lxTE5IRnBPQjZRZGVLRTVIcDJjUkRhb2FUZkNlMDRDT1k0VXYxWkFUb3J3UGpRY1RMQXVkMV9nbHhxQUpmVmt5TEtiTVYyaFo?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T17:49:00+08:00",
      "official": false
     },
     {
-     "source": "樂屋網",
-     "title": "止血帶拆一半，血還在流！信用管制放寬後 房市真能回溫？",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95VU9pa3FpUUxBY2l0N0ZHS2NHV1NLYk5SYnhDYV9UUTQxenZlRW9pQ0dFRVRlZkp5bWN2UE9DR3lCVkVLcDVnUHZ3TzJPbkJ0b0FfNElFeE5pN2ZNMFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-20T03:02:26+08:00",
+     "source": "富房網",
+     "title": "央行鬆綁限貸令！大讚心聲被聽見 台北房仲公會喊話銀行：別再卡房貸",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CTGJsbFVwNm5wTkc0WVJDdndYSE1PaDhBaGpBcEREUHFlajE2N3NmX214U0VfWWhBVlRMNFJ1dTg5ZGZiY083NWxjelpJUdIBX0FVX3lxTFBaOXlHNGYzYmNpdnRYcWZ4OV85VVRCZnNyY0pKYmY1elVCR29xbFpLQlhtSmFPSXJKQ1FiOHpTQWU0TEk4YThUT3MtekphQ29hWW1mWGkzd2FUZWlVYzFV?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T17:50:03+08:00",
+     "official": false
+    },
+    {
+     "source": "鏡週刊Mirror Media",
+     "title": "限貸令鬆綁 房仲公會喊話銀行別再卡房貸",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYVo2X2Rpa2F2eXpadHBuVklJR3lDb0czVGVfMWlpelpoWkRoMkFoUGlUNF82MFVaUlBBMHc3NFFGNlh4SmV0bXdCWmxvaVZUcTBmZGM4TjVDREd2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-20T17:49:00+08:00",
      "official": false
     }
    ],
-   "n_sources": 2,
-   "event_time": "2026-12-19T18:08:35+08:00",
-   "latest_time": "2026-12-20T03:02:26+08:00",
-   "importance": 68,
+   "n_sources": 3,
+   "event_time": "2026-12-20T17:49:00+08:00",
+   "latest_time": "2026-12-20T17:50:03+08:00",
+   "importance": 58,
    "imp_parts": {
     "credit": 30,
     "regulation": 20,
-    "market": 12,
+    "market": 2,
     "risk": 0,
     "timely": 6
    },
-   "heat": 4
+   "heat": 5
   },
   {
    "rank": 8,
-   "cat": "peer",
-   "cat_name": "同業房貸信貸動態",
-   "title": "央行升息紅利來了！八大公股銀行明起調升存款利率 「這家」加碼升至1.89％最高",
+   "cat": "housing",
+   "cat_name": "房市",
+   "title": "央行打開房市大門2027一旦再升息 首購恐掀「脫北潮」退往都會外圍",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "FTNN 新聞網標題：央行升息紅利來了！八大公股銀行明起調升存款利率 「這家」加碼升至1.89％最高",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxRmxqQ214bnl0NnNzLW5KN3ZKQjRKVTBZcVlIRFJCUGxiWW5uanFCbnlpamdFZnlMcnI5SEtpcU5EdFBQYmFMMDczUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "今周刊標題：央行升息定存族有福了！台銀8行庫調升存款利率、這家還加碼…郵局公佈了？定存100萬利息多賺1250元",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFUwbUVnT0pvenlCV0djWUZ6UnZrTXlGMmRaQnJ4d0lDSDJWb3VhSVNEV0t6cXJoQWZFVTkyM0Q1Z3FlUzlxNFdfWmVselplcmFIOFNIeU1lMzFOVWF0al9ROVpWdXl0RklhVllha3hjTURMNXR2bUhMT2NUVUVsOQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "UDN標題：台銀各天期存款利率調升",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LaVBBY3ZjYXNmV0l5dEt6Y2s1S3NkYldOZ2tJRmJoV3pkSG1qQWhMcWV3WXlMRzNaM3plREEyVnAwXzRFVW16dkFoRHBiZG4yblBJMmxB0gFWQVVfeXFMT0tpUEFjdmNhc2ZXSXl0S3pjazVLc2RiV05na0lGYmhXemRIbWpBaExxZXdZeUxHM1ozemVEQTJWcDBfNEVVbXp2QWhEcGJkbjJuUEkybEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "鏡週刊Mirror Media標題：央行打開房市大門2027一旦再升息 首購恐掀「脫北潮」退往都會外圍",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dEZxcVZjblpXbmtWMUUyS1NNbGdEdjRLNmpPaXVhMUQwbjFoLVhHZWdwMjFKS3F6MGxiX3FvX3pKYmJRRlNNYjJ1TDZJVHgzMFo2Q0lKSWhYNHAxdkF6TEJyZmNOUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [
-    "1.89％",
-    "100萬",
-    "1250元"
-   ],
+   "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
     "bank": "存放款利差與資金成本可能變動",
@@ -491,74 +468,28 @@
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
    "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
+   "forecast": [
+    "央行打開房市大門2027一旦再升息 首購恐掀「脫北潮」退往都會外圍"
+   ],
+   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
    ],
    "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
    "sources": [
     {
-     "source": "FTNN 新聞網",
-     "title": "央行升息紅利來了！八大公股銀行明起調升存款利率 「這家」加碼升至1.89％最高",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxRmxqQ214bnl0NnNzLW5KN3ZKQjRKVTBZcVlIRFJCUGxiWW5uanFCbnlpamdFZnlMcnI5SEtpcU5EdFBQYmFMMDczUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-20T16:00:00+08:00",
-     "official": false
-    },
-    {
-     "source": "今周刊",
-     "title": "央行升息定存族有福了！台銀8行庫調升存款利率、這家還加碼…郵局公佈了？定存100萬利息多賺1250元",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFUwbUVnT0pvenlCV0djWUZ6UnZrTXlGMmRaQnJ4d0lDSDJWb3VhSVNEV0t6cXJoQWZFVTkyM0Q1Z3FlUzlxNFdfWmVselplcmFIOFNIeU1lMzFOVWF0al9ROVpWdXl0RklhVllha3hjTURMNXR2bUhMT2NUVUVsOQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T18:04:00+08:00",
-     "official": false
-    },
-    {
-     "source": "UDN",
-     "title": "台銀各天期存款利率調升",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LaVBBY3ZjYXNmV0l5dEt6Y2s1S3NkYldOZ2tJRmJoV3pkSG1qQWhMcWV3WXlMRzNaM3plREEyVnAwXzRFVW16dkFoRHBiZG4yblBJMmxB0gFWQVVfeXFMT0tpUEFjdmNhc2ZXSXl0S3pjazVLc2RiV05na0lGYmhXemRIbWpBaExxZXdZeUxHM1ozemVEQTJWcDBfNEVVbXp2QWhEcGJkbjJuUEkybEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T03:11:51+08:00",
-     "official": false
-    },
-    {
-     "source": "工商時報",
-     "title": "定存族看過來！八大公股銀21日起調升存款利率 這家一年期定儲給到1.89％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00czJGaUdNSmZRcWhGVS1mSU81TWUxQ2x0VUVYUUx6em5aRXh6SGZWSGtDNHJjN3ZBUFBNa0pvQzk4RWtFaFdoYjY3YXBfRE5UQU4yQUhSZG9xX2tQQVZr?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T03:00:00+08:00",
-     "official": false
-    },
-    {
-     "source": "BigGo 財經",
-     "title": "央行升息半碼 台銀、一銀、合庫、土銀存款牌告利率12月21日同步調升",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FVkVxSWQwYWlMUmhEZFZaV2xWUGJwcUdkMXMyeld4aU1kTEItTVNUd0RIMy1yQXF3aUZ3clJsR2R0T1BmdGFXdFJXd3FXTEVwNzFQR0s2NXBHeVAydTBZeXlPRi1QQ1Z3NDFjemJUckJnMVRRaGRuZjNn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-19T00:35:00+08:00",
-     "official": false
-    },
-    {
-     "source": "CMoney投資網誌",
-     "title": "央行升息半碼重貼現率至2.125%，公股銀行全面調高新台幣存款利率-財經焦點情報站",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkZPYzRaQWwtWk1aMHFFYkJOR19tcXNoSlBEaklMTTVhb3M1Q2dES18wNjB2UTZFQmRocVdwWF8xUWVScXhKZnhYTjJGNWUtMnRjRU5yRm9NeUk5bTRRbDYxaXFEWW1jSlVKZXh4QkdxYU1TZk92dHFDTEVEY2xMSUJB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T20:21:23+08:00",
-     "official": false
-    },
-    {
-     "source": "LINE TODAY",
-     "title": "定存族看過來！央行升半碼 公股銀今陸續宣布調升存款利率、下周一12/21生效",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQTGM1akVROVJsYmgxckRKR3F0VTcxa001VUNJWjVGaUZNa2haY1JDdUl1VzRBelhZUlpBeUNXcy1HcGhJbDRDX09tXzhUaFZYaGxuMHh3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T20:11:19+08:00",
-     "official": false
-    },
-    {
-     "source": "聚財網",
-     "title": "央行升息半碼 兆豐銀下周一各類存款利率全面調升",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DMDJZZFRTNmE2dmpNYzc2Y0hNTDdVS21Hb1o3ZjJ5RXZUN1poMHlPX2JTcHJpajRROHYydUk3WloxbWd2cVBhWDVRd1g?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-18T19:49:11+08:00",
+     "source": "鏡週刊Mirror Media",
+     "title": "央行打開房市大門2027一旦再升息 首購恐掀「脫北潮」退往都會外圍",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dEZxcVZjblpXbmtWMUUyS1NNbGdEdjRLNmpPaXVhMUQwbjFoLVhHZWdwMjFKS3F6MGxiX3FvX3pKYmJRRlNNYjJ1TDZJVHgzMFo2Q0lKSWhYNHAxdkF6TEJyZmNOUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-21T07:00:00+08:00",
      "official": false
     }
    ],
-   "n_sources": 11,
-   "event_time": "2026-12-18T19:14:35+08:00",
-   "latest_time": "2026-12-20T16:00:00+08:00",
+   "n_sources": 1,
+   "event_time": "2026-12-21T07:00:00+08:00",
+   "latest_time": "2026-12-21T07:00:00+08:00",
    "importance": 57,
    "imp_parts": {
     "credit": 15,
@@ -567,7 +498,7 @@
     "risk": 0,
     "timely": 10
    },
-   "heat": 18
+   "heat": 8
   }
  ],
  "data_watch": [
