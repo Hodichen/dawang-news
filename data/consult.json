@@ -1,299 +1,299 @@
 {
-  "schema": 1,
-  "status": "ai",
-  "mode": "單一 AI 分析",
-  "participants": [
-    {
-      "name": "ChatGPT",
-      "family": "ChatGPT",
-      "type": "AI",
-      "platform": "ChatGPT",
-      "role": "主分析"
-    }
-  ],
-  "analyzed_at": "2026-12-21T12:33:32+08:00",
-  "date": "2026-12-21",
-  "based_on_news_updated": "2026-12-21T11:49:46+08:00",
-  "generated_by": "CHATGPT-DAWANG",
-  "note": "週一午報｜先排交屋、對保與補貼將到期案件，異常簡訊走官方客服。",
-  "sources_read": [
-    {
-      "id": "CBC",
-      "source": "中央銀行",
-      "title": "12月17日理監事聯席會議決議",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
-      "published": "2026-12-17",
-      "read": "全文",
-      "evidence": [
-        "自本年12月18日起實施",
-        "重貼現率2.125%",
-        "自然人第2戶購屋貸款刪除貸款成數上限，仍無寬限期",
-        "高價住宅、第3戶以上、法人住宅及餘屋部分由3成調升為4成"
-      ]
-    },
-    {
-      "id": "NTA",
-      "source": "財政部國庫署",
-      "title": "公股銀行辦理青年安心成家購屋優惠貸款原則",
-      "url": "https://www.nta.gov.tw/singlehtml/108?sectioninfo=5097763",
-      "read": "全文",
-      "evidence": [
-        "利率連動郵儲指定機動利率",
-        "申請條件、補貼期與適用方案需分開查核"
-      ]
-    },
-    {
-      "id": "LAND",
-      "source": "臺灣土地銀行",
-      "title": "土地銀行12月18日公布調整存款牌告利率",
-      "url": "https://www.landbank.com.tw/Bulletin/Detail/31d1817d-7af6-40ca-a3ce-b524009aacb7?code=H500",
-      "read": "全文",
-      "evidence": [
-        "2026年12月18日公告；自115年12月21日起實施",
-        "調整存款牌告利率"
-      ]
-    },
-    {
-      "id": "BLI",
-      "source": "勞保局",
-      "title": "116年勞保紓困貸款申請說明",
-      "url": "https://events.bli.gov.tw/Activities/202612_01/",
-      "read": "全文",
-      "evidence": [
-        "115年12月18日至116年1月4日",
-        "向土地銀行申辦，無須繳費",
-        "網路、臨櫃或郵寄"
-      ]
-    },
-    {
-      "id": "FSC",
-      "source": "金管會",
-      "title": "消費者信用貸款手續費與總費用年百分率",
-      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL001273",
-      "read": "全文",
-      "evidence": [
-        "契約應揭露總費用年百分率；實際借款期間與利率調整會影響結果。"
-      ]
-    },
-    {
-      "id": "CUB",
-      "source": "國泰世華銀行",
-      "title": "國泰世華銀行官方客服管道",
-      "url": "https://www.cathaybk.com.tw/cathaybk/personal/contact/help/guestbook/",
-      "read": "全文",
-      "evidence": [
-        "緊急事項或涉及個資請電洽官方客服。"
-      ]
-    },
-    {
-      "id": "CIB",
-      "source": "刑事警察局",
-      "title": "刑事局提醒慎防冒用金融機構的釣魚連結",
-      "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=26094d36-f617-40b5-9712-67b5199aac8b",
-      "read": "全文",
-      "evidence": [
-        "以官方管道查證，不在不明網站輸入個人資料。"
-      ]
-    },
-    {
-      "id": "CTBC",
-      "source": "臺灣證券交易所 重大訊息",
-      "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行公告授信資產之轉讓",
-      "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
-      "read": "僅標題",
-      "evidence": []
-    },
-    {
-      "id": "HOUSE",
-      "source": "UDN",
-      "title": "預售屋解約潮升溫每月達600件 內政部將檢討換約限制",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PaFM1c1Jmdm1jeFgtSkhFQkZCampCaU9zRkViTEdZUTBCb0YyZ0ZEbkhwUFhHYzRXU0JZeUZ3dGVOQXpxV2tvVEo4MUEzM0Q30gFWQVVfeXFMUGdzaDVvZWxBSzVDZFRDbHMtVHdHaVY4T2I5VHRUWng2b243YzM1c2lnNkFnZFpMby1sNkc0S0lhc213MjY1S2xHVUptVjc4NzBZbTJxeWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "evidence": []
-    },
-    {
-      "id": "BANKNEWS",
-      "source": "經理人",
-      "title": "國泰金發重訊證實銀行遭駭！存戶收到驗證簡訊怎麼辦？3 招確認帳戶安全",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ONkNPN2xfNGl6dmVMdXZyMkpYZC1GMlNxdkpla200X2FBb05uYWF0OFR6aFY5MVBBUjFwQUNxNUdlVkx2eE1RUUJ5TUJWXzQ3Q3lZRnFrQkRIRnZZaEVzbA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "evidence": []
-    }
-  ],
-  "cross_check": {
-    "status": "未發起",
-    "note": "本輪由 ChatGPT 單獨分析。"
-  },
-  "consensus": [
-    "政策、牌告及個案核貸各有適用範圍；新聞線索不等於結果。"
-  ],
-  "dissent": [],
-  "sections": [
-    {
-      "id": "top5",
-      "title": "今日五大重點",
-      "items": [
-        {
-          "label": "事實",
-          "conclusion": "央行撤除自然人第二戶購屋的成數上限，但第二戶仍無寬限期。高價住宅須先辨別適用類別；實貸額度仍取決於銀行個案授信。",
-          "research": "貸款未必能因政策調整拿到更高額度。接件先核對持屋和貸款狀況、標的類型與鑑價，再算自備款與首期本息，不把成數當成承諾。",
-          "sources": [
-            "CBC"
-          ]
-        },
-        {
-          "label": "分析",
-          "conclusion": "青安客戶來問月付時，先查撥貸日、契約利率計價及各項補貼終日，再由承貸行試算，不把媒體列出的起始利率套用所有借款人。",
-          "research": "同一利率政策對不同撥貸時間的借款人影響未必相同。建議把利率指標調整與補貼終止分開列，使用相同剩餘本金和期限比較。",
-          "sources": [
-            "NTA"
-          ]
-        },
-        {
-          "label": "事實",
-          "conclusion": "土銀新版存款牌告今天生效，先更新存款比較表。該公告不代表所有房貸與信貸同時調息，借款仍按約定指標及重訂時間核對。",
-          "research": "紀錄各產品適用的存款天期、利率生效日與文件來源。沒有逐行查到官方資料之前，不宜用單一銀行的存款公告推估其他機構房貸。",
-          "sources": [
-            "LAND"
-          ]
-        },
-        {
-          "label": "待確認",
-          "conclusion": "午報批次出現國泰世華網銀異常驗證簡訊報導。勿憑收到簡訊就判定交易成功或個資外洩；異常應透過銀行官網或官方客服查證。",
-          "research": "受理時把非本人驗證碼、帳戶鎖定與實際交易爭議分開登記。遇到可疑簡訊不點連結、不提供驗證碼，急件由官方客服接續處理。",
-          "sources": [
-            "BANKNEWS",
-            "CUB",
-            "CIB"
-          ]
-        },
-        {
-          "label": "待確認",
-          "conclusion": "交易所索引出現中信銀授信資產轉讓重訊。尚未逐項核對資產種類與交易條款，不能據此推論信用貸款政策、額度或客戶影響。",
-          "research": "若需在業務簡報引用，先從公開資訊觀測站定位對應原公告，核對標的、交易性質和適用範圍，確認與消金業務相關才納入比較。",
-          "sources": [
-            "CTBC"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mortgage",
-      "title": "房貸市場研判",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "先買後賣案件應依交屋日期倒推付款需求，列出貸款未下來、舊屋延後成交時的自備款缺口，不能把預估可貸當成可動用現金。",
-          "research": "按相同鑑價及還款條件比較如期賣出與延後賣出的情境。預售交割另看契約付款時點，解約報導與銀行實際逾放要分開。",
-          "sources": [
-            "CBC",
-            "HOUSE"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "credit",
-      "title": "信貸市場研判",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "短期資金需求先確認還款來源；比較一般信貸時，看總費用年百分率、各期實付及提前清償規定，符合資格才評估勞保紓困。",
-          "research": "讓客戶以相同金額和期限比較費用與到帳速度，避免只看首期促銷利率。勞保紓困有正式管道，請勿把身分文件交給陌生代辦。",
-          "sources": [
-            "FSC",
-            "BLI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "peer",
-      "title": "同業競爭觀察",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "同業看板把存款牌告、貸款引用的指標、個案報價分欄紀錄。只有能對應銀行名稱、產品及生效日的資料才放進正式比較。",
-          "research": "觀察資金成本前需先看到存款配置及各天期實際變動；房貸定價則另查核貸與契約窗口，不能由存款牌告推導全部貸款調幅。",
-          "sources": [
-            "LAND",
-            "CBC"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "branch",
-      "title": "分行通路商機",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "下午優先挑即將交屋、已約對保、補貼將到期三類案件，分別回覆缺件、付款與試算時點，而不是整批發同一份利率通知。",
-          "research": "接觸前先請承辦確認客戶進件狀態及資料時效；無法取得本息試算所需欄位時，說明回覆時間，不先口頭承諾成數或優惠。",
-          "sources": [
-            "CBC",
-            "NTA"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "risk",
-      "title": "授信風險提醒",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "客戶收到非本人發起的驗證簡訊，分行不可請客戶轉傳驗證碼。應在官方通路按是否有不明扣款分流，必要時轉客服調查。",
-          "research": "讓客戶保存收到通知的時間與交易紀錄，直接從銀行官網或原本安裝的應用程式聯繫。不要透過簡訊連結登入或回覆帳密。",
-          "sources": [
-            "CIB",
-            "CUB"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "actions",
-      "title": "主管行動建議",
-      "items": [
-        {
-          "label": "分析",
-          "conclusion": "主管可抽查本週對保前的說明紀錄，核對法規適用類別、報價有效日和月付試算是否分項，先更正混寫的話術再回覆客戶。",
-          "research": "同樣使用一份抽查清單記錄查證時間和正式依據。資料不足的案件由產品或授信窗口追認，不用市場新聞取代已核准的放行流程。",
-          "sources": [
-            "CBC",
-            "LAND"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "watch",
-      "title": "未來值得追蹤的事件",
-      "items": [
-        {
-          "label": "待確認",
-          "conclusion": "預售換約檢討先追正式公告或草案及過渡規則。未見主管機關文件，不以媒體所述討論內容修改客戶承諾或接件標準。",
-          "research": "若有新文件，先記生效日、適用對象及例外，另查交易取消與授信違約的資料口徑。兩者反映不同事實，不可將新聞筆數互推。",
-          "sources": [
-            "HOUSE"
-          ]
-        }
-      ]
-    }
-  ],
-  "freshness": {
-    "news_updated": "2026-12-21T11:49:46+08:00",
-    "based_on": "2026-12-21T11:49:46+08:00",
-    "in_sync": true,
-    "lag_hours": 0.0,
-    "state": "同步"
-  },
-  "quality_gate": {
-    "passed": true,
-    "checked_at": "2026-12-21T12:33:33+08:00",
-    "checked_by": "fetch_ai.py --validate / fetch_consult.py --validate",
-    "errors": [],
-    "warnings": []
+ "schema": 1,
+ "status": "ai",
+ "mode": "單一 AI 分析",
+ "participants": [
+  {
+   "name": "ChatGPT",
+   "family": "ChatGPT",
+   "type": "AI",
+   "platform": "ChatGPT",
+   "role": "主分析"
   }
+ ],
+ "analyzed_at": "2026-12-21T12:33:32+08:00",
+ "date": "2026-12-21",
+ "based_on_news_updated": "2026-12-21T11:49:46+08:00",
+ "generated_by": "CHATGPT-DAWANG",
+ "note": "週一午報｜先排交屋、對保與補貼將到期案件，異常簡訊走官方客服。",
+ "sources_read": [
+  {
+   "id": "CBC",
+   "source": "中央銀行",
+   "title": "12月17日理監事聯席會議決議",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+   "published": "2026-12-17",
+   "read": "全文",
+   "evidence": [
+    "自本年12月18日起實施",
+    "重貼現率2.125%",
+    "自然人第2戶購屋貸款刪除貸款成數上限，仍無寬限期",
+    "高價住宅、第3戶以上、法人住宅及餘屋部分由3成調升為4成"
+   ]
+  },
+  {
+   "id": "NTA",
+   "source": "財政部國庫署",
+   "title": "公股銀行辦理青年安心成家購屋優惠貸款原則",
+   "url": "https://www.nta.gov.tw/singlehtml/108?sectioninfo=5097763",
+   "read": "全文",
+   "evidence": [
+    "利率連動郵儲指定機動利率",
+    "申請條件、補貼期與適用方案需分開查核"
+   ]
+  },
+  {
+   "id": "LAND",
+   "source": "臺灣土地銀行",
+   "title": "土地銀行12月18日公布調整存款牌告利率",
+   "url": "https://www.landbank.com.tw/Bulletin/Detail/31d1817d-7af6-40ca-a3ce-b524009aacb7?code=H500",
+   "read": "全文",
+   "evidence": [
+    "2026年12月18日公告；自115年12月21日起實施",
+    "調整存款牌告利率"
+   ]
+  },
+  {
+   "id": "BLI",
+   "source": "勞保局",
+   "title": "116年勞保紓困貸款申請說明",
+   "url": "https://events.bli.gov.tw/Activities/202612_01/",
+   "read": "全文",
+   "evidence": [
+    "115年12月18日至116年1月4日",
+    "向土地銀行申辦，無須繳費",
+    "網路、臨櫃或郵寄"
+   ]
+  },
+  {
+   "id": "FSC",
+   "source": "金管會",
+   "title": "消費者信用貸款手續費與總費用年百分率",
+   "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL001273",
+   "read": "全文",
+   "evidence": [
+    "契約應揭露總費用年百分率；實際借款期間與利率調整會影響結果。"
+   ]
+  },
+  {
+   "id": "CUB",
+   "source": "國泰世華銀行",
+   "title": "國泰世華銀行官方客服管道",
+   "url": "https://www.cathaybk.com.tw/cathaybk/personal/contact/help/guestbook/",
+   "read": "全文",
+   "evidence": [
+    "緊急事項或涉及個資請電洽官方客服。"
+   ]
+  },
+  {
+   "id": "CIB",
+   "source": "刑事警察局",
+   "title": "刑事局提醒慎防冒用金融機構的釣魚連結",
+   "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=26094d36-f617-40b5-9712-67b5199aac8b",
+   "read": "全文",
+   "evidence": [
+    "以官方管道查證，不在不明網站輸入個人資料。"
+   ]
+  },
+  {
+   "id": "CTBC",
+   "source": "臺灣證券交易所 重大訊息",
+   "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行公告授信資產之轉讓",
+   "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
+   "read": "僅標題",
+   "evidence": []
+  },
+  {
+   "id": "HOUSE",
+   "source": "UDN",
+   "title": "預售屋解約潮升溫每月達600件 內政部將檢討換約限制",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PaFM1c1Jmdm1jeFgtSkhFQkZCampCaU9zRkViTEdZUTBCb0YyZ0ZEbkhwUFhHYzRXU0JZeUZ3dGVOQXpxV2tvVEo4MUEzM0Q30gFWQVVfeXFMUGdzaDVvZWxBSzVDZFRDbHMtVHdHaVY4T2I5VHRUWng2b243YzM1c2lnNkFnZFpMby1sNkc0S0lhc213MjY1S2xHVUptVjc4NzBZbTJxeWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": []
+  },
+  {
+   "id": "BANKNEWS",
+   "source": "經理人",
+   "title": "國泰金發重訊證實銀行遭駭！存戶收到驗證簡訊怎麼辦？3 招確認帳戶安全",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ONkNPN2xfNGl6dmVMdXZyMkpYZC1GMlNxdkpla200X2FBb05uYWF0OFR6aFY5MVBBUjFwQUNxNUdlVkx2eE1RUUJ5TUJWXzQ3Q3lZRnFrQkRIRnZZaEVzbA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": []
+  }
+ ],
+ "cross_check": {
+  "status": "未發起",
+  "note": "本輪由 ChatGPT 單獨分析。"
+ },
+ "consensus": [
+  "政策、牌告及個案核貸各有適用範圍；新聞線索不等於結果。"
+ ],
+ "dissent": [],
+ "sections": [
+  {
+   "id": "top5",
+   "title": "今日五大重點",
+   "items": [
+    {
+     "label": "事實",
+     "conclusion": "央行撤除自然人第二戶購屋的成數上限，但第二戶仍無寬限期。高價住宅須先辨別適用類別；實貸額度仍取決於銀行個案授信。",
+     "research": "貸款未必能因政策調整拿到更高額度。接件先核對持屋和貸款狀況、標的類型與鑑價，再算自備款與首期本息，不把成數當成承諾。",
+     "sources": [
+      "CBC"
+     ]
+    },
+    {
+     "label": "分析",
+     "conclusion": "青安客戶來問月付時，先查撥貸日、契約利率計價及各項補貼終日，再由承貸行試算，不把媒體列出的起始利率套用所有借款人。",
+     "research": "同一利率政策對不同撥貸時間的借款人影響未必相同。建議把利率指標調整與補貼終止分開列，使用相同剩餘本金和期限比較。",
+     "sources": [
+      "NTA"
+     ]
+    },
+    {
+     "label": "事實",
+     "conclusion": "土銀新版存款牌告今天生效，先更新存款比較表。該公告不代表所有房貸與信貸同時調息，借款仍按約定指標及重訂時間核對。",
+     "research": "紀錄各產品適用的存款天期、利率生效日與文件來源。沒有逐行查到官方資料之前，不宜用單一銀行的存款公告推估其他機構房貸。",
+     "sources": [
+      "LAND"
+     ]
+    },
+    {
+     "label": "待確認",
+     "conclusion": "午報批次出現國泰世華網銀異常驗證簡訊報導。勿憑收到簡訊就判定交易成功或個資外洩；異常應透過銀行官網或官方客服查證。",
+     "research": "受理時把非本人驗證碼、帳戶鎖定與實際交易爭議分開登記。遇到可疑簡訊不點連結、不提供驗證碼，急件由官方客服接續處理。",
+     "sources": [
+      "BANKNEWS",
+      "CUB",
+      "CIB"
+     ]
+    },
+    {
+     "label": "待確認",
+     "conclusion": "交易所索引出現中信銀授信資產轉讓重訊。尚未逐項核對資產種類與交易條款，不能據此推論信用貸款政策、額度或客戶影響。",
+     "research": "若需在業務簡報引用，先從公開資訊觀測站定位對應原公告，核對標的、交易性質和適用範圍，確認與消金業務相關才納入比較。",
+     "sources": [
+      "CTBC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mortgage",
+   "title": "房貸市場研判",
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "先買後賣案件應依交屋日期倒推付款需求，列出貸款未下來、舊屋延後成交時的自備款缺口，不能把預估可貸當成可動用現金。",
+     "research": "按相同鑑價及還款條件比較如期賣出與延後賣出的情境。預售交割另看契約付款時點，解約報導與銀行實際逾放要分開。",
+     "sources": [
+      "CBC",
+      "HOUSE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "title": "信貸市場研判",
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "短期資金需求先確認還款來源；比較一般信貸時，看總費用年百分率、各期實付及提前清償規定，符合資格才評估勞保紓困。",
+     "research": "讓客戶以相同金額和期限比較費用與到帳速度，避免只看首期促銷利率。勞保紓困有正式管道，請勿把身分文件交給陌生代辦。",
+     "sources": [
+      "FSC",
+      "BLI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peer",
+   "title": "同業競爭觀察",
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "同業看板把存款牌告、貸款引用的指標、個案報價分欄紀錄。只有能對應銀行名稱、產品及生效日的資料才放進正式比較。",
+     "research": "觀察資金成本前需先看到存款配置及各天期實際變動；房貸定價則另查核貸與契約窗口，不能由存款牌告推導全部貸款調幅。",
+     "sources": [
+      "LAND",
+      "CBC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "branch",
+   "title": "分行通路商機",
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "下午優先挑即將交屋、已約對保、補貼將到期三類案件，分別回覆缺件、付款與試算時點，而不是整批發同一份利率通知。",
+     "research": "接觸前先請承辦確認客戶進件狀態及資料時效；無法取得本息試算所需欄位時，說明回覆時間，不先口頭承諾成數或優惠。",
+     "sources": [
+      "CBC",
+      "NTA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "title": "授信風險提醒",
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "客戶收到非本人發起的驗證簡訊，分行不可請客戶轉傳驗證碼。應在官方通路按是否有不明扣款分流，必要時轉客服調查。",
+     "research": "讓客戶保存收到通知的時間與交易紀錄，直接從銀行官網或原本安裝的應用程式聯繫。不要透過簡訊連結登入或回覆帳密。",
+     "sources": [
+      "CIB",
+      "CUB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "actions",
+   "title": "主管行動建議",
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "主管可抽查本週對保前的說明紀錄，核對法規適用類別、報價有效日和月付試算是否分項，先更正混寫的話術再回覆客戶。",
+     "research": "同樣使用一份抽查清單記錄查證時間和正式依據。資料不足的案件由產品或授信窗口追認，不用市場新聞取代已核准的放行流程。",
+     "sources": [
+      "CBC",
+      "LAND"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "title": "未來值得追蹤的事件",
+   "items": [
+    {
+     "label": "待確認",
+     "conclusion": "預售換約檢討先追正式公告或草案及過渡規則。未見主管機關文件，不以媒體所述討論內容修改客戶承諾或接件標準。",
+     "research": "若有新文件，先記生效日、適用對象及例外，另查交易取消與授信違約的資料口徑。兩者反映不同事實，不可將新聞筆數互推。",
+     "sources": [
+      "HOUSE"
+     ]
+    }
+   ]
+  }
+ ],
+ "freshness": {
+  "news_updated": "2026-12-21T17:48:39+08:00",
+  "based_on": "2026-12-21T11:49:46+08:00",
+  "in_sync": false,
+  "lag_hours": 5.98,
+  "state": "待更新"
+ },
+ "quality_gate": {
+  "passed": true,
+  "checked_at": "2026-12-21T17:51:22+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
+  "errors": [],
+  "warnings": []
+ }
 }
