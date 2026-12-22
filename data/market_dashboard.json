@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:02:54+08:00",
+ "updated": "2026-12-22T17:53:38+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "note": "五大銀行＝台銀、合庫、一銀、華銀、土銀，非全體銀行，亦非中國信託實際承做。流量（當月新承做）與存量（月底餘額）不可相加或互除。",
  "kpis": [
@@ -11,14 +11,10 @@
    "kind": "流量｜當月新承做",
    "unit": "億元",
    "source": "中央銀行 新聞稿附表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
-   "published": "2026-11-20T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
+   "published": "2026-12-22T16:20:00+08:00",
    "status": "ok",
    "series": [
-    [
-     "2023-10",
-     787.74
-    ],
     [
      "2023-11",
      895.62
@@ -162,15 +158,19 @@
     [
      "2026-10",
      727.89
+    ],
+    [
+     "2026-11",
+     525.67
     ]
    ],
-   "period": "2026-10",
-   "value": 727.89,
-   "mom_period": "2026-09",
-   "mom": 4.31,
+   "period": "2026-11",
+   "value": 525.67,
+   "mom_period": "2026-10",
+   "mom": -27.78,
    "mom_unit": "%",
-   "yoy_period": "2025-10",
-   "yoy": 32.02,
+   "yoy_period": "2025-11",
+   "yoy": -10.61,
    "yoy_unit": "%",
    "history_months": 48,
    "anomalies": []
@@ -183,14 +183,10 @@
    "kind": "流量｜當月新承做加權平均",
    "unit": "%",
    "source": "中央銀行 新聞稿附表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
-   "published": "2026-11-20T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
+   "published": "2026-12-22T16:20:00+08:00",
    "status": "ok",
    "series": [
-    [
-     "2023-10",
-     2.077
-    ],
     [
      "2023-11",
      2.071
@@ -334,15 +330,19 @@
     [
      "2026-10",
      2.312
+    ],
+    [
+     "2026-11",
+     2.357
     ]
    ],
-   "period": "2026-10",
-   "value": 2.312,
-   "mom_period": "2026-09",
-   "mom": -0.003,
+   "period": "2026-11",
+   "value": 2.357,
+   "mom_period": "2026-10",
+   "mom": 0.045,
    "mom_unit": "個百分點",
-   "yoy_period": "2025-10",
-   "yoy": -0.001,
+   "yoy_period": "2025-11",
+   "yoy": 0.056,
    "yoy_unit": "個百分點",
    "history_months": 48,
    "anomalies": []
@@ -661,14 +661,10 @@
    "kind": "流量｜當月新承做加權平均",
    "unit": "%",
    "source": "中央銀行 新聞稿附表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
-   "published": "2026-11-20T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
+   "published": "2026-12-22T16:20:00+08:00",
    "status": "ok",
    "series": [
-    [
-     "2023-10",
-     2.9
-    ],
     [
      "2023-11",
      2.753
@@ -812,15 +808,19 @@
     [
      "2026-10",
      2.598
+    ],
+    [
+     "2026-11",
+     2.582
     ]
    ],
-   "period": "2026-10",
-   "value": 2.598,
-   "mom_period": "2026-09",
-   "mom": -0.03,
+   "period": "2026-11",
+   "value": 2.582,
+   "mom_period": "2026-10",
+   "mom": -0.016,
    "mom_unit": "個百分點",
-   "yoy_period": "2025-10",
-   "yoy": -0.115,
+   "yoy_period": "2025-11",
+   "yoy": -0.156,
    "yoy_unit": "個百分點",
    "history_months": 48,
    "anomalies": []
