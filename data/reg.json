@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:50:19+08:00",
+ "updated": "2026-12-22T08:26:58+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -40,8 +40,8 @@
   },
   "moj": {
    "name": "全國法規資料庫 最新訊息",
-   "status": "live",
-   "count": 20
+   "status": "stale",
+   "error": "URLError(OSError(101, 'Network is unreachable'))"
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
@@ -78,7 +78,7 @@
    "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22318",
    "source": "聯徵中心公告",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "date": "2026-12-17",
@@ -224,17 +224,6 @@
    "type": "修正",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611090005&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
-   "match": true,
-   "new": false,
-   "stale": true
-  },
-  {
-   "date": "2026-11-06",
-   "issuer": "金管會（銀行局）",
-   "title": "預告「指定穩定幣發行人為洗錢防制法第五條第一項所稱之金融機構」草案。",
-   "type": "預告",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202611060001&toolsflag=Y&dtable=NoticeLaw",
-   "source": "金管會法規預告",
    "match": true,
    "new": false,
    "stale": true
