@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:26:58+08:00",
+ "updated": "2026-12-22T12:01:55+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -40,8 +40,8 @@
   },
   "moj": {
    "name": "全國法規資料庫 最新訊息",
-   "status": "stale",
-   "error": "URLError(OSError(101, 'Network is unreachable'))"
+   "status": "live",
+   "count": 20
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
