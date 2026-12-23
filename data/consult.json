@@ -1,376 +1,376 @@
 {
-  "schema": 1,
-  "status": "ai",
-  "mode": "單一 AI 分析",
-  "participants": [
-    {
-      "name": "ChatGPT",
-      "family": "ChatGPT",
-      "type": "AI",
-      "platform": "ChatGPT",
-      "role": "主分析"
-    }
-  ],
-  "analyzed_at": "2026-12-23T08:23:28+08:00",
-  "date": "2026-12-23",
-  "based_on_news_updated": "2026-12-23T08:19:14+08:00",
-  "generated_by": "CHATGPT-DAWANG",
-  "note": "早報：官方資料與本輪新聞標題分開標示，無跨AI。",
-  "sources_read": [
-    {
-      "id": "S1",
-      "title": "央行115年11月五大銀行新承做放款平均利率",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
-      "evidence": [
-        "購屋貸款525.67億元，前月727.89億元，利率2.357%（前月2.312%）；消費性貸款121.78億元，利率2.582%；整體新承做加權平均利率2.223%，主因週轉金利率下降，均為11月資料。"
-      ],
-      "read": "官方資料檔",
-      "source": "中央銀行"
-    },
-    {
-      "id": "S2",
-      "title": "央行12月17日理監事會決議",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
-      "evidence": [
-        "12月18日起重貼現率2.125%；自然人第2戶購屋貸款取消成數上限但無寬限期，其他類別仍依規範。"
-      ],
-      "read": "全文",
-      "source": "中央銀行"
-    },
-    {
-      "id": "S3",
-      "title": "財政部青安11月統計",
-      "url": "https://www.nta.gov.tw/download/ffecf14837aa45958df543bf4933dd86",
-      "evidence": [
-        "11月受理3866戶、316.78億元，撥貸3155戶、261.64億元，受理與撥貸非同一批。"
-      ],
-      "read": "官方資料檔",
-      "source": "財政部國庫署"
-    },
-    {
-      "id": "S4",
-      "title": "勞保紓困貸款",
-      "url": "https://www.bli.gov.tw/0110406.html?q=%E5%8B%9E%E4%BF%9D",
-      "evidence": [
-        "12月18日至1月4日受理，最高10萬元，起始利率2.335%，有資格限制。"
-      ],
-      "read": "全文",
-      "source": "勞保局"
-    },
-    {
-      "id": "S5",
-      "title": "永豐與京城銀行服務異動",
-      "url": "https://bank.sinopac.com/sinopacBT/merge/merge/maintenance.html",
-      "evidence": [
-        "跨年系統切換，各通路中斷時段不同。"
-      ],
-      "read": "全文",
-      "source": "永豐銀行"
-    },
-    {
-      "id": "S6",
-      "title": "土銀存款利率調整",
-      "url": "https://www.landbank.com.tw/Bulletin/Detail/31d1817d-7af6-40ca-a3ce-b524009aacb7?code=H500",
-      "evidence": [
-        "12月21日存款利率調整。"
-      ],
-      "read": "全文",
-      "source": "土地銀行"
-    },
-    {
-      "id": "S7",
-      "title": "證交所12月22日收盤",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261222&response=json&type=IND",
-      "evidence": [
-        "加權指數38667.49，跌853.20點（2.16%）。"
-      ],
-      "read": "官方資料檔",
-      "source": "臺灣證券交易所"
-    },
-    {
-      "id": "S8",
-      "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行日本子行The Tokyo Star Bank, Limited 公告處分不良授信資產",
-      "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
-      "evidence": [
-        "【官方重訊】中信金（2891）：代子公司中國信託商業銀行日本子行The Tokyo Star Bank, Limited 公告處分不良授信資產"
-      ],
-      "read": "僅標題",
-      "source": "臺灣證券交易所 重大訊息"
-    },
-    {
-      "id": "S9",
-      "title": "銀行員濫用職權 金管會將訂「負面清單」畫紅線 明年上半年上路",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00aGlnUXhET0t1ajhFUWNHR3hXZWJ6eE9qTUx1d2IyY080MXlORkROYzRZRktLeWZ6MVN3Zmp3V3B1RkM5SFh1ZTdfLXJZWWttQTlaclNKaDladk8yMXdF0gFfQVVfeXFMTTRoaWdReERPS3VqOEVRY0dHeFdlYnp4T2pNTHV3YjJjTzQxeU5GRE5jNFlGS0t5ZnoxU3dmandXcHVGQzlIWHVlN18tcllZa21BOVpyU0poOVp2TzIxd0U?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "銀行員濫用職權 金管會將訂「負面清單」畫紅線 明年上半年上路"
-      ],
-      "read": "僅標題",
-      "source": "經濟日報"
-    },
-    {
-      "id": "S10",
-      "title": "央行鬆綁難解房貸荒！貸款排撥等半年 購屋族慘陷「交屋斷鏈」危機",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zV29ybFVXb2ZDd0l0ay1LWG80MFpkWkVyMzNpN0toeUZVMW9CNTBJMDE1Z2FhdWYybWF0M2xBV19YR2VTeTZ6YlJWQWpoZFFP?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "央行鬆綁難解房貸荒！貸款排撥等半年 購屋族慘陷「交屋斷鏈」危機"
-      ],
-      "read": "僅標題",
-      "source": "自由時報"
-    },
-    {
-      "id": "S11",
-      "title": "差點送出100萬！婦人解約儲蓄險急開空白支票 銀行行員驚覺有鬼報警攔詐",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEktZkxSUm9LaWFaeVJtcFZxMUo3SzBGYlhmQkFqZGhnc3F3X1BhQXNUZ21Ka0pzbFhzUkZDbGtIZUhRbWVqVHZNRWNFR3VSLTNYZ29UcVRUX0h5SUx2cnF1NWhienJYNTFtazd2LUFHZ3JHbExvLV81NmoxVlNOZW8tS0o0SlJjRXVKUmxR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "差點送出100萬！婦人解約儲蓄險急開空白支票 銀行行員驚覺有鬼報警攔詐"
-      ],
-      "read": "僅標題",
-      "source": "PChome Online 新聞"
-    },
-    {
-      "id": "S12",
-      "title": "信貸利率2.5%想借錢買0056！他看中7%殖利率想賺利差 網揭潛在風險：別只看配息",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOZ0h0Z1RJSGJ2X0JnY29JVnJHbVdIcmhpb1BaQmhqSmZLcEMtM3N2dlYzaVN5aDZOQTh2QmZCb25fNGpjY3pQT0tGMTJ4X181bFRXaFVxZUlNMGFuX0lxRTdyNjh2VE0wcy1IMUdpMHVyaTB0cUU1T0twTkowR1hVRklIbVFDOTRHakZXQkcxbXppT2FucXNuWDRoQXVIc0NVQXV3UlAzbU5lOW9Fd3NZdm9JT1dxcVctWXAzOFFNQkFYc0ZobndFV3FsSEdvdXZRQUZTdmoyVGRqWTNFdlJKbERhSDlsXzVjNXk2SEZ2OFNWSDczcU9KZHBtdlg0N2pfTVpfams5NUY3Z0dBbGpfenBZZlMwUWFfdzZ2Y2pTNzh2X0JNamk1eHc1WEc0WkxYYU01RE5pajU5aEY3X0I1d1lR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "信貸利率2.5%想借錢買0056！他看中7%殖利率想賺利差 網揭潛在風險：別只看配息"
-      ],
-      "read": "僅標題",
-      "source": "Yahoo股市"
-    },
-    {
-      "id": "S13",
-      "title": "台積電ADR挫3%台指期夜盤跌334點台股關注AI權值股",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbVpVODVCV0hTblo1ODJkT0JsVGx6Q0psQTdfelR1NnpPNlBLOVFpbWI4T0hXdmhiVlFVSnNhUTJFRmRCTS0zVm1RcDJSdHlhSEN0dUo1V2ZWSUppYXc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "台積電ADR挫3%台指期夜盤跌334點台股關注AI權值股"
-      ],
-      "read": "僅標題",
-      "source": "中央社 CNA"
-    },
-    {
-      "id": "S14",
-      "title": "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQWUN0dVJOZEZNV1g2bDlqOGJrWUJJcldsQTU2RHF3RUVSdEFTZTBoNVNUcVpSWGhLRXd6RFNwUGIxMGlxS0ZvYUpVcHAxZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線"
-      ],
-      "read": "僅標題",
-      "source": "風傳媒"
-    },
-    {
-      "id": "S15",
-      "title": "財部不再加碼補貼 青安3.0貸款利率升到1.9% 優惠期滿後2.4%",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44TF90c3FlTWJFbWJTdXhEUWE0QUQ5VGxFV29QVmc3YVVCVE5sSE91OTlrQmVsckVfc20yUlpwbVpUZHpCU0F4dFdxLTUtNGMxTllLalJUOU9TQXlTOHhj0gFfQVVfeXFMTjhMX3RzcWVNYkVtYlN1eERRYTRBRDlUbEVXb1BWZzdhVUJUTmxIT3U5OWtCZWxyRV9zbTJSWnBtWlRkekJTQXh0V3EtNS00YzFOWUtqUlQ5T1NBeVM4eGM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "財部不再加碼補貼 青安3.0貸款利率升到1.9% 優惠期滿後2.4%"
-      ],
-      "read": "僅標題",
-      "source": "經濟日報"
-    },
-    {
-      "id": "S16",
-      "title": "阻絕爛尾樓！台灣金聯攜一銀共推「續建資金承諾」",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9admFwWTN2Yk1LcDdZVGpRSmRWSEYzTGJqVzlKbFpRUEJVSGlhcEVabGVpNW9XRHlfR3p6cUdPQk84RkpoTVdYMl9KX0VlWkZpU3MzZjNYRENNUjJmZldFX0owdnhuWlpRWDhz0gFwQVVfeXFMT0ZucWh1YnNINTVkVEltcVU5Q0Q3RmZCaVdtanF3anVJSll5STV1NmpWN1c4QmxqZXY4dWZQVG1SYXlYdXhpakI4ajNtWFJ0RHRiSHdwcnhpVUc1eGh1UEJTTHFxVjYwaWdySFpGNC1fcg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "阻絕爛尾樓！台灣金聯攜一銀共推「續建資金承諾」"
-      ],
-      "read": "僅標題",
-      "source": "好房網News"
-    },
-    {
-      "id": "S17",
-      "title": "超高齡社會來臨 中國信託銀行布局樂齡金融",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrTTBxVDlkY1dTVDEtR2c4Vkx4MUVDNEZmTURwWVBYWG5uQzVJbTR2VkN4bkRVa1hjNEdCSHhybTZlZVhCRW5uNHN4akJSSFJhWUlJLS0tSnc0QQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "超高齡社會來臨 中國信託銀行布局樂齡金融"
-      ],
-      "read": "僅標題",
-      "source": "經濟日報"
-    },
-    {
-      "id": "S18",
-      "title": "國泰世華網銀遭駭客攻擊,存戶狂收驗證簡訊與海外異常嘗試的最新處理進度：金管會限12月30日前交報告",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oWFZxNVZXNHZMRVAybzE5S3JiWkUwNXljU2tpcHByQ28xNkRvR0drLThYbTRPb0RkRzh1UzNhcFRwZFNKdVBSVDQtaHNNVlE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "evidence": [
-        "國泰世華網銀遭駭客攻擊,存戶狂收驗證簡訊與海外異常嘗試的最新處理進度：金管會限12月30日前交報告"
-      ],
-      "read": "僅標題",
-      "source": "品傳媒"
-    }
-  ],
-  "cross_check": {
-    "status": "未發起"
-  },
-  "consensus": [],
-  "dissent": [],
-  "sections": [
-    {
-      "id": "top5",
-      "title": "今日五大重點",
-      "items": [
-        {
-          "conclusion": "央行昨公布五大銀行十一月購屋新承做525.67億元，平均利率2.357%。與前月相比量減價升，但統計期早於本月信用管制改變，也不代表中信承作。",
-          "research": "事實：前月金額727.89億元、利率2.312%；整體新貸加權利率反而降至2.223%，主要因週轉金利率下降。分析：不同借款用途的資金價格不能互相替代。",
-          "sources": [
-            "S1"
-          ],
-          "label": "分析"
-        },
-        {
-          "conclusion": "中信金重大訊息新增日本子行東京之星銀行處分不良授信資產，與台灣消金授信不同。尚未讀到交易金額、資產明細及損益，不宜推論房貸策略改變。",
-          "research": "事實：證交所收錄公告標題；待確認：處分資產種類、交易條件及對財務的影響須核對完整重訊與後續財報，不把海外個別資產處分當作本國消金縮表。",
-          "sources": [
-            "S8"
-          ],
-          "label": "分析"
-        },
-        {
-          "conclusion": "第二戶購屋貸款成數限制調整已生效，但仍無寬限期。即使主管機關放寬，實際可貸成數仍視客戶條件、銀行鑑價與授信審核，不應用鬆綁保證交屋。",
-          "research": "事實：央行決議已生效；分析：寬限期限制與成數上限是不同規則，分行應先檢核名下不動產及購屋用途，確認自備款是否足以覆蓋個別銀行核貸差額。",
-          "sources": [
-            "S2",
-            "S10"
-          ],
-          "label": "分析"
-        },
-        {
-          "conclusion": "市場關注行員濫用職權的禁止樣態及負面清單。現階段新聞稱仍在研議，不將尚未核對的細項當成生效規範；惟應先自查招攬話術與客戶自主決定。",
-          "research": "待確認：媒體報導監理方向，正式版本、生效日期與適用範圍仍待公告。分析：先檢視是否有不當施壓、費用揭露不足或授權紀錄不完整等情形，不需等待新規發布才改善。",
-          "sources": [
-            "S9"
-          ],
-          "label": "分析"
-        },
-        {
-          "conclusion": "昨台股收38667.49點，跌853.20點；今晨台積電海外存託憑證與台指期夜盤被報導走弱。今日現貨尚未開盤，不把夜盤波動當今日收盤或客戶實際資產損失。",
-          "research": "事實：證交所昨收數據可確認；夜盤及海外報導僅查標題。分析：有證券資金調度需求的客戶應先核實可動用金額與交割日，避免以市值直接估可還款現金。",
-          "sources": [
-            "S7",
-            "S13"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "mortgage",
-      "title": "房貸市場研判",
-      "items": [
-        {
-          "conclusion": "青安十一月受理3866戶與撥貸3155戶，是不同流程與時間點的統計，不宜相除當成核貸率。新案先釐清現行及新方案利率、補貼期限與未來正常攤還負擔。",
-          "research": "事實：財政部公告受理316.78億元、撥貸261.64億元。待確認：媒體所列未來優惠利率須回查最新正式方案及銀行條款。分析：申貸與交屋時程差異須按個案管理。",
-          "sources": [
-            "S3",
-            "S15"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "credit",
-      "title": "信貸市場研判",
-      "items": [
-        {
-          "conclusion": "十一月五大銀行消費性貸款平均利率2.582%，與準備借信用貸款投資高配息商品的客戶情境並不相同。報價應比較總費用及還款壓力，不以殖利率估保證利差。",
-          "research": "事實：央行消費性貸款為統計口徑，不等同純信貸。新聞所述借錢投資只是個案標題。分析：投資配息不固定，且借款付息與本金須按合約支付，需充分揭露風險。",
-          "sources": [
-            "S1",
-            "S12"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "peer",
-      "title": "同業競爭觀察",
-      "items": [
-        {
-          "conclusion": "土銀存款利率已調整，市場亦報導其他公股銀行提高存款利率。存款成本傳導到各類房貸、信貸並非同步，競品應分優惠期間、指標利率及費用評估。",
-          "research": "事實：土銀正式公告存款牌告調整。分析：銀行負債端定價與消金核貸受資金來源、授信風險和合約重訂價機制共同影響，不能用存款調幅直接推算放款利率變動。",
-          "sources": [
-            "S6",
-            "S2"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "branch",
-      "title": "分行通路商機",
-      "items": [
-        {
-          "conclusion": "年底宜優先追蹤撥款排程未確定的待交屋客戶，將急迫需求按資格與可負擔性分流。勞保紓困貸款適用符合條件者，可提醒官方服務，不能混同一般銀行貸款。",
-          "research": "事實：勞保局已有受理期限與資格條件；媒體報導部分交屋撥款困難，尚非全面排隊時間證明。分析：每一案件指定聯繫日期並確認資金所需時點，減少反覆詢問。",
-          "sources": [
-            "S4",
-            "S10"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "risk",
-      "title": "授信風險提醒",
-      "items": [
-        {
-          "conclusion": "空白支票攔詐及網銀異常驗證新聞顯示，客戶可能同時受到社交工程和數位通路攻擊。行員應把異常指示與客戶真實意願分開檢查，不代為完成可疑轉帳。",
-          "research": "待確認：相關案例目前僅有標題，未核對損失金額、涉案方式與調查結果。分析：遇異常交易先依內部流程查核本人、交易目的，告知客戶從官方入口聯絡銀行。",
-          "sources": [
-            "S11",
-            "S18"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "actions",
-      "title": "主管行動建議",
-      "items": [
-        {
-          "conclusion": "上午主管例會可要求案件清冊分別註記利率試算、文件完整度、鑑價與撥款可行日期；優先處理已有契約期限的案件，再根據客戶同意與可負擔性接觸潛在需求。",
-          "research": "分析：官方新承做統計與實際客戶核貸不是同一層級。將分行的流程卡點量化，而非因市場量價變化加壓放款，尤其要保留核價、揭露及風險覆核的實際記錄。",
-          "sources": [
-            "S1",
-            "S2",
-            "S10"
-          ],
-          "label": "分析"
-        }
-      ]
-    },
-    {
-      "id": "watch",
-      "title": "未來值得追蹤的事件",
-      "items": [
-        {
-          "conclusion": "跨年銀行系統切換可能影響轉帳與提款，已有正式服務異動公告。後續應逐一確認客戶扣繳日期、替代通路及公告更新；同時觀察續建資金方案是否有個案適用細節。",
-          "research": "事實：永豐京城已公布分通路維護安排；台灣金聯與一銀合作目前僅核對新聞標題。分析：不能直接保證建案續建或款項到帳，需以正式合約、銀行公告和實際受理結果為準。",
-          "sources": [
-            "S5",
-            "S16"
-          ],
-          "label": "分析"
-        }
-      ]
-    }
-  ],
-  "freshness": {
-    "news_updated": "2026-12-23T08:19:14+08:00",
-    "based_on": "2026-12-23T08:19:14+08:00",
-    "in_sync": true,
-    "lag_hours": 0.0,
-    "state": "同步"
-  },
-  "quality_gate": {
-    "passed": true,
-    "checked_at": "2026-12-23T08:23:39+08:00",
-    "checked_by": "fetch_consult.py（實際 CLI 驗收）",
-    "errors": [],
-    "warnings": []
+ "schema": 1,
+ "status": "ai",
+ "mode": "單一 AI 分析",
+ "participants": [
+  {
+   "name": "ChatGPT",
+   "family": "ChatGPT",
+   "type": "AI",
+   "platform": "ChatGPT",
+   "role": "主分析"
   }
+ ],
+ "analyzed_at": "2026-12-23T08:23:28+08:00",
+ "date": "2026-12-23",
+ "based_on_news_updated": "2026-12-23T08:19:14+08:00",
+ "generated_by": "CHATGPT-DAWANG",
+ "note": "早報：官方資料與本輪新聞標題分開標示，無跨AI。",
+ "sources_read": [
+  {
+   "id": "S1",
+   "title": "央行115年11月五大銀行新承做放款平均利率",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
+   "evidence": [
+    "購屋貸款525.67億元，前月727.89億元，利率2.357%（前月2.312%）；消費性貸款121.78億元，利率2.582%；整體新承做加權平均利率2.223%，主因週轉金利率下降，均為11月資料。"
+   ],
+   "read": "官方資料檔",
+   "source": "中央銀行"
+  },
+  {
+   "id": "S2",
+   "title": "央行12月17日理監事會決議",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+   "evidence": [
+    "12月18日起重貼現率2.125%；自然人第2戶購屋貸款取消成數上限但無寬限期，其他類別仍依規範。"
+   ],
+   "read": "全文",
+   "source": "中央銀行"
+  },
+  {
+   "id": "S3",
+   "title": "財政部青安11月統計",
+   "url": "https://www.nta.gov.tw/download/ffecf14837aa45958df543bf4933dd86",
+   "evidence": [
+    "11月受理3866戶、316.78億元，撥貸3155戶、261.64億元，受理與撥貸非同一批。"
+   ],
+   "read": "官方資料檔",
+   "source": "財政部國庫署"
+  },
+  {
+   "id": "S4",
+   "title": "勞保紓困貸款",
+   "url": "https://www.bli.gov.tw/0110406.html?q=%E5%8B%9E%E4%BF%9D",
+   "evidence": [
+    "12月18日至1月4日受理，最高10萬元，起始利率2.335%，有資格限制。"
+   ],
+   "read": "全文",
+   "source": "勞保局"
+  },
+  {
+   "id": "S5",
+   "title": "永豐與京城銀行服務異動",
+   "url": "https://bank.sinopac.com/sinopacBT/merge/merge/maintenance.html",
+   "evidence": [
+    "跨年系統切換，各通路中斷時段不同。"
+   ],
+   "read": "全文",
+   "source": "永豐銀行"
+  },
+  {
+   "id": "S6",
+   "title": "土銀存款利率調整",
+   "url": "https://www.landbank.com.tw/Bulletin/Detail/31d1817d-7af6-40ca-a3ce-b524009aacb7?code=H500",
+   "evidence": [
+    "12月21日存款利率調整。"
+   ],
+   "read": "全文",
+   "source": "土地銀行"
+  },
+  {
+   "id": "S7",
+   "title": "證交所12月22日收盤",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261222&response=json&type=IND",
+   "evidence": [
+    "加權指數38667.49，跌853.20點（2.16%）。"
+   ],
+   "read": "官方資料檔",
+   "source": "臺灣證券交易所"
+  },
+  {
+   "id": "S8",
+   "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行日本子行The Tokyo Star Bank, Limited 公告處分不良授信資產",
+   "url": "https://mops.twse.com.tw/mops/#/web/t05st02",
+   "evidence": [
+    "【官方重訊】中信金（2891）：代子公司中國信託商業銀行日本子行The Tokyo Star Bank, Limited 公告處分不良授信資產"
+   ],
+   "read": "僅標題",
+   "source": "臺灣證券交易所 重大訊息"
+  },
+  {
+   "id": "S9",
+   "title": "銀行員濫用職權 金管會將訂「負面清單」畫紅線 明年上半年上路",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00aGlnUXhET0t1ajhFUWNHR3hXZWJ6eE9qTUx1d2IyY080MXlORkROYzRZRktLeWZ6MVN3Zmp3V3B1RkM5SFh1ZTdfLXJZWWttQTlaclNKaDladk8yMXdF0gFfQVVfeXFMTTRoaWdReERPS3VqOEVRY0dHeFdlYnp4T2pNTHV3YjJjTzQxeU5GRE5jNFlGS0t5ZnoxU3dmandXcHVGQzlIWHVlN18tcllZa21BOVpyU0poOVp2TzIxd0U?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "銀行員濫用職權 金管會將訂「負面清單」畫紅線 明年上半年上路"
+   ],
+   "read": "僅標題",
+   "source": "經濟日報"
+  },
+  {
+   "id": "S10",
+   "title": "央行鬆綁難解房貸荒！貸款排撥等半年 購屋族慘陷「交屋斷鏈」危機",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zV29ybFVXb2ZDd0l0ay1LWG80MFpkWkVyMzNpN0toeUZVMW9CNTBJMDE1Z2FhdWYybWF0M2xBV19YR2VTeTZ6YlJWQWpoZFFP?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "央行鬆綁難解房貸荒！貸款排撥等半年 購屋族慘陷「交屋斷鏈」危機"
+   ],
+   "read": "僅標題",
+   "source": "自由時報"
+  },
+  {
+   "id": "S11",
+   "title": "差點送出100萬！婦人解約儲蓄險急開空白支票 銀行行員驚覺有鬼報警攔詐",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEktZkxSUm9LaWFaeVJtcFZxMUo3SzBGYlhmQkFqZGhnc3F3X1BhQXNUZ21Ka0pzbFhzUkZDbGtIZUhRbWVqVHZNRWNFR3VSLTNYZ29UcVRUX0h5SUx2cnF1NWhienJYNTFtazd2LUFHZ3JHbExvLV81NmoxVlNOZW8tS0o0SlJjRXVKUmxR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "差點送出100萬！婦人解約儲蓄險急開空白支票 銀行行員驚覺有鬼報警攔詐"
+   ],
+   "read": "僅標題",
+   "source": "PChome Online 新聞"
+  },
+  {
+   "id": "S12",
+   "title": "信貸利率2.5%想借錢買0056！他看中7%殖利率想賺利差 網揭潛在風險：別只看配息",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOZ0h0Z1RJSGJ2X0JnY29JVnJHbVdIcmhpb1BaQmhqSmZLcEMtM3N2dlYzaVN5aDZOQTh2QmZCb25fNGpjY3pQT0tGMTJ4X181bFRXaFVxZUlNMGFuX0lxRTdyNjh2VE0wcy1IMUdpMHVyaTB0cUU1T0twTkowR1hVRklIbVFDOTRHakZXQkcxbXppT2FucXNuWDRoQXVIc0NVQXV3UlAzbU5lOW9Fd3NZdm9JT1dxcVctWXAzOFFNQkFYc0ZobndFV3FsSEdvdXZRQUZTdmoyVGRqWTNFdlJKbERhSDlsXzVjNXk2SEZ2OFNWSDczcU9KZHBtdlg0N2pfTVpfams5NUY3Z0dBbGpfenBZZlMwUWFfdzZ2Y2pTNzh2X0JNamk1eHc1WEc0WkxYYU01RE5pajU5aEY3X0I1d1lR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "信貸利率2.5%想借錢買0056！他看中7%殖利率想賺利差 網揭潛在風險：別只看配息"
+   ],
+   "read": "僅標題",
+   "source": "Yahoo股市"
+  },
+  {
+   "id": "S13",
+   "title": "台積電ADR挫3%台指期夜盤跌334點台股關注AI權值股",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbVpVODVCV0hTblo1ODJkT0JsVGx6Q0psQTdfelR1NnpPNlBLOVFpbWI4T0hXdmhiVlFVSnNhUTJFRmRCTS0zVm1RcDJSdHlhSEN0dUo1V2ZWSUppYXc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "台積電ADR挫3%台指期夜盤跌334點台股關注AI權值股"
+   ],
+   "read": "僅標題",
+   "source": "中央社 CNA"
+  },
+  {
+   "id": "S14",
+   "title": "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQWUN0dVJOZEZNV1g2bDlqOGJrWUJJcldsQTU2RHF3RUVSdEFTZTBoNVNUcVpSWGhLRXd6RFNwUGIxMGlxS0ZvYUpVcHAxZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線"
+   ],
+   "read": "僅標題",
+   "source": "風傳媒"
+  },
+  {
+   "id": "S15",
+   "title": "財部不再加碼補貼 青安3.0貸款利率升到1.9% 優惠期滿後2.4%",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44TF90c3FlTWJFbWJTdXhEUWE0QUQ5VGxFV29QVmc3YVVCVE5sSE91OTlrQmVsckVfc20yUlpwbVpUZHpCU0F4dFdxLTUtNGMxTllLalJUOU9TQXlTOHhj0gFfQVVfeXFMTjhMX3RzcWVNYkVtYlN1eERRYTRBRDlUbEVXb1BWZzdhVUJUTmxIT3U5OWtCZWxyRV9zbTJSWnBtWlRkekJTQXh0V3EtNS00YzFOWUtqUlQ5T1NBeVM4eGM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "財部不再加碼補貼 青安3.0貸款利率升到1.9% 優惠期滿後2.4%"
+   ],
+   "read": "僅標題",
+   "source": "經濟日報"
+  },
+  {
+   "id": "S16",
+   "title": "阻絕爛尾樓！台灣金聯攜一銀共推「續建資金承諾」",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9admFwWTN2Yk1LcDdZVGpRSmRWSEYzTGJqVzlKbFpRUEJVSGlhcEVabGVpNW9XRHlfR3p6cUdPQk84RkpoTVdYMl9KX0VlWkZpU3MzZjNYRENNUjJmZldFX0owdnhuWlpRWDhz0gFwQVVfeXFMT0ZucWh1YnNINTVkVEltcVU5Q0Q3RmZCaVdtanF3anVJSll5STV1NmpWN1c4QmxqZXY4dWZQVG1SYXlYdXhpakI4ajNtWFJ0RHRiSHdwcnhpVUc1eGh1UEJTTHFxVjYwaWdySFpGNC1fcg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "阻絕爛尾樓！台灣金聯攜一銀共推「續建資金承諾」"
+   ],
+   "read": "僅標題",
+   "source": "好房網News"
+  },
+  {
+   "id": "S17",
+   "title": "超高齡社會來臨 中國信託銀行布局樂齡金融",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrTTBxVDlkY1dTVDEtR2c4Vkx4MUVDNEZmTURwWVBYWG5uQzVJbTR2VkN4bkRVa1hjNEdCSHhybTZlZVhCRW5uNHN4akJSSFJhWUlJLS0tSnc0QQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "超高齡社會來臨 中國信託銀行布局樂齡金融"
+   ],
+   "read": "僅標題",
+   "source": "經濟日報"
+  },
+  {
+   "id": "S18",
+   "title": "國泰世華網銀遭駭客攻擊,存戶狂收驗證簡訊與海外異常嘗試的最新處理進度：金管會限12月30日前交報告",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oWFZxNVZXNHZMRVAybzE5S3JiWkUwNXljU2tpcHByQ28xNkRvR0drLThYbTRPb0RkRzh1UzNhcFRwZFNKdVBSVDQtaHNNVlE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "evidence": [
+    "國泰世華網銀遭駭客攻擊,存戶狂收驗證簡訊與海外異常嘗試的最新處理進度：金管會限12月30日前交報告"
+   ],
+   "read": "僅標題",
+   "source": "品傳媒"
+  }
+ ],
+ "cross_check": {
+  "status": "未發起"
+ },
+ "consensus": [],
+ "dissent": [],
+ "sections": [
+  {
+   "id": "top5",
+   "title": "今日五大重點",
+   "items": [
+    {
+     "conclusion": "央行昨公布五大銀行十一月購屋新承做525.67億元，平均利率2.357%。與前月相比量減價升，但統計期早於本月信用管制改變，也不代表中信承作。",
+     "research": "事實：前月金額727.89億元、利率2.312%；整體新貸加權利率反而降至2.223%，主要因週轉金利率下降。分析：不同借款用途的資金價格不能互相替代。",
+     "sources": [
+      "S1"
+     ],
+     "label": "分析"
+    },
+    {
+     "conclusion": "中信金重大訊息新增日本子行東京之星銀行處分不良授信資產，與台灣消金授信不同。尚未讀到交易金額、資產明細及損益，不宜推論房貸策略改變。",
+     "research": "事實：證交所收錄公告標題；待確認：處分資產種類、交易條件及對財務的影響須核對完整重訊與後續財報，不把海外個別資產處分當作本國消金縮表。",
+     "sources": [
+      "S8"
+     ],
+     "label": "分析"
+    },
+    {
+     "conclusion": "第二戶購屋貸款成數限制調整已生效，但仍無寬限期。即使主管機關放寬，實際可貸成數仍視客戶條件、銀行鑑價與授信審核，不應用鬆綁保證交屋。",
+     "research": "事實：央行決議已生效；分析：寬限期限制與成數上限是不同規則，分行應先檢核名下不動產及購屋用途，確認自備款是否足以覆蓋個別銀行核貸差額。",
+     "sources": [
+      "S2",
+      "S10"
+     ],
+     "label": "分析"
+    },
+    {
+     "conclusion": "市場關注行員濫用職權的禁止樣態及負面清單。現階段新聞稱仍在研議，不將尚未核對的細項當成生效規範；惟應先自查招攬話術與客戶自主決定。",
+     "research": "待確認：媒體報導監理方向，正式版本、生效日期與適用範圍仍待公告。分析：先檢視是否有不當施壓、費用揭露不足或授權紀錄不完整等情形，不需等待新規發布才改善。",
+     "sources": [
+      "S9"
+     ],
+     "label": "分析"
+    },
+    {
+     "conclusion": "昨台股收38667.49點，跌853.20點；今晨台積電海外存託憑證與台指期夜盤被報導走弱。今日現貨尚未開盤，不把夜盤波動當今日收盤或客戶實際資產損失。",
+     "research": "事實：證交所昨收數據可確認；夜盤及海外報導僅查標題。分析：有證券資金調度需求的客戶應先核實可動用金額與交割日，避免以市值直接估可還款現金。",
+     "sources": [
+      "S7",
+      "S13"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "mortgage",
+   "title": "房貸市場研判",
+   "items": [
+    {
+     "conclusion": "青安十一月受理3866戶與撥貸3155戶，是不同流程與時間點的統計，不宜相除當成核貸率。新案先釐清現行及新方案利率、補貼期限與未來正常攤還負擔。",
+     "research": "事實：財政部公告受理316.78億元、撥貸261.64億元。待確認：媒體所列未來優惠利率須回查最新正式方案及銀行條款。分析：申貸與交屋時程差異須按個案管理。",
+     "sources": [
+      "S3",
+      "S15"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "title": "信貸市場研判",
+   "items": [
+    {
+     "conclusion": "十一月五大銀行消費性貸款平均利率2.582%，與準備借信用貸款投資高配息商品的客戶情境並不相同。報價應比較總費用及還款壓力，不以殖利率估保證利差。",
+     "research": "事實：央行消費性貸款為統計口徑，不等同純信貸。新聞所述借錢投資只是個案標題。分析：投資配息不固定，且借款付息與本金須按合約支付，需充分揭露風險。",
+     "sources": [
+      "S1",
+      "S12"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "peer",
+   "title": "同業競爭觀察",
+   "items": [
+    {
+     "conclusion": "土銀存款利率已調整，市場亦報導其他公股銀行提高存款利率。存款成本傳導到各類房貸、信貸並非同步，競品應分優惠期間、指標利率及費用評估。",
+     "research": "事實：土銀正式公告存款牌告調整。分析：銀行負債端定價與消金核貸受資金來源、授信風險和合約重訂價機制共同影響，不能用存款調幅直接推算放款利率變動。",
+     "sources": [
+      "S6",
+      "S2"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "branch",
+   "title": "分行通路商機",
+   "items": [
+    {
+     "conclusion": "年底宜優先追蹤撥款排程未確定的待交屋客戶，將急迫需求按資格與可負擔性分流。勞保紓困貸款適用符合條件者，可提醒官方服務，不能混同一般銀行貸款。",
+     "research": "事實：勞保局已有受理期限與資格條件；媒體報導部分交屋撥款困難，尚非全面排隊時間證明。分析：每一案件指定聯繫日期並確認資金所需時點，減少反覆詢問。",
+     "sources": [
+      "S4",
+      "S10"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "title": "授信風險提醒",
+   "items": [
+    {
+     "conclusion": "空白支票攔詐及網銀異常驗證新聞顯示，客戶可能同時受到社交工程和數位通路攻擊。行員應把異常指示與客戶真實意願分開檢查，不代為完成可疑轉帳。",
+     "research": "待確認：相關案例目前僅有標題，未核對損失金額、涉案方式與調查結果。分析：遇異常交易先依內部流程查核本人、交易目的，告知客戶從官方入口聯絡銀行。",
+     "sources": [
+      "S11",
+      "S18"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "actions",
+   "title": "主管行動建議",
+   "items": [
+    {
+     "conclusion": "上午主管例會可要求案件清冊分別註記利率試算、文件完整度、鑑價與撥款可行日期；優先處理已有契約期限的案件，再根據客戶同意與可負擔性接觸潛在需求。",
+     "research": "分析：官方新承做統計與實際客戶核貸不是同一層級。將分行的流程卡點量化，而非因市場量價變化加壓放款，尤其要保留核價、揭露及風險覆核的實際記錄。",
+     "sources": [
+      "S1",
+      "S2",
+      "S10"
+     ],
+     "label": "分析"
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "title": "未來值得追蹤的事件",
+   "items": [
+    {
+     "conclusion": "跨年銀行系統切換可能影響轉帳與提款，已有正式服務異動公告。後續應逐一確認客戶扣繳日期、替代通路及公告更新；同時觀察續建資金方案是否有個案適用細節。",
+     "research": "事實：永豐京城已公布分通路維護安排；台灣金聯與一銀合作目前僅核對新聞標題。分析：不能直接保證建案續建或款項到帳，需以正式合約、銀行公告和實際受理結果為準。",
+     "sources": [
+      "S5",
+      "S16"
+     ],
+     "label": "分析"
+    }
+   ]
+  }
+ ],
+ "freshness": {
+  "news_updated": "2026-12-23T11:51:39+08:00",
+  "based_on": "2026-12-23T08:19:14+08:00",
+  "in_sync": false,
+  "lag_hours": 3.54,
+  "state": "待更新"
+ },
+ "quality_gate": {
+  "passed": true,
+  "checked_at": "2026-12-23T11:54:39+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
+  "errors": [],
+  "warnings": []
+ }
 }
