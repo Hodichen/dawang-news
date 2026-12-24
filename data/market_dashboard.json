@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:54:14+08:00",
+ "updated": "2026-12-24T17:56:48+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "note": "五大銀行＝台銀、合庫、一銀、華銀、土銀，非全體銀行，亦非中國信託實際承做。流量（當月新承做）與存量（月底餘額）不可相加或互除。",
  "kpis": [
@@ -355,8 +355,8 @@
    "kind": "存量｜月底",
    "unit": "兆元",
    "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
-   "published": "2026-11-24T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
+   "published": "2026-12-24T16:22:00+08:00",
    "status": "ok",
    "series": [
     [
@@ -450,17 +450,21 @@
     [
      "2026-10",
      12.09474
+    ],
+    [
+     "2026-11",
+     12.13939
     ]
    ],
-   "period": "2026-10",
-   "value": 12.095,
-   "mom_period": "2026-09",
-   "mom": 0.59,
+   "period": "2026-11",
+   "value": 12.139,
+   "mom_period": "2026-10",
+   "mom": 0.37,
    "mom_unit": "%",
-   "yoy_period": "2025-10",
-   "yoy": 5.3,
+   "yoy_period": "2025-11",
+   "yoy": 5.29,
    "yoy_unit": "%",
-   "history_months": 23,
+   "history_months": 24,
    "anomalies": []
   },
   {
@@ -471,8 +475,8 @@
    "kind": "存量｜月底",
    "unit": "兆元",
    "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
-   "published": "2026-11-24T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
+   "published": "2026-12-24T16:22:00+08:00",
    "status": "ok",
    "series": [
     [
@@ -566,17 +570,21 @@
     [
      "2026-10",
      3.37478
+    ],
+    [
+     "2026-11",
+     3.3773
     ]
    ],
-   "period": "2026-10",
-   "value": 3.375,
-   "mom_period": "2026-09",
-   "mom": -0.66,
+   "period": "2026-11",
+   "value": 3.377,
+   "mom_period": "2026-10",
+   "mom": 0.07,
    "mom_unit": "%",
-   "yoy_period": "2025-10",
-   "yoy": -2.46,
+   "yoy_period": "2025-11",
+   "yoy": -2.49,
    "yoy_unit": "%",
-   "history_months": 23,
+   "history_months": 24,
    "anomalies": []
   },
   {
@@ -602,11 +610,18 @@
     [
      "2026-10",
      33.73
+    ],
+    [
+     "2026-11",
+     33.53
     ]
    ],
-   "period": "2026-10",
-   "value": 33.73,
-   "history_months": 3,
+   "period": "2026-11",
+   "value": 33.53,
+   "mom_period": "2026-10",
+   "mom": -0.2,
+   "mom_unit": "個百分點",
+   "history_months": 4,
    "anomalies": []
   },
   {
@@ -847,8 +862,8 @@
    "kind": "存量｜月底",
    "unit": "兆元",
    "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
-   "published": "2026-11-24T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
+   "published": "2026-12-24T16:22:00+08:00",
    "status": "ok",
    "series": [
     [
@@ -942,17 +957,21 @@
     [
      "2026-10",
      14.12108
+    ],
+    [
+     "2026-11",
+     14.19269
     ]
    ],
-   "period": "2026-10",
-   "value": 14.121,
-   "mom_period": "2026-09",
-   "mom": 0.63,
+   "period": "2026-11",
+   "value": 14.193,
+   "mom_period": "2026-10",
+   "mom": 0.51,
    "mom_unit": "%",
-   "yoy_period": "2025-10",
-   "yoy": 5.36,
+   "yoy_period": "2025-11",
+   "yoy": 5.44,
    "yoy_unit": "%",
-   "history_months": 23,
+   "history_months": 24,
    "anomalies": []
   },
   {
@@ -963,8 +982,8 @@
    "kind": "存量｜月底",
    "unit": "兆元",
    "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
-   "published": "2026-11-24T16:20:00+08:00",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
+   "published": "2026-12-24T16:22:00+08:00",
    "status": "ok",
    "series": [
     [
@@ -1058,17 +1077,21 @@
     [
      "2026-10",
      1.5699
+    ],
+    [
+     "2026-11",
+     1.59076
     ]
    ],
-   "period": "2026-10",
-   "value": 1.57,
-   "mom_period": "2026-09",
-   "mom": 0.82,
+   "period": "2026-11",
+   "value": 1.591,
+   "mom_period": "2026-10",
+   "mom": 1.33,
    "mom_unit": "%",
-   "yoy_period": "2025-10",
-   "yoy": 5.35,
+   "yoy_period": "2025-11",
+   "yoy": 5.92,
    "yoy_unit": "%",
-   "history_months": 23,
+   "history_months": 24,
    "anomalies": [
     {
      "period": "2026-09",

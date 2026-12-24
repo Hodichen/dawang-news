@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T11:54:14+08:00",
+ "updated": "2026-12-24T17:56:48+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-24T11:51:46+08:00",
+ "news_updated": "2026-12-24T17:54:26+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -84,29 +84,34 @@
     {
      "text": "芋傳媒 TaroNews標題：央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CeFh1WlFBUU85aDZzU093ZmR2dXFscnk1VVB4ckk3ZzF2VXRjb1BDcE01TjJ0dzBwN2VtZm9tMkpWUXR0YjBzOFVSbnJZa19s?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "NOWnews今日新聞標題：青安2.0退場！11月5大行庫新增房貸減少202億元、利率近18年高",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13bGIyVkhKbzRncTU0Wm1XTlFkam5QbHAyQVlxSHRIaDBOcmlTUm94eEkyUkZMTjBnQ2dSZkV4Q2JERHBpU3NFNEt3SVI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
-    "223 %"
+    "223 %",
+    "202億元",
+    "18年"
    ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "",
-    "mortgage": "同業利率或條件異動，可能影響本行報價競爭力",
+    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
+    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
     "credit": "",
-    "branch": "",
-    "risk": ""
+    "branch": "首購族為主要客群，可準備資格與試算說明",
+    "risk": "寬限期屆滿後月付金上升"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "default",
+   "rule": "qingan",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
+    "尚未見官方公告或重訊佐證"
    ],
-   "track": "",
+   "track": "財政部青安撥貸統計、相關條件調整",
    "sources": [
     {
      "source": "芋傳媒 TaroNews",
@@ -114,10 +119,17 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CeFh1WlFBUU85aDZzU093ZmR2dXFscnk1VVB4ckk3ZzF2VXRjb1BDcE01TjJ0dzBwN2VtZm9tMkpWUXR0YjBzOFVSbnJZa19s?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-22T22:48:42+08:00",
      "official": false
+    },
+    {
+     "source": "NOWnews今日新聞",
+     "title": "青安2.0退場！11月5大行庫新增房貸減少202億元、利率近18年高",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13bGIyVkhKbzRncTU0Wm1XTlFkam5QbHAyQVlxSHRIaDBOcmlTUm94eEkyUkZMTjBnQ2dSZkV4Q2JERHBpU3NFNEt3SVI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-22T20:03:47+08:00",
+     "official": false
     }
    ],
-   "n_sources": 1,
-   "event_time": "2026-12-22T22:48:42+08:00",
+   "n_sources": 2,
+   "event_time": "2026-12-22T20:03:47+08:00",
    "latest_time": "2026-12-22T22:48:42+08:00",
    "importance": 73,
    "imp_parts": {
@@ -127,7 +139,7 @@
     "risk": 0,
     "timely": 3
    },
-   "heat": 6
+   "heat": 8
   },
   {
    "rank": 3,
@@ -142,8 +154,8 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SY0NUS1R6eDBrRHN4c19vSW1CRXIwWkxmT0Uxa01vQUpEREE2dkdJLXB0d21JTzlMVjRSQzllcVhpb19EallOVXV3b0ltejliUHlwN29vQWhWNkw4Ujc0OGlCa2c4enV2VDVR0gFwQVVfeXFMT2ktZko0YWNzX3VRQ3ktcC1zRG14Tm5DdGRlTVJDSW0tSmlzeGhBeTNRM293SWEtd2ZMRHVEc25uSkxTVDd0SUNfZFVYRzVURG9jMmNKOWJBa2M2V2JWZzR6OFlvb2Z0OVBqUWpNUjhSeg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "vocus.cc標題：央行升息半碼，你的房貸會多繳多少？存款又能多拿多少？",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9adm8tVG9GUThhWnFuWlk0YlRCMnlON0NTdHZOdXFhYVRzMjVIUVI4elU0VHpoM3J4d2g1SnRreWhucUhPOS1rSmZ5NXdiU09PWGw3N0RpOGs4UnhObVMxWXBDOUppM1pvc1VfQzNnYkRjT2VNTHZNcdIBeEFVX3lxTE9adm8tVG9GUThhWnFuWlk0YlRCMnlON0NTdHZOdXFhYVRzMjVIUVI4elU0VHpoM3J4d2g1SnRreWhucUhPOS1rSmZ5NXdiU09PWGw3N0RpOGs4UnhObVMxWXBDOUppM1pvc1VfQzNnYkRjT2VNTHZNcQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "住展雜誌標題：專題／央行升息半碼！房貸族每月多繳多少？4大鬆綁一次看",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMno2TnR4X3R6b1hzSUhCWjZXYnpLWFU3U3BENWkxVmk3NGhoV3ljdzFEb2FFQTRDVVVISFI5VHBYbzh4M0dBalpNa19HcVh0ZzN2VkNEQkNrTzh0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
@@ -173,16 +185,16 @@
      "official": false
     },
     {
-     "source": "vocus.cc",
-     "title": "央行升息半碼，你的房貸會多繳多少？存款又能多拿多少？",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9adm8tVG9GUThhWnFuWlk0YlRCMnlON0NTdHZOdXFhYVRzMjVIUVI4elU0VHpoM3J4d2g1SnRreWhucUhPOS1rSmZ5NXdiU09PWGw3N0RpOGs4UnhObVMxWXBDOUppM1pvc1VfQzNnYkRjT2VNTHZNcdIBeEFVX3lxTE9adm8tVG9GUThhWnFuWlk0YlRCMnlON0NTdHZOdXFhYVRzMjVIUVI4elU0VHpoM3J4d2g1SnRreWhucUhPOS1rSmZ5NXdiU09PWGw3N0RpOGs4UnhObVMxWXBDOUppM1pvc1VfQzNnYkRjT2VNTHZNcQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-23T17:50:57+08:00",
+     "source": "住展雜誌",
+     "title": "專題／央行升息半碼！房貸族每月多繳多少？4大鬆綁一次看",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMno2TnR4X3R6b1hzSUhCWjZXYnpLWFU3U3BENWkxVmk3NGhoV3ljdzFEb2FFQTRDVVVISFI5VHBYbzh4M0dBalpNa19HcVh0ZzN2VkNEQkNrTzh0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-24T14:34:31+08:00",
      "official": false
     }
    ],
    "n_sources": 2,
    "event_time": "2026-12-23T09:43:00+08:00",
-   "latest_time": "2026-12-23T17:50:57+08:00",
+   "latest_time": "2026-12-24T14:34:31+08:00",
    "importance": 73,
    "imp_parts": {
     "credit": 30,
@@ -191,10 +203,121 @@
     "risk": 0,
     "timely": 3
    },
-   "heat": 4
+   "heat": 6
   },
   {
    "rank": 4,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "預售屋解約年增61.7%，近四成來自2024年成交！央行放寬房貸，交屋仍須面對銀行授信考驗",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "品傳媒標題：預售屋解約年增61.7%，近四成來自2024年成交！央行放寬房貸，交屋仍須面對銀行授信考驗",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MdXFhUHlhRlNtM2FtRXZLWVJXRkdJWWcyOHo3UTJiM1RfOG4wd0d5RDJDZzdEclkwcW4xMG1TTHlpdHkzRWpNa2dkajhKcVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "61.7%"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "撥款量與房貸餘額成長連動",
+    "mortgage": "交屋與過戶量增加，通常代表房貸撥款需求增加",
+    "credit": "交屋前後的裝修、家電需求可能帶動小額信貸",
+    "branch": "建案交屋潮地區可提前接觸建商與代書通路",
+    "risk": "交屋時鑑價低於預期可能產生成數缺口"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "delivery",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "內政部買賣移轉棟數、使用執照核發量",
+   "sources": [
+    {
+     "source": "品傳媒",
+     "title": "預售屋解約年增61.7%，近四成來自2024年成交！央行放寬房貸，交屋仍須面對銀行授信考驗",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MdXFhUHlhRlNtM2FtRXZLWVJXRkdJWWcyOHo3UTJiM1RfOG4wd0d5RDJDZzdEclkwcW4xMG1TTHlpdHkzRWpNa2dkajhKcVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-24T10:02:00+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-24T10:02:00+08:00",
+   "latest_time": "2026-12-24T10:02:00+08:00",
+   "importance": 68,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 12,
+    "risk": 0,
+    "timely": 6
+   },
+   "heat": 6
+  },
+  {
+   "rank": 5,
+   "cat": "cbc",
+   "cat_name": "央行",
+   "title": "115年11月消費者貸款及建築貸款餘額統計表",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "中央銀行（官方）標題：115年11月消費者貸款及建築貸款餘額統計表",
+     "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html"
+    }
+   ],
+   "key_numbers": [
+    "115年"
+   ],
+   "key_numbers_note": "數字擷取自標題；官方來源請點連結核對",
+   "analysis": {
+    "bank": "",
+    "mortgage": "央行訊息影響利率與信用管制方向",
+    "credit": "",
+    "branch": "",
+    "risk": ""
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "default",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "目前僅單一來源報導"
+   ],
+   "track": "",
+   "sources": [
+    {
+     "source": "中央銀行",
+     "title": "115年11月消費者貸款及建築貸款餘額統計表",
+     "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
+     "time": "2026-12-24T16:22:00+08:00",
+     "official": true
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-24T16:22:00+08:00",
+   "latest_time": "2026-12-24T16:22:00+08:00",
+   "importance": 67,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 25,
+    "market": 2,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 8
+  },
+  {
+   "rank": 6,
    "cat": "ctbc",
    "cat_name": "中國信託",
    "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行日本子行The Tokyo Star Bank, Limited 公告處分不良授信資產",
@@ -236,40 +359,40 @@
    "n_sources": 1,
    "event_time": "2026-12-22T17:13:09+08:00",
    "latest_time": "2026-12-22T17:13:09+08:00",
-   "importance": 68,
+   "importance": 66,
    "imp_parts": {
     "credit": 30,
     "regulation": 15,
     "market": 20,
     "risk": 0,
-    "timely": 3
+    "timely": 1
    },
    "heat": 16
   },
   {
-   "rank": 5,
+   "rank": 7,
    "cat": "loan",
    "cat_name": "貸款",
-   "title": "公教員工房屋貸款利率上升，是否意味著房貸市場整體趨勢如何？",
+   "title": "央行開綠燈、銀行卻卡關！ 房仲公會：房貸排撥動輒等半年 買方被迫解約",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "UDN標題：公教員工房屋貸款利率上升，是否意味著房貸市場整體趨勢如何？",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0F0WDhzcXhzZ0dmS1haeGE5VVF6Tjhxc2F6R1ZJN0VZTXI2X3NxUGkwWmNqV2RCN19UMzJDbVVwWlVKSlY1VE5MREJZY2ZjbnRCZFlGQUJpT0ZPXzhnTk4xYVlBWVVMTjBWN01VeXZQU2VyaGl0bHhlNklOUXNNVFhEMGVHNHVKeWgxMU1kTzE0dHZCeHJNQ2ZR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "住展雜誌標題：央行開綠燈、銀行卻卡關！ 房仲公會：房貸排撥動輒等半年 買方被迫解約",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUENuc3ZmRDBuaHJzWk41anlsWFBEQzJ0TXlWWlhoRTdpcVFuUDF5TUVzeUF5UnFXSkl3ZElrMUwwUlJzcjl1ZnpTeHFicXVCdnlDLUh6WDdxVmlU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "",
-    "mortgage": "貸款市場訊息，需確認是否涉及利率、成數或審核條件",
+    "bank": "建築貸款與餘屋貸款的回收風險需留意",
+    "mortgage": "預售屋簽約量與解約情形，影響未來 1–3 年交屋撥款量",
     "credit": "",
-    "branch": "",
-    "risk": ""
+    "branch": "可留意交屋期接近的建案作為整批房貸來源",
+    "risk": "解約增加可能代表買方資金或貸款條件吃緊"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "default",
+   "rule": "presale",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
@@ -277,171 +400,56 @@
     "尚未見官方公告或重訊佐證",
     "目前僅單一來源報導"
    ],
-   "track": "",
+   "track": "實價登錄預售屋解約註記、建案交屋時程",
    "sources": [
     {
-     "source": "UDN",
-     "title": "公教員工房屋貸款利率上升，是否意味著房貸市場整體趨勢如何？",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0F0WDhzcXhzZ0dmS1haeGE5VVF6Tjhxc2F6R1ZJN0VZTXI2X3NxUGkwWmNqV2RCN19UMzJDbVVwWlVKSlY1VE5MREJZY2ZjbnRCZFlGQUJpT0ZPXzhnTk4xYVlBWVVMTjBWN01VeXZQU2VyaGl0bHhlNklOUXNNVFhEMGVHNHVKeWgxMU1kTzE0dHZCeHJNQ2ZR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-24T08:22:52+08:00",
+     "source": "住展雜誌",
+     "title": "央行開綠燈、銀行卻卡關！ 房仲公會：房貸排撥動輒等半年 買方被迫解約",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUENuc3ZmRDBuaHJzWk41anlsWFBEQzJ0TXlWWlhoRTdpcVFuUDF5TUVzeUF5UnFXSkl3ZElrMUwwUlJzcjl1ZnpTeHFicXVCdnlDLUh6WDdxVmlU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-24T13:09:05+08:00",
      "official": false
     }
    ],
    "n_sources": 1,
-   "event_time": "2026-12-24T08:22:52+08:00",
-   "latest_time": "2026-12-24T08:22:52+08:00",
-   "importance": 60,
+   "event_time": "2026-12-24T13:09:05+08:00",
+   "latest_time": "2026-12-24T13:09:05+08:00",
+   "importance": 62,
    "imp_parts": {
     "credit": 30,
-    "regulation": 0,
-    "market": 20,
+    "regulation": 20,
+    "market": 2,
     "risk": 0,
     "timely": 10
    },
    "heat": 7
   },
   {
-   "rank": 6,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "央行升息半碼！房市迎「三好一壞」，換屋族資金壓力可望減輕",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "TechNews 科技新報標題：央行升息半碼！房市迎「三好一壞」，換屋族資金壓力可望減輕",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWFha05aa1RJOC1uOUI1aVJxSk16X2JtY1dtVUFpOENIY0EyWHY1cTY5NmtTb3NQRTFOWjc1dFloVmlTWmtGc1RSa0NjVzlKYjc3dldYVDVrajdvSmFQSHNhOTQwT3hEb080WWkxd1VKYXk4S1NTbUZHVUFLN3lnU0MzUl9GSl9pSDMwWXV0RWRJM3hSTkl5WlE2dEZaTVJaaFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "存放款利差與資金成本可能變動",
-    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
-    "credit": "機動計息信貸的利率與月付金可能連動調整",
-    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
-    "risk": "升息時高負債比借款人的還款壓力上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
-   "sources": [
-    {
-     "source": "TechNews 科技新報",
-     "title": "央行升息半碼！房市迎「三好一壞」，換屋族資金壓力可望減輕",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWFha05aa1RJOC1uOUI1aVJxSk16X2JtY1dtVUFpOENIY0EyWHY1cTY5NmtTb3NQRTFOWjc1dFloVmlTWmtGc1RSa0NjVzlKYjc3dldYVDVrajdvSmFQSHNhOTQwT3hEb080WWkxd1VKYXk4S1NTbUZHVUFLN3lnU0MzUl9GSl9pSDMwWXV0RWRJM3hSTkl5WlE2dEZaTVJaaFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-24T07:34:40+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-24T07:34:40+08:00",
-   "latest_time": "2026-12-24T07:34:40+08:00",
-   "importance": 57,
-   "imp_parts": {
-    "credit": 15,
-    "regulation": 20,
-    "market": 12,
-    "risk": 0,
-    "timely": 10
-   },
-   "heat": 13
-  },
-  {
-   "rank": 7,
-   "cat": "peer",
-   "cat_name": "同業房貸信貸動態",
-   "title": "金羊年展望》台股重挫房市也受影響 銀行房貸撥款最新情況出爐",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "民報標題：金羊年展望》台股重挫房市也受影響 銀行房貸撥款最新情況出爐",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zLXFKQ25Ra2JwMnhaZlhsLURBUmNLY1hxZnVEd2Z2d1Q4QkFBenFoay1BUUlpTU9KZ3h4aGd1VExEYXJ4d2JxemNybXVKNENaZXJJLS1CNGFzaVV6and3UWF0aWR0SzIxZWFXX3lTR3BMcjA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "Yahoo新聞標題：金羊年展望》台股重挫房市也受影響 銀行房貸撥款最新情況出爐",
-     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPNUxFeDVUYldHY3dyQVNiellac0cwektCQ3NTWVM5SXRhcF9Da3JIeUxRa2J5VDZZeUtNRFpXdWZIQzRZVEdYUWRYVkVIUWI1SUFqSjJUOXlNNF9lOHB0NDNGUXRhRHFaREZ1ekM4NXRKQWFBZkZoUWRZMXpuUGhRMnZUbmhudWZ5d0RPczYtdTdLZFotWk1SYm5XRndXdjFKUWlxVEFSalJuV0JodVM2Z1FZVW5kR1ZOa3BPUEJLUVd5NWUyZUNNWTFuVlV3SHc5ckQ4Q01FMUVpMmNVSlJWWC1SblZPd2dWaFk4X0t5TUVWZGw3S1J5Y0pfYW5HZFo3bFZ2VlJhdTNYYXk3X0U5cWRwOTcwR3VoLTJhYWpTY2ZYM1YtZ1FvT2djUk1aUTk0OUpuemF4TEN3djc1aGl3Z2NpNlprRkk1QlhMbzJOVmRsLThUVmM4V3ZvRTBWdGowMDVNa3pUbDc5R3lGMW1kV2JyOTl2a21uaEZWdGFNS3RtNUhibzR6aTVpWnRob3ZINlpTbjNKZ1NWUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "撥款量與房貸餘額成長連動",
-    "mortgage": "交屋與過戶量增加，通常代表房貸撥款需求增加",
-    "credit": "交屋前後的裝修、家電需求可能帶動小額信貸",
-    "branch": "建案交屋潮地區可提前接觸建商與代書通路",
-    "risk": "交屋時鑑價低於預期可能產生成數缺口"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "delivery",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "內政部買賣移轉棟數、使用執照核發量",
-   "sources": [
-    {
-     "source": "民報",
-     "title": "金羊年展望》台股重挫房市也受影響 銀行房貸撥款最新情況出爐",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zLXFKQ25Ra2JwMnhaZlhsLURBUmNLY1hxZnVEd2Z2d1Q4QkFBenFoay1BUUlpTU9KZ3h4aGd1VExEYXJ4d2JxemNybXVKNENaZXJJLS1CNGFzaVV6and3UWF0aWR0SzIxZWFXX3lTR3BMcjA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-23T19:51:40+08:00",
-     "official": false
-    },
-    {
-     "source": "Yahoo新聞",
-     "title": "金羊年展望》台股重挫房市也受影響 銀行房貸撥款最新情況出爐",
-     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPNUxFeDVUYldHY3dyQVNiellac0cwektCQ3NTWVM5SXRhcF9Da3JIeUxRa2J5VDZZeUtNRFpXdWZIQzRZVEdYUWRYVkVIUWI1SUFqSjJUOXlNNF9lOHB0NDNGUXRhRHFaREZ1ekM4NXRKQWFBZkZoUWRZMXpuUGhRMnZUbmhudWZ5d0RPczYtdTdLZFotWk1SYm5XRndXdjFKUWlxVEFSalJuV0JodVM2Z1FZVW5kR1ZOa3BPUEJLUVd5NWUyZUNNWTFuVlV3SHc5ckQ4Q01FMUVpMmNVSlJWWC1SblZPd2dWaFk4X0t5TUVWZGw3S1J5Y0pfYW5HZFo3bFZ2VlJhdTNYYXk3X0U5cWRwOTcwR3VoLTJhYWpTY2ZYM1YtZ1FvT2djUk1aUTk0OUpuemF4TEN3djc1aGl3Z2NpNlprRkk1QlhMbzJOVmRsLThUVmM4V3ZvRTBWdGowMDVNa3pUbDc5R3lGMW1kV2JyOTl2a21uaEZWdGFNS3RtNUhibzR6aTVpWnRob3ZINlpTbjNKZ1NWUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-23T19:51:40+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-23T19:51:40+08:00",
-   "latest_time": "2026-12-23T19:51:40+08:00",
-   "importance": 56,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 0,
-    "market": 12,
-    "risk": 8,
-    "timely": 6
-   },
-   "heat": 5
-  },
-  {
    "rank": 8,
    "cat": "fsc",
    "cat_name": "金管會",
-   "title": "國泰世華爆資安攻擊！境外IP狂試登入網銀 金管會要求全面清查",
+   "title": "新青安1.75%銀行不想做？金管會急找37家約談：電子業搶錢排擠房貸",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "LINE TODAY標題：國泰世華爆資安攻擊！境外IP狂試登入網銀 金管會要求全面清查",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ScW5PV0VYNzNvQ1RVbVoxY0hvUExLUy1wWkdvY1NRRXdVbWNNb1ZDVHhyaDBxbVAxOFhnM0ozT3FYOWdvREVrV0ZDeXRWRXJnaDJvMENR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "udn房地產標題：新青安1.75%銀行不想做？金管會急找37家約談：電子業搶錢排擠房貸",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YUkZXX181UzlsREo1TnNIWjJWM3dqbDR0eEI1Q1N3RW12YkdwLTY2Tm9GX2ZTcl9MS0c3dldvcEVadFNVR2RGbE9HWVZkWDg0QUJXc2ZtUXI4bmcz0gFiQVVfeXFMTmdQZ0tDa2RNRXZBUzdVdWRNWVhlbUljY3UzOTBWazBsU3NrQk9tekZTR3Q5bHVybzQ1ZjYtSFRBMnR0NXhzYW96Zm5hUnVJSl9MMU95Q1hlSVdtMzYyTlNYSVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
-   "key_numbers": [],
+   "key_numbers": [
+    "1.75%",
+    "37家"
+   ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "主管機關可能要求檢討身分驗證與資安控管",
-    "mortgage": "個資外洩後，冒名申貸與假冒客服詐騙風險上升，房貸對保與撥款前需加強身分核驗",
-    "credit": "線上信貸申請的冒名風險上升，需強化身分驗證",
-    "branch": "可能有客戶到分行詢問個資影響，需統一說明口徑",
-    "risk": "冒名開戶、冒名申貸與社交工程詐騙增加"
+    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
+    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
+    "credit": "",
+    "branch": "首購族為主要客群，可準備資格與試算說明",
+    "risk": "寬限期屆滿後月付金上升"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "security",
+   "rule": "qingan",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
@@ -449,28 +457,28 @@
     "尚未見官方公告或重訊佐證",
     "目前僅單一來源報導"
    ],
-   "track": "金管會後續要求、受影響客戶通知與查詢專線",
+   "track": "財政部青安撥貸統計、相關條件調整",
    "sources": [
     {
-     "source": "LINE TODAY",
-     "title": "國泰世華爆資安攻擊！境外IP狂試登入網銀 金管會要求全面清查",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ScW5PV0VYNzNvQ1RVbVoxY0hvUExLUy1wWkdvY1NRRXdVbWNNb1ZDVHhyaDBxbVAxOFhnM0ozT3FYOWdvREVrV0ZDeXRWRXJnaDJvMENR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-23T17:36:01+08:00",
+     "source": "udn房地產",
+     "title": "新青安1.75%銀行不想做？金管會急找37家約談：電子業搶錢排擠房貸",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YUkZXX181UzlsREo1TnNIWjJWM3dqbDR0eEI1Q1N3RW12YkdwLTY2Tm9GX2ZTcl9MS0c3dldvcEVadFNVR2RGbE9HWVZkWDg0QUJXc2ZtUXI4bmcz0gFiQVVfeXFMTmdQZ0tDa2RNRXZBUzdVdWRNWVhlbUljY3UzOTBWazBsU3NrQk9tekZTR3Q5bHVybzQ1ZjYtSFRBMnR0NXhzYW96Zm5hUnVJSl9MMU95Q1hlSVdtMzYyTlNYSVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-24T12:50:27+08:00",
      "official": false
     }
    ],
    "n_sources": 1,
-   "event_time": "2026-12-23T17:36:01+08:00",
-   "latest_time": "2026-12-23T17:36:01+08:00",
-   "importance": 56,
+   "event_time": "2026-12-24T12:50:27+08:00",
+   "latest_time": "2026-12-24T12:50:27+08:00",
+   "importance": 62,
    "imp_parts": {
-    "credit": 3,
+    "credit": 30,
     "regulation": 20,
-    "market": 12,
-    "risk": 15,
-    "timely": 6
+    "market": 2,
+    "risk": 0,
+    "timely": 10
    },
-   "heat": 5
+   "heat": 7
   }
  ],
  "data_watch": [
@@ -494,27 +502,27 @@
   },
   {
    "title": "全體銀行 購置住宅貸款餘額",
-   "value": "12.09 兆元",
-   "period": "2026年10月",
-   "change": "+713.1 億元（+0.59%）",
+   "value": "12.14 兆元",
+   "period": "2026年11月",
+   "change": "+446.5 億元（+0.37%）",
    "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
    "group": "存量｜全體銀行貸款餘額（月底）"
   },
   {
    "title": "全體銀行 其他個人消費性貸款餘額",
-   "value": "1.57 兆元",
-   "period": "2026年10月",
-   "change": "+127.6 億元（+0.82%）",
+   "value": "1.59 兆元",
+   "period": "2026年11月",
+   "change": "+208.6 億元（+1.33%）",
    "source": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
    "group": "存量｜全體銀行貸款餘額（月底）"
   },
   {
    "title": "全體銀行 不動產貸款集中度（不動產貸款／總放款）",
-   "value": "33.73%",
-   "period": "2026年10月底",
-   "change": "−0.71 個百分點",
+   "value": "33.53%",
+   "period": "2026年11月底",
+   "change": "−0.20 個百分點",
    "source": "中央銀行 不動產貸款相關資訊",
    "url": "https://www.cbc.gov.tw/tw/cp-4215-124958-228b5-1.html",
    "group": "政策與風險｜選擇性信用管制、不動產授信與政策性貸款"

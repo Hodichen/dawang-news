@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:53:15+08:00",
+ "updated": "2026-12-24T17:55:37+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -40,8 +40,8 @@
   },
   "moj": {
    "name": "全國法規資料庫 最新訊息",
-   "status": "live",
-   "count": 20
+   "status": "stale",
+   "error": "URLError(OSError(101, 'Network is unreachable'))"
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
@@ -98,7 +98,8 @@
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170310&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
-   "new": true
+   "new": true,
+   "stale": true
   },
   {
    "date": "2026-12-18",
