@@ -1,56 +1,120 @@
 {
  "schema": 1,
- "status": "fallback",
- "mode": "規則式備援（非 AI）",
- "participants": [],
- "analyzed_at": "2026-12-24T08:21:48+08:00",
+ "status": "ai",
+ "mode": "單一 AI 分析",
+ "participants": [
+  {
+   "name": "ChatGPT",
+   "family": "ChatGPT",
+   "type": "AI"
+  }
+ ],
+ "analyzed_at": "2026-12-24T08:22:26+08:00",
  "date": "2026-12-24",
  "based_on_news_updated": "2026-12-24T08:18:47+08:00",
- "generated_by": "fetch_consult.py（規則式，非 AI）",
- "fallback_reason": "AI 會診已過時（依據新聞 2026-12-23T17:51:52+08:00，最新 2026-12-24T08:18:47+08:00）",
- "note": "規則式備援不產生研判、風險判讀與行動建議；今日五大重點請見下方「主管晨報」事件清單。",
+ "generated_by": "CHATGPT-DAWANG",
+ "note": "ChatGPT依當槽新聞與公開官方資料分析，媒體未讀全文明列；非銀行官方資訊。",
  "sources_read": [
   {
    "id": "S1",
-   "title": "中央銀行 新聞稿附表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
-   "read": "官方資料檔",
-   "source": "中央銀行 新聞稿附表"
+   "title": "央行115年11月金融情況",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197408-29f19-1.html",
+   "read": "全文",
+   "evidence": [
+    "M1B及M2年增率分別下降為4.69%及6.10%。M2年增率下降主要係外資淨匯出。",
+    "金融機構放款與投資年增率10.50%，主要係對公營事業及政府債權年增率上升。"
+   ],
+   "source": "中央銀行"
   },
   {
    "id": "S2",
-   "title": "中央銀行 消費者貸款及建築貸款餘額統計表",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-195225-c4cf5-1.html",
-   "read": "官方資料檔",
-   "source": "中央銀行 消費者貸款及建築貸款餘額統計表"
+   "title": "央行12月17日理監事聯席會議決議",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+   "read": "全文",
+   "evidence": [
+    "12月18日起重貼現率調升至2.125%；刪除自然人第2戶購屋貸款成數上限，仍無寬限期。"
+   ],
+   "source": "中央銀行"
   },
   {
    "id": "S3",
-   "title": "內政部統計處「建物所有權登記─按區域別登記項目別分」",
-   "url": "https://data.gov.tw/dataset/13898",
+   "title": "五大銀行新承做放款統計",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
    "read": "官方資料檔",
-   "source": "內政部統計處「建物所有權登記─按區域別登記項目別分」"
+   "evidence": [
+    "2026-11 新承做購屋貸款525.67億元、2.357%；2026-10 727.89億元、2.312%；消費性貸款利率2.582%。"
+   ],
+   "source": "中央銀行／market_dashboard.json"
   },
   {
    "id": "S4",
-   "title": "勞動部勞工保險局",
-   "url": "https://events.bli.gov.tw/Activities/202612_01/",
+   "title": "證交所12/23日收盤行情",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261223&response=json&type=IND",
    "read": "官方資料檔",
-   "source": "勞動部勞工保險局"
+   "evidence": [
+    "12/23 加權指數37,271.13，跌1,396.36點、3.61%。"
+   ],
+   "source": "臺灣證券交易所"
   },
   {
    "id": "S5",
-   "title": "金管會（法律事務處）",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NoticeLaw",
-   "read": "官方資料檔",
-   "source": "金管會（法律事務處）"
+   "title": "中信金宣布310億併購安泰銀 明年3/12召開股東會通過",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uNzN4ZnU5TWx3S1dYeC1DWm56TmpKWnJtVkhIX0RSOFhmSjZyMEFBLVpabmptTmNEdVIzYjN2UWVZRUpycjBRQnBmNV9UeTd1ZDRCUVRkR1VBZzZaM1V6WndFdVFMSHlvMmdVLURsMmNKblVVVG8w0gFfQVVfeXFMT20ySllQbzB1V01BRUp3VnhfV1pNTVNyQlRPSFJqZDczSldWVFdTVnF4NG1qeVNyd2hpWjBrczk1eXRubHFDTW9hXzJjQVdwaktsVWU4dFZYUEVCWjBNWVU?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "中信金宣布310億併購安泰銀 明年3/12召開股東會通過"
+   ],
+   "source": "經濟日報"
   },
   {
    "id": "S6",
-   "title": "金管會（法律事務處）",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
-   "read": "官方資料檔",
-   "source": "金管會（法律事務處）"
+   "title": "簡訊詐騙增3倍 蘋果手機iMessage難攔截",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yOThaSUtmMlF3czJhcmhPTVNYUUx0QTRYTEV3VjBnZXNTQzhpU3BZSWFOdVMyMHFlWUFickE4ZGlxSDZHalNIN2hYYlJONmdT0gFWQVVfeXFMUEhUcHUtUmlNXzV6MVZ3MnEyZnZDZjJ2NmQwTGdURUQ5U1FkRlRJUVhpX28yNldQXy0ydG9WTGFkc0xpN005amJuRVpISTZtbktoZTVINXc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "簡訊詐騙增3倍 蘋果手機iMessage難攔截"
+   ],
+   "source": "udn"
+  },
+  {
+   "id": "S7",
+   "title": "2026 公股銀行利率調升！5 家銀行定存利率比較，最高 2.02%、100 萬一年利息多少？",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ab2pYSWQ5bkFZTkZvOXZQb1lLTFpXeHdQb0FEajgybkI3T2ZOUXk3RFZ4djJ6dTExbGVBSGlUcVlPdzlMS2pHcVNQQlhTLWJkQzF3?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "2026 公股銀行利率調升！5 家銀行定存利率比較，最高 2.02%、100 萬一年利息多少？"
+   ],
+   "source": "果仁家"
+  },
+  {
+   "id": "S8",
+   "title": "銀行銷售話術踩紅線！金管會列4大禁行明年上路",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13cmJQSDZWcTFfVlMxSUFydEVqR1BqaHNIRjJJc0lvQ3NLd0x0UVo0LXZEdmVhUE1rbFFXREp0S0FWT2NsSll1X0RYY1VkV2MxUHFzdWRpTQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "銀行銷售話術踩紅線！金管會列4大禁行明年上路"
+   ],
+   "source": "東森新聞"
+  },
+  {
+   "id": "S9",
+   "title": "美國過半獨立保險機構導入AI 資安與法規風險成最大隱憂",
+   "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQVXNuNmlma0VaVmQzZEh5ZWFIYUJLRzl4VkwyY2dKbzRxaGNkTkFYU1lsRFlXdEZSMVVydFp0aVdWVE4zVU41N0N5d0RVdUdxMERFMjEzdUphRU9UWTV5RWxldEtjTUdHdlQ4T0piQzlBMEZVNGJha0FRalc3dkQ5WDJvMjZ4SDBIU1pSUllDOHRNS0QzTzZjU0NDYzFJbVBlUUtDcGdvWWUxdGFMd0lCV1EyRVZxcks0dGFReVREZV9wU2N2bXV1TWkwZnlqNy1qQnJTT3BveWlYTVdUVllmbDJNZXlndFYwN3VLUXlGSEhqTllWM0o3eFR0d0VmTWxKelREYXFKZGM5OEVUbWlqOFpqYXExaW02ZW1oWWc5b2VGVVlDeDJqTVZ0MkpPOEhYQXlzNHc1a1JWd0R3R0Vnb2RDRjZzZlhsaUd4X0NIbnBhZm1wMjFGU2JXUkY3cHdnMXRCRE1PM3pPWkUtaXpiYVlPazlUd0wtck00Uy1Gd0tZNUwyeTBhYWNR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+   "read": "僅標題",
+   "evidence": [
+    "美國過半獨立保險機構導入AI 資安與法規風險成最大隱憂"
+   ],
+   "source": "商傳媒 - SUN MEDIA"
+  },
+  {
+   "id": "S10",
+   "title": "財政部青年安心成家購屋優惠貸款配合調升利率",
+   "url": "https://www.nta.gov.tw/singlehtml/238?cntId=3549af88fd484a34a20600895e2d04b9",
+   "read": "全文",
+   "evidence": [
+    "12月23日起一段式機動利率經補貼後由1.775%調至1.9%；青安3.0補貼依期程遞減。"
+   ],
+   "source": "財政部國庫署"
   }
  ],
  "cross_check": {
@@ -62,26 +126,60 @@
   {
    "id": "top5",
    "title": "今日五大重點",
-   "items": []
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "昨日央行公布十一月貨幣總計數，M1B與M2年增率分別降至4.69%及6.10%。銀行應監測資金成本與客戶現金流，而非由資金增幅推斷個人借款需求。",
+     "research": "官方說明貨幣增幅下降與外資淨匯出有關，放款與投資增幅上升主要是公營事業及政府債權。消金應另用實際申請、核准及撥款追蹤需求，不將總體資金變化當成零售信貸成長。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "事實",
+     "conclusion": "央行已將重貼現率調高至2.125%，並自十二月十八日起放寬自然人第二戶房貸成數上限；不過無寬限期仍適用，不宜以解禁等同貸款一定核准。",
+     "research": "官方決議同時調整政策利率及信用管制，兩者分屬資金成本與授信限制。實際成數、利率及負擔能力仍由銀行審核，舊的成數資料卡應以最新官方原文為準。",
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "label": "分析",
+     "conclusion": "十一月五大銀行新承做購屋貸款金額525.67億元、加權平均利率2.357%，較前月量縮價升。應以已簽約待交屋客戶的撥款準備為房貸營運優先。",
+     "research": "同期間官方統計反映新承做流量及加權平均價格，可能受個案結構影響。並非所有銀行或特定同業的實際承做；仍須逐件確認價格、擔保品及交屋日期。",
+     "sources": [
+      "S3"
+     ]
+    },
+    {
+     "label": "分析",
+     "conclusion": "昨日日盤加權指數收37,271.13點、下跌3.61%，理財客戶面對波動時應先確認資產流動性，避免將單日股市漲跌直接視為房市與信貸走向。",
+     "research": "證交所收盤資料僅反映昨日交易結果，今日尚未開盤；就授信而言，應重衡收入來源、現有借款與緊急預備金，而非因單日股價波動改變一般授信標準。",
+     "sources": [
+      "S4"
+     ]
+    },
+    {
+     "label": "事實",
+     "conclusion": "財政部確認青安一段式機動利率經補貼後由1.775%調至1.9%，自十二月二十三日適用。首購諮詢應更新試算，並提醒補貼逐年退場後還款負擔。",
+     "research": "利率變動源於中華郵政基準利率調整，不是公股銀行取消補貼。對符合青安資格的客戶，應依個別撥貸條件與補貼期間重新試算，勿把優惠利率當成永久固定利率。",
+     "sources": [
+      "S10"
+     ]
+    }
+   ]
   },
   {
    "id": "mortgage",
    "title": "房貸市場研判",
    "items": [
     {
-     "conclusion": "五大銀行（非全體、非中信）2026-11 新承做購屋貸款利率 2.357%，月變動 +0.045 個百分點。",
-     "label": "事實",
-     "research": "",
+     "label": "分析",
+     "conclusion": "房貸重點應由單純追求案件量轉為價格負擔與撥款時點管理，針對已購屋與換屋族分開估計自備款、月付金及交屋期限，避免過度承諾成數。",
+     "research": "央行信用管制放寬不代表所有貸款條件一併放寬，政策利率同時提高。建議在預審階段比較本息平均攤還及收入變動情境，並以銀行正式核准條件為準。",
      "sources": [
-      "S1"
-     ]
-    },
-    {
-     "conclusion": "五大銀行 2026-11 新承做購屋貸款 525.67 億元，月增 -27.78%、年增 -10.61%（流量）。",
-     "label": "事實",
-     "research": "",
-     "sources": [
-      "S1"
+      "S2",
+      "S3"
      ]
     }
    ]
@@ -91,19 +189,11 @@
    "title": "信貸市場研判",
    "items": [
     {
-     "conclusion": "五大銀行 2026-11 新承做消費性貸款利率 2.582%（口徑廣於信貸），月變動 -0.016 個百分點。",
-     "label": "事實",
-     "research": "",
+     "label": "分析",
+     "conclusion": "五大銀行十一月新承做消費性貸款利率為2.582%，該口徑不等同無擔保信貸。客戶比較方案時應以總費用、實際撥款及負債負擔為基礎。",
+     "research": "官方統計為加權平均且涵蓋較廣產品組合，不應拿來當作個人可取得的報價。建議區分有明確資金需求的客戶與借款投資需求，避免強化不適合的槓桿行為。",
      "sources": [
-      "S1"
-     ]
-    },
-    {
-     "conclusion": "全體銀行其他個人消費性貸款餘額 2026-10 為 1.57 兆元，月增 +0.82%（存量，最接近信貸但非純信貸）。",
-     "label": "事實",
-     "research": "",
-     "sources": [
-      "S2"
+      "S3"
      ]
     }
    ]
@@ -111,17 +201,28 @@
   {
    "id": "peer",
    "title": "同業競爭觀察",
-   "items": []
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "同業利率及通路動態值得逐週更新，但媒體所稱優惠不能直接視為普遍報價。尤其存款促銷與借款產品不同，不能據此推算個別銀行放貸價格。",
+     "research": "從同業公告核對優惠對象、期間、額度、費用與申請條件，與本行同類產品採一致欄位比較。合併消息若未完成主管機關及法定程序，不應視為通路已整合。",
+     "sources": [
+      "S7",
+      "S5"
+     ]
+    }
+   ]
   },
   {
    "id": "branch",
    "title": "分行通路商機",
    "items": [
     {
-     "conclusion": "全國建物買賣移轉 2026-10 為 21919 棟，月增 -1.94%、年增 +3.37%（以登記月計）。",
-     "label": "事實",
-     "research": "",
+     "label": "分析",
+     "conclusion": "先盤點近期已進入交屋及換屋流程、具有穩定所得的客群，安排預審與文件輔導；另追蹤有真實週轉需求的既有客戶，避免廣撒式低價招攬。",
+     "research": "將名單依交屋日期、文件完整度、客戶同意與收入證明分類，並依正式作業權限安排服務。對還在看屋的客戶提供試算和條件教育，不將諮詢直接計為成交。",
      "sources": [
+      "S2",
       "S3"
      ]
     }
@@ -130,60 +231,64 @@
   {
    "id": "risk",
    "title": "授信風險提醒",
-   "items": []
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "近期資安及金融消費新聞顯示應維持人工複核與適合度判斷，特別留意異常登入、受誘導借貸及以投資收益作為還款來源的情況。",
+     "research": "資安標題不足以確認攻擊事件規模；不必因新聞推定個案遭入侵。應依正式監控資料、客戶申訴與內控機制處理，避免以未核實的社群訊息替代調查。",
+     "sources": [
+      "S6",
+      "S9",
+      "S4"
+     ]
+    }
+   ]
   },
   {
    "id": "actions",
    "title": "主管行動建議",
-   "items": []
+   "items": [
+    {
+     "label": "分析",
+     "conclusion": "今日主管可召集小組針對待撥房貸、信貸分層及客戶安全提醒建立簡短清單，每件列出負責人、下一個確認節點和未達條件的原因。",
+     "research": "業務及風控應共同核對實際簽約、送件、核准、撥款等不同指標，不使用外部新聞代替內部漏斗。先解決文件和適合度問題，再處理利率例外與跨單位協調。",
+     "sources": [
+      "S2",
+      "S3",
+      "S6"
+     ]
+    }
+   ]
   },
   {
    "id": "watch",
    "title": "未來值得追蹤的事件",
    "items": [
     {
-     "conclusion": "2027-01-04：116年勞保紓困貸款受理截止",
-     "label": "事實",
-     "research": "",
+     "label": "待確認",
+     "conclusion": "追蹤央行後續住宅貸款存量統計、各銀行正式利率牌告與監理機關金融銷售規範；在取得公文、適用日期、商品範圍前，不將媒體標題列為已生效制度。",
+     "research": "新承做金額及利率已公開，月底存量資料需等待官方最新發布；另針對銀行銷售相關監理報導核對主管機關是否發布正式文件，並在下一輪更新資料期與規則。",
      "sources": [
-      "S4"
-     ]
-    },
-    {
-     "conclusion": "2027-01-04：法規預告期截止（可提意見）：預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第",
-     "label": "事實",
-     "research": "",
-     "sources": [
-      "S5"
-     ]
-    },
-    {
-     "conclusion": "2027-01-04：法規預告期截止（可提意見）：預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品",
-     "label": "事實",
-     "research": "",
-     "sources": [
-      "S6"
+      "S1",
+      "S2",
+      "S3",
+      "S8"
      ]
     }
    ]
   }
  ],
- "previous_ai": {
-  "analyzed_at": "2026-12-23T18:17:18+08:00",
-  "based_on_news_updated": "2026-12-23T17:51:52+08:00",
-  "mode": "單一 AI 分析"
- },
  "freshness": {
   "news_updated": "2026-12-24T08:18:47+08:00",
   "based_on": "2026-12-24T08:18:47+08:00",
   "in_sync": true,
-  "lag_hours": 0.0,
+  "lag_hours": 0,
   "state": "同步"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-24T08:21:48+08:00",
-  "checked_by": "fetch_consult.py（Actions）",
+  "checked_at": "2026-12-24T08:22:32+08:00",
+  "checked_by": "fetch_ai.py --validate && fetch_consult.py --validate",
   "errors": [],
   "warnings": []
  }
