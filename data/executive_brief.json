@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T08:21:48+08:00",
+ "updated": "2026-12-24T11:54:14+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-24T08:18:47+08:00",
+ "news_updated": "2026-12-24T11:51:46+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -75,6 +75,62 @@
   },
   {
    "rank": 2,
+   "cat": "peer",
+   "cat_name": "同業房貸信貸動態",
+   "title": "央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "芋傳媒 TaroNews標題：央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CeFh1WlFBUU85aDZzU093ZmR2dXFscnk1VVB4ckk3ZzF2VXRjb1BDcE01TjJ0dzBwN2VtZm9tMkpWUXR0YjBzOFVSbnJZa19s?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "223 %"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "",
+    "mortgage": "同業利率或條件異動，可能影響本行報價競爭力",
+    "credit": "",
+    "branch": "",
+    "risk": ""
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "default",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "",
+   "sources": [
+    {
+     "source": "芋傳媒 TaroNews",
+     "title": "央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CeFh1WlFBUU85aDZzU093ZmR2dXFscnk1VVB4ckk3ZzF2VXRjb1BDcE01TjJ0dzBwN2VtZm9tMkpWUXR0YjBzOFVSbnJZa19s?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-22T22:48:42+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-22T22:48:42+08:00",
+   "latest_time": "2026-12-22T22:48:42+08:00",
+   "importance": 73,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 20,
+    "risk": 0,
+    "timely": 3
+   },
+   "heat": 6
+  },
+  {
+   "rank": 3,
    "cat": "xinqing",
    "cat_name": "新青安與政策房貸",
    "title": "郵儲利率足額反映央行升息半碼 市場房貸地板價公教築巢利率出爐",
@@ -84,10 +140,6 @@
     {
      "text": "好房網News標題：郵儲利率足額反映央行升息半碼 市場房貸地板價公教築巢利率出爐",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SY0NUS1R6eDBrRHN4c19vSW1CRXIwWkxmT0Uxa01vQUpEREE2dkdJLXB0d21JTzlMVjRSQzllcVhpb19EallOVXV3b0ltejliUHlwN29vQWhWNkw4Ujc0OGlCa2c4enV2VDVR0gFwQVVfeXFMT2ktZko0YWNzX3VRQ3ktcC1zRG14Tm5DdGRlTVJDSW0tSmlzeGhBeTNRM293SWEtd2ZMRHVEc25uSkxTVDd0SUNfZFVYRzVURG9jMmNKOWJBa2M2V2JWZzR6OFlvb2Z0OVBqUWpNUjhSeg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "住展雜誌標題：專題／央行升息半碼！房貸族每月多繳多少？4大鬆綁一次看",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMno2TnR4X3R6b1hzSUhCWjZXYnpLWFU3U3BENWkxVmk3NGhoV3ljdzFEb2FFQTRDVVVISFI5VHBYbzh4M0dBalpNa19HcVh0ZzN2VkNEQkNrTzh0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
      "text": "vocus.cc標題：央行升息半碼，你的房貸會多繳多少？存款又能多拿多少？",
@@ -121,13 +173,6 @@
      "official": false
     },
     {
-     "source": "住展雜誌",
-     "title": "專題／央行升息半碼！房貸族每月多繳多少？4大鬆綁一次看",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMno2TnR4X3R6b1hzSUhCWjZXYnpLWFU3U3BENWkxVmk3NGhoV3ljdzFEb2FFQTRDVVVISFI5VHBYbzh4M0dBalpNa19HcVh0ZzN2VkNEQkNrTzh0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-24T01:36:50+08:00",
-     "official": false
-    },
-    {
      "source": "vocus.cc",
      "title": "央行升息半碼，你的房貸會多繳多少？存款又能多拿多少？",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9adm8tVG9GUThhWnFuWlk0YlRCMnlON0NTdHZOdXFhYVRzMjVIUVI4elU0VHpoM3J4d2g1SnRreWhucUhPOS1rSmZ5NXdiU09PWGw3N0RpOGs4UnhObVMxWXBDOUppM1pvc1VfQzNnYkRjT2VNTHZNcdIBeEFVX3lxTE9adm8tVG9GUThhWnFuWlk0YlRCMnlON0NTdHZOdXFhYVRzMjVIUVI4elU0VHpoM3J4d2g1SnRreWhucUhPOS1rSmZ5NXdiU09PWGw3N0RpOGs4UnhObVMxWXBDOUppM1pvc1VfQzNnYkRjT2VNTHZNcQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
@@ -135,133 +180,9 @@
      "official": false
     }
    ],
-   "n_sources": 3,
-   "event_time": "2026-12-23T09:43:00+08:00",
-   "latest_time": "2026-12-24T01:36:50+08:00",
-   "importance": 76,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 6
-   },
-   "heat": 7
-  },
-  {
-   "rank": 3,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "央行升息卻鬆綁第2戶房貸！房市走向K型化 AI時代如何挑好房？",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "中華新聞雲／中華日報標題：央行升息卻鬆綁第2戶房貸！房市走向K型化 AI時代如何挑好房？",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vanhGRU4wRDd5NDZKUkpkZjI0X2VHSHg1VTJtT0NOeTA5YWlTM3BHVFFlc3pQN0lwNVZ6MVBBcnV3c3JVdTNUTkg4bi14OXZYd2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "2戶"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "存放款利差與資金成本可能變動",
-    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
-    "credit": "機動計息信貸的利率與月付金可能連動調整",
-    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
-    "risk": "升息時高負債比借款人的還款壓力上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
-   "sources": [
-    {
-     "source": "中華新聞雲／中華日報",
-     "title": "央行升息卻鬆綁第2戶房貸！房市走向K型化 AI時代如何挑好房？",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vanhGRU4wRDd5NDZKUkpkZjI0X2VHSHg1VTJtT0NOeTA5YWlTM3BHVFFlc3pQN0lwNVZ6MVBBcnV3c3JVdTNUTkg4bi14OXZYd2c?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-23T12:27:38+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-23T12:27:38+08:00",
-   "latest_time": "2026-12-23T12:27:38+08:00",
-   "importance": 76,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 6
-   },
-   "heat": 5
-  },
-  {
-   "rank": 4,
-   "cat": "peer",
-   "cat_name": "同業房貸信貸動態",
-   "title": "央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "芋傳媒 TaroNews標題：央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CeFh1WlFBUU85aDZzU093ZmR2dXFscnk1VVB4ckk3ZzF2VXRjb1BDcE01TjJ0dzBwN2VtZm9tMkpWUXR0YjBzOFVSbnJZa19s?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "NOWnews今日新聞標題：青安2.0退場！11月5大行庫新增房貸減少202億元、利率近18年高",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13bGIyVkhKbzRncTU0Wm1XTlFkam5QbHAyQVlxSHRIaDBOcmlTUm94eEkyUkZMTjBnQ2dSZkV4Q2JERHBpU3NFNEt3SVI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "223 %",
-    "202億元",
-    "18年"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "公股與民營銀行在政策房貸的承作比重可能不同",
-    "mortgage": "政策房貸的額度、撥貸進度與排富條件，影響首購客群申貸量",
-    "credit": "",
-    "branch": "首購族為主要客群，可準備資格與試算說明",
-    "risk": "寬限期屆滿後月付金上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "qingan",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "財政部青安撥貸統計、相關條件調整",
-   "sources": [
-    {
-     "source": "芋傳媒 TaroNews",
-     "title": "央行公布5大銀行11月平均利率2. 223 %新增房貸量縮",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CeFh1WlFBUU85aDZzU093ZmR2dXFscnk1VVB4ckk3ZzF2VXRjb1BDcE01TjJ0dzBwN2VtZm9tMkpWUXR0YjBzOFVSbnJZa19s?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-22T22:48:42+08:00",
-     "official": false
-    },
-    {
-     "source": "NOWnews今日新聞",
-     "title": "青安2.0退場！11月5大行庫新增房貸減少202億元、利率近18年高",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13bGIyVkhKbzRncTU0Wm1XTlFkam5QbHAyQVlxSHRIaDBOcmlTUm94eEkyUkZMTjBnQ2dSZkV4Q2JERHBpU3NFNEt3SVI?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-22T20:03:47+08:00",
-     "official": false
-    }
-   ],
    "n_sources": 2,
-   "event_time": "2026-12-22T20:03:47+08:00",
-   "latest_time": "2026-12-22T22:48:42+08:00",
+   "event_time": "2026-12-23T09:43:00+08:00",
+   "latest_time": "2026-12-23T17:50:57+08:00",
    "importance": 73,
    "imp_parts": {
     "credit": 30,
@@ -270,10 +191,10 @@
     "risk": 0,
     "timely": 3
    },
-   "heat": 8
+   "heat": 4
   },
   {
-   "rank": 5,
+   "rank": 4,
    "cat": "ctbc",
    "cat_name": "中國信託",
    "title": "【官方重訊】中信金（2891）：代子公司中國信託商業銀行日本子行The Tokyo Star Bank, Limited 公告處分不良授信資產",
@@ -324,6 +245,60 @@
     "timely": 3
    },
    "heat": 16
+  },
+  {
+   "rank": 5,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "公教員工房屋貸款利率上升，是否意味著房貸市場整體趨勢如何？",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "UDN標題：公教員工房屋貸款利率上升，是否意味著房貸市場整體趨勢如何？",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0F0WDhzcXhzZ0dmS1haeGE5VVF6Tjhxc2F6R1ZJN0VZTXI2X3NxUGkwWmNqV2RCN19UMzJDbVVwWlVKSlY1VE5MREJZY2ZjbnRCZFlGQUJpT0ZPXzhnTk4xYVlBWVVMTjBWN01VeXZQU2VyaGl0bHhlNklOUXNNVFhEMGVHNHVKeWgxMU1kTzE0dHZCeHJNQ2ZR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "",
+    "mortgage": "貸款市場訊息，需確認是否涉及利率、成數或審核條件",
+    "credit": "",
+    "branch": "",
+    "risk": ""
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "default",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "",
+   "sources": [
+    {
+     "source": "UDN",
+     "title": "公教員工房屋貸款利率上升，是否意味著房貸市場整體趨勢如何？",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0F0WDhzcXhzZ0dmS1haeGE5VVF6Tjhxc2F6R1ZJN0VZTXI2X3NxUGkwWmNqV2RCN19UMzJDbVVwWlVKSlY1VE5MREJZY2ZjbnRCZFlGQUJpT0ZPXzhnTk4xYVlBWVVMTjBWN01VeXZQU2VyaGl0bHhlNklOUXNNVFhEMGVHNHVKeWgxMU1kTzE0dHZCeHJNQ2ZR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-24T08:22:52+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-24T08:22:52+08:00",
+   "latest_time": "2026-12-24T08:22:52+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 7
   },
   {
    "rank": 6,
@@ -377,7 +352,7 @@
     "risk": 0,
     "timely": 10
    },
-   "heat": 14
+   "heat": 13
   },
   {
    "rank": 7,

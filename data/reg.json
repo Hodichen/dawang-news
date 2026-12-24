@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:20:10+08:00",
+ "updated": "2026-12-24T11:53:15+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -51,7 +51,7 @@
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
    "status": "live",
-   "count": 31
+   "count": 32
   },
   "foi": {
    "name": "金融消費評議中心 最新消息 RSS",
@@ -70,6 +70,16 @@
   }
  },
  "items": [
+  {
+   "date": "2026-12-24",
+   "issuer": "聯徵中心",
+   "title": "貼心小叮嚀～115年12月25日（星期五）行憲紀念日放假，聯徵中心依規定不營業",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22385",
+   "source": "聯徵中心公告",
+   "match": true,
+   "new": true
+  },
   {
    "date": "2026-12-24",
    "issuer": "金融消費評議中心",
