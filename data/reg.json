@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:55:37+08:00",
+ "updated": "2026-12-25T08:20:35+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -40,8 +40,8 @@
   },
   "moj": {
    "name": "全國法規資料庫 最新訊息",
-   "status": "stale",
-   "error": "URLError(OSError(101, 'Network is unreachable'))"
+   "status": "live",
+   "count": 20
   },
   "fsc_penalty": {
    "name": "金管會 裁罰案件 RSS",
@@ -72,6 +72,16 @@
  "items": [
   {
    "date": "2026-12-24",
+   "issuer": "交通部觀光署",
+   "title": "修正「獎勵觀光產業升級優惠貸款要點」第4點、第5點、第12點規定，自即日生效",
+   "type": "修正",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170358&log=detailLog",
+   "source": "全國法規資料庫",
+   "match": true,
+   "new": true
+  },
+  {
+   "date": "2026-12-24",
    "issuer": "聯徵中心",
    "title": "貼心小叮嚀～115年12月25日（星期五）行憲紀念日放假，聯徵中心依規定不營業",
    "type": "公告",
@@ -98,8 +108,7 @@
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170310&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
-   "new": true,
-   "stale": true
+   "new": true
   },
   {
    "date": "2026-12-18",
@@ -243,17 +252,6 @@
    "title": "修正「金融業申請進駐地方資產管理專區試辦業務作業原則」部分規定及第三十二點附表二，並自即日生效。",
    "type": "修正",
    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611110003&toolsflag=Y&dtable=NewsLaw",
-   "source": "金管會法令函釋",
-   "match": true,
-   "new": false,
-   "stale": true
-  },
-  {
-   "date": "2026-11-09",
-   "issuer": "金管會（銀行局）",
-   "title": "修正「活期（儲蓄）存款契約附屬金融卡定型化約款範本」第三條，並自即日生效。",
-   "type": "修正",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611090005&toolsflag=Y&dtable=NewsLaw",
    "source": "金管會法令函釋",
    "match": true,
    "new": false,
