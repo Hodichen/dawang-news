@@ -372,15 +372,16 @@
  ],
  "note": "單一 AI 依當輪資料解析，區分官方資料與未核實標題。",
  "freshness": {
-  "news_updated": "2026-12-26T08:18:52+08:00",
+  "news_updated": "2026-12-26T11:50:21+08:00",
   "based_on": "2026-12-26T08:18:52+08:00",
-  "in_sync": true,
-  "lag_hours": 0.0,
-  "state": "同步"
+  "in_sync": false,
+  "lag_hours": 3.52,
+  "state": "待更新"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-26T08:23:38+08:00",
+  "checked_at": "2026-12-26T11:53:07+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
   "errors": [],
   "warnings": []
  }
