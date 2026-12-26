@@ -453,15 +453,16 @@
  ],
  "note": "單一 AI 分析；以官方公告或資料檔核對數字，未取全文的新聞僅作追蹤線索。",
  "freshness": {
-  "news_updated": "2026-12-26T11:50:21+08:00",
+  "news_updated": "2026-12-26T17:49:35+08:00",
   "based_on": "2026-12-26T11:50:21+08:00",
-  "in_sync": true,
-  "lag_hours": 0.0,
-  "state": "同步"
+  "in_sync": false,
+  "lag_hours": 5.99,
+  "state": "待更新"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2026-12-26T12:30:09+08:00",
+  "checked_at": "2026-12-26T17:52:17+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
   "errors": [],
   "warnings": []
  }
