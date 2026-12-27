@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:51:16+08:00",
+ "updated": "2026-12-27T11:50:45+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -108,7 +108,7 @@
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170310&log=detailLog",
    "source": "全國法規資料庫",
    "match": true,
-   "new": true
+   "new": false
   },
   {
    "date": "2026-12-18",
@@ -245,17 +245,6 @@
    "source": "金融評議中心公告",
    "match": true,
    "new": false
-  },
-  {
-   "date": "2026-11-11",
-   "issuer": "金管會（銀行局）",
-   "title": "修正「金融業申請進駐地方資產管理專區試辦業務作業原則」部分規定及第三十二點附表二，並自即日生效。",
-   "type": "修正",
-   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=128&parentpath=0,3&mcustomize=lawnew_view.jsp&dataserno=202611110003&toolsflag=Y&dtable=NewsLaw",
-   "source": "金管會法令函釋",
-   "match": true,
-   "new": false,
-   "stale": true
   }
  ]
 }
