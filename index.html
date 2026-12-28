@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#edf0e9">
+<meta name="theme-color" content="#f1f4f2">
 <title>消金Daily情報戰情室｜每日財經新聞彙整</title>
 <meta name="description" content="房貸、信貸、新青安、金管會、央行、詐騙洗錢、銀行與金融AI資安，每日自動彙整台灣財經與房貸信貸情報。">
 <meta property="og:type" content="website">
@@ -258,46 +258,64 @@ table.cmpt{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
 .cb.me .ct{outline:2px solid var(--bc);outline-offset:1px}
 .cmpt td:first-child{white-space:nowrap}
 </style>
-<link rel="stylesheet" href="v2.css?v=2.1.0">
+<link rel="stylesheet" href="v2.css?v=3.1.0">
 </head>
 <body>
 <div class="wrap">
   <header>
     <div class="brand">
       <div class="mark">金</div>
-      <div><h1>消金Daily情報戰情室</h1><div class="sub">房貸・信貸・新青安・金管會・央行・詐騙洗錢・銀行・金融AI資安</div></div>
+      <div><h1>消金 <span>Daily</span></h1><div class="sub">消費金融情報戰情室</div></div>
     </div>
     <div class="updated"><span class="dot"></span><span id="upd">載入中…</span></div>
   </header>
 </div>
 <div class="bar">
-  <div class="wrap">
+  <div class="wrap navwrap">
+    <nav class="primary-nav" id="primary-nav" aria-label="主要導覽">
+      <button type="button" data-page="overview" aria-current="page">總覽</button>
+      <button type="button" data-page="news">新聞</button>
+      <button type="button" data-page="data">市場數據</button>
+      <button type="button" data-page="policy">政策法規</button>
+      <button type="button" data-page="more">更多</button>
+      <button type="button" data-page="all">完整</button>
+    </nav>
     <label class="search">
       <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="搜尋標題或來源，例如：新青安、盜轉" autocomplete="off" enterkeyhint="search">
+      <input id="q" aria-label="搜尋新聞標題或來源" type="search" placeholder="搜尋標題或來源，例如：新青安、盜轉" autocomplete="off" enterkeyhint="search">
       <button id="clr" type="button" aria-label="清除">×</button>
     </label>
-    <nav class="chips" id="chips" aria-label="跳到分類"></nav>
   </div>
 </div>
 <div class="wrap">
-  <div class="v2tools" id="v2tools"></div>
-  <section class="panel" id="consult" hidden></section>
-  <section class="panel" id="brief" hidden></section>
-  <section class="summary" id="summary" hidden></section>
-  <section class="panel" id="kpi" hidden></section>
-  <section class="panel" id="policy" hidden></section>
-  <section class="panel reg" id="reg" hidden></section>
-  <section class="panel stats" id="stats" hidden></section>
-  <section class="panel cmp" id="cmp" hidden></section>
-  <section class="panel" id="matrix" hidden></section>
-  <section class="panel" id="region" hidden></section>
-  <main class="grid" id="main"><div class="empty">載入中…</div></main>
-  <section class="panel hot" id="hot" hidden></section>
-  <section class="panel" id="health" hidden></section>
+  <section id="snapshot" class="snapshot" data-pane="overview" aria-label="主管總覽">
+    <div class="snapshot-head"><div><div class="eyebrow">EXECUTIVE BRIEF</div><h2>今日決策總覽</h2></div><div id="edition-status" class="edition-status" aria-live="polite">正在載入最新版本…</div></div>
+    <div class="metric-header"><h3>關鍵市場指標</h3><button class="textbtn" type="button" data-go="data" data-target="kpi">查看趨勢與完整數據 →</button></div>
+    <div id="snapshot-kpis" class="snapshot-kpis" aria-live="polite"><div class="metric-empty">正在載入官方統計…</div></div>
+  </section>
+  <section class="panel" id="consult" data-pane="overview" hidden></section>
+  <section id="news-head" class="section-head" data-pane="news">
+    <div class="section-line"><div><div class="eyebrow">NEWS DESK</div><h2>新聞與原始來源</h2></div><div class="v2tools" id="v2tools"></div></div>
+    <nav class="chips" id="chips" aria-label="新聞分類"></nav>
+  </section>
+  <main class="grid" id="main" data-pane="news"><div class="empty">載入中…</div></main>
+  <section class="panel" id="brief" data-pane="news" hidden></section>
+  <section class="summary" id="summary" data-pane="news" hidden></section>
+  <section class="section-head" data-pane="data"><div class="eyebrow">MARKET DATA</div><h2>市場數據與同業比較</h2><p>流量、存量及各行牌告分別呈現。請留意統計母體和日期。</p><nav class="subnav" aria-label="數據分類"><button data-go="data" data-target="kpi">關鍵指標</button><button data-go="data" data-target="stats">官方統計</button><button data-go="data" data-target="cmp">同業利率</button><button data-go="data" data-target="matrix">產品矩陣</button><button data-go="data" data-target="region">區域需求</button></nav></section>
+  <section class="panel" id="kpi" data-pane="data" hidden></section>
+  <section class="panel stats" id="stats" data-pane="data" hidden></section>
+  <section class="panel cmp" id="cmp" data-pane="data" hidden></section>
+  <section class="panel" id="matrix" data-pane="data" hidden></section>
+  <section class="panel" id="region" data-pane="data" hidden></section>
+  <section class="section-head" data-pane="policy"><div class="eyebrow">POLICY WATCH</div><h2>政策與法規</h2><p>正式公告、政策日曆與近期法規依來源及生效日期呈現。</p><nav class="subnav" aria-label="政策分類"><button data-go="policy" data-target="policy">政策中心</button><button data-go="policy" data-target="reg">法規更新</button></nav></section>
+  <section class="panel" id="policy" data-pane="policy" hidden></section>
+  <section class="panel reg" id="reg" data-pane="policy" hidden></section>
+  <section class="section-head" data-pane="more"><div class="eyebrow">DATA &amp; TOPICS</div><h2>熱門話題與資料品質</h2><p>社群輿情不等同查證事實，資料健康中心保留所有來源狀態。</p><nav class="subnav" aria-label="更多分類"><button data-go="more" data-target="hot">熱門話題</button><button data-go="more" data-target="health">資料健康</button></nav></section>
+  <section class="panel hot" id="hot" data-pane="more" hidden></section>
+  <section class="panel" id="health" data-pane="more" hidden></section>
   <footer>
     <div class="notice">新聞彙整自公開來源，版權歸原媒體</div>
-    <div>每日 07:00／12:00／18:00（台北時間）自動更新 · 時間皆為 UTC+8</div>
+    <div>每日早、午、晚三個更新時段（台北時間） · 時間皆為 UTC+8</div>
     <div>本站為個人資訊彙整，非中國信託或任何金融機構官方網站，內容不構成投資建議</div>
   </footer>
 </div>
@@ -368,7 +386,7 @@ function toggleHandler(e){const b=e.target.closest('.toggle');if(!b)return;
   else{opened.add(id);blk.classList.add('open');b.textContent='收合 ▲';}}
 $('#main').addEventListener('click',toggleHandler);
 $('#reg').addEventListener('click',toggleHandler);
-$('#q').addEventListener('input',e=>{query=e.target.value.trim();render();});
+$('#q').addEventListener('input',e=>{query=e.target.value.trim();if(query&&window.dwSearch)dwSearch();render();});
 $('#clr').addEventListener('click',()=>{$('#q').value='';query='';render();$('#q').focus();});
 let lastM=isM();window.addEventListener('resize',()=>{if(isM()!==lastM){lastM=isM();render();renderReg();}});
 /* ---------- 今日摘要 ---------- */
@@ -518,9 +536,9 @@ fetch('data/news.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).
   DATA=d;$('#upd').textContent='最後更新 '+full(d.updated)+'（台北時間 UTC+8）';render();
   const j=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
   return Promise.all([j('data/stats.json'),j('data/summary.json'),j('data/hot.json'),j('data/reg.json'),j('data/bank_compare.json'),j('data/ai.json')]).then(([a,b,c,d2,e,f])=>{STATS=a;SUM=b;HOT=c;REG=d2;BANK=e;AI=f;renderSummary();renderReg();renderStats();renderCmp();renderHot();render();if(window.v2after)v2after();});
-}).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';});
+}).catch(()=>{$('#main').innerHTML='<div class="err">新聞資料載入失敗，請稍後重新整理。</div>';$('#upd').textContent='載入失敗';if(window.dwNewsFailed)dwNewsFailed();});
 </script>
-<script src="v2.js?v=3.0.0"></script>
-<nav class="bnav" aria-label="快速導覽"><a href="#consult">會診</a><a href="#kpi">KPI</a><a href="#policy">政策</a><a href="#region">區域</a><a href="#main">新聞</a><a href="#health">健康</a></nav>
+<script src="v2.js?v=3.1.0"></script>
+
 </body>
 </html>

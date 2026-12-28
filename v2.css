@@ -110,3 +110,159 @@ body[data-mode=research] #summary,body[data-mode=research] #hot,body[data-mode=r
 .ccs{font-size:12.5px;color:var(--muted);margin-top:3px}
 .ccs a{text-decoration:underline;text-underline-offset:2px}
 body[data-mode=quick] #brief{display:none!important}
+
+/* ===== 3.1：主管決策首頁與分頁（只改呈現，不改資料與發布） ===== */
+:root{--bg:#f2f5f3;--card:#fff;--ink:#172d2a;--muted:#51645f;--line:#d9e3dd;--green:#17664f;--red:#aa453a;--radius:12px;--deep:#183c34;--soft:#e6efe9}
+body{padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:1320px;padding:0 24px}
+header{padding:22px 0 20px}
+.mark{background:var(--deep);box-shadow:none;border-radius:12px;color:#fdfbf4}
+.brand h1{font-size:27px;font-weight:760;letter-spacing:.02em;line-height:1.2}
+.brand h1 span{font-size:.77em;font-weight:570;letter-spacing:.045em;color:var(--green)}
+.brand .sub{letter-spacing:.06em;font-size:12px}
+.updated{border-radius:8px;background:#fff;white-space:normal;line-height:1.5}
+.bar{border:0;padding:0;background:#fff;box-shadow:0 1px 0 var(--line),0 3px 8px #183c3409}
+.bar .navwrap{display:flex;align-items:center;flex-direction:row;justify-content:space-between;gap:20px;min-height:58px}
+.primary-nav{display:flex;align-items:stretch;gap:4px;min-width:0;flex:1;overflow-x:auto;scrollbar-width:none}
+.primary-nav::-webkit-scrollbar{display:none}
+.primary-nav button{appearance:none;flex:none;border:0;border-bottom:3px solid transparent;background:transparent;min-height:58px;padding:10px 15px;color:var(--muted);font-size:15px;font-weight:650;cursor:pointer;white-space:nowrap}
+.primary-nav button:hover{background:#f1f6f3;color:var(--deep)}
+.primary-nav button[aria-current=page]{color:var(--green);border-bottom-color:var(--green);background:#ecf4ef}
+.search{width:min(29vw,335px);flex:none;min-width:180px;margin:5px 0}
+.search input{width:100%;font-size:14px;min-height:42px;border-radius:9px;background:#f7faf8;padding-left:38px}
+:where(button,a,summary,input,select):focus-visible{outline:2px solid #17664f;outline-offset:3px}
+[hidden]{display:none!important}
+body[data-view=overview] [data-pane]:not([data-pane=overview]),
+body[data-view=news] [data-pane]:not([data-pane=news]),
+body[data-view=data] [data-pane]:not([data-pane=data]),
+body[data-view=policy] [data-pane]:not([data-pane=policy]),
+body[data-view=more] [data-pane]:not([data-pane=more]){display:none!important}
+.snapshot{padding:24px 0 8px}
+.snapshot-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.eyebrow{font-size:11px;color:var(--green);letter-spacing:.16em;font-weight:750;line-height:1.4;margin-bottom:5px}
+.snapshot-head h2,.section-head h2{margin:0;font-size:28px;line-height:1.25;font-weight:760;letter-spacing:.015em;color:var(--deep)}
+.edition-status{display:flex;align-items:flex-end;flex-direction:column;gap:4px;font-size:12px;line-height:1.45;color:var(--muted);font-variant-numeric:tabular-nums;max-width:100%}
+.version-badge{border-radius:6px;padding:4px 9px;font-size:12px;font-weight:720;white-space:normal}
+.version-badge.good{background:#e0f0e7;color:#175f43}.version-badge.warn{background:#fff1d9;color:#784906}
+.linkbtn,.textbtn{border:0;background:none;color:var(--green);font:inherit;font-weight:700;cursor:pointer;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:hover,.textbtn:hover{color:#0a3829}
+.metric-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+.metric-header h3{font-size:15px;margin:0;color:var(--deep)}
+.metric-header .textbtn{font-size:13px}
+.snapshot-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.metric-card{background:#fff;border:1px solid var(--line);border-top:3px solid #588c77;border-radius:12px;padding:13px 14px 11px;display:flex;flex-direction:column;gap:5px;min-width:0;box-shadow:0 2px 5px #183c3408}
+.metric-top{display:flex;align-items:baseline;justify-content:space-between;gap:6px;color:var(--deep);font-size:13px;font-weight:700;line-height:1.35}
+.metric-period{font-size:11px;font-weight:550;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.metric-value{color:#12382d;font-size:30px;font-weight:760;line-height:1.16;letter-spacing:-.035em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.metric-value small{font-size:12px;font-weight:600;letter-spacing:0;margin-left:5px;color:var(--muted)}
+.metric-scope{font-size:12px;color:var(--muted);line-height:1.35}
+.metric-bottom{border-top:1px solid #e8eeea;padding-top:7px;margin-top:auto;display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;font-size:11.5px;line-height:1.45;color:var(--muted)}
+.metric-bottom a{font-size:11.5px;text-decoration:underline;text-underline-offset:3px;color:var(--green);margin-left:auto}
+.metric-empty{grid-column:1/-1;color:var(--muted);padding:18px;background:#fff;border:1px dashed var(--line);border-radius:12px}
+.section-head{padding:24px 0 2px;margin:0}
+.section-head p{margin:6px 0 12px;color:var(--muted);font-size:14px}
+.section-line{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.subnav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 5px}
+.subnav button{font:inherit;font-size:13px;font-weight:650;border:1px solid #cfdcd4;background:#fff;color:var(--deep);border-radius:8px;padding:9px 13px;cursor:pointer;min-height:44px}
+.subnav button:hover{background:var(--soft)}
+#news-head .chips{margin:16px 0 0;padding:2px 0 5px;gap:8px;overflow-x:auto}
+#news-head .chip{border-radius:8px;font-size:13px;min-height:40px;flex:none;padding:0 11px}
+#news-head .chip em{font-size:11px}
+#news-head .v2tools{margin:0}
+#news-head .seg{border-radius:8px}
+#news-head .seg button{min-height:40px}
+#main.grid{padding-top:15px;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.block,.panel{min-width:0}
+.bh h2{white-space:normal;line-height:1.4}
+.bh{gap:5px 10px}
+.item .t{font-size:15px;line-height:1.55;font-weight:620}
+.item .meta{font-size:12.5px;gap:4px 7px}
+.item:hover,.item:active{background:#f4f8f5}
+.aibox .aih{font-size:13px}
+.aibox .il{font-size:12.5px}
+#consult{background:transparent;border:0;box-shadow:none;border-radius:0;overflow:visible;margin-top:16px}
+#consult>.bh{border:0;background:transparent;padding:0 0 6px;align-items:baseline}
+#consult>.bh h2{font-size:21px;font-weight:750;color:var(--deep);letter-spacing:0}
+#consult>.bh h2:before{display:none}
+#consult>.bh small{font-size:12px;color:var(--muted)}
+#consult .discmeta{font-size:12px;margin:0 0 12px;color:var(--muted)}
+#consult .discmeta>summary{cursor:pointer;display:list-item;width:fit-content;color:var(--green);font-weight:650;padding:6px 0}
+#consult .disc{background:#fff;border:1px solid var(--line);border-radius:8px;line-height:1.6}
+#consult>.v2body{padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+#consult .csec{margin:0;padding:0 13px;border:1px solid var(--line);border-radius:10px;min-width:0;background:#fff}
+#consult .csec>summary{min-height:44px;align-items:center;padding:10px 0;font-size:14px;color:var(--deep)}
+#consult .csec[open]>summary::after{content:'▴'}
+#consult .csec.feature{grid-column:1/-1;background:transparent;border:0;padding:0}
+#consult .feature>summary{font-size:15px;padding:0 0 8px;min-height:32px}
+#consult .feature .consult-cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:11px}
+#consult .feature .cc{grid-column:span 2;min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px 11px;box-shadow:0 2px 5px #183c3408;display:flex;flex-direction:column}
+#consult .feature .cc:nth-child(-n+2){grid-column:span 3;border-top:3px solid #4b8b71}
+#consult .cchead{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+#consult .ccindex{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--green);letter-spacing:.04em}
+#consult .cchead .lbl{font-size:12px;padding:2px 8px;margin:0}
+#consult .cct{font-size:15px;font-weight:560;line-height:1.65;overflow-wrap:anywhere}
+#consult .feature .evidence{margin-top:auto;padding-top:8px}
+#consult .evidence>summary{font-size:12.5px;min-height:34px;line-height:1.5;color:var(--green);font-weight:640;padding:7px 0;cursor:pointer}
+#consult .ccr{font-size:13.5px;font-weight:400;background:#f5f8f6}
+#consult .ccs{font-size:12px;overflow-wrap:anywhere;line-height:1.8}
+#consult .detail-section[data-section=actions]{grid-column:1/-1;border-left:4px solid #17664f;background:#f9fcfa;order:-1}
+#consult .feature{order:-2}
+#consult .detail-section[data-section=actions] .cchead{display:none}
+#consult .foot{padding:12px 0 4px;color:var(--muted)}
+#consult .detail-section .ccindex{font-size:12px}
+#consult .detail-section .cc{padding:8px 0}
+#consult .detail-section .cct{font-size:14px}
+section.panel,.block{box-shadow:0 2px 6px #183c3408}
+footer{padding:25px 0 28px}
+section.panel,.block,.summary{scroll-margin-top:78px}
+@media(min-width:1100px){#main.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.snapshot-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.primary-nav button{padding:9px 11px}.bar .navwrap{gap:8px}}
+@media(max-width:759px){
+  .wrap{padding:0 15px}header{padding:15px 0 13px;gap:8px}.brand{gap:9px}.brand h1{font-size:23px}.brand .sub{display:block;font-size:11px}
+  .updated{font-size:11.5px;max-width:100%;padding:4px 8px}
+  .bar .navwrap{display:flex;flex-direction:column;align-items:stretch;justify-content:start;gap:2px;padding:0 12px 8px;min-height:0}
+  .primary-nav{gap:0;width:100%;justify-content:space-between}
+  .primary-nav button{flex:1;padding:8px 6px;min-height:45px;font-size:13px;white-space:nowrap}
+  .search{width:100%;min-width:0;margin:2px 0}
+  .search input{min-height:42px}
+  .snapshot{padding-top:18px}.snapshot-head{gap:8px;margin-bottom:15px}.snapshot-head h2,.section-head h2{font-size:22px}
+  .edition-status{align-items:flex-start;font-size:11.5px;gap:4px}
+  .metric-header{gap:4px}.metric-header h3{font-size:14px}.metric-header .textbtn{font-size:12px}
+  .snapshot-kpis{gap:8px}.metric-card{padding:10px 9px;gap:5px}.metric-top{flex-wrap:wrap;gap:2px 8px;font-size:12.5px}.metric-value{font-size:25px}.metric-value small{font-size:10px;margin-left:3px}
+  .metric-scope,.metric-bottom{font-size:11px}.metric-bottom a{font-size:11px;margin-left:0}
+  #consult>.bh h2{font-size:18px}
+  #consult>.v2body,#consult .feature .consult-cards{grid-template-columns:minmax(0,1fr)}
+  #consult .feature .cc,#consult .feature .cc:nth-child(-n+2){grid-column:span 1;padding:13px 12px 9px;border-top:1px solid var(--line);border-left:3px solid #4b8b71}
+  #consult .cchead{margin-bottom:5px}#consult .cct{font-size:15px}
+  #consult .detail-section[data-section=actions]{grid-column:1}
+  #main.grid{grid-template-columns:minmax(0,1fr)}
+  .section-head{padding-top:19px}.section-head p{font-size:13px}
+  section.panel,.block,.summary{scroll-margin-top:114px}
+  .cb{grid-template-columns:5.4em 1fr}.refline{display:none}.reflab{font-size:12px}
+  .tw{max-width:100%}.pc table{min-width:500px}
+}
+@media(max-width:360px){.primary-nav button{padding-inline:3px;font-size:12px}.metric-value{font-size:22px}.metric-top{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{.bar,.v2tools,.subnav,.textbtn,.linkbtn{display:none!important}.snapshot-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* 小螢幕：減少重複時間標頭，優先讓首則決策進入首屏。 */
+@media(max-width:759px){
+  body[data-view=overview] header .updated{display:none}
+  .snapshot-head{margin-bottom:10px;gap:5px}
+  .snapshot{padding-top:13px}
+  .edition-status{gap:3px}
+  .metric-header{margin-bottom:6px}
+  .metric-card{padding:8px 9px 7px;gap:3px}
+  .metric-bottom{padding-top:5px;line-height:1.35;gap:1px 6px}
+  .metric-bottom a{font-size:10.5px}
+  #consult{margin-top:12px}
+}
+/* 新聞區：首層只列摘要，影響說明仍可逐點查閱。 */
+.aibox .impact-detail{border-top:1px solid var(--line);margin:6px 0 0;padding:3px 0 1px}
+.aibox .impact-detail>summary{font-size:12.5px;cursor:pointer;font-weight:650;color:var(--green);min-height:30px;padding:5px 0}
+.aibox .impact-detail ol{padding-left:1.3em;margin:4px 0}
+.aibox .impact-detail li{font-size:12.5px;line-height:1.5}
+.aibox .impact-detail li b{font-weight:650}
+.aibox .ai-note{display:block;color:var(--muted);font-size:11px;line-height:1.35;padding:3px 0}
+@media(min-width:760px){#news-head .chips{flex-wrap:wrap;overflow:visible}}
+/* 事件卡展開仍以完整標題一行區塊呈現，避免舊 flex 規則壓縮標題。 */
+.open .item.extra{display:block}

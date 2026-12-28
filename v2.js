@@ -31,9 +31,11 @@ aiBox=function(c){
   const ai=useAI&&b.mode==='ai'&&!mis;
   const badge=st.k==='lag'&&!mis?`<span class="ab">${st.b?`摘要對應 ${hm(st.b)} 版新聞，待更新`:'未標示對應新聞版本'}</span>`:'';
   const oldN=st.k==='old'?`<div class="il">AI 重點對應 ${hm(st.b)} 版新聞，已落後最新新聞，暫以規則式顯示</div>`:'';
-  const li=b.points.map((p,i)=>{const own=b.impacts&&b.impacts[i];const im=own||ruleImpact(p,c.id);
-    return `<li>${esc(p)}${im?`<span class="il"><b>對房貸：</b>${esc(im)}（${own&&ai?'AI 分析':'規則模板'}）</span>`:''}</li>`;}).join('');
-  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽（規則式）'}</b>${badge}<em>${ai?'AI 彙整，請以原文為準（實際分析者見會診揭露列）':'依熱度摘錄標題，非 AI，請以原文為準'}</em></div>${oldN}${mis}<ul>${li}</ul></div>`;
+  const li=b.points.map(p=>`<li>${esc(p)}</li>`).join('');
+  const impact=b.points.map((p,i)=>{const own=b.impacts&&b.impacts[i];const im=own||ruleImpact(p,c.id);
+    return im?`<li><b>${esc(p)}</b><span class="il">${esc(im)}（${own&&ai?'AI 分析':'規則模板'}）</span></li>`:'';}).filter(Boolean).join('');
+  return `<div class="aibox${ai?'':' fb'}"><div class="aih"><b>${ai?'AI 重點':'重點速覽（規則式）'}</b>${badge}</div>${oldN}${mis}<ul>${li}</ul>${impact?`<details class="impact-detail"><summary>對房貸的影響・展開分析</summary><ol>${impact}</ol></details>`:''}<small class="ai-note">${ai?'AI 彙整，請以原文為準':'依熱度摘錄標題，非 AI'}</small></div>`;
+
 };
 
 /* ---------- 新聞事件卡（一事件多來源；重要性與熱度分開） ---------- */
@@ -51,12 +53,13 @@ render=function(){
 };
 const _chips=chipsHtml;
 chipsHtml=function(vis){
-  const add=!query?[CONSULT&&['consult','AI 會診'],BRIEF&&['brief','主管晨報'],DASH&&['kpi','KPI'],POL&&['policy','政策中心'],PROD&&['matrix','產品矩陣'],RGN&&['region','區域需求'],HEALTH&&['health','資料健康']].filter(Boolean)
-    .map(([id,n])=>`<button class="chip" data-id="${id}" style="--c:#3f6f8f"><i></i>${n}</button>`).join(''):'';
-  return add+_chips(vis);
+  if(document.body.dataset.view==='all'&&!query){
+    const add=[CONSULT&&['consult','AI 會診'],BRIEF&&['brief','主管摘要'],DASH&&['kpi','關鍵指標'],POL&&['policy','政策中心'],PROD&&['matrix','產品矩陣'],RGN&&['region','區域需求'],HEALTH&&['health','資料健康']].filter(Boolean)
+      .map(([id,n])=>`<button class="chip" data-id="${id}">${n}</button>`).join('');
+    return add+_chips(vis);
+  }
+  return vis.filter(({items})=>items.length).map(({c,items})=>`<button class="chip" data-id="${esc(c.id)}" style="--c:${COLORS[c.id]||'#888'}" title="${esc(c.name)}"><i></i>${esc(CATN[c.id]||c.name)}<em>${items.length}</em></button>`).join('');
 };
-
-
 /* ---------- 今日 AI 會診結論（consult.json；CHATGPT-DAWANG 產生，Actions 驗證） ---------- */
 const LBLC={'事實':'fact','分析':'ana','預測':'fc','待確認':'tbc'};
 const XC={'未發起':'nc','進行中':'stale','已完成':'ok','失敗':'fail'};
@@ -65,23 +68,27 @@ function renderConsult(){
   const C=CONSULT,ai=C.status==='ai',fr=C.freshness||{},xc=C.cross_check||{},qg=C.quality_gate||{};
   const S={};(C.sources_read||[]).forEach(s=>S[s.id]=s);
   const parts=(C.participants||[]).map(p=>`${esc(p.name)}${p.role?'（'+esc(p.role)+'）':''}${p.roles&&p.roles.length?`<span class="dd"> 角色：${p.roles.map(esc).join('、')}｜${esc(p.roles_label||'')}</span>`:''}`).join('、')||'無（規則式）';
-  const frs=fr.state==='同步'?'<span class="hs ok">新鮮度：同步</span>':fr.state==='待更新'?`<span class="hs stale">新鮮度：待更新（依據 ${hm(C.based_on_news_updated)} 版新聞）</span>`:`<span class="hs fail">新鮮度：${esc(fr.state||'—')}</span>`;
+  const verifiedVersion=!!(DATA&&C.based_on_news_updated===DATA.updated&&C.date===tpeDate(new Date()));
+  const frs=verifiedVersion?'<span class="hs ok">新鮮度：同步</span>':DATA&&C.based_on_news_updated!==DATA.updated?`<span class="hs stale">新鮮度：待更新（依據 ${safeDate(C.based_on_news_updated)} 版新聞）</span>`:`<span class="hs fail">新鮮度：${esc(fr.state||'—')}</span>`;
   const srcLink=id=>{const s=S[id];return s?lnk(s.url,esc(s.source||s.title)+`<span class="lbl ${s.read==='全文'?'fact':s.read==='官方資料檔'?'flow':'tbc'}">${esc(s.read)}</span>`):esc(id);};
-  const item=(it,k)=>`<div class="cc"><div class="cct"><span class="lbl ${LBLC[it.label]||'tbc'}">${esc(it.label)}</span>${esc(it.conclusion)}</div>
-    ${it.research?`<details><summary>展開完整研究內容 ▾</summary><div class="ccr">${esc(it.research).replace(/\n/g,'<br>')}</div></details>`:''}
-    <div class="ccs">來源：${(it.sources||[]).map(srcLink).join('　')}</div></div>`;
-  const secs=C.sections.map(sec=>{const items=sec.items||[];
-    const body=items.length?items.map(item).join(''):`<div class="km" style="font-size:13px;color:var(--muted)">${sec.id==='top5'&&!ai?'規則式備援不產生；請見下方「主管晨報」事件清單':'規則式備援不產生研判／建議'}</div>`;
-    return `<details class="csec"${sec.id==='top5'?' open':''}><summary><b>${esc(sec.title)}</b><span class="dd">${items.length} 則</span></summary>${body}</details>`;}).join('');
+  const item=(it,k)=>`<article class="cc"><div class="cchead"><span class="ccindex">${String(k+1).padStart(2,'0')}</span><span class="lbl ${LBLC[it.label]||'tbc'}">${esc(it.label)}</span></div><div class="cct">${esc(it.conclusion)}</div>
+    <details class="evidence"><summary>查證內容與來源（${(it.sources||[]).length}）</summary>
+    ${it.research?`<div class="ccr">${esc(it.research).replace(/\n/g,'<br>')}</div>`:''}
+    <div class="ccs">來源：${(it.sources||[]).map(srcLink).join('　')}</div></details></article>`;
+  const ordered=[...C.sections].sort((a,b)=>{const rank=x=>x.id==='top5'?0:x.id==='actions'?1:2;return rank(a)-rank(b);});
+  const secs=ordered.map(sec=>{const items=sec.items||[];
+    const body=items.length?items.map(item).join(''):`<div class="km" style="font-size:13px;color:var(--muted)">${sec.id==='top5'&&!ai?'規則式備援不產生；請見新聞分頁「主管摘要」事件清單':'規則式備援不產生研判／建議'}</div>`;
+    return `<details class="csec ${sec.id==='top5'?'feature':'detail-section'}" data-section="${esc(sec.id)}"${sec.id==='top5'||(sec.id==='actions'&&ai)?' open':''}><summary><b>${esc(sec.title)}</b><span class="dd">${items.length} 則</span></summary><div class="consult-cards">${body}</div></details>`;
+  }).join('');
   const cons=(C.consensus||[]).length||(C.dissent||[]).length?`<details class="csec"><summary><b>共識與不同觀點</b></summary><div class="cc">${(C.consensus||[]).map(x=>`<div><span class="lbl fact">共識</span>${esc(x)}</div>`).join('')}${(C.dissent||[]).map(x=>`<div><span class="lbl tbc">不同觀點</span>${esc(x)}</div>`).join('')}</div></details>`:'';
   box.className='panel v2p consult';
-  box.innerHTML=`<div class="bh"><h2>今日 AI 會診結論</h2><small>${ai?esc(C.mode):'規則式備援（非 AI）'}</small></div>
-  <div class="disc"><span class="hs ${ai?'ok':'fb'}">${esc(C.mode)}</span>
+  box.innerHTML=`<div class="bh"><h2>今日 AI 分析</h2><small>${ai?esc(C.mode):'規則式備援（非 AI）'}</small></div>
+  <details class="discmeta"><summary>分析版本、品質與來源揭露</summary><div class="disc"><span class="hs ${ai?'ok':'fb'}">${esc(C.mode)}</span>
     <span>參與 AI：${parts}</span><span>分析時間：${C.analyzed_at?full(C.analyzed_at):'—'}</span>
     <span>依據新聞：${C.based_on_news_updated?full(C.based_on_news_updated):'—'}</span>${frs}
     <span class="hs ${XC[xc.status]||'nc'}">交叉查證：${esc(xc.status||'未發起')}${xc.request_id?'（'+esc(xc.request_id)+'）':''}</span>
     <span class="hs ${qg.passed?'ok':'fail'}">品質驗證：${qg.passed?'通過':'未通過'}</span>
-    <span>來源：全文 ${(C.sources_read||[]).filter(s=>s.read==='全文').length}／官方資料 ${(C.sources_read||[]).filter(s=>s.read==='官方資料檔').length}／僅標題 ${(C.sources_read||[]).filter(s=>s.read==='僅標題').length}</span></div>
+    <span>來源：全文 ${(C.sources_read||[]).filter(s=>s.read==='全文').length}／官方資料 ${(C.sources_read||[]).filter(s=>s.read==='官方資料檔').length}／僅標題 ${(C.sources_read||[]).filter(s=>s.read==='僅標題').length}</span></div></details>
   ${!ai&&C.fallback_reason?`<div class="anom" style="margin:8px 14px 0">⚠ ${esc(C.fallback_reason)}</div>`:''}
   ${xc.note?`<div class="km" style="margin:6px 14px 0;font-size:12.5px;color:var(--muted)">交叉查證說明：${esc(xc.note)}</div>`:''}
   <div class="v2body">${secs}${cons}</div>
@@ -93,7 +100,7 @@ function renderConsult(){
 /* ---------- 每日主管晨報 ---------- */
 function briefText(){
   if(!BRIEF)return '';
-  const L=[`大王Daily 主管晨報（${full(BRIEF.updated)} 台北時間）`,`※ ${BRIEF.label}`,''];
+  const L=[`消金 Daily 主管摘要（${full(BRIEF.updated)} 台北時間）`,`※ ${BRIEF.label}`,''];
   BRIEF.events.forEach(e=>{L.push(`${e.rank}. 【${e.cat_name}】${e.title}（重要性 ${e.importance}；${e.n_sources} 家來源；${e.basis}）`);
     L.push(`  對房貸：${e.analysis.mortgage}`);if(e.analysis.credit)L.push(`  對信貸：${e.analysis.credit}`);
     L.push(`  待確認：${e.to_confirm.join('；')}`);L.push(`  來源：${e.sources[0].url}`);});
@@ -116,7 +123,7 @@ function renderBrief(){
     </dl></details><div style="font-size:13.5px;margin-top:4px"><span class="lbl ana">對房貸</span>${esc(a.mortgage)}</div></div>`;}).join('');
   const dw=(BRIEF.data_watch||[]).map(d=>`<li>${lnk(d.url,esc(d.title))}：<b>${esc(d.value)}</b>（${esc(d.period)}；${esc(d.change||'')}）<span class="lbl flow">${esc(d.group)}</span></li>`).join('');
   box.className='panel v2p';
-  box.innerHTML=`<div class="bh"><h2>主管晨報（規則式事件清單）</h2><small>非 AI・${full(BRIEF.updated)}（台北）・依業務重要性挑 ${BRIEF.events.length} 則事件 <button class="copybtn" id="cpb" type="button">複製晨報文字</button></small></div>
+  box.innerHTML=`<div class="bh"><h2>主管摘要（規則式事件清單）</h2><small>非 AI・${full(BRIEF.updated)}（台北）・依業務重要性挑 ${BRIEF.events.length} 則事件 <button class="copybtn" id="cpb" type="button">複製摘要文字</button></small></div>
   <details class="bwrap"${CONSULT&&CONSULT.status==='ai'?'':' open'}><summary style="cursor:pointer;padding:8px 16px;font-size:13.5px;color:#3c5a8a">${CONSULT&&CONSULT.status==='ai'?'規則式事件清單（會診的原始素材）—展開':'事件清單'} ▾</summary><div class="v2body">${ev}${dw?`<h3 style="font-size:15px;margin:12px 0 4px">今日官方數據提醒</h3><ul style="margin:0;padding-left:1.1em;font-size:14px">${dw}</ul>`:''}</div></details>
   <div class="foot">${esc(BRIEF.label)}。業務重要性＝授信相關 30％＋監理 25％＋市場 20％＋風險 15％＋時效 10％，與「熱度」（媒體報導家數）分開計算。標籤：<span class="lbl fact">事實</span>標題原文 <span class="lbl ana">分析</span>規則模板 <span class="lbl fc">預測／觀點</span>媒體或受訪者說法 <span class="lbl tbc">待確認</span>尚未證實。</div>`;
   box.hidden=false;
@@ -259,19 +266,57 @@ function renderHealth(){
   box.hidden=false;
 }
 
-/* ---------- 工具列：模式、排序 ---------- */
+/* ---------- 主管總覽與分頁導覽 ---------- */
+const VIEWS=['overview','news','data','policy','more','all'];
+let newsFetchFailed=false;
+const safeDate=x=>{const d=new Date(x);return x&&Number.isFinite(d.getTime())?full(d):'—';};
+function displaySnapshot(){
+  const s=$('#edition-status'),k=$('#snapshot-kpis');if(!s||!k)return;
+  const news=DATA, c=CONSULT, q=c&&c.quality_gate, ai=c&&c.status==='ai', fresh=!!(news&&c&&news.updated===c.based_on_news_updated&&c.date===tpeDate(new Date())&&AI?.status==='ai'&&AI.based_on_news_updated===news.updated&&AI.date===c.date);
+  const label=newsFetchFailed?'新聞載入失敗':!c?'AI 分析暫缺':!ai?'規則式備援・非 AI':!fresh?'分析版本待更新':!q?.passed?'品質未確認':'AI 已驗證・同版';
+  const state=!newsFetchFailed&&ai&&fresh&&q?.passed?'good':'warn';
+  const nc=news?.categories||[], count=nc.filter(x=>x.stale===false&&x.items?.length).length;
+  const hc=HEALTH?.summary||{}, issues=Object.entries(hc).filter(([key])=>key!=='正常').reduce((sum,[,v])=>sum+(Number(v)||0),0);
+  s.innerHTML=`<span class="version-badge ${state}">${esc(label)}</span><span>新聞 ${safeDate(news?.updated)} · 分析 ${safeDate(c?.analyzed_at)}</span><span>${nc.length?`新聞有效分類 ${count}/${nc.length}`:'新聞版本尚未取得'}${HEALTH?' ・ <button class="linkbtn" type="button" data-go="more" data-target="health">健康記錄待查 '+issues+' 項 ↗</button>':''}</span>`;
+  const items=[['nb_housing_amt','房貸新承做金額','五大銀行・當月流量',2],['nb_housing_rate','房貸新承做利率','五大銀行・當月加權',3],['nb_consumer_rate','消費性貸款利率','五大銀行・口徑廣於信貸',3],['bal_house','住宅貸款餘額','全體銀行・月底存量',3]];
+  k.innerHTML=items.map(([id,title,scope,dec])=>{
+    const v=(DASH?.kpis||[]).find(x=>x.id===id), ok=v?.status==='ok'&&v.value!=null;
+    return `<article class="metric-card"><div class="metric-top"><span>${title}</span><span class="metric-period">${esc(v?.period||'—')}</span></div><div class="metric-value">${ok?nf(v.value,dec):'資料暫缺'}${ok?`<small>${esc(v.unit)}</small>`:''}</div><div class="metric-scope">${scope}</div><div class="metric-bottom">${ok&&v.mom!=null?`<span>較上月 ${sgn(v.mom,v.mom_unit,v.mom_unit==='個百分點'?3:2)}</span>`:'<span>月變動未取得</span>'}${v?.url?lnk(v.url,'官方來源 ↗'):''}</div></article>`;
+  }).join('');
+}
+function viewFromHash(){
+  const raw=location.hash.slice(1);
+  if(raw.startsWith('view-')&&VIEWS.includes(raw.slice(5)))return [raw.slice(5),null];
+  if(raw&&/^[-a-z0-9_]+$/i.test(raw)){const el=document.getElementById(raw);if(el?.dataset.pane)return [el.dataset.pane,raw];if(raw.startsWith('b-'))return ['news',raw];}
+  return ['overview',null];
+}
+let pendingAnchor=null;
+function goPage(view,target=null,updateHash=true,scroll=true,clearSearch=true){
+  if(!VIEWS.includes(view))view='overview';
+  if(clearSearch&&query&&view!=='news'&&view!=='all'){query='';$('#q').value='';}
+  document.body.dataset.view=view;
+  document.querySelectorAll('#primary-nav [data-page]').forEach(b=>{if(b.dataset.page===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+  if(updateHash){const hash=target?'#'+target:'#view-'+view;if(location.hash!==hash)history.pushState(null,'',hash);}
+  render();
+  if(target){const el=document.getElementById(target);if(el&&!el.hidden){pendingAnchor=null;if(scroll)el.scrollIntoView({block:'start',behavior:'instant'});}else pendingAnchor=target;}
+  else if(scroll)window.scrollTo({top:0,behavior:'instant'});
+}
+function jumpPending(){if(pendingAnchor){const el=document.getElementById(pendingAnchor);if(el&&!el.hidden){pendingAnchor=null;el.scrollIntoView({block:'start',behavior:'instant'});}}}
 function setupTools(){
   const t=$('#v2tools');if(!t)return;
-  const mode=localStorage.getItem('dw_mode')||'full';document.body.dataset.mode=mode;
-  t.innerHTML=`<span>閱讀模式</span><span class="seg" id="segm">${[['quick','3 分鐘速讀'],['research','10 分鐘研究'],['full','完整']].map(([k,n])=>`<button type="button" data-m="${k}" class="${k===mode?'on':''}">${n}</button>`).join('')}</span>
-    <span>新聞排序</span><span class="seg" id="segs"><button type="button" data-s="heat" class="on">熱度 🔥</button><button type="button" data-s="imp">業務重要性</button></span>`;
-  $('#segm').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.body.dataset.mode=b.dataset.m;localStorage.setItem('dw_mode',b.dataset.m);[...$('#segm').children].forEach(x=>x.classList.toggle('on',x===b));};
-  $('#segs').onclick=e=>{const b=e.target.closest('button');if(!b)return;SORT=b.dataset.s;[...$('#segs').children].forEach(x=>x.classList.toggle('on',x===b));render();};
+  t.innerHTML=`<span>排序</span><span class="seg" id="segs"><button type="button" data-s="heat" class="on" aria-pressed="true">熱度</button><button type="button" data-s="imp" aria-pressed="false">業務重要性</button></span>`;
+  $('#segs').onclick=e=>{const b=e.target.closest('button');if(!b)return;SORT=b.dataset.s;[...$('#segs').children].forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b));});render();};
+  $('#primary-nav').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)goPage(b.dataset.page);});
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)goPage(b.dataset.go,b.dataset.target||null);});
+  window.addEventListener('popstate',()=>{const [v,t]=viewFromHash();goPage(v,t,false);});
+  window.dwSearch=()=>{if(document.body.dataset.view!=='news')goPage('news',null,true,false,false);};
+  window.dwNewsFailed=()=>{newsFetchFailed=true;displaySnapshot();};
+  const [v,id]=viewFromHash();goPage(v,id,false,false);
 }
 setupTools();
-window.v2after=()=>{for(const fn of [renderMatrix,renderKpi]){try{fn();}catch(err){console.error(err);}}};
+window.v2after=()=>{for(const fn of [renderMatrix,renderKpi,renderConsult,displaySnapshot]){try{fn();}catch(err){console.error(fn.name,err);}}jumpPending();};
 const j2=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all(['data/consult.json','data/executive_brief.json','data/market_dashboard.json','data/product_history.json','data/policy_calendar.json','data/regional_housing.json','data/data_health.json','impact_rules.json'].map(j2))
 .then(([z,a,b,c,d,e,f,g])=>{CONSULT=z;BRIEF=a;DASH=b;PROD=c;POL=d;RGN=e;HEALTH=f;RULES=g;
-  for(const fn of [renderConsult,renderBrief,renderKpi,renderPolicy,renderMatrix,renderRegion,renderHealth]){try{fn();}catch(err){console.error(fn.name,err);}}
-  render();});
+  for(const fn of [renderConsult,renderBrief,renderKpi,renderPolicy,renderMatrix,renderRegion,renderHealth,displaySnapshot]){try{fn();}catch(err){console.error(fn.name,err);}}
+  render();jumpPending();});
