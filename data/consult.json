@@ -1,361 +1,190 @@
 {
-  "schema": 1,
-  "status": "ai",
-  "mode": "單一 AI 分析",
-  "generated_by": "CHATGPT-DAWANG",
-  "participants": [
-    {
-      "name": "ChatGPT",
-      "family": "ChatGPT",
-      "type": "AI",
-      "platform": "ChatGPT",
-      "role": "公開資料分析"
-    }
-  ],
-  "analyzed_at": "2026-12-27T18:15:21+08:00",
-  "date": "2026-12-27",
-  "based_on_news_updated": "2026-12-27T17:54:20+08:00",
-  "note": "消金晚報；公開新聞、官員轉述及官方資料分列，不代表銀行內部授信規則。",
-  "sources_read": [
-    {
-      "id": "S1",
-      "source": "中央社",
-      "title": "金管會：ETF算入DBR 22倍不妥　盼統一風險控管算法",
-      "url": "https://www.cna.com.tw/news/afe/202612270065.aspx",
-      "read": "全文",
-      "published": "2026-12-27",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [
-        "近期請銀行公會通函銀行，統一風險控管算法。"
-      ],
-      "note": "中央社引述官員說明，尚未取得公會函原件。"
-    },
-    {
-      "id": "S2",
-      "source": "中央銀行",
-      "title": "115年11月五大銀行新承做放款平均利率",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
-      "read": "官方資料檔",
-      "published": "2026-12-22",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "本輪資料面板中購屋貸款子項，非整體放款利率。"
-    },
-    {
-      "id": "S3",
-      "source": "財政部",
-      "title": "青年安心成家購屋優惠貸款配合調升利率",
-      "url": "https://www.nta.gov.tw/singlehtml/238?cntId=3549af88fd484a34a20600895e2d04b9",
-      "read": "全文",
-      "published": "2026-12-23",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [
-        "經補貼後之利率將從1.775%調升為1.9%。"
-      ]
-    },
-    {
-      "id": "S4",
-      "source": "永豐銀行",
-      "title": "雙銀合併系統暫停服務公告",
-      "url": "https://bank.sinopac.com/sinopacBT/merge/merge/maintenance.html",
-      "read": "全文",
-      "published": null,
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [
-        "2027/01/01(五)05:00 ~ 2027/01/02(六)18:00"
-      ]
-    },
-    {
-      "id": "S5",
-      "source": "台新銀行",
-      "title": "雙銀整併服務不中斷：客戶帳戶權益說明與防詐提醒",
-      "url": "https://web.taishinbank.com.tw/TSB/personal/common/important-notice/TSBankImportantNotice-001628/",
-      "read": "全文",
-      "published": "2026-12-23",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "合併後權利義務概括承受，另有安全檢核。"
-    },
-    {
-      "id": "S6",
-      "source": "中央銀行",
-      "title": "115年11月金融情況",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-197408-29f19-1.html",
-      "read": "全文",
-      "published": "2026-12-23",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [
-        "年增率由上月底之10.26%上升為10.50%"
-      ]
-    },
-    {
-      "id": "S7",
-      "source": "中央銀行",
-      "title": "115年11月消費者貸款及建築貸款餘額統計表",
-      "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
-      "read": "官方資料檔",
-      "published": "2026-12-24",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "本輪資料面板的月底存量。"
-    },
-    {
-      "id": "S8",
-      "source": "經濟日報",
-      "title": "主管機關出手信貸新禁令",
-      "url": "https://money.udn.com/money/story/5613/9963948",
-      "read": "全文",
-      "published": "2026-12-26",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [
-        "不宜將有價證券市值折算計入月收入之列。"
-      ],
-      "note": "媒體引述函示內容，未直接取得函文。"
-    },
-    {
-      "id": "S9",
-      "source": "財政部國庫署",
-      "title": "問答集(青安3.0)",
-      "url": "https://www.nta.gov.tw/singlehtml/109",
-      "read": "全文",
-      "published": null,
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "額度與年期為上限，仍須個案審查。"
-    },
-    {
-      "id": "S10",
-      "source": "永豐銀行",
-      "title": "永豐併京城　系統轉換啟動臨櫃提款備援",
-      "url": "https://bank.sinopac.com/sinopacBT/about/news-center/news/content/2026122101.html",
-      "read": "全文",
-      "published": "2026-12-21",
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "指定分行與時間依官網公告，合併防詐提醒。"
-    },
-    {
-      "id": "S11",
-      "source": "PChome Online 新聞",
-      "title": "新聞標題：央行鬆綁救了交屋潮？未來3年最多27萬戶新屋完工 房市賣壓考驗開始",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPampUYXZMdi1BMHZMb1gxYTIwbnZ5SHg1RGhzTkZtWmdJLTFfdUw2SXRxMXpLelBUQTBUczdaY0NVemxHckg4WF9QR09vVFZ3QkxzeTVKWGszdEljR2lMd1lxNV9RVXdXMXpDSmE2bmR5V2lYUEQ5dlJVTF9ZMVdpSzNfREItSWs2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "published": null,
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "只依本輪標題，未查明相關數字及細節。"
-    },
-    {
-      "id": "S12",
-      "source": "PChome Online 新聞",
-      "title": "新聞標題：檢調掀蓋1／行員私收房貸代書佣金「業界公開秘密」 15銀行65人涉案被罰",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM0Z6OFlLdW9NZ2Rra3c2TUVOYm52OU5YNTRISXFqcUx0dmxvQi16T2hSUml3QVIzR2JQYWlVUXE2RFpFbkFQQlU3ZXpSTDB2ejdxeFRJNUtoMEJObm5Hd1FkTUc0WUxKUWxwWWtTUUowbEo1cTMxb1NLTGU2RjFxckQzX2k2QkhnSXc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "published": null,
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "只依本輪標題，未查明相關數字及細節。"
-    },
-    {
-      "id": "S13",
-      "source": "鉅亨網",
-      "title": "新聞標題：中國金融系統首例！50多家第三方支付遭駭客AI入侵",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xM0U5bHNNb1FEMEExcEhoa1pnM1hOX0p6MmRSdmZMcG9sZU1CMFVTOWhSRTFHckNERXZ0bHNPQ3VjTC1yMWU3SWNQdUZWSHM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "published": null,
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "只依本輪標題，未查明相關數字及細節。"
-    },
-    {
-      "id": "S14",
-      "source": "自由財經",
-      "title": "新聞標題：第七波信用管制後中古屋房價陷盤整 七都漲跌分歧",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IcUt2dlNjLVZSOC1SZlBNSmlLa0RNSFF6YU41NzVxUV9DdXFfS1hMR0lGSXRadUZFNU1ob1UyRHlsRVM4UmVlaG53OGRtXy16Y0VKcmQyd2tJeVYweUtB0gFkQVVfeXFMT0p2Z0ZoYk1xTHVtRmtFQkt0d3RFV2ZpWTFhY2xYZ241c05vYTZXenFzYmc2eUZIeGh1TjNGRURsMjdiSmV4N1duRF9ITENfSTZ3U0hrT2tfN3dNc1BpcVlHcTl6RA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "read": "僅標題",
-      "published": null,
-      "fetched_at": "2026-12-27T18:15:21+08:00",
-      "evidence": [],
-      "note": "只依本輪標題，未查明相關數字及細節。"
-    }
-  ],
-  "cross_check": {
-    "status": "未發起"
+ "schema": 1,
+ "status": "fallback",
+ "mode": "規則式備援（非 AI）",
+ "participants": [],
+ "analyzed_at": "2026-12-28T08:21:39+08:00",
+ "date": "2026-12-28",
+ "based_on_news_updated": "2026-12-28T08:18:36+08:00",
+ "generated_by": "fetch_consult.py（規則式，非 AI）",
+ "fallback_reason": "AI 會診已過時（依據新聞 2026-12-27T17:54:20+08:00，最新 2026-12-28T08:18:36+08:00）",
+ "note": "規則式備援不產生研判、風險判讀與行動建議；今日五大重點請見下方「主管晨報」事件清單。",
+ "sources_read": [
+  {
+   "id": "S1",
+   "title": "中央銀行 新聞稿附表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
+   "read": "官方資料檔",
+   "source": "中央銀行 新聞稿附表"
   },
-  "consensus": [],
-  "dissent": [],
-  "sections": [
-    {
-      "id": "top5",
-      "title": "今日五大重點",
-      "items": [
-        {
-          "conclusion": "金管會官員向中央社說明，已請銀行公會通函統一無擔保授信的風險算法，股票與ETF市值不宜折算月收入，正式函文細節仍待核對。",
-          "label": "事實",
-          "research": "事實：今天的官員說明比昨天媒體引述更明確，重點是既有DBR 22倍計算中的平均月收入定義。待確認：正式函文、到行日期、在途案件及例外適用仍需由法遵取得原件，不能宣稱新法已生效。",
-          "sources": [
-            "S1",
-            "S8"
-          ]
-        },
-        {
-          "conclusion": "五大銀行十一月新承做購屋貸款525.67億元，平均利率2.357%，市場量縮但價格條件提高，年底進件應以可成交性及合理定價為主。",
-          "label": "事實",
-          "research": "事實：央行官方資料面板購屋貸款子項反映當月實際新承作，不能代表單一銀行內部價格。分析：比起廣泛降價，應以客戶信用、擔保品和實際交屋日期形成差異化策略。",
-          "sources": [
-            "S2"
-          ]
-        },
-        {
-          "conclusion": "財政部公告青安一段式機動利率調為1.9%，由郵政基準調升所致，首購客戶應重新檢視補貼退場後的實際月付金與家庭現金流。",
-          "label": "事實",
-          "research": "事實：青安調息公告並未取消既有補貼方案，實際貸款條件仍由承辦行核定。分析：分行可提供同一貸款在寬限期前後的本息試算，避免因只看當下優惠利率造成借款負擔失真。",
-          "sources": [
-            "S3",
-            "S9"
-          ]
-        },
-        {
-          "conclusion": "永豐與京城、台新與新光將於跨年進入銀行整併作業，各自有服務切換安排，近期到期扣款或跨行移轉的客戶需先核對影響時段。",
-          "label": "事實",
-          "research": "事實：兩組銀行官網均公告整併，惟不同通路的停機、終止與恢復條件不一致。分析：不能把某個銀行時段套用全部銀行，應使用其正式公告安排資金調度及避免偽冒通知。",
-          "sources": [
-            "S4",
-            "S5",
-            "S10"
-          ]
-        },
-        {
-          "conclusion": "交屋潮相關報導提醒市場可能面臨供給集中釋出，近期銀行信用管制鬆綁不等於所有買方能順利取得資金，應聚焦實際履約能力。",
-          "label": "分析",
-          "research": "待確認：媒體對未來完工戶數是預測，未取得原始推估模型。分析：建案集中區宜追蹤使用執照、實價登錄、鑑價與交屋撥款節點，避免把預估供給直接當成確定售出量。",
-          "sources": [
-            "S11",
-            "S14"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mortgage",
-      "title": "房貸市場研判",
-      "items": [
-        {
-          "conclusion": "消費貸款與建築貸款統計須區分既有存量與新放款，住宅餘額年增5.29%不代表當月新進件亦成長；房貸業績應分開追蹤新舊客群。",
-          "label": "分析",
-          "research": "事實：本輪央行月底住宅貸款餘額統計與新承做房貸統計的母體不同。分析：已核准後待撥款案件及存量續貸可能反映前期需求，應用進件、核貸、撥款及提前清償分層看變化。",
-          "sources": [
-            "S7",
-            "S2"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "credit",
-      "title": "信貸市場研判",
-      "items": [
-        {
-          "conclusion": "股息、租金與薪資等可驗證所得應和價格波動資產分開，對薪轉資料不完整的客戶，仍須透過合規資料及審查流程判定實際還款來源。",
-          "label": "分析",
-          "research": "分析：官員談的是有價證券市值折算月收入的方式，不可直接推論所有財力證明、投資所得或其他有擔保授信一律禁止。待確認：各銀行採用的正式收入證明與核准模型範圍。",
-          "sources": [
-            "S1",
-            "S8"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "peer",
-      "title": "同業競爭觀察",
-      "items": [
-        {
-          "conclusion": "代書佣金相關媒體報導反映房貸轉介利益衝突需要重視，尚未查到該案完整裁罰文件，不能用報導人數或金額推定個別同業的責任。",
-          "label": "待確認",
-          "research": "分析：房貸仲介合作應以公平、透明、留痕與利益揭露為準。待確認：主管機關裁處書、事件期間、責任分層及各行改善，避免把未查證的個案擴張成普遍業界現象。",
-          "sources": [
-            "S12"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "branch",
-      "title": "分行通路商機",
-      "items": [
-        {
-          "conclusion": "元旦服務轉換前，可主動檢查既有客戶的扣款、交割及撥貸排程，整理不同銀行的備援聯絡管道，服務品質比搶轉貸更重要。",
-          "label": "分析",
-          "research": "事實：永豐官網公布指定分行提款備援措施，台新提醒轉換期間可能出現額外安全檢核。分析：分行使用者應從官網確認受影響交易的時點及替代方案，避免為促銷放大停機風險。",
-          "sources": [
-            "S4",
-            "S5",
-            "S10"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "risk",
-      "title": "授信風險提醒",
-      "items": [
-        {
-          "conclusion": "金融業面對AI輔助詐騙的風險，應強化遠端開戶、異常登入及交易的行為監測；本輪海外攻擊報導細節尚未核對，不代表國內已發生同一事件。",
-          "label": "分析",
-          "research": "待確認：海外金融攻擊標題不等於經查證的損失範圍或方式。分析：重點是確保網路金融的偵測與人工覆核可以攔阻異常交易，並透過合併期官方提醒降低假通知詐騙。",
-          "sources": [
-            "S13",
-            "S10",
-            "S5"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "actions",
-      "title": "主管行動建議",
-      "items": [
-        {
-          "conclusion": "本週宜由風控、法遵及產品共同列出資產型財力欄位與例外授權規則，準備函文確認後的授信模型調整方案，並先盤點受影響在途件。",
-          "label": "分析",
-          "research": "分析：對比規則版本，將可驗證月收入、債務餘額和借款用途設為檢查欄位；測試新舊算法對申請件的差異，依法遵正式確認決定更新時點，避免自行提前擴張適用。",
-          "sources": [
-            "S1",
-            "S8"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "watch",
-      "title": "未來值得追蹤的事件",
-      "items": [
-        {
-          "conclusion": "央行十一月貨幣機構放款與投資年增率10.50%，不等於消金資金成本下降；下一期數據應搭配存款定價及各授信類別變化持續觀察。",
-          "label": "分析",
-          "research": "事實：央行金融情況統計指出年增幅上升主要與公營事業及政府債權增加有關。分析：不可用整體放款投資成長推導住宅與信用貸款同幅成長，應另檢視個人類別與資金成本。",
-          "sources": [
-            "S6",
-            "S2",
-            "S7"
-          ]
-        }
-      ]
-    }
-  ],
-  "freshness": {
-    "news_updated": "2026-12-27T17:54:20+08:00",
-    "based_on": "2026-12-27T17:54:20+08:00",
-    "in_sync": true,
-    "lag_hours": 0.0,
-    "state": "同步"
+  {
+   "id": "S2",
+   "title": "中央銀行 消費者貸款及建築貸款餘額統計表",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
+   "read": "官方資料檔",
+   "source": "中央銀行 消費者貸款及建築貸款餘額統計表"
   },
-  "quality_gate": {
-    "passed": true,
-    "checked_at": "2026-12-27T18:15:21+08:00",
-    "checked_by": "fetch_consult.py（ChatGPT）",
-    "errors": [],
-    "warnings": []
+  {
+   "id": "S3",
+   "title": "內政部統計處「建物所有權登記─按區域別登記項目別分」",
+   "url": "https://data.gov.tw/dataset/13898",
+   "read": "官方資料檔",
+   "source": "內政部統計處「建物所有權登記─按區域別登記項目別分」"
+  },
+  {
+   "id": "S4",
+   "title": "勞動部勞工保險局",
+   "url": "https://events.bli.gov.tw/Activities/202612_01/",
+   "read": "官方資料檔",
+   "source": "勞動部勞工保險局"
+  },
+  {
+   "id": "S5",
+   "title": "金管會（法律事務處）",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040001&toolsflag=Y&dtable=NoticeLaw",
+   "read": "官方資料檔",
+   "source": "金管會（法律事務處）"
+  },
+  {
+   "id": "S6",
+   "title": "金管會（法律事務處）",
+   "url": "https://www.fsc.gov.tw/ch/home.jsp?id=133&parentpath=0,3&mcustomize=lawnotice_view.jsp&dataserno=202612040002&toolsflag=Y&dtable=NoticeLaw",
+   "read": "官方資料檔",
+   "source": "金管會（法律事務處）"
   }
+ ],
+ "cross_check": {
+  "status": "未發起"
+ },
+ "consensus": [],
+ "dissent": [],
+ "sections": [
+  {
+   "id": "top5",
+   "title": "今日五大重點",
+   "items": []
+  },
+  {
+   "id": "mortgage",
+   "title": "房貸市場研判",
+   "items": [
+    {
+     "conclusion": "五大銀行（非全體、非中信）2026-11 新承做購屋貸款利率 2.357%，月變動 +0.045 個百分點。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "conclusion": "五大銀行 2026-11 新承做購屋貸款 525.67 億元，月增 -27.78%、年增 -10.61%（流量）。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "title": "信貸市場研判",
+   "items": [
+    {
+     "conclusion": "五大銀行 2026-11 新承做消費性貸款利率 2.582%（口徑廣於信貸），月變動 -0.016 個百分點。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "conclusion": "全體銀行其他個人消費性貸款餘額 2026-11 為 1.591 兆元，月增 +1.33%（存量，最接近信貸但非純信貸）。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peer",
+   "title": "同業競爭觀察",
+   "items": []
+  },
+  {
+   "id": "branch",
+   "title": "分行通路商機",
+   "items": [
+    {
+     "conclusion": "全國建物買賣移轉 2026-10 為 21919 棟，月增 -1.94%、年增 +3.37%（以登記月計）。",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "title": "授信風險提醒",
+   "items": []
+  },
+  {
+   "id": "actions",
+   "title": "主管行動建議",
+   "items": []
+  },
+  {
+   "id": "watch",
+   "title": "未來值得追蹤的事件",
+   "items": [
+    {
+     "conclusion": "2027-01-04：116年勞保紓困貸款受理截止",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S4"
+     ]
+    },
+    {
+     "conclusion": "2027-01-04：法規預告期截止（可提意見）：預告「依虛擬資產服務法設立之虛擬資產服務商及依同法取得許可之穩定幣發行人為金融消費者保護法第三條第一項之金融服務業，並自中華民國Ｏ年Ｏ月Ｏ日生效。」(金管法字第",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S5"
+     ]
+    },
+    {
+     "conclusion": "2027-01-04：法規預告期截止（可提意見）：預告修正「金融服務業從事廣告業務招攬及營業促銷活動辦法」第七條之一、第八條、「金融服務業確保金融商品或服務適合金融消費者辦法」部分條文、「金融服務業提供金融商品",
+     "label": "事實",
+     "research": "",
+     "sources": [
+      "S6"
+     ]
+    }
+   ]
+  }
+ ],
+ "previous_ai": {
+  "analyzed_at": "2026-12-27T18:15:21+08:00",
+  "based_on_news_updated": "2026-12-27T17:54:20+08:00",
+  "mode": "單一 AI 分析"
+ },
+ "freshness": {
+  "news_updated": "2026-12-28T08:18:36+08:00",
+  "based_on": "2026-12-28T08:18:36+08:00",
+  "in_sync": true,
+  "lag_hours": 0.0,
+  "state": "同步"
+ },
+ "quality_gate": {
+  "passed": true,
+  "checked_at": "2026-12-28T08:21:39+08:00",
+  "checked_by": "fetch_consult.py（Actions）",
+  "errors": [],
+  "warnings": []
+ }
 }
