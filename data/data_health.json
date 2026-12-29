@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:51:11+08:00",
+ "updated": "2026-12-29T19:23:54+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "legend": {
   "正常": "本次抓取成功",
@@ -10,10 +10,10 @@
   "備援": "使用規則式備援"
  },
  "summary": {
-  "正常": 55,
-  "過期": 5,
+  "正常": 59,
   "缺漏": 6,
   "未接入（僅連結）": 2,
+  "過期": 4,
   "未接入": 1
  },
  "sources": [
@@ -265,32 +265,6 @@
    "checks": [
     "2026-09：央行附表 2026/9 較 8 月減少 61,211 百萬元，原因未經官方說明，月變動待確認，勿直接解讀為需求轉弱"
    ]
-  },
-  {
-   "id": "stat_ctrl_rule",
-   "name": "選擇性信用管制：現行貸款成數上限（第九度）",
-   "group": "官方數據",
-   "status": "過期",
-   "latest_period": "2026年9月18日起實施（第九度）",
-   "published": "2026-09-17T16:51:00+08:00",
-   "last_success": "2026-12-17T11:52:13+08:00",
-   "frequency": "月",
-   "url": "https://www.cbc.gov.tw/tw/cp-302-192864-4319f-1.html",
-   "note": "央行已於 2026/12/17 發布新一次理監事會決議，現行成數可能已調整，請至來源核對",
-   "checks": []
-  },
-  {
-   "id": "stat_restricted_2nd",
-   "name": "本國銀行新承作受限貸款：自然人第2戶（最新度數列）",
-   "group": "官方數據",
-   "status": "正常",
-   "latest_period": "2026年11月",
-   "published": null,
-   "last_success": "2026-12-29T17:51:11+08:00",
-   "frequency": "月",
-   "url": "https://www.cbc.gov.tw/tw/cp-5241-132381-e3fe7-1.html",
-   "note": null,
-   "checks": []
   },
   {
    "id": "stat_re_concentration",
@@ -926,6 +900,75 @@
    "frequency": "每日 3 次（ODIN 07:30／12:30／18:30）",
    "url": null,
    "note": "單一 AI 分析；交叉查證：未發起；新鮮度：待更新",
+   "checks": []
+  },
+  {
+   "id": "stat_dep_total",
+   "name": "全體銀行 存款餘額合計",
+   "group": "官方數據",
+   "status": "正常",
+   "latest_period": "2026-11月底",
+   "published": null,
+   "last_success": "2026-12-29T19:23:54+08:00",
+   "frequency": "月",
+   "url": "https://www.cbc.gov.tw/public/data/OpenData/%E7%B6%93%E7%A0%94%E8%99%95/EI79M01.csv",
+   "note": null,
+   "checks": []
+  },
+  {
+   "id": "stat_dep_individual",
+   "name": "全體銀行 個人存款餘額",
+   "group": "官方數據",
+   "status": "正常",
+   "latest_period": "2026-11月底",
+   "published": null,
+   "last_success": "2026-12-29T19:23:54+08:00",
+   "frequency": "月",
+   "url": "https://www.cbc.gov.tw/public/data/OpenData/%E7%B6%93%E7%A0%94%E8%99%95/EI79M01.csv",
+   "note": null,
+   "checks": [
+    "異常變動待確認：2026-11 較 2026-10 變動 -3.04%"
+   ]
+  },
+  {
+   "id": "stat_dep_private",
+   "name": "全體銀行 民營企業存款餘額",
+   "group": "官方數據",
+   "status": "正常",
+   "latest_period": "2026-11月底",
+   "published": null,
+   "last_success": "2026-12-29T19:23:54+08:00",
+   "frequency": "月",
+   "url": "https://www.cbc.gov.tw/public/data/OpenData/%E7%B6%93%E7%A0%94%E8%99%95/EI79M01.csv",
+   "note": null,
+   "checks": [
+    "異常變動待確認：2026-11 較 2026-10 變動 +3.55%"
+   ]
+  },
+  {
+   "id": "stat_ctrl_rule",
+   "name": "選擇性信用管制：現行貸款成數（第十次）",
+   "group": "官方數據",
+   "status": "正常",
+   "latest_period": "2026年12月18日起實施（第十次）",
+   "published": "2026-12-17T16:48:00+08:00",
+   "last_success": "2026-12-29T19:23:54+08:00",
+   "frequency": "月",
+   "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+   "note": null,
+   "checks": []
+  },
+  {
+   "id": "stat_restricted_2nd",
+   "name": "本國銀行新承作受限貸款：自然人第2戶（最新度數列）",
+   "group": "官方數據",
+   "status": "正常",
+   "latest_period": "2026年11月",
+   "published": null,
+   "last_success": "2026-12-29T19:23:54+08:00",
+   "frequency": "月",
+   "url": "https://www.cbc.gov.tw/tw/cp-5241-132381-e3fe7-1.html",
+   "note": null,
    "checks": []
   }
  ]

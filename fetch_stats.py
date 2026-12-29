@@ -363,7 +363,7 @@ def build_stats(prev):
             print(f"[warn] history backfill failed: {e!r}")
         extra, _st = fx.build_extra(items, hist, old)
         out += extra
-        scale = {"nb_housing_amt": 0.01, "bal_house": 1e-6, "bal_construct": 1e-6, "bal_consumer": 1e-6, "bal_other": 1e-6}
+        scale = {"nb_housing_amt": 0.01, "bal_house": 1e-6, "bal_construct": 1e-6, "bal_consumer": 1e-6, "bal_other": 1e-6, "dep_total": 1e-6, "dep_individual": 1e-6, "dep_private": 1e-6}
         for c in out:
             if c["id"] in hist:
                 fx.attach_spark(c, hist, nd=4, scale=scale.get(c["id"], 1.0))
@@ -371,6 +371,6 @@ def build_stats(prev):
         hp.write_text(json.dumps(hist, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     except Exception as e:  # noqa
         print(f"[warn] extra stats failed: {e!r}")
-    order = [GROUP_FLOW, GROUP_STOCK, "政策與風險｜選擇性信用管制、不動產授信與政策性貸款", "貨幣與信用", GROUP_POLICY, GROUP_CTBC]
+    order = [GROUP_FLOW, GROUP_STOCK, "存量｜全體銀行存款餘額（月底）", "政策與風險｜選擇性信用管制、不動產授信與政策性貸款", "貨幣與信用", GROUP_POLICY, GROUP_CTBC]
     out.sort(key=lambda c: order.index(c["group"]) if c["group"] in order else 99)
     return {"updated": now.isoformat(timespec="seconds"), "timezone": "Asia/Taipei (UTC+8)", "cards": out}

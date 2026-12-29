@@ -11,7 +11,7 @@
   * link-out       銀行法72-2不動產放款比率、住宅價格指數
 歷史：data/stats_history.json（只存官方月資料，供迷你走勢圖；回補僅用央行附表內建的官方月序列）。
 """
-import re, json, subprocess, tempfile, urllib.parse, os
+import re, json, csv, io, subprocess, tempfile, urllib.parse, os
 from datetime import datetime
 from fetch_stats import (http_get, TZ, text_of, read_xlsx_rows, num, MONTHS, roc_ym, sign, direction, card,
                          attachment_url, fmt_amount)
@@ -20,18 +20,22 @@ HIST_KEEP = 48  # V2：保留 48 個月，供 36 個月走勢與年增率
 SPARK_N = 12
 GROUP_CREDIT = "政策與風險｜選擇性信用管制、不動產授信與政策性貸款"
 GROUP_MONEY = "貨幣與信用"
-CBC_RULE_PAGE = "https://www.cbc.gov.tw/tw/cp-302-192864-4319f-1.html"
+GROUP_DEPOSIT = "存量｜全體銀行存款餘額（月底）"
+CBC_DEPOSIT_URL = "https://www.cbc.gov.tw/public/data/OpenData/%E7%B6%93%E7%A0%94%E8%99%95/EI79M01.csv"
+CBC_DEPOSIT_SOURCE = "中央銀行 全體銀行存款餘額（存戶部門別；EI79M01）"
+DEPOSIT_FIELDS = {"dep_total": ("全體銀行 存款餘額合計", "合計-原始值"), "dep_individual": ("全體銀行 個人存款餘額", "個人-原始值"), "dep_private": ("全體銀行 民營企業存款餘額", "民營企業-原始值")}
+CBC_RULE_PAGE = "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html"
 CBC_RE_PAGE = "https://www.cbc.gov.tw/tw/cp-4215-124958-228b5-1.html"
 CBC_RESTRICT_PAGE = "https://www.cbc.gov.tw/tw/cp-5241-132381-e3fe7-1.html"
-CBC_SCHEDULE_PAGE = "https://www.cbc.gov.tw/tw/cp-432-189514-82841-1.html"
+CBC_SCHEDULE_PAGE = "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html"
 CBC_XLSX = "https://www.cbc.gov.tw/public/data/Ebanking/%s.xlsx"
 NTA_PAGE = "https://www.nta.gov.tw/singlehtml/251?cntId=nta_9979_251"
 MOF_PDF = "https://service.mof.gov.tw/public/Data/statistic/Other_Statistics/" + urllib.parse.quote("安心貸款").replace("%", "%%") + "%d%02d.pdf"
 BANKING_STAT = "https://www.banking.gov.tw/ch/home.jsp?id=595&parentpath=0"
 MOI_PIP = "https://pip.moi.gov.tw/"
-RULE_DATE = datetime(2026, 9, 18, tzinfo=TZ)
-RULE_MEETING_DATE = datetime(2026, 9, 17, tzinfo=TZ)
-NEXT_MEETING = "2026年12月17日（週四）"
+RULE_DATE = datetime(2026, 12, 18, tzinfo=TZ)
+RULE_MEETING_DATE = datetime(2026, 12, 17, tzinfo=TZ)
+NEXT_MEETING = "2027年3月18日（週四）"
 # 央行 2026/9/17 新聞稿已核對之歷史點（用於迷你走勢圖；兩點皆為該新聞稿原文）
 SEED = {"re_concentration": [["2026-03", 35.56], ["2026-07", 34.44]]}
 
@@ -107,27 +111,29 @@ def mk(cid, title, source, url, group=GROUP_CREDIT, **kw):
 
 
 def ctrl_rule(items):
-    c = mk("ctrl_rule", "選擇性信用管制：現行貸款成數上限（第九度）", "中央銀行 理監事會決議新聞稿（2026/9/17）", CBC_RULE_PAGE)
-    t = text_of(http_get(CBC_RULE_PAGE).decode("utf-8", "replace"))
-    t = re.sub(r"\s+", "", t)
-    # 原文核對：第2戶 6成→7成、9月18日起實施
-    if not (re.search(r"第2戶購屋貸款最高成數上限，由6成調升為7成", t) and re.search(r"自本年9月18日起實施", t)
-            and re.search(r"第2戶購屋貸款6成，無寬限期7成", t) and re.search(r"第3戶以上購屋貸款3成", t)):
-        raise ValueError("理監事會決議新聞稿原文與預期規則不符，需人工核對")
-    c.update(status="ok", value="第2戶 7成", period="2026年9月18日起實施（第九度）", prev_period="第八度（2026/3/20–9/18）",
-             prev_value="第2戶 6成", change="上限調升 1 成", dir="up",
-             bars=[["公司法人購置住宅", 30], ["自然人第1戶", None], ["自然人第2戶（特定地區）", 70], ["第3戶以上", 30], ["高價住宅", 30],
-                   ["餘屋貸款", 30], ["購地貸款", 50], ["工業區閒置土地", 40]],
-             lines=["公司法人購置住宅 3成", "自然人第1戶 未規範成數", "自然人第2戶（特定地區）7成（原6成）", "第3戶以上 3成",
-                    "高價住宅 3成", "餘屋貸款 3成", "購地貸款 5成（保留1成動工款；已刪「切結動工」）", "工業區閒置土地 4成"],
-             note=f"下次理監事會：{NEXT_MEETING}（央行預定日程）。特定地區＝台北、新北、桃園、台中、台南、高雄、新竹縣市。"
-                  "本卡為依央行決議整理的規則，會自動核對原文並偵測是否有更新的決議。")
+    c = mk("ctrl_rule", "選擇性信用管制：現行貸款成數（第十次）", "中央銀行 2026/12/17 理監事會決議與修正對照表", CBC_RULE_PAGE)
+    t = re.sub(r"\s+", "", text_of(http_get(CBC_RULE_PAGE).decode("utf-8", "replace")))
+    checks = [r"自本年12月18日起實施", r"刪除自然人第2戶購屋貸款之貸款成數上限規定", r"均由3成調升為4成",
+              r"臺北市由7千萬元以上調整為8千萬元以上", r"新北市由6千萬元以上調整為7千萬元以上",
+              r"其他地區由4千萬元以上調整為5千萬元以上", r"刪除工業區閒置土地抵押貸款規定",
+              r"刪除貸款成數上限，無寬限期"]
+    if not all(re.search(x, t) for x in checks):
+        raise ValueError("央行第十次修正原文不符預期，須人工核對")
+    c.update(status="ok", value="第2戶取消成數上限", period="2026年12月18日起實施（第十次）",
+             prev_period="第九次（2026/9/18–12/17）", prev_value="第2戶最高7成", change="取消央行成數上限；仍無寬限期", dir="up",
+             bars=[["公司法人購置住宅", 40], ["自然人第1戶（非高價）", None], ["自然人第2戶（非高價）", None],
+                   ["第3戶以上", 40], ["高價住宅", 40], ["餘屋貸款", 40], ["購地貸款", 50], ["工業區閒置土地（刪除管制）", None]],
+             lines=["公司法人購屋最高4成，無寬限期", "自然人名下有房屋者第1戶：不設成數限制、無寬限期",
+                    "自然人第2戶：取消央行成數上限、仍無寬限期", "第3戶以上及高價住宅最高4成，無寬限期",
+                    "餘屋貸款最高4成", "高價住宅門檻：台北8,000萬、新北7,000萬、其他5,000萬元",
+                    "購地貸款維持5成、保留1成動工款並檢附具體興建計畫", "工業區閒置土地抵押貸款：刪除管制規定"],
+             note=f"下次理監事會：{NEXT_MEETING}（央行預定日程）。取消央行成數上限不等於可全額貸款或保證核貸；仍按銀行授信與其他適用規定。")
     newer = [i for i in items if i["title"] == "中央銀行理監事聯席會議決議新聞稿" and i["pub"] > RULE_MEETING_DATE.replace(hour=23)]
     if newer:
         d = max(newer, key=lambda i: i["pub"])["pub"]
         c["warn"] = f"央行已於 {d.year}/{d.month:02d}/{d.day:02d} 發布新一次理監事會決議，現行成數可能已調整，請至來源核對"
         c["status"] = "stale"
-    c["published"] = "2026-09-17T16:51:00+08:00"
+    c["published"] = next((i["pub"].isoformat(timespec="seconds") for i in items if i.get("title") == "中央銀行理監事聯席會議決議新聞稿" and i["pub"].date() == RULE_MEETING_DATE.date()), "2026-12-17T16:48:00+08:00")
     c["extra_links"] = [{"label": "理監事會預定日程", "url": CBC_SCHEDULE_PAGE}]
     return c
 
@@ -152,11 +158,60 @@ def restricted_2nd():
     amt, pct = num(last[5]), num(last[6])
     lab = str(last[4])
     c.update(status="ok", value=f"{pct:.2f}%", period=roc_ym(int(mm.group(1)), int(mm.group(2))),
-             lines=[f"撥款金額 {amt:.2f} 億元", f"加權平均貸款成數 {pct:.2f}%（{lab}，適用第九度 2026/9/19 起）"],
-             gauge={"value": pct, "max": 70.0, "label": "管制上限 70%（第2戶）", "unit": "%"},
-             note="僅含當月新撥款案件；同月仍有依舊度數規定撥款之案件，此處只取最新度數列。管制上限已由6成調為7成，不同度數成數不可直接比較。",
+             lines=[f"撥款金額 {amt:.2f} 億元", f"加權平均貸款成數 {pct:.2f}%（官方附表：{lab}）"],
+             note="僅含當月新撥款案件，依附表最新度數列。歷史數據不代表目前成數上限；2026/12/18 起第2戶央行成數上限已取消。不同度數不可直接比較。",
              _key=f"{per}|{amt}|{pct}")
     return c
+
+
+def deposit_series(raw):
+    """央行 EI79M01 單位為新台幣百萬元；嚴格核對表頭、月期、同月完整資料。"""
+    rows = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+    cols = {field for _, field in DEPOSIT_FIELDS.values()}
+    if not {"期間", *cols}.issubset(set(rows.fieldnames or [])):
+        raise ValueError("央行存款 CSV 表頭變更")
+    pts = {}
+    for r in rows:
+        m = re.fullmatch(r"(\d{4})M(0[1-9]|1[0-2])", (r.get("期間") or "").strip())
+        if not m:
+            continue
+        period = f"{m.group(1)}-{m.group(2)}"
+        if period in pts:
+            raise ValueError("央行存款 CSV 期別重複")
+        vals = {}
+        for cid, (_, field) in DEPOSIT_FIELDS.items():
+            v = (r.get(field) or "").strip().replace(",", "")
+            if re.fullmatch(r"\d+", v):
+                vals[cid] = int(v)
+        pts[period] = vals
+    if not pts:
+        raise ValueError("央行存款 CSV 無資料")
+    latest = max(pts)
+    if len(pts[latest]) != len(DEPOSIT_FIELDS) or any(v <= 0 for v in pts[latest].values()) or latest > datetime.now(TZ).strftime("%Y-%m"):
+        raise ValueError("央行存款最新資料期／欄位異常")
+    if pts[latest]["dep_individual"] + pts[latest]["dep_private"] > pts[latest]["dep_total"]:
+        raise ValueError("央行存款分項超過總額")
+    return {cid: [[p, pts[p][cid]] for p in sorted(pts) if cid in pts[p]][-HIST_KEEP:] for cid in DEPOSIT_FIELDS}
+
+
+def deposit_cards(hist):
+    from fetch_stats import amount_card
+    series = deposit_series(http_get(CBC_DEPOSIT_URL))
+    out = []
+    for cid, seq in series.items():
+        if hist.get(cid) and seq[-1][0] < hist[cid][-1][0]:
+            raise ValueError("央行存款資料期倒退，保留上次成功值")
+    for cid, (title, _) in DEPOSIT_FIELDS.items():
+        seq = series[cid]; p, v = seq[-1]
+        y,m = map(int,p.split("-")); prevp = f"{y-1}-12" if m==1 else f"{y}-{m-1:02d}"
+        prev = dict(seq).get(prevp)
+        # Replace the available official series, including historical revisions.
+        hist[cid] = seq
+        c = mk(cid, title, CBC_DEPOSIT_SOURCE, CBC_DEPOSIT_URL, group=GROUP_DEPOSIT)
+        amount_card(c, v, prev, p+"月底", prevp+"月底", note="存戶部門別月末存量，原始單位新台幣百萬元；不等於M2，個人及民營企業為總額之分項，勿重複相加。")
+        c["extra_links"] = [{"label":"央行資料集及欄位","url":"https://data.gov.tw/dataset/6543"},{"label":"金融統計月報表16C（單位與數據）","url":"https://www.cbc.gov.tw/public/data/EBOOKXLS/081_EI79_A4L.pdf"}]
+        out.append(c)
+    return out
 
 
 def re_concentration(hist):
@@ -318,6 +373,7 @@ def build_extra(items, hist, prev_cards):
                     cards.append(c)
                     st[cid] = "missing"
     run(["ctrl_rule"], lambda: ctrl_rule(items))
+    run(list(DEPOSIT_FIELDS), lambda: deposit_cards(hist))
     run(["restricted_2nd"], restricted_2nd)
     run(["re_concentration"], lambda: re_concentration(hist))
     run(["qingan_total", "qingan_30"], lambda: qingan(hist))
@@ -329,7 +385,7 @@ def build_extra(items, hist, prev_cards):
 
 
 TITLES = {
-    "ctrl_rule": ("選擇性信用管制：現行貸款成數上限（第九度）", "中央銀行 理監事會決議新聞稿", CBC_RULE_PAGE, GROUP_CREDIT),
+    "ctrl_rule": ("選擇性信用管制：現行貸款成數（第十次）", "中央銀行 理監事會決議新聞稿", CBC_RULE_PAGE, GROUP_CREDIT),
     "restricted_2nd": ("本國銀行新承作受限貸款：自然人第2戶（最新度數列）", "中央銀行 受限不動產貸款情形（月）", CBC_RESTRICT_PAGE, GROUP_CREDIT),
     "re_concentration": ("全體銀行 不動產貸款集中度", "中央銀行 不動產貸款相關資訊", CBC_RE_PAGE, GROUP_CREDIT),
     "qingan_total": ("公股銀行 青安貸款 累計撥貸（2010/12 起）", "財政部國庫署", NTA_PAGE, GROUP_CREDIT),
@@ -337,3 +393,5 @@ TITLES = {
     "m1b_yoy": ("M1B 年增率", "中央銀行 金融情況", "https://www.cbc.gov.tw/tw/lp-302-1.html", GROUP_MONEY),
     "m2_yoy": ("M2 年增率", "中央銀行 金融情況", "https://www.cbc.gov.tw/tw/lp-302-1.html", GROUP_MONEY),
 }
+
+TITLES.update({cid: (title, CBC_DEPOSIT_SOURCE, CBC_DEPOSIT_URL, GROUP_DEPOSIT) for cid, (title, _) in DEPOSIT_FIELDS.items()})

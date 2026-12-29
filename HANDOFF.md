@@ -4,6 +4,8 @@
 > 日常 AI 唯一發布者：`CHATGPT-DAWANG`（ChatGPT）；不再派工 Grok、不新增費用。`consult.json` 的 participants 為 ChatGPT、mode 為「單一 AI 分析」、cross_check.status 為「未發起」。同一 AI 多角色不冒稱獨立多 AI。保留 schema 1/2、原驗收條件、原 Actions 和歷史資料。只有同一台北日、同一 news.updated 版本、兩份 AI 檔案驗證均通過，才可發布。使用單一 Git commit 提交兩份 AI 檔，保留現有 fallback，consult.quality_gate 只能由真實驗證結果填入。發布前檢查最新 news.updated 仍一致，推送後讀回 main 與 Pages 資料比對；未同步不寄 LINE。早午報只於官方上班日推播，晚報不推。LINE 主旨 DAWANG-LINE TEXT YYYYMMDD AM/PM；純文字前兩行 NEWS_UPDATED: <news.updated>、ANALYZED_AT: <consult.analyzed_at>，其餘為摘要；總長不超過 1600 字元。既有 V2.1 說明留作歷史，不可用來要求 Grok 重新執行。切換程式不等同自動化已啟用；Grok 原生排程停用仍需使用者確認。
 
 
+> **2026-12-29｜政策與存款數據更新（V3.1.1）**：第十次信用管制 12/17 決議、12/18 生效，已更新 policy_center.json、fetch_extra.py 現行規則、過去受限貸款數據的歷史標示及 2027 年理監事會預定日程。第2戶取消央行成數上限但無寬限期；勿誤作全額核貸。市場數據新增央行 EI79M01 全體銀行存款（月末總額、個人及民營企業），原始單位新台幣百萬元，48 個月歷史及月／年變動；資料倒退或格式錯誤時沿用上次成功值並標示。源資料 https://data.gov.tw/dataset/6543；測試 python -m unittest discover -s tests。新決議仍須核對官方原文並更新規則及政策中心。
+
 > 最後更新：2026-12-07 V2.0（台北時間 UTC+8）。維護者：ODIN-MASTER（夜間 CIP，週一至週六 21:00）。
 > 本檔不含任何金鑰或密碼；本專案「零成本、免 API 金鑰」，不需要任何 secret。
 

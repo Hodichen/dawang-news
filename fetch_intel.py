@@ -170,6 +170,9 @@ KPI = [
     ("nb_consumer_rate", "新承做消費性貸款利率（口徑廣於信貸）", "五大銀行", "流量｜當月新承做加權平均", "%", 1, 3, "pp", "credit"),
     ("bal_consumer", "消費者貸款餘額（小計，含購屋）", "全體銀行", "存量｜月底", "兆元", 1e-6, 3, "pct", "credit"),
     ("bal_other", "其他個人消費性貸款餘額（最接近信貸，非純信貸）", "全體銀行", "存量｜月底", "兆元", 1e-6, 3, "pct", "credit"),
+    ("dep_total", "全體銀行存款餘額", "全體銀行（央行存戶部門別）", "存量｜月底", "兆元", 1e-6, 3, "pct", "deposit"),
+    ("dep_individual", "個人存款餘額", "全體銀行・個人", "存量｜月底", "兆元", 1e-6, 3, "pct", "deposit"),
+    ("dep_private", "民營企業存款餘額", "全體銀行・民營企業", "存量｜月底", "兆元", 1e-6, 3, "pct", "deposit"),
 ]
 ANOMALY = {"bal_other": {"2026-09": "央行附表 2026/9 較 8 月減少 61,211 百萬元，原因未經官方說明，月變動待確認，勿直接解讀為需求轉弱"}}
 
@@ -237,7 +240,7 @@ def build_dashboard(stats, hist, regional, now):
          "note": "官方頁面需瀏覽器渲染"},
     ]
     return {"updated": now.isoformat(timespec="seconds"), "timezone": "Asia/Taipei (UTC+8)",
-            "note": "五大銀行＝台銀、合庫、一銀、華銀、土銀，非全體銀行，亦非中國信託實際承做。流量（當月新承做）與存量（月底餘額）不可相加或互除。",
+            "note": "五大銀行＝台銀、合庫、一銀、華銀、土銀，非全體銀行，亦非中國信託實際承做。流量（當月新承做）與存量（月底餘額）不可相加或互除；存款按央行存戶部門別，個人與民營企業為合計的分項，勿重複相加。",
             "kpis": out, "gaps": gaps}
 
 
@@ -354,7 +357,7 @@ def build_health(news, stats, hist, bank, reg, hot, ai, regional, prev, now):
         checks = []
         v = c.get("value") or ""
         if c.get("status") == "ok":
-            if c["id"].startswith(("bal_",)) and "兆元" not in v and "億元" not in v:
+            if c["id"].startswith(("bal_", "dep_")) and "兆元" not in v and "億元" not in v:
                 checks.append("單位異常：餘額應為兆元／億元")
             if c["id"].endswith("_rate") and "%" not in v:
                 checks.append("單位異常：利率應為 %")
@@ -368,7 +371,7 @@ def build_health(news, stats, hist, bank, reg, hot, ai, regional, prev, now):
             if c["id"].endswith("_rate") or c["id"] in ("re_concentration",):
                 if abs(b - a) > 0.25:
                     checks.append(f"異常變動待確認：{p2} 較 {p1} 變動 {b - a:+.3f} 個百分點")
-            elif c["id"].startswith("bal_") and abs(b / a - 1) > 0.02:
+            elif c["id"].startswith(("bal_", "dep_")) and abs(b / a - 1) > 0.02:
                 checks.append(f"異常變動待確認：{p2} 較 {p1} 變動 {(b / a - 1) * 100:+.2f}%")
         for k, note in ANOMALY.get(c["id"], {}).items():
             if any(p == k for p, _ in pts):

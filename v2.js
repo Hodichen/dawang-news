@@ -150,8 +150,8 @@ const spk2=(series)=>{const s=(series||[]).slice(-12);if(s.length<3)return '';co
 /* ---------- KPI 儀表板 ---------- */
 function kpiCard(k){
   const dec=k.unit==='%'?3:k.unit==='兆元'?3:k.unit==='億元'?2:0;
-  if(k.status!=='ok')return `<div class="kc gap"><div class="kt">${esc(k.title)}</div><div class="kv">資料暫缺</div><div class="km">${lnk(k.url,'來源 ↗')}</div></div>`;
-  return `<div class="kc"><div class="kt">${esc(k.title)}</div>
+  if(k.status!=='ok'&&!(k.status==='stale'&&k.value!=null))return `<div class="kc gap"><div class="kt">${esc(k.title)}</div><div class="kv">資料暫缺</div><div class="km">${lnk(k.url,'來源 ↗')}</div></div>`;
+  return `<div class="kc${k.status==='stale'?' gap':''}"><div class="kt">${esc(k.title)}${k.status==='stale'?'（上次資料，待更新）':''}</div>
     <div class="km"><span class="lbl pop">${esc(k.population)}</span>${kindLbl(k.kind)}</div>
     <div class="kv">${nf(k.value,dec)}<small>${esc(k.unit)}｜${esc(k.period)}</small></div>
     <div class="km">月增 ${k.mom!=null?sgn(k.mom,k.mom_unit,k.mom_unit==='個百分點'?3:2)+`（vs ${esc(k.mom_period)}）`:'—'}　年增 ${k.yoy!=null?sgn(k.yoy,k.yoy_unit,k.yoy_unit==='個百分點'?3:2)+`（vs ${esc(k.yoy_period)}）`:'—（歷史累積中）'}</div>
@@ -167,10 +167,12 @@ function renderKpi(){
   const tr=RGN&&RGN.datasets&&RGN.datasets.transfers;const areas=tr&&tr.series?Object.keys(tr.series):[];
   const trS=tr&&tr.series&&tr.series[RGN_AREA]?tr.series[RGN_AREA].slice(-36):[];
   box.className='panel v2p';
-  box.innerHTML=`<div class="bh"><h2>房貸／信貸 KPI 儀表板</h2><small>官方數據・${full(DASH.updated)} 檢查</small></div><div class="v2body">
+  box.innerHTML=`<div class="bh"><h2>房貸／信貸／存款 KPI 儀表板</h2><small>官方數據・${full(DASH.updated)} 檢查</small></div><div class="v2body">
     <h3 style="font-size:15px;margin:2px 0 6px">房貸</h3><div class="kgrid">${by('mortgage')}</div>
+    <h3 style="font-size:15px;margin:12px 0 6px">存款市場｜全體銀行月底餘額</h3><div class="kgrid">${by('deposit')}</div><div class="km">個人、民營企業均為存款合計之分項；資料期、月增與年增皆依央行原始月資料。</div>
     <h3 style="font-size:15px;margin:12px 0 6px">信貸／消費性貸款</h3><div class="kgrid">${by('credit')}${(DASH.gaps||[]).map(x=>`<div class="kc gap"><div class="kt">${esc(x.title)}</div><div class="kv" style="font-size:18px">${esc(x.status)}</div><div class="km">${esc(x.population)}：${esc(x.note)}<br>${lnk(x.url,'來源 ↗')}</div></div>`).join('')}</div>
     <div class="charts">
+      <div class="ch"><h4>全體銀行存款餘額（兆元）</h4>${lineChart((g('dep_total').series||[]).slice(-36),{dec:3,label:'全體銀行存款餘額'})}<div class="cm">存量｜月底・央行 EI79M01</div></div>
       <div class="ch"><h4>五大銀行新承做房貸利率（%）</h4>${lineChart((rate.series||[]).slice(-36),{dec:3,label:'五大銀行新承做房貸利率'})}<div class="cm">流量｜五大銀行（非全體、非中信）・央行</div></div>
       <div class="ch"><h4>青安貸款累計撥貸戶數</h4>${(qa.series||[]).length>=2?lineChart(qa.series,{dec:0}):`<div class="kv" style="font-size:22px;margin:16px 0">${nf(qa.value)} 戶</div><div class="cm">資料期 ${esc(qa.period||'—')}；本站自 2026 年起逐月累積歷史（目前 ${(qa.series||[]).length} 期），滿 2 期後畫趨勢。</div>`}<div class="cm">累計｜公股銀行・財政部國庫署</div></div>
       <div class="ch"><h4>建物買賣移轉棟數<select id="rgsel">${areas.map(a=>`<option${a===RGN_AREA?' selected':''}>${esc(a)}</option>`).join('')}</select></h4>${lineChart(trS,{dec:0,label:'建物買賣移轉棟數'})}<div class="cm">流量｜以登記月計・內政部統計處</div></div>
