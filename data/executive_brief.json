@@ -1,13 +1,67 @@
 {
- "updated": "2026-12-31T08:22:00+08:00",
+ "updated": "2026-12-31T11:51:19+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-31T08:19:08+08:00",
+ "news_updated": "2026-12-31T11:49:11+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
  "events": [
   {
    "rank": 1,
+   "cat": "fsc",
+   "cat_name": "金管會",
+   "title": "金管會開辦保單借款優惠紓困 弱勢保戶上限十萬元採三年固定利率",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "商傳媒 - SUN MEDIA標題：金管會開辦保單借款優惠紓困 弱勢保戶上限十萬元採三年固定利率",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPLTEwc2NUdTZfa2hWaF9nZmhRbFBnaTEydEdJc0ZpTkpxc1FJZElIbkFvRE84bXdTa2tfejBjRHNTaFE0U0ZiZWlnbk1raGFCSG1CQW81c3ZIYmtfbVhSMU1nRnNoWTFfSmZudTVubHpaUnVkOTFlVzVGcllpQzVCcFUtakNIMG1XM2JabUYyd09WN21DTVpwVmRSNG0xZmJyNnRXeWNab28ydjFSZ21hOUJKUkd0eWZpS3NQN2owenJGbmZtSndIV1NIaW5SVWswb2NIYUJtS3BGZWxGYW9QMEtJZmhmakVBQ1dLUVRLdnM3Q3JLTlhwWGt4akFDYjdLTG4xb2dFblZDYXA4TGRueldsTHZzd01aRnZ5eERkRlJNUVRsSjRnaG5ESVNvQlVBa3hIWmhwUEtiTWFlNUpsWkxHS2tDZHREcGFFLVQ5Z3NMSWl4TlU3dUZ5ZmhzZEJURDNnMUw0QzZoWmhVZEl1U3VUa0c5QzBiMlFsa3dPLTA3V0lUbGpRcF9UZHQ3OTMzcjRnc0F2blVNNUowVndHMUYxUUVMcnFKeEduLWI1WVZHZ1huTWRySGVfUUdkVmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "承辦銀行作業量增加，其他銀行影響有限",
+    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
+    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
+    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
+    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "relief_loan",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "勞保局公告受理期間與撥款進度",
+   "sources": [
+    {
+     "source": "商傳媒 - SUN MEDIA",
+     "title": "金管會開辦保單借款優惠紓困 弱勢保戶上限十萬元採三年固定利率",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPLTEwc2NUdTZfa2hWaF9nZmhRbFBnaTEydEdJc0ZpTkpxc1FJZElIbkFvRE84bXdTa2tfejBjRHNTaFE0U0ZiZWlnbk1raGFCSG1CQW81c3ZIYmtfbVhSMU1nRnNoWTFfSmZudTVubHpaUnVkOTFlVzVGcllpQzVCcFUtakNIMG1XM2JabUYyd09WN21DTVpwVmRSNG0xZmJyNnRXeWNab28ydjFSZ21hOUJKUkd0eWZpS3NQN2owenJGbmZtSndIV1NIaW5SVWswb2NIYUJtS3BGZWxGYW9QMEtJZmhmakVBQ1dLUVRLdnM3Q3JLTlhwWGt4akFDYjdLTG4xb2dFblZDYXA4TGRueldsTHZzd01aRnZ5eERkRlJNUVRsSjRnaG5ESVNvQlVBa3hIWmhwUEtiTWFlNUpsWkxHS2tDZHREcGFFLVQ5Z3NMSWl4TlU3dUZ5ZmhzZEJURDNnMUw0QzZoWmhVZEl1U3VUa0c5QzBiMlFsa3dPLTA3V0lUbGpRcF9UZHQ3OTMzcjRnc0F2blVNNUowVndHMUYxUUVMcnFKeEduLWI1WVZHZ1huTWRySGVfUUdkVmc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T09:22:39+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-31T09:22:39+08:00",
+   "latest_time": "2026-12-31T09:22:39+08:00",
+   "importance": 80,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 8
+  },
+  {
+   "rank": 2,
    "cat": "xinqing",
    "cat_name": "新青安與政策房貸",
    "title": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
@@ -21,10 +75,15 @@
     {
      "text": "中時新聞網標題：負擔加重！青安貸款配合調升利率",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iN2JrNDIydTFDaGJzVWhzMWVubGt1QzVuaElXYTh2SHdNWTFCYXhzbDdhOGNTbVlxekM3QWdaaVVfMTRwbWdxazMwaUVnVVdlOGdUVnc4R3haYXN0NE53?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "草根影響力新視野標題：央行升息半碼！房市迎「三好一壞」 換屋族資金壓力可望減輕",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVXlodXZBQ1A3aUxNNjdzYjJrQ3FFWHRtMXZTaDkzZUtEeTdWdzc5QmRpSVFDM3NfbG12YkNvQldqY0Fwc2FlNDlB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
-    "1.9%"
+    "1.9%",
+    "2戶"
    ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
@@ -57,69 +116,46 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iN2JrNDIydTFDaGJzVWhzMWVubGt1QzVuaElXYTh2SHdNWTFCYXhzbDdhOGNTbVlxekM3QWdaaVVfMTRwbWdxazMwaUVnVVdlOGdUVnc4R3haYXN0NE53?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-30T15:14:30+08:00",
      "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-30T15:14:30+08:00",
-   "latest_time": "2026-12-30T22:09:19+08:00",
-   "importance": 76,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 6
-   },
-   "heat": 8
-  },
-  {
-   "rank": 2,
-   "cat": "fsc",
-   "cat_name": "金管會",
-   "title": "金管會2027元月7項金融新制 保單紓困利率2.335%、機車駕訓投保領200元",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
+    },
     {
-     "text": "品傳媒標題：金管會2027元月7項金融新制 保單紓困利率2.335%、機車駕訓投保領200元",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3bm1FWHpxRE9NRzR2S0F0Njg0NWV4Q0tGdkI5eUk5dXRUa3hCbnJ2X0xocWR2YjVNWENUNTJZRkRJcVJscVhsdXVndm9ad1U?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "2027元",
-    "2.335%",
-    "200元"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "承辦銀行作業量增加，其他銀行影響有限",
-    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
-    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
-    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
-    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "relief_loan",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證",
-    "目前僅單一來源報導"
-   ],
-   "track": "勞保局公告受理期間與撥款進度",
-   "sources": [
+     "source": "草根影響力新視野",
+     "title": "央行升息半碼！房市迎「三好一壞」 換屋族資金壓力可望減輕",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVXlodXZBQ1A3aUxNNjdzYjJrQ3FFWHRtMXZTaDkzZUtEeTdWdzc5QmRpSVFDM3NfbG12YkNvQldqY0Fwc2FlNDlB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T09:08:52+08:00",
+     "official": false
+    },
     {
-     "source": "品傳媒",
-     "title": "金管會2027元月7項金融新制 保單紓困利率2.335%、機車駕訓投保領200元",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3bm1FWHpxRE9NRzR2S0F0Njg0NWV4Q0tGdkI5eUk5dXRUa3hCbnJ2X0xocWR2YjVNWENUNTJZRkRJcVJscVhsdXVndm9ad1U?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T12:58:49+08:00",
+     "source": "Yahoo股市",
+     "title": "央行房市政策大轉彎！第2戶房貸解禁、升息半碼 2027房價怎麼走？",
+     "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOSWxOaWZZX05ITDkyRTRVVnJRcWNvNzJnQ3l4Y0lUUXgyZXljdE0xdkVRN0haTlJvdGxRWnZ5NHRWNGFPTDFIRW5sTElJbWcwamplRUptLWo1c3QyYlF1elB4LS05cTdiSG04Nk5rZGF0S1Y2NUFiTWpneGFoTXJyQTMxSnhSd3E0N0RIcnhneDczaWoway1Pb3lTNmtxb2IyRXNBdFA2emdVamVXSnV5RUloY3NXeEEyczl2SU9wdjFOTllQYlRsZUlNR2VTT1Nyby1MVGVzSXVaNVU2QWdFNGZCOEZqRUVQWFVjRGdhY3c5bEM2YjJHTzNGS1hfWloyUENQVEdiSkpsUmFiQ3VoZWE5VjBFM1hPaTY5OU1yQUpuYkpLc1BTbWIxMmRmVXV1VWRHQlY2TS16Tld3UFVNdUZXcEgxWkdnNTFVbU00bk5kY1ZaN3Y4YkFvOGJkNlNGQUxOSHNCYXpyam9LR3BNWHR2LVp2VFZXVjlGX21pMklHcUdfeWc?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-30T23:29:43+08:00",
+     "official": false
+    },
+    {
+     "source": "非凡新聞台",
+     "title": "2026財經大事／輝達風暴、央行升息 台股Q4大修正 全年仍大漲超過3成",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjTUtoR1k4NkVwdlhraHUyNXpDaHNBTTI0MW5Kc1lrOWtkczRUaTdxbVNpbjBnLUhKNVVKQk9ud0pKenFXa3RCeUQyQlg3T1dOQ0g2dzl0WVRsU0sxRFNDSA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T11:30:00+08:00",
+     "official": false
+    },
+    {
+     "source": "富聯網",
+     "title": "《金融》央行升息後 國銀存款戰升溫",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkJEQ0kzVWt0MXZiS0pXQ3RrcVo2ZTYtZVhIR1huS1Ata3Z1b2c3U1Q2WGJRd0JnaU9jMDBxSU5XS3k3TThGM0Z5ZmthajRhMW5FMENrcGxEdThBTWpMbTI5VlV0a2VmejZTMm42T285amp2N0pLczVnbnNCNmtfQko0VERqejlS?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T08:02:00+08:00",
+     "official": false
+    },
+    {
+     "source": "香港經濟日報HKET",
+     "title": "港元定期存款利率比較2027｜28大銀行最高25厘（持續更新）",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPeXA5YVg4dldtOWZFOHNjVDRybEJETm92a2dWbXE3eXFCQ0lseWowbUdRR2t3WUtyRFhRYnQ5QUlSNF9SVWJPUXVMMHlKWXZETlhoeTdUbkdsMmY2WkJoT3BidEh3TFpMRktfOGFtVW9ncDVBNV96MmZIcmRtSkZ6WmlTb2FKRFM1b3BNazlqSWppakxTR2JfZmJydWFIV3E2dVpKSE96Y2toSnF6Nks2d1FfN0h5SXZRTkhqOUVuUG96dm9jTTJ0aThtUnlZZGxDZi1GWDZWWmpKbXVmYVloVlNHbWNrZDZkRS1obW9DMktaV3JDSm9TQWprVE1vMGVpOXVPU1ZtRmZxQzJxWU9kMmdPYXVjc2dGNXBvVmtmT3hWZmVUNjFrQzNweDdkc1dublJGbkRSSDVLWE5xaEFtejZ6MXk3Sm8wN01pSmpSbHYwMnZiMjI3OU1Cc2tlZlJDU0NncUp4aTVVeHhmbXpSZg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T08:57:16+08:00",
      "official": false
     }
    ],
-   "n_sources": 1,
-   "event_time": "2026-12-30T12:58:49+08:00",
-   "latest_time": "2026-12-30T12:58:49+08:00",
+   "n_sources": 7,
+   "event_time": "2026-12-30T15:14:30+08:00",
+   "latest_time": "2026-12-31T11:30:00+08:00",
    "importance": 76,
    "imp_parts": {
     "credit": 30,
@@ -128,23 +164,23 @@
     "risk": 0,
     "timely": 6
    },
-   "heat": 5
+   "heat": 7
   },
   {
    "rank": 3,
    "cat": "cbc",
    "cat_name": "央行",
-   "title": "12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩",
+   "title": "央行大幅鬆綁信用管制 雙北3個百億級建案測水溫",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "蕃新聞標題：12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ZC0tak53MVI4UV82SUIzUW5ZRFNCUmJ3Z2lsTlNvckdUbFNiamxCbXRjWklmMjhNRFhRWTFfbzV3Q2k5dkgxSHZJMDZSdWFmYVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "自由時報標題：央行大幅鬆綁信用管制 雙北3個百億級建案測水溫",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KZEkySnB5dlhva2NKYzk5bUpMQ3Y1RlFwYVlDbEMzc2tkazlKYXhvclJqbnc3cFhucEVlTmRFVnV4T3dEWl9yNTJYb0hHLTB5ZWVRV0N3aE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "鉅亨網標題：〈房產〉高雄購屋總價帶出現變化 央行信用管制鬆綁後三大解套熱區現",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1icWtyQ3l0d2ZYenpOck5CWkJLODE2bU9FODFxbG9sV1RRajRDZjFtVlRmcVhQeFhuWDhNMTRqNnZvelNfV21KYV9YU3Q1RTg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "蕃新聞標題：12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ZC0tak53MVI4UV82SUIzUW5ZRFNCUmJ3Z2lsTlNvckdUbFNiamxCbXRjWklmMjhNRFhRWTFfbzV3Q2k5dkgxSHZJMDZSdWFmYVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
@@ -171,110 +207,199 @@
    "track": "央行選擇性信用管制公告、銀行法72-2比率",
    "sources": [
     {
+     "source": "自由時報",
+     "title": "央行大幅鬆綁信用管制 雙北3個百億級建案測水溫",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KZEkySnB5dlhva2NKYzk5bUpMQ3Y1RlFwYVlDbEMzc2tkazlKYXhvclJqbnc3cFhucEVlTmRFVnV4T3dEWl9yNTJYb0hHLTB5ZWVRV0N3aE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T10:33:35+08:00",
+     "official": false
+    },
+    {
      "source": "蕃新聞",
      "title": "12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ZC0tak53MVI4UV82SUIzUW5ZRFNCUmJ3Z2lsTlNvckdUbFNiamxCbXRjWklmMjhNRFhRWTFfbzV3Q2k5dkgxSHZJMDZSdWFmYVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
      "time": "2026-12-29T18:24:11+08:00",
      "official": false
-    },
-    {
-     "source": "鉅亨網",
-     "title": "〈房產〉高雄購屋總價帶出現變化 央行信用管制鬆綁後三大解套熱區現",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1icWtyQ3l0d2ZYenpOck5CWkJLODE2bU9FODFxbG9sV1RRajRDZjFtVlRmcVhQeFhuWDhNMTRqNnZvelNfV21KYV9YU3Q1RTg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-29T10:16:30+08:00",
-     "official": false
     }
    ],
    "n_sources": 2,
-   "event_time": "2026-12-29T10:16:30+08:00",
-   "latest_time": "2026-12-29T18:24:11+08:00",
+   "event_time": "2026-12-29T18:24:11+08:00",
+   "latest_time": "2026-12-31T10:33:35+08:00",
    "importance": 72,
    "imp_parts": {
     "credit": 30,
     "regulation": 20,
     "market": 12,
-    "risk": 8,
-    "timely": 3
-   },
-   "heat": 6
-  },
-  {
-   "rank": 4,
-   "cat": "housing",
-   "cat_name": "房市",
-   "title": "政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "住展雜誌標題：政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zb3hrQUdoc3BEX2EzcVVRaEExYlI5WDBPRXozUUlqdU05akRjMlk2VmhaR2s3MlpCSWtYRlRSQnRPRTZkT2czaDlUYjNZZVNUUHBVYl9fSGtxSmo4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "台灣好新聞標題：政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNLUNkWG5uMWNwSnFBNUJNRU5YaHlPelBnUW9jU0x1TVVwZmYybDJFTmFiakpwNUNjeXo3UWR3RDIxUFk5MWktZGY1YTF3aGsxV0FoQzY0S2ljUFg5VnVwUFowNTVCQms3dV9yOEFKWE4zbDQ0RGxHMGRRdlF1Sk5GSG1LcmlRR2Q5SEJmSW1YbzZCNFNBa3EzWEc2ZUFNV3k4ZXpmTGNGZF83SGtWa01FSjB6Tld0MW9wcWhlZVc0MmoyR2dLVjNVNThUVUU1MkVOOUx4eVVmY3JUb2NENDJoOVo1bFJCbUJtTWpKbXV4azYyWmpFT2xyZ2d0bkQ2STB0MUVUc2sxdHVZd013MFJRWUJIbFFmUFh3OVpsU2FDdmR5QTE1engyTDcybzlNb0dSMG02N25BQUhRQk5KYTJkOC1JTEFCQkdsUWIxTmRBXzBjTEZRclBMX2xsZ3NDOHpHSTVseU14RTVCOWpXR3ltOHlGMjIzeUt3RWZDVUJLT3BkU0ZMNEotNHZ4QTRjNmM0VllEM2hxeTRfRXJVQUNyRWYzQ1ctWWhaZVFsNnREdkExb2szdjFibmJpMHB6dEhs?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "好房網News標題：政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11NFVNUDc2YnJSUVBZN2lBdXhRWlVtME10ZmJqTlp1VFRmcnRFSnVxblY1VXp6eTkySm1EUGJReENjaVRKVVJwYXFDTGItZGNIUDc4SFVxNFg4X1k4V21uYWk2cUhjNmp6enU00gFwQVVfeXFMUFpZOWJYbWZTN1otZ2NwcTZ2Q2llMHJKbkJzb1JTRTkycE1EUXJ2RGtYdFc1N1NfeDBDYlBaci1UR2F5cUZTYnAwd2NkeTNJNTBhUmR6ajV4aUxnRWR4ZmY2SHFZNWlmU2xiOWpDWWlsag?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "不動產放款集中度受監理關注，額度配置需保守",
-    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
-    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
-    "branch": "可針對首購與自住換屋客群說明現行成數規定",
-    "risk": "以信貸補自備款會推升整體負債比"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "credit_control",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "央行選擇性信用管制公告、銀行法72-2比率",
-   "sources": [
-    {
-     "source": "住展雜誌",
-     "title": "政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zb3hrQUdoc3BEX2EzcVVRaEExYlI5WDBPRXozUUlqdU05akRjMlk2VmhaR2s3MlpCSWtYRlRSQnRPRTZkT2czaDlUYjNZZVNUUHBVYl9fSGtxSmo4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T05:52:44+08:00",
-     "official": false
-    },
-    {
-     "source": "台灣好新聞",
-     "title": "政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNLUNkWG5uMWNwSnFBNUJNRU5YaHlPelBnUW9jU0x1TVVwZmYybDJFTmFiakpwNUNjeXo3UWR3RDIxUFk5MWktZGY1YTF3aGsxV0FoQzY0S2ljUFg5VnVwUFowNTVCQms3dV9yOEFKWE4zbDQ0RGxHMGRRdlF1Sk5GSG1LcmlRR2Q5SEJmSW1YbzZCNFNBa3EzWEc2ZUFNV3k4ZXpmTGNGZF83SGtWa01FSjB6Tld0MW9wcWhlZVc0MmoyR2dLVjNVNThUVUU1MkVOOUx4eVVmY3JUb2NENDJoOVo1bFJCbUJtTWpKbXV4azYyWmpFT2xyZ2d0bkQ2STB0MUVUc2sxdHVZd013MFJRWUJIbFFmUFh3OVpsU2FDdmR5QTE1engyTDcybzlNb0dSMG02N25BQUhRQk5KYTJkOC1JTEFCQkdsUWIxTmRBXzBjTEZRclBMX2xsZ3NDOHpHSTVseU14RTVCOWpXR3ltOHlGMjIzeUt3RWZDVUJLT3BkU0ZMNEotNHZ4QTRjNmM0VllEM2hxeTRfRXJVQUNyRWYzQ1ctWWhaZVFsNnREdkExb2szdjFibmJpMHB6dEhs?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T18:18:43+08:00",
-     "official": false
-    },
-    {
-     "source": "好房網News",
-     "title": "政策矛盾？信用管制、重稅都壓不住房價！學者揭5大實證 2027走勢有解了",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11NFVNUDc2YnJSUVBZN2lBdXhRWlVtME10ZmJqTlp1VFRmcnRFSnVxblY1VXp6eTkySm1EUGJReENjaVRKVVJwYXFDTGItZGNIUDc4SFVxNFg4X1k4V21uYWk2cUhjNmp6enU00gFwQVVfeXFMUFpZOWJYbWZTN1otZ2NwcTZ2Q2llMHJKbkJzb1JTRTkycE1EUXJ2RGtYdFc1N1NfeDBDYlBaci1UR2F5cUZTYnAwd2NkeTNJNTBhUmR6ajV4aUxnRWR4ZmY2SHFZNWlmU2xiOWpDWWlsag?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-29T08:30:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 3,
-   "event_time": "2026-12-29T08:30:00+08:00",
-   "latest_time": "2026-12-31T05:52:44+08:00",
-   "importance": 62,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 2,
     "risk": 0,
     "timely": 10
    },
    "heat": 9
   },
   {
+   "rank": 4,
+   "cat": "ai",
+   "cat_name": "AI與資安（金融）",
+   "title": "AI助攻銀行授信風險分析！ 一銀攜手穆迪導入生成式AI智慧徵信創公股銀首例",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "太報 TaiSounds標題：AI助攻銀行授信風險分析！ 一銀攜手穆迪導入生成式AI智慧徵信創公股銀首例",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wcFNkbktCLXp1MnN0b0lyQk1VU20xbWl0eG81VVRzdDdNTTFiVkNmTC1VWXBfcG9JcTRwN044WEVpQVl1TFhXRzI4UnpHemJWRmVfSlJyMVpobWcw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "",
+    "mortgage": "數位申貸與自動化徵審可能縮短房貸流程，但需留意模型與資料風險",
+    "credit": "數位信貸審核速度與防冒名能力是競爭重點",
+    "branch": "",
+    "risk": "AI 生成的假文件、假身分可能增加審核難度"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "ai",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "金管會金融業運用 AI 指引",
+   "sources": [
+    {
+     "source": "太報 TaiSounds",
+     "title": "AI助攻銀行授信風險分析！ 一銀攜手穆迪導入生成式AI智慧徵信創公股銀首例",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wcFNkbktCLXp1MnN0b0lyQk1VU20xbWl0eG81VVRzdDdNTTFiVkNmTC1VWXBfcG9JcTRwN044WEVpQVl1TFhXRzI4UnpHemJWRmVfSlJyMVpobWcw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T09:30:47+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-31T09:30:47+08:00",
+   "latest_time": "2026-12-31T09:30:47+08:00",
+   "importance": 68,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 8,
+    "timely": 10
+   },
+   "heat": 7
+  },
+  {
    "rank": 5,
+   "cat": "fraud",
+   "cat_name": "詐騙、洗錢與盜轉",
+   "title": "發票中獎通知釣魚信又來 財政部：要你輸入信用卡卡號就是詐騙",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "品傳媒標題：發票中獎通知釣魚信又來 財政部：要你輸入信用卡卡號就是詐騙",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82Y1l4eWd4cnljOEV0LU1OSkpvYzA1MUhhc0VFNUJJVjBXNmluNVdCaE15UWdvMWlWODNBYnpyQUNrYWQzMFJkU3NqMlpZTXM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "防詐與異常交易監控的監理要求持續提高",
+    "mortgage": "撥款與轉帳的異常交易控管趨嚴，可能增加撥款前的確認程序",
+    "credit": "信貸撥款後短時間大額轉出屬高風險態樣，需留意",
+    "branch": "臨櫃關懷提問與高齡客戶保護",
+    "risk": "帳戶遭利用為人頭戶、冒名貸款"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "fraud",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "金管會防詐措施、165 公告、法院判例",
+   "sources": [
+    {
+     "source": "品傳媒",
+     "title": "發票中獎通知釣魚信又來 財政部：要你輸入信用卡卡號就是詐騙",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82Y1l4eWd4cnljOEV0LU1OSkpvYzA1MUhhc0VFNUJJVjBXNmluNVdCaE15UWdvMWlWODNBYnpyQUNrYWQzMFJkU3NqMlpZTXM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T09:47:03+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-31T09:47:03+08:00",
+   "latest_time": "2026-12-31T09:47:03+08:00",
+   "importance": 62,
+   "imp_parts": {
+    "credit": 15,
+    "regulation": 20,
+    "market": 2,
+    "risk": 15,
+    "timely": 10
+   },
+   "heat": 7
+  },
+  {
+   "rank": 6,
+   "cat": "peer",
+   "cat_name": "同業房貸信貸動態",
+   "title": "資金調度更靈活！兆豐銀理財型貸款新做量大增32.7%",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "三立新聞標題：資金調度更靈活！兆豐銀理財型貸款新做量大增32.7%",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lRXhPWFpSVmFqSXNvMHNxbm5kVTYzMllRdDNnTGtGUmNuOWdhS3J5NURGSnRKdi1heW5kUzlPazRaMWRGcHptcVZaaw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "32.7%"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "財富管理收入與存款結構可能改變",
+    "mortgage": "高資產客戶資產配置變化，關係理財型房貸與金融資產融資商機",
+    "credit": "",
+    "branch": "可結合財管轉介與高資產客戶融資需求",
+    "risk": ""
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "wealth",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "金管會高資產客戶業務統計",
+   "sources": [
+    {
+     "source": "三立新聞",
+     "title": "資金調度更靈活！兆豐銀理財型貸款新做量大增32.7%",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lRXhPWFpSVmFqSXNvMHNxbm5kVTYzMllRdDNnTGtGUmNuOWdhS3J5NURGSnRKdi1heW5kUzlPazRaMWRGcHptcVZaaw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T11:03:30+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-31T11:03:30+08:00",
+   "latest_time": "2026-12-31T11:03:30+08:00",
+   "importance": 60,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 10
+   },
+   "heat": 6
+  },
+  {
+   "rank": 7,
    "cat": "loan",
    "cat_name": "貸款",
    "title": "獨家／錢變好借了嗎？央行放寬房貸非萬靈藥 理財專家曝2大關鍵",
@@ -341,7 +466,7 @@
    "heat": 7
   },
   {
-   "rank": 6,
+   "rank": 8,
    "cat": "xinqing",
    "cat_name": "新青安與政策房貸",
    "title": "新青安已經送件但還沒撥款，會受青安3.0新制影響嗎？",
@@ -393,148 +518,6 @@
     "timely": 6
    },
    "heat": 4
-  },
-  {
-   "rank": 7,
-   "cat": "cbc",
-   "cat_name": "央行",
-   "title": "115年11月消費者貸款及建築貸款餘額統計表",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "中央銀行（官方）標題：115年11月消費者貸款及建築貸款餘額統計表",
-     "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html"
-    }
-   ],
-   "key_numbers": [
-    "115年"
-   ],
-   "key_numbers_note": "數字擷取自標題；官方來源請點連結核對",
-   "analysis": {
-    "bank": "",
-    "mortgage": "央行訊息影響利率與信用管制方向",
-    "credit": "",
-    "branch": "",
-    "risk": ""
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "default",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "目前僅單一來源報導"
-   ],
-   "track": "",
-   "sources": [
-    {
-     "source": "中央銀行",
-     "title": "115年11月消費者貸款及建築貸款餘額統計表",
-     "url": "https://www.cbc.gov.tw/tw/cp-302-197419-ca895-1.html",
-     "time": "2026-12-24T16:22:00+08:00",
-     "official": true
-    }
-   ],
-   "n_sources": 1,
-   "event_time": "2026-12-24T16:22:00+08:00",
-   "latest_time": "2026-12-24T16:22:00+08:00",
-   "importance": 58,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 25,
-    "market": 2,
-    "risk": 0,
-    "timely": 1
-   },
-   "heat": 4
-  },
-  {
-   "rank": 8,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "央行鬆綁豪宅與第二戶房貸管制！信義房屋點名大安、內湖、南港、竹北換屋族有望受惠",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "Yahoo新聞標題：央行鬆綁豪宅與第二戶房貸管制！信義房屋點名大安、內湖、南港、竹北換屋族有望受惠",
-     "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNamJXS0kxWkFlRDVpUXg4a3BSRk54Z3Fpb3V1LUNqRU1UZWl5UkNZVWo5SVk1RmNxOHpEUWQ1VEdYMjhmTWo0TkdsNWFMRTU5aHE4LXNjRVNzQlNkMGJDX25DeW5sclAxX3BqMHVQVTU4ZFhjaTFlQzhJZTJPUF9HTnd1Ul8tdmlndlJadEpqcUdhTGhuaDY3MlNIV0xYREFCSXJaa0hKRkdWNExFQlJQNkh2c0hLMmFlNGtSWDk1NVFTOVlPVGtCU2ZiMGxkbS00UlluLUdpZUdxWkl3SWpJQ2xNSGpmemxnTG5JSmVlNUpIeGtlNVR2MVBkdF8xWWZkbTFHSkM5UXJyVm4tcDlpUmRSLXVpN2RpUWlXbWhsOTFCWnVFbGxZajEwTjV3QzAwckdkT01mUnBSbGxid281T3AxWE5ma3lybU9QMlNTd2RSWVkzN2NaaGxpWVR5dnYzeU9wYkJhYnVBQXpFRkl1Sko3WHhFRi1MOFJoaldZWlNBelM4Q3hiUzdXcExBODIzWlRzMG9zTnk5eFZ0ZFZuVngzUXREa1JZSzhMMHNadzZPNG9FblptMTYwUzh6dkdCMFJyb3BrRHdQZ2tueFZWYmlZSWkzZzZITmhmVE1GZktlX1hUeXJNVXcyN0xVS0x4ZmFwU3ZYVlMxMmU2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "樂屋網標題：第二戶房貸鬆綁就敢換屋？專家拆解雙重房貸：過渡期現金流一次看",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6QkR2UjkzRkYtNVZpcUJycnhqMjFLVFBLWmNGYkQwV1ZGdVRDUWViczVpbkN1NEdoRFIyc3Zrb1hYcDhXMkdrS0hHRGlXbE9CdjRoUjYtd2RXa09JR0tN?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "PChome Online 新聞標題：換屋族注意！央行調高豪宅門檻、鬆綁第二戶房貸 3000-8000萬住宅受惠",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWZvWmsxLWVGb0pTdEw0bEFDc3JTTHZXLXlZQWlQMUlxa29zRkdaRlhpZW85MDNmWmVDS2VfQndmTlplVzVPakJhQ1A5V1FQSER0X3NoZXZpNlctNi1zWTRXMkVOZmxLMWhocWVjcW1UeGdKc09ROFJvbnJwQWZCaHE5REpRTzR2VEJvMmpR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "8000萬"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "不動產放款集中度受監理關注，額度配置需保守",
-    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
-    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
-    "branch": "可針對首購與自住換屋客群說明現行成數規定",
-    "risk": "以信貸補自備款會推升整體負債比"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "credit_control",
-   "forecast": [
-    "央行鬆綁豪宅與第二戶房貸管制！信義房屋點名大安、內湖、南港、竹北換屋族有望受惠",
-    "第二戶房貸鬆綁就敢換屋？專家拆解雙重房貸：過渡期現金流一次看"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "央行選擇性信用管制公告、銀行法72-2比率",
-   "sources": [
-    {
-     "source": "Yahoo新聞",
-     "title": "央行鬆綁豪宅與第二戶房貸管制！信義房屋點名大安、內湖、南港、竹北換屋族有望受惠",
-     "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNamJXS0kxWkFlRDVpUXg4a3BSRk54Z3Fpb3V1LUNqRU1UZWl5UkNZVWo5SVk1RmNxOHpEUWQ1VEdYMjhmTWo0TkdsNWFMRTU5aHE4LXNjRVNzQlNkMGJDX25DeW5sclAxX3BqMHVQVTU4ZFhjaTFlQzhJZTJPUF9HTnd1Ul8tdmlndlJadEpqcUdhTGhuaDY3MlNIV0xYREFCSXJaa0hKRkdWNExFQlJQNkh2c0hLMmFlNGtSWDk1NVFTOVlPVGtCU2ZiMGxkbS00UlluLUdpZUdxWkl3SWpJQ2xNSGpmemxnTG5JSmVlNUpIeGtlNVR2MVBkdF8xWWZkbTFHSkM5UXJyVm4tcDlpUmRSLXVpN2RpUWlXbWhsOTFCWnVFbGxZajEwTjV3QzAwckdkT01mUnBSbGxid281T3AxWE5ma3lybU9QMlNTd2RSWVkzN2NaaGxpWVR5dnYzeU9wYkJhYnVBQXpFRkl1Sko3WHhFRi1MOFJoaldZWlNBelM4Q3hiUzdXcExBODIzWlRzMG9zTnk5eFZ0ZFZuVngzUXREa1JZSzhMMHNadzZPNG9FblptMTYwUzh6dkdCMFJyb3BrRHdQZ2tueFZWYmlZSWkzZzZITmhmVE1GZktlX1hUeXJNVXcyN0xVS0x4ZmFwU3ZYVlMxMmU2?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T01:08:45+08:00",
-     "official": false
-    },
-    {
-     "source": "樂屋網",
-     "title": "第二戶房貸鬆綁就敢換屋？專家拆解雙重房貸：過渡期現金流一次看",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6QkR2UjkzRkYtNVZpcUJycnhqMjFLVFBLWmNGYkQwV1ZGdVRDUWViczVpbkN1NEdoRFIyc3Zrb1hYcDhXMkdrS0hHRGlXbE9CdjRoUjYtd2RXa09JR0tN?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T00:02:39+08:00",
-     "official": false
-    },
-    {
-     "source": "PChome Online 新聞",
-     "title": "換屋族注意！央行調高豪宅門檻、鬆綁第二戶房貸 3000-8000萬住宅受惠",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWZvWmsxLWVGb0pTdEw0bEFDc3JTTHZXLXlZQWlQMUlxa29zRkdaRlhpZW85MDNmWmVDS2VfQndmTlplVzVPakJhQ1A5V1FQSER0X3NoZXZpNlctNi1zWTRXMkVOZmxLMWhocWVjcW1UeGdKc09ROFJvbnJwQWZCaHE5REpRTzR2VEJvMmpR?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-29T18:08:22+08:00",
-     "official": false
-    },
-    {
-     "source": "LIFE 生活網",
-     "title": "第二戶房貸鬆綁就敢換屋？專家拆解雙重房貸：過渡期現金流一次看",
-     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQWWdMSmUtNmMzVDdYbUlseWY5TGZmZFJjTDlWSW9wcEFOa2ZuUy1XY1hkRnl5cXRKczVHWkZHN1hKdVIyVmRBU19ock9TVGt2Ykk2djVrT0tBOUx0RkRTY055emtWVGFPcXRzWjRSaWNERjdWWXBEa29PWGNWeEMxMy0xMGhOLW9WbUZDbUxlaEUtbzRQTWY4aHppTnpjSDF5NFBDUmtiT2hlbm1ZOHNISkI1TmxLZGJPemVMSHlIRWJuXzJ3Q1pVMEp3RWoxU0o2NGhablIzWUctRE1kbzluYTQzYml2blN2c1BjUlRqYmM1MVR0SHI5WjdubElIWmNOby1XZzlUYlc2am1NWE1aWm51a1d4QkRseHRFSWVZa3oyQURsMnBZdmk3aWU3ZGNZX2VrV3JiZUlMeTE5VzJiVGZmNW1leHAyUndLeWIwczBRWnh3UmRzaGVlWlpQX2NWMlZWb1RFNGFsY2JNVEJfOUczR3VxY2E5VlZ4VjNuTUFxSEVoS1dsRHRKR2lOQW81SnpNTUJGQ00yZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-29T09:17:00+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 4,
-   "event_time": "2026-12-29T09:17:00+08:00",
-   "latest_time": "2026-12-30T01:08:45+08:00",
-   "importance": 55,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 2,
-    "risk": 0,
-    "timely": 3
-   },
-   "heat": 10
   }
  ],
  "data_watch": [
