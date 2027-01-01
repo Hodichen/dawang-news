@@ -389,16 +389,16 @@
   }
  ],
  "freshness": {
-  "news_updated": "2027-01-01T08:19:28+08:00",
+  "news_updated": "2027-01-01T11:52:38+08:00",
   "based_on": "2027-01-01T08:19:28+08:00",
-  "in_sync": true,
-  "lag_hours": 0,
-  "state": "同步"
+  "in_sync": false,
+  "lag_hours": 3.55,
+  "state": "待更新"
  },
  "quality_gate": {
   "passed": true,
-  "checked_at": "2027-01-01T08:38:54+08:00",
-  "checked_by": "fetch_ai.py --validate; fetch_consult.py --validate",
+  "checked_at": "2027-01-01T12:08:06+08:00",
+  "checked_by": "fetch_consult.py --validate（Actions）",
   "errors": [],
   "warnings": []
  }
