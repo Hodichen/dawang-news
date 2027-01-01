@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T17:52:29+08:00",
+ "updated": "2027-01-01T08:35:43+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
- "news_updated": "2026-12-31T17:49:40+08:00",
+ "news_updated": "2027-01-01T08:19:28+08:00",
  "mode": "rule",
  "generated_by": "fetch_intel.py（規則式，非 AI）",
  "label": "規則式晨報：依業務重要性挑選事件；事實＝標題原文，分析＝規則模板，非 AI 分析",
@@ -10,21 +10,25 @@
    "rank": 1,
    "cat": "fsc",
    "cat_name": "金管會",
-   "title": "個資外洩換身分證號怎麼辦？金管會盤點金融影響 聯徵將增新註記選項",
+   "title": "MyData事件後金管會擬增聯徵註記 個資曾外洩能不能請銀行多查一步？",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "知新聞標題：個資外洩換身分證號怎麼辦？金管會盤點金融影響 聯徵將增新註記選項",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3c0Y4ZU81aVQ1QjN2djZYODA3OWZPRERILW1FU3hJYmxjZE4zMjlCLVREOHVUZm5pQThoZTEyTnNvU01EdFR2QnJ6OUIxR2FWRTJ6Y05XcEtBTGhkanNNWVpLeXg3SmdQSVJqWFRFbw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "鉅聞天下標題：MyData事件後金管會擬增聯徵註記 個資曾外洩能不能請銀行多查一步？",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ka1pyTGpRYjg0QW4xSjJraDRWTDduOFdzZEZXWmxIejVJMWpwdEw3YWJ2WUo4VXVUTU1EaXp0cVp2NXoyN2FxSFpHc2xiYjdVVXNZeE1VOUlycF85ZEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "Yahoo股市標題：My Data45萬戶個資外洩！換身分證金融服務大亂？金管會回應",
-     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQcU43Y19uV0NLTVlIQnJIRHJJdkpUejdUVzB3Sy0wT1BzV0VLVGJsWXdPUmFkNkdvMk5XQktQTU5leWNrSDRoV1ZyamxxRTBzTTYwOUU0d3pvS3R6RXhoTzZJV1NWcVd6cE8takNZZm1iZmRhMXlKdmRPVkN4aVhuR24yU3VfajhEMXJNcjA0YzcwVlZzRHlXMURsSzlWQUtzLXFGT3NfcUprMW1FQXJkZjJWUGloYng0VGozN1J6NDg5dHE4dExnZ3J6cWl6NzU5N2ZtWGIzaC1zMFQySHRfT0ozNEQ1bWt3OUZncFFCOWZXdEdhM1FpRno1LUs4bDRqV2lYV2FTV2VZdXA3Unc2MVdXN3h3QV9ody1BQnY0UG9UenpFT1FsWDgtdWppVGt0R1VMQUZtX0lLSXdKM1J1b29ZTXdKSGlDQmU3NndhSEFjdEFPQjNCS21KUjljT2dpSTBiTE9IZ3VuUks4cEt5N2J5bl9hbDgxbGZn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "UDN標題：MyData平台被駭是否衝擊金融安全 金管會這麼說",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KVk1Cd0luR19qMFhIcDhkSWhFdGc1WnQ3dFRhR2wxT2d2UEN0WnNIbTBId2dPR2NkOGprNC04aHRWYUh4WjNYNEYyX1BNMDA00gFWQVVfeXFMUHdMb05oV29zMTF1cTRKbWFra3NfVzlSa01MOW5KdmMtV2VCWkpnMHZtbDdGZlZCbks0VGpQeTllZTM5Y25HZmZuc3VPYXhHb2ZjYjJkUEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "經濟日報標題：MyData 個資外洩免驚 金管會教民眾向聯徵註記",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTllc3dXT0RseFRUbWtzYVR5a3RIalNlYW51RUJrMU9jbEQxOWh6a0U3czFkbmRuSHBZRTlKUnIzNzdXZzBTbkxfMjByQjM1bnkyQUlOa3B2R3ZiR1lEMHZYM0xCdnh0YTJuRnRBNURsb2ZIUlhNbFg3RVRYWnpIMjdxMEtOZlVkWnRuanVxTWjSAV9BVV95cUxOWFZENDhMOFRuYS12aU85eDhZcTY5R1d5bU1RdjRWSVVJNFdHdjlIS3FyQ2w3R2tvbmV6WlRla1hSUmUyd3JfckhGY3lTT212aDBWREJFdEUzUzRGQ2dpOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
-    "45萬戶"
+    "46萬戶"
    ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
@@ -37,7 +41,7 @@
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
    "rule": "security",
    "forecast": [
-    "個資外洩換身分證號怎麼辦？金管會盤點金融影響 聯徵將增新註記選項"
+    "MyData爆發資安事件 金管會示警「這事」恐衝擊金融業"
    ],
    "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
    "to_confirm": [
@@ -47,23 +51,65 @@
    "track": "金管會後續要求、受影響客戶通知與查詢專線",
    "sources": [
     {
-     "source": "知新聞",
-     "title": "個資外洩換身分證號怎麼辦？金管會盤點金融影響 聯徵將增新註記選項",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3c0Y4ZU81aVQ1QjN2djZYODA3OWZPRERILW1FU3hJYmxjZE4zMjlCLVREOHVUZm5pQThoZTEyTnNvU01EdFR2QnJ6OUIxR2FWRTJ6Y05XcEtBTGhkanNNWVpLeXg3SmdQSVJqWFRFbw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T17:35:00+08:00",
+     "source": "鉅聞天下",
+     "title": "MyData事件後金管會擬增聯徵註記 個資曾外洩能不能請銀行多查一步？",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ka1pyTGpRYjg0QW4xSjJraDRWTDduOFdzZEZXWmxIejVJMWpwdEw3YWJ2WUo4VXVUTU1EaXp0cVp2NXoyN2FxSFpHc2xiYjdVVXNZeE1VOUlycF85ZEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2027-01-01T04:44:00+08:00",
      "official": false
     },
     {
-     "source": "Yahoo股市",
-     "title": "My Data45萬戶個資外洩！換身分證金融服務大亂？金管會回應",
-     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQcU43Y19uV0NLTVlIQnJIRHJJdkpUejdUVzB3Sy0wT1BzV0VLVGJsWXdPUmFkNkdvMk5XQktQTU5leWNrSDRoV1ZyamxxRTBzTTYwOUU0d3pvS3R6RXhoTzZJV1NWcVd6cE8takNZZm1iZmRhMXlKdmRPVkN4aVhuR24yU3VfajhEMXJNcjA0YzcwVlZzRHlXMURsSzlWQUtzLXFGT3NfcUprMW1FQXJkZjJWUGloYng0VGozN1J6NDg5dHE4dExnZ3J6cWl6NzU5N2ZtWGIzaC1zMFQySHRfT0ozNEQ1bWt3OUZncFFCOWZXdEdhM1FpRno1LUs4bDRqV2lYV2FTV2VZdXA3Unc2MVdXN3h3QV9ody1BQnY0UG9UenpFT1FsWDgtdWppVGt0R1VMQUZtX0lLSXdKM1J1b29ZTXdKSGlDQmU3NndhSEFjdEFPQjNCS21KUjljT2dpSTBiTE9IZ3VuUks4cEt5N2J5bl9hbDgxbGZn?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T16:39:55+08:00",
+     "source": "UDN",
+     "title": "MyData平台被駭是否衝擊金融安全 金管會這麼說",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KVk1Cd0luR19qMFhIcDhkSWhFdGc1WnQ3dFRhR2wxT2d2UEN0WnNIbTBId2dPR2NkOGprNC04aHRWYUh4WjNYNEYyX1BNMDA00gFWQVVfeXFMUHdMb05oV29zMTF1cTRKbWFra3NfVzlSa01MOW5KdmMtV2VCWkpnMHZtbDdGZlZCbks0VGpQeTllZTM5Y25HZmZuc3VPYXhHb2ZjYjJkUEE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2027-01-01T04:19:25+08:00",
+     "official": false
+    },
+    {
+     "source": "經濟日報",
+     "title": "MyData 個資外洩免驚 金管會教民眾向聯徵註記",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTllc3dXT0RseFRUbWtzYVR5a3RIalNlYW51RUJrMU9jbEQxOWh6a0U3czFkbmRuSHBZRTlKUnIzNzdXZzBTbkxfMjByQjM1bnkyQUlOa3B2R3ZiR1lEMHZYM0xCdnh0YTJuRnRBNURsb2ZIUlhNbFg3RVRYWnpIMjdxMEtOZlVkWnRuanVxTWjSAV9BVV95cUxOWFZENDhMOFRuYS12aU85eDhZcTY5R1d5bU1RdjRWSVVJNFdHdjlIS3FyQ2w3R2tvbmV6WlRla1hSUmUyd3JfckhGY3lTT212aDBWREJFdEUzUzRGQ2dpOA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2027-01-01T01:40:31+08:00",
+     "official": false
+    },
+    {
+     "source": "鏡報",
+     "title": "MyData疑洩近46萬戶個資！駭客能摸進銀行動你存款？ 金管會教1招免費防冒名辦卡",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRHhsQWNIRDgwR3hOQ2U4V0lNdDNaVElLbE9oU0g5RTdLT015bmVqVUlNNGJ4U1cwS1Z2QlBvWXlscnpaX0NMbG5mMmpFN25HNmlZ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T23:26:00+08:00",
+     "official": false
+    },
+    {
+     "source": "聚財網",
+     "title": "個資外洩頻傳 金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQMzJwRUJVTC0tLXc1bmp5bHVXYzlTZk1HTXZTX2ZfNVJGS0JXUmFNU1VLeGlRNHNnbDllOF9NanBHQTB3bldIQzNQSXM?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T22:27:21+08:00",
+     "official": false
+    },
+    {
+     "source": "CMoney",
+     "title": "MyData平台遭駭！ 金管會：透過聯徵中心註記、強化保護",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1c3BadXltZldFQTh3X0Z6TnNVaUFSeTNJYTNXWEtiQl9zMHhEeUpRUXk2VnJOenlFUDRvY2ZzbTAwSlYwWm85OG1RMl8tZHFsbmh6czlRRnA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T21:51:57+08:00",
+     "official": false
+    },
+    {
+     "source": "Rti 中央廣播電臺",
+     "title": "MyData 遭駭 金管會：民眾若換身分證字號 金融服務衝擊大",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oeTQ0elpMaEgxdVlBSHduZ3VZZjN0WGhiNThLTmVvcmpyWnZHelRLUWJRYXN5UVFZLXhEazZXLVE2Y0l5ZUZvdWo5Z1dfMWwtS2xGSGtQV1E?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T21:19:50+08:00",
+     "official": false
+    },
+    {
+     "source": "大紀元",
+     "title": "MyData個資外洩 金管會：金融業未受波及、換身分證須更新資料",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDNUZ1Y3JxeC1KU0tMZWpZZmxTWUhITGN4SE0yVVhuejB2Y25ZLTlHZ08xUzRGaElNTkZmWWxqV2RLM1JYVzhmc2dqTmVEUTRGS1JEV093al93dGNGZU1ocEF30gFnQVVfeXFMTXdJbEtrekxuRU5FRHJ0OG9acjFQbFZJUWI5Q3NpdlhiVWlLclp6Ynl0OFZDblNEQ2JNenFhWjQ0ZXF5Q2Jvb3M3aXhadkd0S1NGeDhqbXJYeF94cEhWTmdYWmlOSnF0RQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T21:05:00+08:00",
      "official": false
     }
    ],
-   "n_sources": 2,
-   "event_time": "2026-12-31T16:39:55+08:00",
-   "latest_time": "2026-12-31T17:35:00+08:00",
+   "n_sources": 11,
+   "event_time": "2026-12-31T19:46:00+08:00",
+   "latest_time": "2027-01-01T04:44:00+08:00",
    "importance": 77,
    "imp_parts": {
     "credit": 30,
@@ -72,116 +118,10 @@
     "risk": 15,
     "timely": 10
    },
-   "heat": 9
+   "heat": 17
   },
   {
    "rank": 2,
-   "cat": "xinqing",
-   "cat_name": "新青安與政策房貸",
-   "title": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "聚財網標題：央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50YmtIdVFpWjJNOVZsUHFad2M5bV8xYmRJT0dnUWtKZmRZSjY4c0NUZDlkZnppbUlRVjdNSEhoeVFtZFB0cExBSVV4NFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "中時新聞網標題：負擔加重！青安貸款配合調升利率",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iN2JrNDIydTFDaGJzVWhzMWVubGt1QzVuaElXYTh2SHdNWTFCYXhzbDdhOGNTbVlxekM3QWdaaVVfMTRwbWdxazMwaUVnVVdlOGdUVnc4R3haYXN0NE53?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "草根影響力新視野標題：央行升息半碼！房市迎「三好一壞」 換屋族資金壓力可望減輕",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVXlodXZBQ1A3aUxNNjdzYjJrQ3FFWHRtMXZTaDkzZUtEeTdWdzc5QmRpSVFDM3NfbG12YkNvQldqY0Fwc2FlNDlB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "1.9%",
-    "2戶"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "存放款利差與資金成本可能變動",
-    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
-    "credit": "機動計息信貸的利率與月付金可能連動調整",
-    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
-    "risk": "升息時高負債比借款人的還款壓力上升"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "rate",
-   "forecast": [],
-   "forecast_note": "",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
-   "sources": [
-    {
-     "source": "聚財網",
-     "title": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50YmtIdVFpWjJNOVZsUHFad2M5bV8xYmRJT0dnUWtKZmRZSjY4c0NUZDlkZnppbUlRVjdNSEhoeVFtZFB0cExBSVV4NFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T22:09:19+08:00",
-     "official": false
-    },
-    {
-     "source": "中時新聞網",
-     "title": "負擔加重！青安貸款配合調升利率",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iN2JrNDIydTFDaGJzVWhzMWVubGt1QzVuaElXYTh2SHdNWTFCYXhzbDdhOGNTbVlxekM3QWdaaVVfMTRwbWdxazMwaUVnVVdlOGdUVnc4R3haYXN0NE53?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T15:14:30+08:00",
-     "official": false
-    },
-    {
-     "source": "草根影響力新視野",
-     "title": "央行升息半碼！房市迎「三好一壞」 換屋族資金壓力可望減輕",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVXlodXZBQ1A3aUxNNjdzYjJrQ3FFWHRtMXZTaDkzZUtEeTdWdzc5QmRpSVFDM3NfbG12YkNvQldqY0Fwc2FlNDlB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T09:08:52+08:00",
-     "official": false
-    },
-    {
-     "source": "自由時報",
-     "title": "央行房市政策大轉彎！第2戶房貸解禁、升息半碼 2027房價怎麼走？",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95UnhjX2FCb2U3TTRwbkNGa0R1SjNiR016NENDNWYwa055TUFYSmRNMDRqdkZtVGF4Zl85RTVqRm5sdUdXZTMyUmFwN3VJakx4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-30T23:29:00+08:00",
-     "official": false
-    },
-    {
-     "source": "非凡新聞台",
-     "title": "2026財經大事／輝達風暴、央行升息 台股Q4大修正 全年仍大漲超過3成",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjTUtoR1k4NkVwdlhraHUyNXpDaHNBTTI0MW5Kc1lrOWtkczRUaTdxbVNpbjBnLUhKNVVKQk9ud0pKenFXa3RCeUQyQlg3T1dOQ0g2dzl0WVRsU0sxRFNDSA?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T11:30:00+08:00",
-     "official": false
-    },
-    {
-     "source": "富聯網",
-     "title": "《金融》央行升息後 國銀存款戰升溫",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkJEQ0kzVWt0MXZiS0pXQ3RrcVo2ZTYtZVhIR1huS1Ata3Z1b2c3U1Q2WGJRd0JnaU9jMDBxSU5XS3k3TThGM0Z5ZmthajRhMW5FMENrcGxEdThBTWpMbTI5VlV0a2VmejZTMm42T285amp2N0pLczVnbnNCNmtfQko0VERqejlS?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T08:02:00+08:00",
-     "official": false
-    },
-    {
-     "source": "香港經濟日報HKET",
-     "title": "港元定期存款利率比較2027｜28大銀行最高25厘（持續更新）",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPeXA5YVg4dldtOWZFOHNjVDRybEJETm92a2dWbXE3eXFCQ0lseWowbUdRR2t3WUtyRFhRYnQ5QUlSNF9SVWJPUXVMMHlKWXZETlhoeTdUbkdsMmY2WkJoT3BidEh3TFpMRktfOGFtVW9ncDVBNV96MmZIcmRtSkZ6WmlTb2FKRFM1b3BNazlqSWppakxTR2JfZmJydWFIV3E2dVpKSE96Y2toSnF6Nks2d1FfN0h5SXZRTkhqOUVuUG96dm9jTTJ0aThtUnlZZGxDZi1GWDZWWmpKbXVmYVloVlNHbWNrZDZkRS1obW9DMktaV3JDSm9TQWprVE1vMGVpOXVPU1ZtRmZxQzJxWU9kMmdPYXVjc2dGNXBvVmtmT3hWZmVUNjFrQzNweDdkc1dublJGbkRSSDVLWE5xaEFtejZ6MXk3Sm8wN01pSmpSbHYwMnZiMjI3OU1Cc2tlZlJDU0NncUp4aTVVeHhmbXpSZg?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T14:58:01+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 7,
-   "event_time": "2026-12-30T15:14:30+08:00",
-   "latest_time": "2026-12-31T14:58:01+08:00",
-   "importance": 76,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 20,
-    "risk": 0,
-    "timely": 6
-   },
-   "heat": 7
-  },
-  {
-   "rank": 3,
    "cat": "fsc",
    "cat_name": "金管會",
    "title": "金管會開辦保單借款優惠紓困 弱勢保戶上限十萬元採三年固定利率",
@@ -232,144 +172,148 @@
     "risk": 0,
     "timely": 6
    },
-   "heat": 6
+   "heat": 5
   },
   {
-   "rank": 4,
-   "cat": "cbc",
-   "cat_name": "央行",
-   "title": "央行大幅鬆綁信用管制 雙北3個百億級建案測水溫",
+   "rank": 3,
+   "cat": "xinqing",
+   "cat_name": "新青安與政策房貸",
+   "title": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
    "basis": "僅依標題整理",
    "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
    "facts": [
     {
-     "text": "自由時報標題：央行大幅鬆綁信用管制 雙北3個百億級建案測水溫",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KZEkySnB5dlhva2NKYzk5bUpMQ3Y1RlFwYVlDbEMzc2tkazlKYXhvclJqbnc3cFhucEVlTmRFVnV4T3dEWl9yNTJYb0hHLTB5ZWVRV0N3aE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "聚財網標題：央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50YmtIdVFpWjJNOVZsUHFad2M5bV8xYmRJT0dnUWtKZmRZSjY4c0NUZDlkZnppbUlRVjdNSEhoeVFtZFB0cExBSVV4NFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     {
-     "text": "蕃新聞標題：12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ZC0tak53MVI4UV82SUIzUW5ZRFNCUmJ3Z2lsTlNvckdUbFNiamxCbXRjWklmMjhNRFhRWTFfbzV3Q2k5dkgxSHZJMDZSdWFmYVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     "text": "中時新聞網標題：負擔加重！青安貸款配合調升利率",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iN2JrNDIydTFDaGJzVWhzMWVubGt1QzVuaElXYTh2SHdNWTFCYXhzbDdhOGNTbVlxekM3QWdaaVVfMTRwbWdxazMwaUVnVVdlOGdUVnc4R3haYXN0NE53?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+     "text": "草根影響力新視野標題：央行升息半碼！房市迎「三好一壞」 換屋族資金壓力可望減輕",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVXlodXZBQ1A3aUxNNjdzYjJrQ3FFWHRtMXZTaDkzZUtEeTdWdzc5QmRpSVFDM3NfbG12YkNvQldqY0Fwc2FlNDlB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
    ],
    "key_numbers": [
-    "91點"
+    "1.9%"
    ],
    "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
    "analysis": {
-    "bank": "不動產放款集中度受監理關注，額度配置需保守",
-    "mortgage": "成數上限與不動產放款額度直接影響可貸金額與撥款量",
-    "credit": "部分購屋自備款缺口可能轉向信貸，需留意用途審查",
-    "branch": "可針對首購與自住換屋客群說明現行成數規定",
-    "risk": "以信貸補自備款會推升整體負債比"
+    "bank": "存放款利差與資金成本可能變動",
+    "mortgage": "央行利率若調整，指數型房貸（定儲指數＋加碼）通常隨之連動，既有戶月付金與新承做定價需同步檢視",
+    "credit": "機動計息信貸的利率與月付金可能連動調整",
+    "branch": "利率變動前後常見轉貸、提前清償與定存轉換詢問",
+    "risk": "升息時高負債比借款人的還款壓力上升"
    },
    "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "credit_control",
-   "forecast": [
-    "12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩"
-   ],
-   "forecast_note": "以上為媒體或受訪者的預測／觀點，非事實",
-   "to_confirm": [
-    "原文細節（本站未擷取全文，僅依標題整理）",
-    "尚未見官方公告或重訊佐證"
-   ],
-   "track": "央行選擇性信用管制公告、銀行法72-2比率",
-   "sources": [
-    {
-     "source": "自由時報",
-     "title": "央行大幅鬆綁信用管制 雙北3個百億級建案測水溫",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KZEkySnB5dlhva2NKYzk5bUpMQ3Y1RlFwYVlDbEMzc2tkazlKYXhvclJqbnc3cFhucEVlTmRFVnV4T3dEWl9yNTJYb0hHLTB5ZWVRV0N3aE0?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T10:33:35+08:00",
-     "official": false
-    },
-    {
-     "source": "蕃新聞",
-     "title": "12月購屋信心指數跌破91點！央行年底鬆綁信用管制 2027房市有望漸進回穩",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ZC0tak53MVI4UV82SUIzUW5ZRFNCUmJ3Z2lsTlNvckdUbFNiamxCbXRjWklmMjhNRFhRWTFfbzV3Q2k5dkgxSHZJMDZSdWFmYVE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-29T18:24:11+08:00",
-     "official": false
-    }
-   ],
-   "n_sources": 2,
-   "event_time": "2026-12-29T18:24:11+08:00",
-   "latest_time": "2026-12-31T10:33:35+08:00",
-   "importance": 68,
-   "imp_parts": {
-    "credit": 30,
-    "regulation": 20,
-    "market": 12,
-    "risk": 0,
-    "timely": 6
-   },
-   "heat": 7
-  },
-  {
-   "rank": 5,
-   "cat": "loan",
-   "cat_name": "貸款",
-   "title": "勞保紓困貸款最高10萬元！2027年1月4日截止 4大申請資格、利率及線上申辦一次看",
-   "basis": "僅依標題整理",
-   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
-   "facts": [
-    {
-     "text": "newsdaily.tw標題：勞保紓困貸款最高10萬元！2027年1月4日截止 4大申請資格、利率及線上申辦一次看",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ETTZJSjg5WXd3QTduYnQyQ2RKZzdhdXQ5TlRYT2lOY0lzZzNyNU1mWVVwUDdUenYwdTJPVTZBUV92bWx4amhyRHhfaEotZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
-    {
-     "text": "UDN標題：勞保紓困貸款的年利率目前是多少？",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGt0azN1UVQzeEpmeFVWVy1UMjRGd1JJV1luRDNhMXR6eHl3Q3BielhqTFB1M1oxdEFtREZDc2JOdDlkNWFpYkhiN0NNcDRmdmdyTW84Wndaam5xdW5aQ3RLTGN2RkFBM0Y1NGxpQ21mNlAzTDRyM09yUmpRTUwzYzdUUG9iRl9saWI4VHZnRFV5d2w4TU9aVEln?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    }
-   ],
-   "key_numbers": [
-    "10萬元"
-   ],
-   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
-   "analysis": {
-    "bank": "承辦銀行作業量增加，其他銀行影響有限",
-    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
-    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
-    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
-    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
-   },
-   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
-   "rule": "relief_loan",
+   "rule": "rate",
    "forecast": [],
    "forecast_note": "",
    "to_confirm": [
     "原文細節（本站未擷取全文，僅依標題整理）",
     "尚未見官方公告或重訊佐證"
    ],
-   "track": "勞保局公告受理期間與撥款進度",
+   "track": "央行理監事會決議、各行定儲利率指數與牌告利率異動",
    "sources": [
     {
-     "source": "newsdaily.tw",
-     "title": "勞保紓困貸款最高10萬元！2027年1月4日截止 4大申請資格、利率及線上申辦一次看",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ETTZJSjg5WXd3QTduYnQyQ2RKZzdhdXQ5TlRYT2lOY0lzZzNyNU1mWVVwUDdUenYwdTJPVTZBUV92bWx4amhyRHhfaEotZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T12:12:00+08:00",
+     "source": "聚財網",
+     "title": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50YmtIdVFpWjJNOVZsUHFad2M5bV8xYmRJT0dnUWtKZmRZSjY4c0NUZDlkZnppbUlRVjdNSEhoeVFtZFB0cExBSVV4NFE?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-30T22:09:19+08:00",
      "official": false
     },
     {
-     "source": "UDN",
-     "title": "勞保紓困貸款的年利率目前是多少？",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGt0azN1UVQzeEpmeFVWVy1UMjRGd1JJV1luRDNhMXR6eHl3Q3BielhqTFB1M1oxdEFtREZDc2JOdDlkNWFpYkhiN0NNcDRmdmdyTW84Wndaam5xdW5aQ3RLTGN2RkFBM0Y1NGxpQ21mNlAzTDRyM09yUmpRTUwzYzdUUG9iRl9saWI4VHZnRFV5d2w4TU9aVEln?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-     "time": "2026-12-31T08:19:41+08:00",
+     "source": "中時新聞網",
+     "title": "負擔加重！青安貸款配合調升利率",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iN2JrNDIydTFDaGJzVWhzMWVubGt1QzVuaElXYTh2SHdNWTFCYXhzbDdhOGNTbVlxekM3QWdaaVVfMTRwbWdxazMwaUVnVVdlOGdUVnc4R3haYXN0NE53?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-30T15:14:30+08:00",
+     "official": false
+    },
+    {
+     "source": "草根影響力新視野",
+     "title": "央行升息半碼！房市迎「三好一壞」 換屋族資金壓力可望減輕",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxVXlodXZBQ1A3aUxNNjdzYjJrQ3FFWHRtMXZTaDkzZUtEeTdWdzc5QmRpSVFDM3NfbG12YkNvQldqY0Fwc2FlNDlB?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T09:08:52+08:00",
+     "official": false
+    },
+    {
+     "source": "工商時報",
+     "title": "央行升息後國銀存款戰升溫",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWElkSHdxRExaY2RMOUkzVkRkRU05Tkkwc1ZVSUJoWXRCSzNEMFBidjM1VkFoMlQ4M2x5N2dNZzVORF94QloyZlljMHlhRy1ieFFFMXNzMFFZenFrVXk4?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T03:00:00+08:00",
      "official": false
     }
    ],
-   "n_sources": 2,
-   "event_time": "2026-12-31T08:19:41+08:00",
-   "latest_time": "2026-12-31T12:12:00+08:00",
-   "importance": 60,
+   "n_sources": 4,
+   "event_time": "2026-12-30T15:14:30+08:00",
+   "latest_time": "2026-12-31T09:08:52+08:00",
+   "importance": 73,
    "imp_parts": {
     "credit": 30,
-    "regulation": 0,
+    "regulation": 20,
     "market": 20,
     "risk": 0,
-    "timely": 10
+    "timely": 3
    },
-   "heat": 8
+   "heat": 6
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "信貸想多借錢沒門了！ 金管會出手堵漏洞 網嘆：資金越來越緊",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "Yahoo股市標題：信貸想多借錢沒門了！ 金管會出手堵漏洞 網嘆：資金越來越緊",
+     "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOWmhTNzdaclVMd2xLOVBDdjNmbVBvcFJmTlZwc3kyS2hGaV9JV0xEWVhYdzlpMDBiUWJuTmdhZmdSdWt3RHM3aXRhZFpXWW5oMXFvYWsyb1FnWXRJS043aXhsdVY1SkVqaVdhZ1JzZVZLWkFnSlhlREJ3eVFPUTB5aHZSbVdqR2dpTlUtamJtX0E2RDJXM1pTYlZZMzRrZ0dFbXR5UHc2VkhHOTFaY01xdFNkakgxRVRVXzhZZ1FZRWVIZjZjUldqb2FaTThGdTlBVFJLck1seVMyTnppMWVVeksxMlNSUDlMZDh2R3ZTUnZMWlBfRUpXa0o1WnByeHZ5b0xvRFhRclVPdWtaWFF2SXFtM0VUa3NNclBhMnN4TkF4OWFQcXVaZWp0V21hWHNhbFYyVVFoUGplRjd6Vms0RmZoVElaQWdJTkNfbTBYY1Zrb2dzX1QtUEZId3BsLXNOMXVadUdpTHRNY1YyMEQxM2xfbXptYmNOM1FRWEt4NWgxRVY5MzUxdkhWUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "合規作業與內規可能需配合修正",
+    "mortgage": "需確認新規是否涉及授信、徵審、契約或消費者保護作業調整",
+    "credit": "需確認新規是否涉及信貸徵審、契約揭露或催收作業",
+    "branch": "",
+    "risk": "未及時配合新規可能有裁罰風險"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "regulation",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "金管會法令函釋、法規預告期限",
+   "sources": [
+    {
+     "source": "Yahoo股市",
+     "title": "信貸想多借錢沒門了！ 金管會出手堵漏洞 網嘆：資金越來越緊",
+     "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOWmhTNzdaclVMd2xLOVBDdjNmbVBvcFJmTlZwc3kyS2hGaV9JV0xEWVhYdzlpMDBiUWJuTmdhZmdSdWt3RHM3aXRhZFpXWW5oMXFvYWsyb1FnWXRJS043aXhsdVY1SkVqaVdhZ1JzZVZLWkFnSlhlREJ3eVFPUTB5aHZSbVdqR2dpTlUtamJtX0E2RDJXM1pTYlZZMzRrZ0dFbXR5UHc2VkhHOTFaY01xdFNkakgxRVRVXzhZZ1FZRWVIZjZjUldqb2FaTThGdTlBVFJLck1seVMyTnppMWVVeksxMlNSUDlMZDh2R3ZTUnZMWlBfRUpXa0o1WnByeHZ5b0xvRFhRclVPdWtaWFF2SXFtM0VUa3NNclBhMnN4TkF4OWFQcXVaZWp0V21hWHNhbFYyVVFoUGplRjd6Vms0RmZoVElaQWdJTkNfbTBYY1Zrb2dzX1QtUEZId3BsLXNOMXVadUdpTHRNY1YyMEQxM2xfbXptYmNOM1FRWEt4NWgxRVY5MzUxdkhWUQ?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T18:48:00+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-31T18:48:00+08:00",
+   "latest_time": "2026-12-31T18:48:00+08:00",
+   "importance": 58,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 20,
+    "market": 2,
+    "risk": 0,
+    "timely": 6
+   },
+   "heat": 5
+  },
+  {
+   "rank": 5,
    "cat": "fraud",
    "cat_name": "詐騙、洗錢與盜轉",
    "title": "發票中獎通知釣魚信又來 財政部：要你輸入信用卡卡號就是詐騙",
@@ -421,6 +365,62 @@
     "timely": 6
    },
    "heat": 5
+  },
+  {
+   "rank": 6,
+   "cat": "loan",
+   "cat_name": "貸款",
+   "title": "勞保紓困貸款最高10萬元！2027年1月4日截止 4大申請資格、利率及線上申辦一次看",
+   "basis": "僅依標題整理",
+   "background": "資料暫缺（本站只取得標題，未擷取原文；不生成未經證實的背景）",
+   "facts": [
+    {
+     "text": "newsdaily.tw標題：勞保紓困貸款最高10萬元！2027年1月4日截止 4大申請資格、利率及線上申辦一次看",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ETTZJSjg5WXd3QTduYnQyQ2RKZzdhdXQ5TlRYT2lOY0lzZzNyNU1mWVVwUDdUenYwdTJPVTZBUV92bWx4amhyRHhfaEotZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
+   ],
+   "key_numbers": [
+    "10萬元"
+   ],
+   "key_numbers_note": "數字擷取自上列標題原文，本站未另行查核",
+   "analysis": {
+    "bank": "承辦銀行作業量增加，其他銀行影響有限",
+    "mortgage": "屬小額政策性紓困貸款，與房貸無直接關聯",
+    "credit": "政策性小額紓困貸款可能分流部分小額信貸需求",
+    "branch": "可能有民眾到分行詢問，需正確轉介承辦銀行",
+    "risk": "冒名代辦詐騙常伴隨紓困貸款出現"
+   },
+   "analysis_label": "分析｜規則模板（非事實、非預測，僅提示可能影響方向；請以原文與官方資料為準）",
+   "rule": "relief_loan",
+   "forecast": [],
+   "forecast_note": "",
+   "to_confirm": [
+    "原文細節（本站未擷取全文，僅依標題整理）",
+    "尚未見官方公告或重訊佐證",
+    "目前僅單一來源報導"
+   ],
+   "track": "勞保局公告受理期間與撥款進度",
+   "sources": [
+    {
+     "source": "newsdaily.tw",
+     "title": "勞保紓困貸款最高10萬元！2027年1月4日截止 4大申請資格、利率及線上申辦一次看",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ETTZJSjg5WXd3QTduYnQyQ2RKZzdhdXQ5TlRYT2lOY0lzZzNyNU1mWVVwUDdUenYwdTJPVTZBUV92bWx4amhyRHhfaEotZw?oc=5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+     "time": "2026-12-31T12:12:00+08:00",
+     "official": false
+    }
+   ],
+   "n_sources": 1,
+   "event_time": "2026-12-31T12:12:00+08:00",
+   "latest_time": "2026-12-31T12:12:00+08:00",
+   "importance": 56,
+   "imp_parts": {
+    "credit": 30,
+    "regulation": 0,
+    "market": 20,
+    "risk": 0,
+    "timely": 6
+   },
+   "heat": 4
   },
   {
    "rank": 7,
@@ -476,7 +476,7 @@
     "risk": 0,
     "timely": 6
    },
-   "heat": 5
+   "heat": 4
   },
   {
    "rank": 8,

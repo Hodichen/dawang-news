@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:51:24+08:00",
+ "updated": "2027-01-01T08:33:58+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "window_days": 45,
  "keywords": [
@@ -51,7 +51,7 @@
   "jcic": {
    "name": "聯徵中心 重要事項公告 RSS",
    "status": "live",
-   "count": 30
+   "count": 31
   },
   "foi": {
    "name": "金融消費評議中心 最新消息 RSS",
@@ -71,6 +71,16 @@
  },
  "items": [
   {
+   "date": "2026-12-31",
+   "issuer": "聯徵中心",
+   "title": "貼心小叮嚀～116年1月1日（星期五）為元旦放假，聯徵中心依規定不營業",
+   "type": "公告",
+   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22389",
+   "source": "聯徵中心公告",
+   "match": true,
+   "new": true
+  },
+  {
    "date": "2026-12-30",
    "issuer": "金融消費評議中心",
    "title": "因應近期金融資安事件，金管會督促業者加速檢視防護並加快應變步調",
@@ -79,16 +89,6 @@
    "source": "金融評議中心公告",
    "match": true,
    "new": true
-  },
-  {
-   "date": "2026-12-24",
-   "issuer": "聯徵中心",
-   "title": "貼心小叮嚀～115年12月25日（星期五）行憲紀念日放假，聯徵中心依規定不營業",
-   "type": "公告",
-   "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?uid=69&pid=69&docid=22385",
-   "source": "聯徵中心公告",
-   "match": true,
-   "new": false
   },
   {
    "date": "2026-12-24",

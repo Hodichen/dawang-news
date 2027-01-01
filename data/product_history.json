@@ -1,10 +1,60 @@
 {
- "updated": "2026-12-31T17:52:29+08:00",
+ "updated": "2027-01-01T08:35:43+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "week": "2026-W53",
  "compare_to": "2026-W52",
  "note": "每週快照（ISO 週）；比較本週最新抓取與上一個有快照的週。首週僅建立基準，尚無差異。",
- "changes": [],
+ "changes": [
+  {
+   "key": "ctbc:mortgage",
+   "name": "中國信託",
+   "field": "status",
+   "old": "ok",
+   "new": "stale"
+  },
+  {
+   "key": "ctbc:credit",
+   "name": "中國信託",
+   "field": "status",
+   "old": "ok",
+   "new": "stale"
+  },
+  {
+   "key": "cathay:credit",
+   "name": "國泰世華",
+   "field": "rate",
+   "old": 4.73,
+   "new": 4.85
+  },
+  {
+   "key": "esun:credit",
+   "name": "玉山",
+   "field": "rate",
+   "old": 4.75,
+   "new": 2.99
+  },
+  {
+   "key": "esun:credit",
+   "name": "玉山",
+   "field": "apr",
+   "old": "5.14%~16.01%",
+   "new": "3.3%~15.86%"
+  },
+  {
+   "key": "esun:credit",
+   "name": "玉山",
+   "field": "fee",
+   "old": "貸款費用 4,000 元",
+   "new": "貸款費用 3,000 元"
+  },
+  {
+   "key": "taishin:credit",
+   "name": "台新",
+   "field": "status",
+   "old": "ok",
+   "new": "stale"
+  }
+ ],
  "weeks": {
   "2026-W50": {
    "ctbc:mortgage": {
@@ -554,7 +604,7 @@
   },
   "2026-W53": {
    "ctbc:mortgage": {
-    "status": "ok",
+    "status": "stale",
     "rate": 3.02,
     "promo": null,
     "apr": "3.13%起",
@@ -564,7 +614,7 @@
     "fetched_at": "2026-12-31T17:50:52+08:00"
    },
    "ctbc:credit": {
-    "status": "ok",
+    "status": "stale",
     "rate": 2.99,
     "promo": "首期 0.01% 固定",
     "apr": "4.13%~16.29%",
@@ -581,17 +631,17 @@
     "basis": "2025-05-24",
     "fee": "帳務管理費 20,000 元",
     "name": "國泰世華",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "cathay:credit": {
     "status": "ok",
-    "rate": 4.73,
+    "rate": 4.85,
     "promo": "前6期固定 1.88% 起",
     "apr": null,
     "basis": "2026-09-01",
     "fee": null,
     "name": "國泰世華",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "fubon:mortgage": {
     "status": "ok",
@@ -601,7 +651,7 @@
     "basis": "2026-11-05",
     "fee": "帳戶管理費 5,000 元",
     "name": "台北富邦",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "fubon:credit": {
     "status": "ok",
@@ -611,7 +661,7 @@
     "basis": "2026-12-07",
     "fee": null,
     "name": "台北富邦",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "esun:mortgage": {
     "status": "ok",
@@ -621,17 +671,17 @@
     "basis": null,
     "fee": "貸款費用 15,000 元",
     "name": "玉山",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "esun:credit": {
     "status": "ok",
-    "rate": 4.75,
+    "rate": 2.99,
     "promo": "首期 0.01%（限活動期間）",
-    "apr": "5.14%~16.01%",
+    "apr": "3.3%~15.86%",
     "basis": null,
-    "fee": "貸款費用 4,000 元",
+    "fee": "貸款費用 3,000 元",
     "name": "玉山",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "taishin:mortgage": {
     "status": "ok",
@@ -641,10 +691,10 @@
     "basis": "2026-12-21",
     "fee": "相關費用 8,000～10,000 元／筆",
     "name": "台新",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "taishin:credit": {
-    "status": "ok",
+    "status": "stale",
     "rate": 2.58,
     "promo": "頁面標示最低利率，實際依核貸條件",
     "apr": "4.12%~16.39%",
@@ -661,7 +711,7 @@
     "basis": "2026-12-22",
     "fee": "開辦費 0.1%（最低 5,000 元）＋徵信 300 元",
     "name": "兆豐",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "mega:credit": {
     "status": "ok",
@@ -671,7 +721,7 @@
     "basis": "2026-12-22",
     "fee": "開辦手續費 3,000～9,000 元＋信用查詢費 300 元",
     "name": "兆豐",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "first:mortgage": {
     "status": "ok",
@@ -681,7 +731,7 @@
     "basis": "2026-10-15",
     "fee": "相關費用合計 5,300 元",
     "name": "第一",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "first:credit": {
     "status": "ok",
@@ -691,7 +741,7 @@
     "basis": null,
     "fee": "開辦費 6,300 元",
     "name": "第一",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "bot:mortgage": {
     "status": "missing",
@@ -701,7 +751,7 @@
     "basis": null,
     "fee": null,
     "name": "臺灣銀行",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "bot:credit": {
     "status": "missing",
@@ -711,7 +761,7 @@
     "basis": null,
     "fee": null,
     "name": "臺灣銀行",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "land:mortgage": {
     "status": "missing",
@@ -721,7 +771,7 @@
     "basis": null,
     "fee": null,
     "name": "土地銀行",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    },
    "land:credit": {
     "status": "missing",
@@ -731,7 +781,7 @@
     "basis": null,
     "fee": null,
     "name": "土地銀行",
-    "fetched_at": "2026-12-31T17:50:52+08:00"
+    "fetched_at": "2027-01-01T08:27:08+08:00"
    }
   }
  }
