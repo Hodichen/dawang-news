@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:04:54+08:00",
+ "updated": "2027-01-02T08:33:55+08:00",
  "timezone": "Asia/Taipei (UTC+8)",
  "note": "官方開放資料；各資料集統計母體與口徑不同，請勿相加或互相換算。",
  "datasets": {
@@ -3798,7 +3798,7 @@
     }
    ],
    "status": "ok",
-   "fetched_at": "2027-01-01T08:35:02+08:00",
+   "fetched_at": "2027-01-02T08:33:55+08:00",
    "error": null
   },
   "permits": {
@@ -11127,7 +11127,7 @@
     }
    ],
    "status": "ok",
-   "fetched_at": "2027-01-01T08:35:02+08:00",
+   "fetched_at": "2027-01-02T08:33:55+08:00",
    "error": null
   },
   "migration": {
@@ -14904,7 +14904,7 @@
     }
    ],
    "status": "ok",
-   "fetched_at": "2027-01-01T08:35:02+08:00",
+   "fetched_at": "2027-01-02T08:33:55+08:00",
    "error": null
   },
   "marriage": {
@@ -18806,7 +18806,7 @@
     }
    ],
    "status": "ok",
-   "fetched_at": "2027-01-01T08:35:02+08:00",
+   "fetched_at": "2027-01-02T08:33:55+08:00",
    "error": null
   },
   "parks": {
@@ -18972,7 +18972,7 @@
    ],
    "note": "園區就業增加多代表當地租屋與首購需求，非房貸實際申貸數",
    "status": "ok",
-   "fetched_at": "2027-01-01T08:35:02+08:00",
+   "fetched_at": "2027-01-02T08:33:55+08:00",
    "error": null
   },
   "presale_cancel": {
@@ -18980,350 +18980,257 @@
    "unit": "筆",
    "kind": "季檔｜預售屋買賣申報中註記「解約」之筆數",
    "source": "內政部不動產交易實價查詢服務網（實價登錄開放資料）",
-   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=115S3&type=zip&fileName=lvr_landcsv.zip",
-   "season": "115S3",
-   "lvr_time": "資料內容：登記日期 115年6月11日至 115年9月10日之買賣案件，及訂約日期 115年5月11日至 115年8月10日之租賃案件，及交易日期115年5月11日至 115年8月10日之預售屋案件",
-   "records": 10942,
-   "cancelled": 85,
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=115S4&type=zip&fileName=lvr_landcsv.zip",
+   "season": "115S4",
+   "lvr_time": "資料內容：登記日期 115年9月11日至 115年12月10日之買賣案件，及訂約日期 115年8月11日至 115年11月10日之租賃案件，及交易日期115年8月11日至 115年11月10日之預售屋案件",
+   "records": 10957,
+   "cancelled": 32,
    "by_county": [
     [
      "新北市",
-     24
-    ],
-    [
-     "桃園市",
-     13
-    ],
-    [
-     "臺中市",
-     11
-    ],
-    [
-     "高雄市",
      8
     ],
     [
+     "臺北市",
+     4
+    ],
+    [
+     "臺中市",
+     4
+    ],
+    [
+     "高雄市",
+     4
+    ],
+    [
+     "桃園市",
+     4
+    ],
+    [
      "臺南市",
-     7
-    ],
-    [
-     "苗栗縣",
-     6
-    ],
-    [
-     "宜蘭縣",
-     5
-    ],
-    [
-     "雲林縣",
-     3
+     2
     ],
     [
      "新竹縣",
      2
     ],
     [
-     "彰化縣",
+     "新竹市",
      2
     ],
     [
      "花蓮縣",
      2
-    ],
-    [
-     "臺北市",
-     1
-    ],
-    [
-     "嘉義市",
-     1
     ]
    ],
    "projects": [
     {
-     "county": "苗栗縣",
-     "district": "後龍鎮",
-     "project": "嶄邑懂厚",
-     "cancels": 3,
-     "latest": "2026-10-30"
-    },
-    {
-     "county": "臺中市",
-     "district": "南屯區",
-     "project": "惠宇悅然",
-     "cancels": 3,
-     "latest": "2026-09-12"
+     "county": "花蓮縣",
+     "district": "花蓮市",
+     "project": "美崙瀚海",
+     "cancels": 2,
+     "latest": "2026-10-15"
     },
     {
      "county": "高雄市",
-     "district": "三民區",
-     "project": "和築豐彩",
+     "district": "前鎮區",
+     "project": "亞灣205",
      "cancels": 2,
-     "latest": "2026-11-03"
+     "latest": "2026-10-14"
     },
     {
-     "county": "新北市",
-     "district": "鶯歌區",
-     "project": "京懋明日和",
+     "county": "臺北市",
+     "district": "北投區",
+     "project": "璞真映輝",
      "cancels": 2,
-     "latest": "2026-10-13"
+     "latest": "2026-09-03"
     },
     {
-     "county": "花蓮縣",
-     "district": "花蓮市",
-     "project": "NOVA諾瓦",
-     "cancels": 2,
-     "latest": "2026-10-01"
-    },
-    {
-     "county": "雲林縣",
-     "district": "斗六市",
-     "project": "聖德淳風八期(NO.57)",
-     "cancels": 2,
-     "latest": "2026-09-29"
-    },
-    {
-     "county": "桃園市",
-     "district": "龜山區",
-     "project": "丰嶺?林",
-     "cancels": 2,
-     "latest": "2026-09-13"
-    },
-    {
-     "county": "新北市",
-     "district": "中和區",
-     "project": "左岸明珠B區",
-     "cancels": 2,
-     "latest": "2026-09-04"
-    },
-    {
-     "county": "新北市",
-     "district": "板橋區",
-     "project": "日安PARK",
-     "cancels": 2,
-     "latest": "2026-08-24"
+     "county": "臺北市",
+     "district": "文山區",
+     "project": "元利四季莊園",
+     "cancels": 1,
+     "latest": "2026-11-29"
     },
     {
      "county": "新北市",
      "district": "永和區",
-     "project": "漢皇River Sky",
-     "cancels": 2,
-     "latest": "2026-06-25"
+     "project": "友座豐禾",
+     "cancels": 1,
+     "latest": "2026-11-26"
     },
     {
-     "county": "臺南市",
-     "district": "善化區",
-     "project": "謙大華",
+     "county": "高雄市",
+     "district": "林園區",
+     "project": "東峰青澄2",
      "cancels": 1,
-     "latest": "2026-11-05"
+     "latest": "2026-11-15"
+    },
+    {
+     "county": "臺北市",
+     "district": "南港區",
+     "project": "東方大境",
+     "cancels": 1,
+     "latest": "2026-11-12"
     },
     {
      "county": "新北市",
-     "district": "三重區",
-     "project": "寶石敦岳",
+     "district": "板橋區",
+     "project": "遠雄信義CENTER",
+     "cancels": 1,
+     "latest": "2026-11-10"
+    },
+    {
+     "county": "高雄市",
+     "district": "梓官區",
+     "project": "皇家好美五期",
+     "cancels": 1,
+     "latest": "2026-11-09"
+    },
+    {
+     "county": "桃園市",
+     "district": "桃園區",
+     "project": "安曼莊園",
+     "cancels": 1,
+     "latest": "2026-11-08"
+    },
+    {
+     "county": "臺中市",
+     "district": "烏日區",
+     "project": "櫻花大綻",
+     "cancels": 1,
+     "latest": "2026-11-07"
+    },
+    {
+     "county": "臺中市",
+     "district": "北屯區",
+     "project": "遠雄敦富",
      "cancels": 1,
      "latest": "2026-11-02"
     },
     {
      "county": "新北市",
-     "district": "土城區",
-     "project": "福容雙捷A+",
+     "district": "三重區",
+     "project": "晴空大地",
      "cancels": 1,
-     "latest": "2026-10-28"
+     "latest": "2026-10-25"
     },
     {
      "county": "新北市",
-     "district": "林口區",
-     "project": "立陽頤興",
+     "district": "鶯歌區",
+     "project": "京澄為泰",
      "cancels": 1,
-     "latest": "2026-10-24"
-    },
-    {
-     "county": "臺中市",
-     "district": "大雅區",
-     "project": "豐禾大哲",
-     "cancels": 1,
-     "latest": "2026-10-21"
-    },
-    {
-     "county": "桃園市",
-     "district": "觀音區",
-     "project": "和境享見",
-     "cancels": 1,
-     "latest": "2026-10-21"
-    },
-    {
-     "county": "臺北市",
-     "district": "北投區",
-     "project": "遠雄明玥",
-     "cancels": 1,
-     "latest": "2026-10-19"
-    },
-    {
-     "county": "高雄市",
-     "district": "大社區",
-     "project": "皇家旺博市10期B棟華廈",
-     "cancels": 1,
-     "latest": "2026-10-18"
-    },
-    {
-     "county": "新北市",
-     "district": "新店區",
-     "project": "國揚光河",
-     "cancels": 1,
-     "latest": "2026-10-18"
-    },
-    {
-     "county": "桃園市",
-     "district": "中壢區",
-     "project": "元生琢苑",
-     "cancels": 1,
-     "latest": "2026-10-18"
-    },
-    {
-     "county": "臺中市",
-     "district": "北屯區",
-     "project": "陸一慕森",
-     "cancels": 1,
-     "latest": "2026-10-17"
-    },
-    {
-     "county": "桃園市",
-     "district": "中壢區",
-     "project": "廣川市",
-     "cancels": 1,
-     "latest": "2026-10-17"
-    },
-    {
-     "county": "桃園市",
-     "district": "平鎮區",
-     "project": "聯懋日日青",
-     "cancels": 1,
-     "latest": "2026-10-16"
-    },
-    {
-     "county": "桃園市",
-     "district": "楊梅區",
-     "project": "富岡曜",
-     "cancels": 1,
-     "latest": "2026-10-16"
+     "latest": "2026-10-25"
     },
     {
      "county": "桃園市",
      "district": "大園區",
-     "project": "昭揚開",
+     "project": "逸偉A+",
+     "cancels": 1,
+     "latest": "2026-10-18"
+    },
+    {
+     "county": "臺南市",
+     "district": "東區",
+     "project": "達麗平實薈‧厚森",
      "cancels": 1,
      "latest": "2026-10-16"
     },
     {
      "county": "新北市",
-     "district": "三重區",
-     "project": "都廳大院",
+     "district": "板橋區",
+     "project": "日安PARK",
      "cancels": 1,
      "latest": "2026-10-15"
     },
     {
-     "county": "高雄市",
-     "district": "左營區",
-     "project": "京城文學苑II",
-     "cancels": 1,
-     "latest": "2026-10-13"
-    },
-    {
-     "county": "彰化縣",
-     "district": "埔心鄉",
-     "project": "富和莊",
-     "cancels": 1,
-     "latest": "2026-10-13"
-    },
-    {
-     "county": "苗栗縣",
-     "district": "頭份市",
-     "project": "知吾築",
-     "cancels": 1,
-     "latest": "2026-10-10"
-    },
-    {
-     "county": "臺南市",
-     "district": "永康區",
-     "project": "時代至上",
-     "cancels": 1,
-     "latest": "2026-10-09"
-    },
-    {
-     "county": "高雄市",
-     "district": "鳳山區",
-     "project": "吉隆森暘",
-     "cancels": 1,
-     "latest": "2026-10-06"
-    },
-    {
      "county": "臺中市",
-     "district": "豐原區",
-     "project": "富苑藏豐",
+     "district": "北屯區",
+     "project": "華固四季?",
      "cancels": 1,
-     "latest": "2026-10-05"
-    },
-    {
-     "county": "彰化縣",
-     "district": "溪湖鎮",
-     "project": "日初觀山",
-     "cancels": 1,
-     "latest": "2026-10-02"
-    },
-    {
-     "county": "臺南市",
-     "district": "永康區",
-     "project": "瑞築序",
-     "cancels": 1,
-     "latest": "2026-10-01"
-    },
-    {
-     "county": "臺南市",
-     "district": "關廟區",
-     "project": "森億居NO.8",
-     "cancels": 1,
-     "latest": "2026-09-30"
-    },
-    {
-     "county": "新竹縣",
-     "district": "竹北市",
-     "project": "福興知心",
-     "cancels": 1,
-     "latest": "2026-09-30"
-    },
-    {
-     "county": "高雄市",
-     "district": "新興區",
-     "project": "中山鉑?",
-     "cancels": 1,
-     "latest": "2026-09-22"
-    },
-    {
-     "county": "新北市",
-     "district": "淡水區",
-     "project": "藝沐汀",
-     "cancels": 1,
-     "latest": "2026-09-22"
+     "latest": "2026-10-14"
     },
     {
      "county": "新北市",
      "district": "三重區",
      "project": "成功集美",
      "cancels": 1,
-     "latest": "2026-09-20"
+     "latest": "2026-10-10"
+    },
+    {
+     "county": "臺南市",
+     "district": "永康區",
+     "project": "聯上豐實",
+     "cancels": 1,
+     "latest": "2026-10-07"
+    },
+    {
+     "county": "新竹縣",
+     "district": "新豐鄉",
+     "project": "富宇-大景",
+     "cancels": 1,
+     "latest": "2026-10-04"
+    },
+    {
+     "county": "新北市",
+     "district": "三重區",
+     "project": "星河帝寶",
+     "cancels": 1,
+     "latest": "2026-10-01"
+    },
+    {
+     "county": "新竹市",
+     "district": "新竹市",
+     "project": "映像巨城",
+     "cancels": 1,
+     "latest": "2026-10-01"
     },
     {
      "county": "桃園市",
-     "district": "中壢區",
-     "project": "新潤潤青",
+     "district": "龜山區",
+     "project": "鴻廣麴町",
      "cancels": 1,
-     "latest": "2026-09-20"
+     "latest": "2026-09-29"
+    },
+    {
+     "county": "新竹市",
+     "district": "新竹市",
+     "project": "駿皇濱麗",
+     "cancels": 1,
+     "latest": "2026-09-28"
+    },
+    {
+     "county": "新北市",
+     "district": "中和區",
+     "project": "左岸明珠B區",
+     "cancels": 1,
+     "latest": "2026-09-14"
+    },
+    {
+     "county": "桃園市",
+     "district": "龜山區",
+     "project": "樂捷綻",
+     "cancels": 1,
+     "latest": "2026-09-08"
+    },
+    {
+     "county": "新竹縣",
+     "district": "湖口鄉",
+     "project": "春福BeLIVE",
+     "cancels": 1,
+     "latest": "2026-09-06"
+    },
+    {
+     "county": "臺中市",
+     "district": "梧棲區",
+     "project": "佳鋐首耀",
+     "cancels": 1,
+     "latest": "2026-09-05"
     }
    ],
    "note": "解約註記以本站抓取時官方季檔內容為準；同一建案多筆解約不代表建案整體解約。",
    "status": "ok",
-   "fetched_at": "2027-01-01T08:35:02+08:00",
+   "fetched_at": "2027-01-02T08:33:55+08:00",
    "error": null
   }
  },
